@@ -1,0 +1,896 @@
+<HTML>
+<HEAD><TITLE>Entity ENTITY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Entity</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Entity</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Abstract</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The common ancestor of all objects bearing exploration and production (E and P) semantics. Adds stronger information  technology (IT) and E and P lifecycle tracking, and commonly-used identification and annotation fields.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="root/WebHelp/index.htm">Root</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><A HREF="Seabed_Proj_Entity_AFE.html">AFE</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ABSTRACT_ALIAS.html">Abstract_Alias</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACT_TMPL_BA_ROLE.html">Act_Tmpl_BA_Role</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACT_TMPL_DATA_DEPENDENCY.html">Act_Tmpl_Data_Dependency</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACT_TMPL_DATA_ROLE.html">Act_Tmpl_Data_Role</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACT_TMPL_DATAFLOW_ARC.html">Act_Tmpl_Dataflow_Arc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_DATAFLOW_ARC.html">Activity_Dataflow_Arc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_PROGRAM_APPROVAL.html">Activity_Program_Approval</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_PROGRAM_WELL_AFE.html">Activity_Program_Well_AFE</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_REMARK.html">Activity_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ADDRESS.html">Address</A> 
+, 
+<A HREF="Seabed_Proj_Entity_AGREEMENT_REFERENCE.html">Agreement_Reference</A> 
+, 
+<A HREF="Seabed_Proj_Entity_AGREEMENT_STATUS_REMARK.html">Agreement_Status_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ALLOCATION_FACTOR_GROUP.html">Allocation_Factor_Group</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ALTERNATE_ELEVATION.html">Alternate_Elevation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ALTERNATE_POSITION.html">Alternate_Position</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ALTERNATIVE_NAVIGATION.html">Alternative_Navigation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ANISOTROPY_ELLIPSOID.html">Anisotropy_Ellipsoid</A> 
+, 
+<A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A> 
+, 
+<A HREF="Seabed_Proj_Entity_AQUIFER_PTY_SET.html">Aquifer_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ARCHIVE_FILE.html">Archive_File</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ARCHIVE_FILE_INVENTORY_X.html">Archive_File_Inventory_X</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ARCHIVE_FOLDER.html">Archive_Folder</A> 
+, 
+<A HREF="Seabed_Proj_Entity_AREA.html">Area</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ATTRIBUTE_RELATION.html">Attribute_Relation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html">Azimuth_Reference</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BA_ASSOCIATION.html">BA_Association</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BASIN.html">Basin</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BIT_CONDITION.html">Bit_Condition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_DETAIL.html">Borehole_Activity_Detail</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_PROGRAM.html">Borehole_Activity_Program</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_GRADIENT.html">Borehole_Gradient</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_SECTION.html">Borehole_Section</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_RESULT.html">Borehole_Seismic_Result</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_TARGET.html">Borehole_Target</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE_SET.html">Borehole_Zone_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BOUNDARY.html">Boundary</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A> 
+, 
+<A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CEMENT_EVALUATION.html">Cement_Evaluation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CEMENT_SLURRY_PTY_SET.html">Cement_Slurry_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CEMENTING_PIPEMOVE.html">Cementing_Pipemove</A> 
+, 
+<A HREF="Seabed_Proj_Entity_COLLECTION.html">Collection</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CONTROL_POINT.html">Control_Point</A> 
+, 
+<A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CORRELATE_MARKER.html">Correlate_Marker</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CORRELATE_MISSING_SECTION.html">Correlate_Missing_Section</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CORRELATE_ZONE.html">Correlate_Zone</A> 
+, 
+<A HREF="Seabed_Proj_Entity_COST_ALLOCATION.html">Cost_Allocation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_CUTTER_PTY.html">Cutter_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DWSAP_FACTOR_SET.html">DWSAP_Factor_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DATASET_INVENTORY_X.html">Dataset_Inventory_X</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DEFERRAL_REMARK.html">Deferral_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html">Deviation_Survey_Point</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DISCRETE_VALUE.html">Discrete_Value</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DISCRETE_VALUE_SET.html">Discrete_Value_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DOCUMENT.html">Document</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DOCUMENT_FOLDER.html">Document_Folder</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DOCUMENT_PARAMETER.html">Document_Parameter</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DOMAIN_MODEL.html">Domain_Model</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DOMAIN_MODEL_SEM_ASSOC.html">Domain_Model_SEM_Assoc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DRILL_FLUID_GAS_PTY.html">Drill_Fluid_Gas_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DRILL_FLUID_PTY.html">Drill_Fluid_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DRILL_TARGET.html">Drill_Target</A> 
+, 
+<A HREF="Seabed_Proj_Entity_DRILL_TARGET_SET.html">Drill_Target_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY_IN_DOMAIN_MODEL.html">Entity_In_Domain_Model</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EVENT.html">Event</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EVENT_DOCUMENTATION.html">Event_Documentation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EVENT_ENVIRONMENT.html">Event_Environment</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EVENT_MANAGEMENT.html">Event_Management</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EVENT_REPORTING.html">Event_Reporting</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EXPERIMENTAL_RANGE.html">Experimental_Range</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EXPERIMENTAL_VARIOGRAM.html">Experimental_Variogram</A> 
+, 
+<A HREF="Seabed_Proj_Entity_EXTERNAL_OBJECT_INDEX.html">External_Object_Index</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FACILITY.html">Facility</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FACILITY_CONDITION.html">Facility_Condition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FACILITY_CONNECTOR.html">Facility_Connector</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FACILITY_NETWORK.html">Facility_Network</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FAULT_POLYLINE.html">Fault_Polyline</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FEAT_IN_MOD_SYN_ASSOC.html">Feat_In_Mod_Syn_Assoc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FEATURE.html">Feature</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FEATURE_IN_MODEL.html">Feature_In_Model</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FEATURE_REPRESENTATION.html">Feature_Representation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FIELD.html">Field</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FLAT_GRID_CORRELATION_X.html">Flat_Grid_Correlation_X</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FLUID_DETECT_LIMIT_SPEC.html">Fluid_Detect_Limit_Spec</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FLUID_PUMPING_DETAIL.html">Fluid_Pumping_Detail</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FLUID_PUMPING_SCHEDULE.html">Fluid_Pumping_Schedule</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GPS_UNIT.html">GPS_Unit</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GENERIC_GEOL_FEATURE_COMP.html">Generic_Geol_Feature_Comp</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GENERIC_GEOL_FEATURE_SYN.html">Generic_Geol_Feature_Syn</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GENERIC_GEOL_FEATURE_TIME.html">Generic_Geol_Feature_Time</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GEOCHEM_COMPOSITION.html">Geochem_Composition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER_TIME.html">Geologic_Layer_Time</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GEOLOGIC_SURFACE_TIME.html">Geologic_Surface_Time</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html">Geophysical_Inventory</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GRADIENT_COMPARISON.html">Gradient_Comparison</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GRADIENT_FLUID_CONTACT.html">Gradient_Fluid_Contact</A> 
+, 
+<A HREF="Seabed_Proj_Entity_GRAVEL_PACK_FLUID_PTY.html">Gravel_Pack_Fluid_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_HEADER_ELEMENT.html">Header_Element</A> 
+, 
+<A HREF="Seabed_Proj_Entity_HEADER_TEMPLATE.html">Header_Template</A> 
+, 
+<A HREF="Seabed_Proj_Entity_INSTRUMENT.html">Instrument</A> 
+, 
+<A HREF="Seabed_Proj_Entity_INSTRUMENT_REMARK.html">Instrument_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_KICK.html">Kick</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_AGREEMENT.html">Land_Agreement</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_ALIAS.html">Land_Agreement_Alias</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_PARCEL.html">Land_Agreement_Parcel</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_REMARK.html">Land_Agreement_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html">Land_Agreement_Status</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_DESC_TEXT.html">Land_Desc_Text</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html">Land_Description</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE.html">Land_Sale</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_BID.html">Land_Sale_Bid</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_LS_STAGE_XREF.html">Land_Sale_LS_Stage_XREF</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_MINERAL.html">Land_Sale_Mineral</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_OFFERING.html">Land_Sale_Offering</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_PLAN.html">Land_Sale_Plan</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_PLAN_AREA_XREF.html">Land_Sale_Plan_Area_XREF</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_PLAN_REMARK.html">Land_Sale_Plan_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_PLAN_STAGE.html">Land_Sale_Plan_Stage</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_REQUEST.html">Land_Sale_Request</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_SALE_STAGE.html">Land_Sale_Stage</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_ZONE.html">Land_Zone</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAND_ZONE_SUBSTANCE.html">Land_Zone_Substance</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LATTICE.html">Lattice</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAYER_COLUMN_ASSEMBLY.html">Layer_Column_Assembly</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAYER_COMPOSITE.html">Layer_Composite</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAYER_EVENT_ENVIRONMENT.html">Layer_Event_Environment</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LAYER_SYNONYM.html">Layer_Synonym</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LINE.html">Line</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHO_ZONE_FRACTION.html">Litho_Zone_Fraction</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGIC_COLOR.html">Lithologic_Color</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGIC_DIAGENESIS.html">Lithologic_Diagenesis</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGIC_GRAIN_SIZE.html">Lithologic_Grain_Size</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html">Lithologic_Log</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGIC_POROSITY.html">Lithologic_Porosity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGY.html">Lithology</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGY_CACO3_GRAINS.html">Lithology_CaCO3_Grains</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGY_MINERALS.html">Lithology_Minerals</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LITHOLOGY_SED_STRUCTURES.html">Lithology_Sed_Structures</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LOG_CHANNEL.html">Log_Channel</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LOG_CHANNEL_REMARK.html">Log_Channel_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LOG_TAPE_INDEX.html">Log_Tape_Index</A> 
+, 
+<A HREF="Seabed_Proj_Entity_LOGGING_HOLE_CONDITION.html">Logging_Hole_Condition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MS_EVENT_DETAIL.html">MS_Event_Detail</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MS_EVENT_STAGE.html">MS_Event_Stage</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MATERIAL.html">Material</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MATERIAL_USED.html">Material_Used</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MEASUREMENT_SET.html">Measurement_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MEASUREMENT_SET_GRP.html">Measurement_Set_Grp</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG.html">Measurement_Tag</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG_THRESHOLD.html">Measurement_Tag_Threshold</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MONITORING_SERVICE.html">Monitoring_Service</A> 
+, 
+<A HREF="Seabed_Proj_Entity_MULTIPOINT.html">Multipoint</A> 
+, 
+<A HREF="Seabed_Proj_Entity_NESTED_STRUCTURE.html">Nested_Structure</A> 
+, 
+<A HREF="Seabed_Proj_Entity_NOZZLE_PTY.html">Nozzle_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_OBLIGATION.html">Obligation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_OBLIGATION_PAYMENT.html">Obligation_Payment</A> 
+, 
+<A HREF="Seabed_Proj_Entity_OBLIGATION_REMARK.html">Obligation_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_OPERATING_PROPERTY_SET.html">Operating_Property_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_ACTIVITY.html">PSFO_Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_ACTIVITY_FILE.html">PSFO_Activity_File</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_ACTIVITY_TYPE.html">PSFO_Activity_Type</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_AREA.html">PSFO_Area</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_AREA_FIELD.html">PSFO_Area_Field</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_AUDIT_HISTORY.html">PSFO_Audit_History</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_LOG_CLASS.html">PSFO_Log_Class</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_LOG_CLASS_ITEM.html">PSFO_Log_Class_Item</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_MAP_CONSTRAINT.html">PSFO_Map_Constraint</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_PETREL_TEMPLATE.html">PSFO_Petrel_Template</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_PETREL_UNIT.html">PSFO_Petrel_Unit</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PSFO_SYS_PARAMETER.html">PSFO_Sys_Parameter</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA_SET.html">PVT_Curve_Data_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PALEONTOLOGY.html">Paleontology</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PARAMETER.html">Parameter</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PERF_INTERVAL_STATUS.html">Perf_Interval_Status</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PERFORATED_INTERVAL.html">Perforated_Interval</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PERSONNEL_MOVEMENT.html">Personnel_Movement</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PHYSICAL_ADDRESS_LIST.html">Physical_Address_List</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PHYSICAL_ADDRESS_XREF.html">Physical_Address_XREF</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PLANE_INTERSECTION.html">Plane_Intersection</A> 
+, 
+<A HREF="Seabed_Proj_Entity_POINT_SET_CORRELATION_X.html">Point_Set_Correlation_X</A> 
+, 
+<A HREF="Seabed_Proj_Entity_POSITION.html">Position</A> 
+, 
+<A HREF="Seabed_Proj_Entity_POSITION_XREF.html">Position_Xref</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PRODUCTION_CALC_PTY_SET.html">Production_Calc_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html">Production_Header</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html">Project_Datastore</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PROJECT_DEFAULT.html">Project_Default</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PTY_CUBE_CORRELATION_X.html">Pty_Cube_Correlation_X</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PUMP_CURVE.html">Pump_Curve</A> 
+, 
+<A HREF="Seabed_Proj_Entity_PUMP_CURVE_COEF.html">Pump_Curve_Coef</A> 
+, 
+<A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html">QC_Attribute_Value</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RATE_SCHEDULE.html">Rate_Schedule</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_DETAIL.html">Rate_Schedule_Detail</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_REMARK.html">Rate_Schedule_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVE_ENTITY_CLASS.html">Reserve_Entity_Class</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVE_QTY.html">Reserve_Qty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVOIR_FLUID.html">Reservoir_Fluid</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVOIR_PTY_SET.html">Reservoir_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVOIR_STATE_PTY_SET.html">Reservoir_State_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html">Reservoir_Zone_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESTRICTED_ACTIVITY.html">Restricted_Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESTRICTION.html">Restriction</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RESTRICTION_REMARK.html">Restriction_Remark</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RIG_SPECIFICATION.html">Rig_Specification</A> 
+, 
+<A HREF="Seabed_Proj_Entity_RIG_UTILIZATION.html">Rig_Utilization</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_FLUID_FEATURE_SURF.html">Rock_Fluid_Feature_Surf</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_FLUID_FEATURE_SYN.html">Rock_Fluid_Feature_Syn</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_FLUID_FEATURE_TIME.html">Rock_Fluid_Feature_Time</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_MECHANICAL_PTY_SET.html">Rock_Mechanical_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_CHANNEL_SET.html">Rock_Sample_Channel_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_FRACTION.html">Rock_Sample_Fraction</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_STRATIGRAPHY.html">Rock_Sample_Stratigraphy</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEGD_HEADER_INFO.html">SEGD_Header_Info</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEM.html">SEM</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SAIL_LINE.html">Sail_Line</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SAIL_LINE_OWNER.html">Sail_Line_Owner</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SALE_DEFERRAL.html">Sale_Deferral</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SAMPLE_SHOW_DESC.html">Sample_Show_Desc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_BIN_POINT_SET.html">Seismic_Bin_Point_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_BOUNDARY_POLYGON.html">Seismic_Boundary_Polygon</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html">Seismic_Dataset</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_ENERGY_SOURCE.html">Seismic_Energy_Source</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_LINE.html">Seismic_Line</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html">Seismic_Line_Correction</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_LINE_SEGMENT.html">Seismic_Line_Segment</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html">Seismic_Line_Tie</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_RECORD.html">Seismic_Record</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_SOURCE_POINT.html">Seismic_Source_Point</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY.html">Seismic_Survey</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SELECT_LIST.html">Select_List</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SELECT_LIST_ITEM.html">Select_List_Item</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SELECTION.html">Selection</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SELECTION_ITEM.html">Selection_Item</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SHOW_SUMMARY.html">Show_Summary</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html">Spatial_Correlation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SQUASH_PLOT.html">Squash_Plot</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STATION_PASS_GRADIENT.html">Station_Pass_Gradient</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STIMULATION_EVALUATION.html">Stimulation_Evaluation</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STORAGE_SYSTEM.html">Storage_System</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STRAT_COLUMN.html">Strat_Column</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STUDY.html">Study</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STUDY_ELEMENT.html">Study_Element</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STYLOLITE.html">Stylolite</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SUPER_FEAT_IN_MOD_ASSOC.html">Super_Feat_In_Mod_Assoc</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SURFACE_COMPOSITE.html">Surface_Composite</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SURFACE_SYNONYM.html">Surface_Synonym</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SURVEY_COMPOSITION.html">Survey_Composition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_SWAB_RUN_FLUID_RECOVERY.html">Swab_Run_Fluid_Recovery</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TARGET_SHAPE.html">Target_Shape</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TIME_DEPTH_PAIR.html">Time_Depth_Pair</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRANSFER_OF_INTEREST.html">Transfer_of_Interest</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TREATMENT_DATA.html">Treatment_Data</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TREATMENT_DATASET.html">Treatment_Dataset</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TUBULAR_CONDITION.html">Tubular_Condition</A> 
+, 
+<A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A> 
+, 
+<A HREF="Seabed_Proj_Entity_VELOCITY_FUNCTION.html">Velocity_Function</A> 
+, 
+<A HREF="Seabed_Proj_Entity_VELOCITY_FUNCTION_PAIR.html">Velocity_Function_Pair</A> 
+, 
+<A HREF="Seabed_Proj_Entity_VELOCITY_SET.html">Velocity_Set</A> 
+, 
+<A HREF="Seabed_Proj_Entity_VERTICAL_SECTION.html">Vertical_Section</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WG_EBCDIC_HEADER.html">WG_EBCDIC_Header</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WG_OPM_DB.html">WG_OPM_DB</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WG_PROCESS_ACTION.html">WG_Process_Action</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WG_WORK_ORDER_DEFAULT.html">WG_Work_Order_Default</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WS_FLUID_ADDITIVE_USED.html">WS_Fluid_Additive_Used</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WATER_DEMAND_REGION.html">Water_Demand_Region</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WATER_MEASUREMENT.html">Water_Measurement</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WATER_PROPERTY_SPEC.html">Water_Property_Spec</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL.html">Well</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL_AFE.html">Well_AFE</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL_FILL_INTERVAL.html">Well_Fill_Interval</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL_TEST_SUMMARY.html">Well_Test_Summary</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELL_TEST_TRACE.html">Well_Test_Trace</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELLHEAD_PROTECTION_AREA.html">Wellhead_Protection_Area</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELLSITE_STRUCTURE_PTY.html">Wellsite_Structure_Pty</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WORK_ORDER_OUTPUT.html">Work_Order_Output</A> 
+, 
+<A HREF="Seabed_Proj_Entity_Y_SMM_DISTRIBUTOR_BINDING.html">Y_SMM_Distributor_Binding</A> 
+, 
+<A HREF="Seabed_Proj_Entity_Y_SMM_DISTRIBUTOR_CONFIG.html">Y_SMM_Distributor_Config</A> 
+</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_ENTITY_INVL.html">Activity_Entity_Invl</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY_ENTITY_INVL.html#_COLUMNS_">Involved_Entity</A></TD>
+   <TD>
+The entity that is playing this data role for this activity.  In other words, the entity that is "bound" to this data role.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ATTRIBUTE_RELATION.html">Attribute_Relation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ATTRIBUTE_RELATION.html#_COLUMNS_">Entity_Containing_Attribute</A></TD>
+   <TD>
+The Entity (subtype) instance containing the attribute associated with this attribute-level association.
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COLLECTION.html">Collection</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_COLLECTION.html#_COLUMNS_">Member</A></TD>
+   <TD>
+The Entity that participates as a member in the Collection.
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DOMAIN_MODEL.html">Domain_Model</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DOMAIN_MODEL.html#_COLUMNS_">Part_Domain_Model</A></TD>
+   <TD>
+Used to collect entity instances into SEM domain models. Note that collections may also be grouped into SEM domain models.
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ENTITY_DOC_INVOLVEMENT.html">Entity_Doc_Involvement</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY_DOC_INVOLVEMENT.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+The Entity that the document is to be associated with.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ENTITY_IN_DOMAIN_MODEL.html">Entity_In_Domain_Model</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY_IN_DOMAIN_MODEL.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+An entity that is one of the collection of entities in a Domain_Model.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html">QC_Attribute_Value</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html#_COLUMNS_">Seabed_Obj_Instance_Context</A></TD>
+   <TD>
+If annotated object is internal Seabed, then use this association 
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SELECT_LIST_ITEM.html">Select_List_Item</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SELECT_LIST_ITEM.html#_COLUMNS_">Seabed_Object_Reference</A></TD>
+   <TD>
+Use this association for internal Seabed Objects
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_TARGET_SET_ASSIGNMENT.html">Target_Set_Assignment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_TARGET_SET_ASSIGNMENT.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+The identifier of the entity to which the drill target set belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

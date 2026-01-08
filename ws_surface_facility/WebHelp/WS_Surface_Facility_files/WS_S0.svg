@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="185mm" xmlns="http://www.w3.org/2000/svg" height="152mm" version="1.1" viewBox="0 0 702 575" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="80,424 80,351" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="84,365 80,351 76,365" stroke="#0000ff" stroke-width="1"/>
+   <text x="67" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="117" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="117" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Shale_Shaker</text>
+   <polyline fill="none" points="81,187 81,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="81,115 88,129 74,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="490,187 490,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="490,115 497,129 483,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="219,187 219,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="219,115 226,129 213,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="624,187 624,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="624,115 631,129 617,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="348,187 348,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="348,115 355,129 341,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="23" y="424" fill="#ffffff" width="113" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Shale_Shaker_Screen</text>
+   <line x1="23" x2="136" y1="441" y2="441" stroke="#0000ff" stroke-width="1"/>
+   <text x="28" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cut_Point</text>
+   <text x="28" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Deck_Number</text>
+   <text x="28" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Install_Date</text>
+   <text x="28" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Removal_Date</text>
+   <text x="28" y="503" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Count</text>
+   <text x="28" y="516" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Cut_Point</text>
+   <text x="28" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Mesh_X_Size</text>
+   <text x="28" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Mesh_Y_Size</text>
+   <rect x="19" y="187" fill="#ffffff" width="123" height="164" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Shale_Shaker</text>
+   <line x1="19" x2="142" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="24" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Deck_Count</text>
+   <text x="24" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Source</text>
+   <text x="24" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Pump_Rate</text>
+   <text x="24" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Screen_Angle</text>
+   <text x="24" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Motion_Type</text>
+   <text x="24" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Count</text>
+   <text x="24" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Mounting</text>
+   <text x="24" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Tensioner_Desc</text>
+   <text x="24" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="24" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vibrator_Type</text>
+   <text x="24" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weir_Height</text>
+   <rect x="512" y="470" rx="11" ry="11" fill="#ffffff" width="161" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="594" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="516" y="493" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="516" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: WS_Surface_Facility</text>
+   <text x="516" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Wellsite Equipment</text>
+   <text x="516" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="673" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="516" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="512" x2="673" y1="545" y2="545" stroke="#0000ff" stroke-width="1"/>
+   <line x1="512" x2="673" y1="530" y2="530" stroke="#0000ff" stroke-width="1"/>
+   <line x1="512" x2="673" y1="515" y2="515" stroke="#0000ff" stroke-width="1"/>
+   <line x1="512" x2="673" y1="500" y2="500" stroke="#0000ff" stroke-width="1"/>
+   <line x1="512" x2="673" y1="485" y2="485" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="16" fill="#ffffff" width="661" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="345" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="672" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="676" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="20" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="20" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="20" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="20" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <image x="15" y="105" width="10" height="10" xlink:href="WS_S0_svg_Files/svg_bitmap1.png"/>
+   <rect x="419" y="187" fill="#ffffff" width="144" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="491" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Centrifuge</text>
+   <line x1="419" x2="563" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="423" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bowl_Inside_Diameter</text>
+   <text x="423" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bowl_Length</text>
+   <text x="423" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Angle</text>
+   <text x="423" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conveyor_Type</text>
+   <text x="423" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gear_Box_Ratio</text>
+   <text x="423" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gear_Box_Type</text>
+   <text x="423" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Main_Drive_Type</text>
+   <text x="423" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Bowl_Speed</text>
+   <text x="423" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Bowl_Speed</text>
+   <text x="423" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotating_Assembly_Material</text>
+   <rect x="155" y="187" fill="#ffffff" width="117" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="213" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Hydrocyclone</text>
+   <line x1="155" x2="272" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="160" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Count</text>
+   <text x="160" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Inside_Diameter</text>
+   <text x="160" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Material</text>
+   <text x="160" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inlet_Type</text>
+   <text x="160" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="576" y="187" fill="#ffffff" width="111" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="631" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Degasser</text>
+   <line x1="576" x2="687" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="581" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Vacuum_Range</text>
+   <text x="581" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Vacuum_Range</text>
+   <text x="581" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Flow_Rate</text>
+   <text x="581" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="285" y="187" fill="#ffffff" width="121" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="345" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Injection_System</text>
+   <line x1="285" x2="406" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="289" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inside_Diameter</text>
+   <text x="289" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Design_Pressure</text>
+   <text x="289" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Flow_Rate</text>
+   <text x="289" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Gas_Flow_Rate</text>
+   <text x="289" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Water_Flow_Rate</text>
+   <text x="289" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Optimal_Oper_Pressure</text>
+   <text x="289" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Optimal_Oper_Temp</text>
+</svg>

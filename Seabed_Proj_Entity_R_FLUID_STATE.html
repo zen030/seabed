@@ -1,0 +1,217 @@
+<HTML>
+<HEAD><TITLE>Entity R_FLUID_STATE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">R_Fluid_State</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>R_Fluid_State</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Describes the temperature and pressure state of a fluid (e.g., standard, dewpoint, and reservoir).
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="reference/WebHelp/index.htm">Reference</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Reference
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE.html">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY.html">Reference_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY_PARENT.html">Reference_Entity_Parent</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+1 = use without restriction. 0 = avoid use - the value has been deprecated and may be removed in a later release. 
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A textual definition of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The spelled-out name of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html#_COLUMNS_">Fluid_State_Code</A></TD>
+   <TD>
+A value that describes the temperature and pressure conditions associated with the fluid analysis measurements. (i.e. Standard, Dew point, Reservoir).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVE_QTY.html">Reserve_Qty</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESERVE_QTY.html#_COLUMNS_">Material_State</A></TD>
+   <TD>
+The code, mnemonic, or name that identifies the state of the production material in the production entity at the time of the analysis. The material state describes the temperature and pressure state of a fluid (e.g., standard, dewpoint, and reservoir).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_STATE_PTY_SET.html">Reservoir_State_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESERVOIR_STATE_PTY_SET.html#_COLUMNS_">Fluid_State</A></TD>
+   <TD>
+ A description of  the temperature and pressure state of a fluid (e.g., standard, dewpoint, and reservoir).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Fluid_State_Code</A></TD>
+   <TD>
+The Fluid State of the material at the time of the fluid recovery. This is defines as being the temperature and pressure state of a fluid (e.g., standard, dewpoint, and reservoir)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

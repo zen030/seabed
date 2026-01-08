@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Functional Coordinate System Categories</title>
+</head>
+
+<body>
+  <h2>Functional Coordinate System Categories</h2>
+
+  <h2>Functional coordinate system categories</h2>
+
+  <p>Coordinate system definitions are essential, however their use is often a source of confusion and can be significant source of poor performance bottlenecks. Therefore there are several conventions that relate to clarifying, safeguarding and enhancing the utility of coordinate systems in the database.</p>
+
+  <h2>Default Coordinate Systems</h2>
+
+  <p>Only spatial data that is in the same coordinate system can be directly compared. The most direct way to provide acceptable performance for spatial data is to store it in a single, convenient coordinate system in the database. This coordinate system must be fully defined in all 3 dimensions. At project create a single project level coordinate system is generated for use as the storage coordinate system. The database administrator has some flexibility in designating this coordinate system but once the project has been created it cannot be changed. The common guiding principle is to base the default coordinate system on a compound local 2D + 1D coordinate system with WGS 1984 providing the 2D geographical datum and Mean Sea Level providing the 1D vertical datum.</p>
+
+  <h2>Recommended Coordinate Reference Systems</h2>
+
+  <p>General users are confronted with such a large volume of geodetic data that the best choices available to them may be unclear. The shear volume of decisions can be overwhelming and a company generally wants to provide guidance to users on the selection of geodetic definitions for coordinate system and coordinate system transformations. This information should be set by an expert with consideration for the expected scope of the project. Currently there are approximately 400 geographic coordinate systems and greater than 2000 projected coordinate systems available for the user from the ESRI ArcSDE projection engine. Additionally, there are a large number of legacy or propriety coordinate system that may be important in a variety of situations. A list of recommended coordinate system within the project as well as the transformation from one coordinate system to another. This list may grow and change with the project and you would expect additions and deletions over time. The range of potential coordinate system could include some from alternate software packages that will be converted to internally recognized coordinate system as well as different transformations that are applicable at different times or under different situations. It is important to note that this list of recommended coordinate system and coordinate system transformations applies only to 2D coordinate system that are part of the reference catalog.</p>
+
+  <h3>Coordinate System chains</h3>
+
+  <p>Coordinate systems have a strong reliance on a relation to some precursor coordinate system. In order to be understood all projected coordinate system must have a base geographic coordinate system that it is converted from. Likewise all local coordinate system will be based on an underlying geographic or projected coordinate system. Also, with a borehole coordinate system, there should always be a working coordinate system that is based on measurements made during drilling operations, and offset from a permanent coordinate system which may be measured from ground level which is likewise offset from a common project coordinate system with a vertical datum like mean sea level. Within the database this chaining of coordinate systems is controlled by the association "From_Coord_Sys_Id" from one coordinate system to another.</p>
+
+  <p>The example in figure 4 below shows a typical onshore well and its associated borehole coordinate systems. At the end of the chain is the working coordinate system that has its origin at the kelly bushing. It is defined with respect to another local coordinate system, the permanent coordinate system, which has it�s origin at ground level. The working coordinate system has a Z offset of 26.3 feet from the permanent coordinate system. The permanent coordinate system is likewise chained. It is defined with respect to the reference coordinate system and has a Z offset of 449.8 feet. This reference coordinate system should be equal to the database storage coordinate system , generally GCS_WGS_1984 at Mean Sea Level, and is the final link in the chain.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">5</font> <font style="font-weight:bold;">Onshore well illustrating chained local coordinate systems</font></p>
+
+  <p style="margin-top:0.00pt;"><img src="../../images/ebx_1884744991.gif" border="0" height="253" width="346" alt="images\ebx_1884744991.gif"></p>
+</body>
+</html>

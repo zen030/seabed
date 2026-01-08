@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Proj. Scope Data - COORDINATE_SYSTEM</title>
+</head>
+
+<body>
+  <h2>Proj. Scope Data - COORDINATE_SYSTEM</h2>
+
+  <p>A borehole will have a chained set of local coordinate systems to instantiate the working datum, the permanent datum and the link to the project storage coordinate system via the foreign key FROM_COORD_SYS_ID. CRS is a foreign key to the R_CRS table with code �4230� signifying geographic datum �ED 50�. For more information on designating spatial object, see the chapter �Examples of Spatial Data Model Usage.�</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">6</font> <font style="font-weight:bold;">COORDINATE_SYSTEM example values</font></p>
+
+  <table width="588" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.85%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="10.18%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">CRS</font></p>
+      </td>
+
+      <td width="24.91%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">NAME</font></p>
+
+        <p style="text-align:center;">&nbsp;</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">COORDINATE_SYSTEM_TYPE</font></p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">VERTICAL_REFERENCE</font></p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Z_OFFSET</font></p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">FROM_COORD_SYS_ID</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.85%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">103001</p>
+      </td>
+
+      <td width="10.18%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">4230</p>
+      </td>
+
+      <td width="24.91%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">ED50</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Geodetic</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">MSL</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.85%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">103005</p>
+      </td>
+
+      <td width="10.18%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">4230</p>
+      </td>
+
+      <td width="24.91%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">2/8-15-00 Permanent</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Local</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">KB</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>23</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>103001</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.85%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">103006</p>
+      </td>
+
+      <td width="10.18%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">4230</p>
+      </td>
+
+      <td width="24.91%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">2/8-15-00 Working</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Local</p>
+      </td>
+
+      <td width="16.33%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">KB</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>2</p>
+      </td>
+
+      <td width="10.20%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>103005</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

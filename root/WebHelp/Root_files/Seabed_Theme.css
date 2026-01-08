@@ -1,0 +1,437 @@
+body {
+   background-color: #ffffff;
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 11px;
+   margin-left: 0;
+   margin-right: 0;
+   margin-top: 0;
+   margin-bottom: 0;
+}
+.Text {
+  background-color: #ffffff;
+  color: black;
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 10pt;
+}
+.TITLE { 
+   bakground-color: #eeeeee;
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif; 
+   font-size: 16pt; 
+   font-weight: bold; 
+   line-height: 32px;
+}
+table {
+   background-color: #ffffff;
+   color: black;
+   border: 1px;
+   padding: 0;
+   border-color: #e9e9e9;
+   border-style: solid;
+   margin: 0;
+   border-collapse: collapse;
+  text-align: left;
+}
+td {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   vertical-align: top;
+}
+table.Grid {
+   background: #ffffff;
+   border: 1px;
+   border-color: #e9e9e9;
+   border-style: solid;
+}
+table.Grid td.Header {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   background-color: #1f3873;
+   font-size: 11px;
+   font-weight: bold;
+   color: #ffffff;
+   vertical-align: top;
+}
+.Grid td {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   vertical-align: top;
+}
+.Grid td.TD2 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   vertical-align: top;
+   background-color: #e9e9e9;
+}
+table.Text {
+   border: 1px solid #333366;
+   width: 100%;
+   margin: 0;
+   border-collapse: collapse;
+}
+table.Text TD {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 10pt;
+   background: #ffffff;
+   color: black;
+   border: medium none;
+   padding: 2px;
+   vertical-align: top;
+}
+.Graphics {
+   background-color: #ffffff;
+   border: 1px solid #c0c0e0;
+   margin: 0;
+   border-collapse: collapse;
+}
+.Graphics td {
+   background-color: #ffffff;
+   border-left: 0 none;
+   border-right: 0 none;
+   border-top: 0 none;
+   border-bottom: 0 none;
+   margin-left: 0;
+   margin-right: 0;
+   margin-top: 0;
+   margin-bottom: 0;
+   padding-left: 0;
+   padding-right: 0;
+   padding-top: 0;
+   padding-bottom: 0;
+}
+h1 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 18px;
+   font-weight: bold;
+   color: #1f3873;
+}
+h2 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 16px;
+   font-weight: bold;
+   color: #1f3873;
+}
+h3 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 14px;
+   font-weight: normal;
+   color: #1f3873;
+}
+h4 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 14px;
+   font-weight: bold;
+   color: #1f3873;
+}
+h5, h6 {
+   font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+   font-size: 10px;
+   font-weight: bold;
+   color: #1f3873;
+}
+hr {
+   border: 1px solid #333366;
+}
+/* this next hover style had to be added for the 4.01 doctype declaration */
+/* it eliminates the chnage in the text display for the non-hyperlink anchors in the headings on hover*/
+h1 a:hover, h2 a:hover, h3 a:hover {
+   text-decoration: none;
+   color: #1f3873;
+   background-color: transparent;
+}
+a:link {
+   text-decoration: underline;
+   color: #1f3873;
+}
+a:visited {
+   text-decoration: underline;
+   color: #1f3873;
+}
+a:hover {
+   text-decoration: underline;
+   color: #ffcc66;
+   background-color: #333366;
+}
+/* These are the navbuttons at the bottom of each page */
+.NavGroup {
+   background-color: #6f90c0;
+   border-collapse: collapse;
+   padding: 0;
+   margin: 0;
+   border: 0;
+   padding-bottom: 2em;
+}
+.NavGroup td {
+   background-color: #6f90c0;
+   text-align: center;
+   vertical-align: middle;
+   width: 78px;
+   height: 28px;
+   background-image: url(Seabed_Theme_files/button.png);
+}
+a.NavButton {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 10pt;
+   font-weight: bold;
+   text-decoration: underline;
+   margin: 0;
+   padding-top: 5px;
+   display: block;
+   height: 23px;
+   width: 78px;  
+}
+a.NavButton:link { 
+   text-decoration: none;
+   color: #fff1a7;
+}
+a.NavButton:visited { 
+   text-decoration: none;
+   color: #fff1a7;
+}
+a.NavButton:hover { 
+   text-decoration: none;
+   color: #1c477a;
+   background-image: url(Seabed_Theme_files/buttonHover.png);
+}/* these are the styles for the divs  for the page layout */
+/* the container establishes relative positioning and allows the left panel to fill the entire page when the righ panel is bigger than the browser */
+.left_panel {
+   position: fixed;
+   width: 21em;
+   height: 100%;
+   left: 0;
+   top: 0;
+   border-style: solid;
+   border-right-width: 2px;
+   border-top-width: 0;
+   border-left-width: 0;
+   border-bottom-width: 0;
+   border-color: #888888;
+   margin: 0;
+   padding: 0px;
+   padding-top: 0.75em;
+   background-color: #1c477a;
+   color: #fff1a7;
+   overflow: visible;
+   z-index: 2; 
+}
+/* the style for the div in which the documentation is presented */
+.right_panel {
+   position: absolute;
+   top: 0;
+   left: 0;
+   height: 100%;
+   width: auto;
+   margin-left: 23em;
+   margin-top: 0;
+   margin-right: 0;
+   margin-bottom:0;
+   padding-left: 1em;
+   padding-top: 1em;
+   padding-right: 0;
+   padding-bottom: 0;
+}
+/* The definions for the table of contents are contained in the .menu entries */
+.menu {
+   position: absolute;
+   width: 100%;
+   background-color: #1c477a;
+   font-family: verdana, arial, helvetica, sans-serif;
+   overflow: visible;
+   font-size: 1.5em;
+   padding-top: 0.25em;
+   z-index: 20;
+}
+/*top level menu items */
+.menu ul {
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+.menu a {             
+   font-size: 0.75em;
+   display: block;
+   border-width: 0px;
+   border-style: solid;
+   border-color: #ccc #888 #555 #bbb;
+   margin: 0;
+   padding: 3px 4px;
+   color: #fff1a7;
+   background-color: #1c477a;
+   text-decoration: none;
+}
+.menu a:visited {
+   color: #fff1a7;
+   background-color: #1c477a;
+   text-indent:0;
+   text-decoration: none;
+}
+.menu a:hover {
+   color: #1c477a;
+   background-color: #fff1a7;
+   text-indent:0;
+   text-decoration: none;
+}
+.menu li {
+   position: relative;
+}
+/* top level list  overrides */
+
+.menu ul li {
+   width: 100%;
+   float: left;
+   margin-top: 0.5em;
+}
+.menu ul li a {
+   font-weight: bold;
+}
+
+.menu ul li a:hover { /* needed for IE */
+  text-indent: 0;
+}
+/* second level list - this is displayed by default, but is indented*/
+.menu ul ul {
+   position: absolute;
+   top: 0;
+   left: 100%;
+   border-width:0;
+   display: block;
+   width: 100%;
+   left: 0;
+   top: 1.2em;
+}
+.menu ul ul li {
+   margin: 0;
+}
+.menu ul ul li a {
+   border-width: 0;
+   font-weight: normal; 
+   text-indent: 5%;
+   text-decoration: none; 
+}
+.menu ul ul li a:hover {
+   border-width: 0;
+   text-indent: 5%;
+}
+.menu ul ul li a:visited {
+   border-width: 0;
+   text-indent: 5%;
+}
+/* third level menus */
+.menu ul ul ul {
+   position: absolute;
+   left: 100%;
+   display: none;
+}
+.menu ul ul li:hover ul {
+   position: absolute;
+   display: block;      /* display the third level menu when hovering over the second level item */
+   left: 100%;
+   top: -2px;           /* this gives the user a little overlap at the top to move to the flyout */
+   z-index: 10;
+   height: auto;
+}
+.menu ul ul ul li a{
+  border-style: solid;
+  border-color: #ccc #888 #555 #bbb;
+  border-width: 1px;
+  text-indent: 0;
+}
+.menu ul ul ul li a:hover{
+  border-style: solid;
+  border-color: #ccc #888 #555 #bbb;
+  border-width: 1px;
+  text-indent: 0;
+}
+.menu ul ul ul li a:visited{
+  border-style: solid;
+  border-color: #ccc #888 #555 #bbb;
+  border-width: 1px;
+  text-indent: 0;
+}
+/* the style for the div that contains the logo */
+.logo {
+   position: absolute;
+   bottom: 5em;
+   left: 0;
+   height: 17.25em;
+   width: 100%;
+   border: 0;
+   margin: 0;
+   padding: 0;
+}
+/*hide the alt text since a styled link (seabed_mark) is  presented under the image */
+.logo a, .logo a:hover {
+   color: #1c477a;
+   background-color: #1c477a;
+}
+/* the style for the div that contains the the Seabed mark */
+.seabed_mark {
+   position: absolute;
+   left: 2em;
+   top: 0.5em;
+   height: 100%;
+   width: 50%;
+   background-color: #1c477a;
+}
+/* the style for the Seabed mark link under the image */
+.seabed_mark a {
+   position: absolute;
+   top: 0;
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 12pt;
+   font-weight: bold;
+   color: #ffffff; 
+}
+.seabed_mark a:hover {
+   color: #ffac5e;
+   text-decoration: none;
+}
+/* the style for the Seabed logo - note that it is displayed over the entire logo div*/
+.logo img {
+   position: relative;
+   bottom: 0;
+   width:  100%;
+   height: 100%;
+   margin: 0;
+   padding: 0;
+   text-decoration: none;
+   overflow: hidden;
+   border-width: 0;
+} 
+
+.copyright {
+   position: absolute;
+   bottom:5em;
+   left:3em;
+   height:0em;
+   width:100%;
+   border:0;
+   margin:0;
+   padding:0;
+   font-size: 8pt;
+   color: #8ea3bd;
+   z-index: 11;
+}
+/* the style  for the copyright text */
+.copyright a {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 9pt; 
+   font-weight: normal;
+   color: #ffffff;
+}
+.copyright a:link {
+   color: #ffffff;
+   text-decoration: none;
+}
+.copyright a:visited {
+   color: #ffffff;
+   text-decoration: none;
+}
+.copyright a:hover {
+   color: #ffac5e;
+   text-decoration: none;
+}

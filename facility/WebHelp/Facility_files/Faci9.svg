@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="310mm" xmlns="http://www.w3.org/2000/svg" height="203mm" version="1.1" viewBox="0 0 1173 770" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="1089,495 1089,264 992,264" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1005,260 992,264 1005,268" stroke="#0000ff" stroke-width="1"/>
+   <text x="1059" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1020" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1020" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meter</text>
+   <polyline fill="none" points="452,386 452,288" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="452,288 459,302 446,302" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="920,385 920,288" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="920,288 927,302 913,302" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="584,385 584,288" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="584,288 590,302 577,302" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="721,385 721,288" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="721,288 728,302 715,302" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="449,548 449,434" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="453,447 449,434 445,447" stroke="#0000ff" stroke-width="1"/>
+   <text x="432" y="539" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="485" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="485" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vx_Meter_Id</text>
+   <polyline fill="none" points="281,385 281,172" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="281,172 288,186 275,186" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="95,382 95,172" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="95,172 102,186 89,186" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="714,240 714,172" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="714,172 721,186 708,186" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="1016" y="495" fill="#ffffff" width="125" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="1078" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meter_Oper_Pty_Set</text>
+   <line x1="1016" x2="1141" y1="512" y2="512" stroke="#0000ff" stroke-width="1"/>
+   <text x="1020" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Temperature</text>
+   <text x="1020" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Meter_Correction_Factor</text>
+   <text x="1020" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Meter_Line_Pressure</text>
+   <text x="1020" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Meter_Reading</text>
+   <text x="1020" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Orifice_Diff_Pressure</text>
+   <text x="1020" y="587" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Orifice_Size</text>
+   <rect x="385" y="240" fill="#ffffff" width="607" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="688" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meter</text>
+   <line x1="385" x2="992" y1="257" y2="257" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1010" y="665" rx="11" ry="11" fill="#ffffff" width="147" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1014" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1014" y="703" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Facility</text>
+   <text x="1014" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 10 Meter</text>
+   <text x="1014" y="733" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1157" y="733" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1014" y="748" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1010" x2="1157" y1="740" y2="740" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1010" x2="1157" y1="725" y2="725" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1010" x2="1157" y1="710" y2="710" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1010" x2="1157" y1="695" y2="695" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1010" x2="1157" y1="680" y2="680" stroke="#0000ff" stroke-width="1"/>
+   <rect x="407" y="386" fill="#ffffff" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="451" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Venturi_Meter</text>
+   <line x1="407" x2="495" y1="403" y2="403" stroke="#0000ff" stroke-width="1"/>
+   <text x="412" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Throat_Diameter</text>
+   <rect x="887" y="385" fill="#ffffff" width="78" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Meter</text>
+   <line x1="887" x2="965" y1="402" y2="402" stroke="#0000ff" stroke-width="1"/>
+   <text x="892" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="892" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="546" y="385" fill="#ffffff" width="72" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="582" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Orifice_Meter</text>
+   <line x1="546" x2="618" y1="402" y2="402" stroke="#0000ff" stroke-width="1"/>
+   <rect x="665" y="385" fill="#ffffff" width="114" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="722" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">PD_Meter</text>
+   <line x1="665" x2="779" y1="402" y2="402" stroke="#0000ff" stroke-width="1"/>
+   <text x="669" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Meter_Counter_Factor</text>
+   <text x="669" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Meter_Rollover_Count</text>
+   <rect x="388" y="548" fill="#ffffff" width="125" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="450" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vx_Meter_Oper_Pty_Set</text>
+   <line x1="388" x2="513" y1="565" y2="565" stroke="#0000ff" stroke-width="1"/>
+   <text x="392" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Top_Down_Flag</text>
+   <rect x="15" y="16" fill="#ffffff" width="974" height="156" stroke="#0000ff" stroke-width="1"/>
+   <text x="502" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="985" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="989" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="20" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="20" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="20" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="20" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="20" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Material_Type</text>
+   <text x="20" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <text x="20" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Serial_Number</text>
+   <text x="20" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Size_Description</text>
+   <rect x="48" y="382" fill="#ffffff" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="92" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Venturi</text>
+   <line x1="48" x2="136" y1="399" y2="399" stroke="#0000ff" stroke-width="1"/>
+   <text x="53" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geometry</text>
+   <text x="53" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Throat_Diameter</text>
+   <rect x="239" y="385" fill="#ffffff" width="86" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="282" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Nuclear_Source</text>
+   <line x1="239" x2="325" y1="402" y2="402" stroke="#0000ff" stroke-width="1"/>
+   <text x="244" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Wipe_Test_Date</text>
+</svg>

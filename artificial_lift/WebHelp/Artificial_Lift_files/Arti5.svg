@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="234mm" xmlns="http://www.w3.org/2000/svg" height="145mm" version="1.1" viewBox="0 0 887 550" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="515,288 723,288" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="709,292 723,288 709,284" stroke="#0000ff" stroke-width="1"/>
+   <text x="531" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="672" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="672" y="319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Mandrel</text>
+   <polyline fill="none" points="384,288 184,288" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="197,284 184,288 197,292" stroke="#0000ff" stroke-width="1"/>
+   <text x="369" y="303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="230" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="230" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Valve</text>
+   <polyline fill="none" points="449,245 449,150" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="449,150 456,163 443,163" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="769,264 769,155" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="769,155 775,168 762,168" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="120,232 120,176" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="120,176 127,189 114,189" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="120,344 120,421" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="116,407 120,421 124,407" stroke="#0000ff" stroke-width="1"/>
+   <text x="133" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="66" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="66" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Valve_Cat</text>
+   <rect x="723" y="264" fill="#ffffff" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="768" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Mandrel</text>
+   <line x1="723" x2="814" y1="281" y2="281" stroke="#0000ff" stroke-width="1"/>
+   <text x="727" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Description</text>
+   <text x="727" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="57" y="232" fill="#ffffff" width="127" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="120" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Valve</text>
+   <line x1="57" x2="184" y1="249" y2="249" stroke="#0000ff" stroke-width="1"/>
+   <text x="61" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Latch_Material</text>
+   <text x="61" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Latch_Type</text>
+   <text x="61" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Orifice_Material</text>
+   <text x="61" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Port_Size</text>
+   <text x="61" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="61" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valve_Outside_Diameter</text>
+   <text x="61" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valve_Pack_Desc</text>
+   <rect x="384" y="245" fill="#ffffff" width="131" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="449" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Lift_Utilization</text>
+   <line x1="384" x2="515" y1="262" y2="262" stroke="#0000ff" stroke-width="1"/>
+   <text x="389" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valve_Depth</text>
+   <text x="389" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Removal_Reason</text>
+   <text x="389" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Retrieval_Method</text>
+   <text x="389" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Rack_Closing_Pres</text>
+   <text x="389" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Rack_Opening_Pres</text>
+   <rect x="399" y="15" fill="#ffffff" width="101" height="135" stroke="#0000ff" stroke-width="1"/>
+   <text x="449" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="496" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="399" x2="500" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="404" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="404" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="404" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="404" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="404" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="404" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="404" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="399" y="140" width="10" height="10" xlink:href="Arti5_svg_Files/svg_bitmap1.png"/>
+   <rect x="698" y="15" fill="#ffffff" width="146" height="140" stroke="#0000ff" stroke-width="1"/>
+   <text x="771" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tubular</text>
+   <text x="840" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="698" x2="844" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="703" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Absolute_Roughness</text>
+   <text x="703" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Axial_Stiffness</text>
+   <text x="703" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bend_Stiffness</text>
+   <text x="703" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Burst_Pressure</text>
+   <text x="703" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coating_Desc</text>
+   <text x="703" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Collapse_Pressure</text>
+   <text x="703" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Compressive_Strength</text>
+   <text x="703" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Displacement_Volume</text>
+   <image x="698" y="145" width="10" height="10" xlink:href="Arti5_svg_Files/svg_bitmap1.png"/>
+   <rect x="54" y="15" fill="#ffffff" width="132" height="161" stroke="#0000ff" stroke-width="1"/>
+   <text x="120" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Valve</text>
+   <text x="182" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="54" x2="186" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="59" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">ANSI_Rated_Pressure</text>
+   <text x="59" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actuation_Type</text>
+   <text x="59" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Aperture_Area</text>
+   <text x="59" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="59" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Differential_Pressure</text>
+   <text x="59" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Rated_Temperature</text>
+   <text x="59" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Rated_Temperature</text>
+   <text x="59" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="59" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <image x="54" y="166" width="10" height="10" xlink:href="Arti5_svg_Files/svg_bitmap1.png"/>
+   <rect x="54" y="421" fill="#ffff80" width="132" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="120" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Gas_Lift_Valve_Cat</text>
+   <line x1="54" x2="186" y1="438" y2="438" stroke="#0000ff" stroke-width="1"/>
+   <text x="59" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Close_Pressure</text>
+   <text x="59" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Differential_Pressure</text>
+   <text x="59" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Flow_Pressure</text>
+   <text x="59" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="59" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Open_Pressure</text>
+   <text x="59" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Port_Size</text>
+   <text x="59" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <rect x="724" y="445" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="800" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="728" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="728" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Artificial_Lift</text>
+   <text x="728" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 06 Gas Lift</text>
+   <text x="728" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="872" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="728" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="724" x2="872" y1="520" y2="520" stroke="#0000ff" stroke-width="1"/>
+   <line x1="724" x2="872" y1="505" y2="505" stroke="#0000ff" stroke-width="1"/>
+   <line x1="724" x2="872" y1="490" y2="490" stroke="#0000ff" stroke-width="1"/>
+   <line x1="724" x2="872" y1="475" y2="475" stroke="#0000ff" stroke-width="1"/>
+   <line x1="724" x2="872" y1="460" y2="460" stroke="#0000ff" stroke-width="1"/>
+</svg>

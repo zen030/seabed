@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="361mm" xmlns="http://www.w3.org/2000/svg" height="255mm" version="1.1" viewBox="0 0 1365 967" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="716,213 496,213" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="509,209 496,213 509,217" stroke="#0000ff" stroke-width="1"/>
+   <text x="699" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="580" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="580" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Bulk_Data</text>
+   <polyline fill="none" points="1088,694 824,694" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="824,694 834,689 843,694 834,698" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="1062" y="709" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="905" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="905" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Point</text>
+   <path d="M716,148 L682,148 A8,8 0 0,1 674,140 L674,100 A8,8 0 0,1 682,92 L732,92 A8,8 0 0,1 740,100 L740,120" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="736,107 740,120 744,107" stroke="#0000ff" stroke-width="1"/>
+   <text x="694" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="729" y="66" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="729" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Survey</text>
+   <polyline fill="none" points="807,428 1103,428" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1090,432 1103,428 1090,424" stroke="#0000ff" stroke-width="1"/>
+   <text x="830" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1048" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1048" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <polyline fill="none" points="763,542 763,459" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="767,472 763,459 759,472" stroke="#0000ff" stroke-width="1"/>
+   <text x="748" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="810" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="810" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey</text>
+   <polyline fill="none" points="1090,751 824,751" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="824,751 834,747 843,751 834,756" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="1068" y="771" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="905" y="731" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="905" y="741" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Point</text>
+   <polyline fill="none" points="496,762 702,762" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="702,762 693,767 684,762 693,758" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="525" y="759" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="639" y="776" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="639" y="786" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Point</text>
+   <polyline fill="none" points="188,659 702,659" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="702,659 693,664 684,659 693,654" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="219" y="651" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="634" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="634" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Point</text>
+   <polyline fill="none" points="506,405 716,405" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="716,405 706,410 697,405 706,400" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="520" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="667" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="667" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey</text>
+   <polyline fill="none" points="813,542 813,502 1103,502" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1090,506 1103,502 1090,498" stroke="#0000ff" stroke-width="1"/>
+   <text x="803" y="531" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1034" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1034" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <polyline fill="none" points="702,613 326,613" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="339,609 326,613 339,617" stroke="#0000ff" stroke-width="1"/>
+   <text x="687" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="409" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="409" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Position</text>
+   <polyline fill="none" points="716,332 588,332" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="601,328 588,332 601,336" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="634" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="634" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vertical_Section</text>
+   <polyline fill="none" points="1153,530 1153,589" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1149,576 1153,589 1157,576" stroke="#0000ff" stroke-width="1"/>
+   <text x="1171" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="1127" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1127" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">CRS</text>
+   <polyline fill="none" points="506,496 715,496 715,542" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="711,529 715,542 719,529" stroke="#0000ff" stroke-width="1"/>
+   <text x="533" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="682" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="682" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Point</text>
+   <polyline fill="none" points="400,495 204,495" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="218,491 204,495 218,499" stroke="#0000ff" stroke-width="1"/>
+   <text x="381" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="227" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="227" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Status</text>
+   <polyline fill="none" points="702,711 329,711" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="342,707 329,711 342,715" stroke="#0000ff" stroke-width="1"/>
+   <text x="687" y="726" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="370" y="689" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="370" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target</text>
+   <polyline fill="none" points="807,321 1224,321" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1211,325 1224,321 1211,317" stroke="#0000ff" stroke-width="1"/>
+   <text x="827" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1172" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1172" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Trajectory</text>
+   <polyline fill="none" points="702,564 204,564" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="218,560 204,564 218,568" stroke="#0000ff" stroke-width="1"/>
+   <text x="685" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="255" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="255" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Current_Status</text>
+   <polyline fill="none" points="716,174 546,174 546,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="550,77 546,63 542,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="695" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="522" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="522" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="1090,142 807,142" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="820,138 807,142 820,146" stroke="#0000ff" stroke-width="1"/>
+   <text x="1071" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="861" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="861" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Whole_Survey</text>
+   <polyline fill="none" points="1090,192 807,192" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="820,188 807,192 820,196" stroke="#0000ff" stroke-width="1"/>
+   <text x="1071" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="850" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="850" y="182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Part_Survey</text>
+   <polyline fill="none" points="716,258 328,258" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="341,254 328,258 341,262" stroke="#0000ff" stroke-width="1"/>
+   <text x="696" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="393" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="393" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Acquisition</text>
+   <polyline fill="none" points="255,235 174,66" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="174,66 186,75 174,81" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="213,259 101,259" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="115,255 101,259 115,263" stroke="#0000ff" stroke-width="1"/>
+   <text x="193" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="150" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="150" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Program</text>
+   <polyline fill="none" points="71,235 114,145 151,66" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="151,66 151,81 139,75" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="807,237 1227,237" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1214,241 1227,237 1214,233" stroke="#0000ff" stroke-width="1"/>
+   <text x="827" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1169" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1169" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Calculation_Method</text>
+   <polyline fill="none" points="807,279 981,279" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="967,283 981,279 967,275" stroke="#0000ff" stroke-width="1"/>
+   <text x="830" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="927" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="927" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interpretation_Status</text>
+   <polyline fill="none" points="807,361 998,361" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="985,365 998,361 985,357" stroke="#0000ff" stroke-width="1"/>
+   <text x="829" y="349" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="960" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="960" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Mode</text>
+   <polyline fill="none" points="257,283 257,396" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="253,383 257,396 261,383" stroke="#0000ff" stroke-width="1"/>
+   <text x="268" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="226" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="226" y="388" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tool_Type</text>
+   <polyline fill="none" points="824,592 965,592" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="952,596 965,592 952,588" stroke="#0000ff" stroke-width="1"/>
+   <text x="852" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="928" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="928" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Point_Type</text>
+   <rect x="716" y="120" fill="#ffffff" width="91" height="339" stroke="#0000ff" stroke-width="1"/>
+   <text x="761" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey</text>
+   <rect x="432" y="177" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="464" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <image x="432" y="215" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1090" y="106" fill="#ffffff" width="105" height="100" stroke="#0000ff" stroke-width="1"/>
+   <text x="1142" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Composition</text>
+   <rect x="213" y="235" fill="#ffffff" width="115" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="270" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Acq</text>
+   <rect x="117" y="18" fill="#ffffff" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="162" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+   <text x="204" y="44" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="117" y="56" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="516" y="15" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="548" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <image x="516" y="53" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="371" y="735" fill="#ffffff" width="125" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="433" y="762" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Point_Correction</text>
+   <rect x="83" y="636" fill="#ffffff" width="105" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="135" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Point_Detail</text>
+   <rect x="436" y="378" fill="#ffffff" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="471" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tie_In_Point</text>
+   <rect x="502" y="305" fill="#ffffff" width="86" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="545" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vertical_Section</text>
+   <rect x="262" y="587" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="294" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <image x="262" y="625" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1112" y="862" rx="11" ry="11" fill="#ffffff" width="203" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1215" y="870" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1116" y="885" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1116" y="900" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Deviation_Survey</text>
+   <text x="1116" y="915" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Deviation Survey High Level</text>
+   <text x="1116" y="930" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1315" y="930" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1116" y="945" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1112" x2="1315" y1="937" y2="937" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1112" x2="1315" y1="922" y2="922" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1112" x2="1315" y1="907" y2="907" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1112" x2="1315" y1="892" y2="892" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1112" x2="1315" y1="877" y2="877" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1103" y="359" fill="#ffffff" width="100" height="171" stroke="#0000ff" stroke-width="1"/>
+   <text x="1153" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <image x="1103" y="520" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="400" y="470" fill="#ffffff" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="453" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Point_Status</text>
+   <rect x="1088" y="664" fill="#ffffff" width="148" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1162" y="691" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Svy_Point_Raw</text>
+   <rect x="85" y="478" fill="#ffff80" width="119" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="144" y="530" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Point_Status</text>
+   <rect x="702" y="542" fill="#ffffff" width="122" height="242" stroke="#0000ff" stroke-width="1"/>
+   <text x="763" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey_Point</text>
+   <rect x="265" y="676" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="297" y="703" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Target</text>
+   <image x="265" y="714" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1082" y="589" fill="#ffff80" width="143" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1153" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Coordinate_Ref_System</text>
+   <image x="1082" y="627" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1224" y="289" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1256" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Line</text>
+   <image x="1224" y="327" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="Devi9.htm#1">
+      <rect x="1090" y="727" fill="#ffffff" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="1138" y="754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Covariance_Matrix</text>
+   </a>
+   <rect x="15" y="235" fill="#ffffff" width="86" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="58" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_Program</text>
+   <rect x="1227" y="208" fill="#ffff80" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1288" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Calc_Method</text>
+   <rect x="998" y="328" fill="#ffff80" width="86" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1041" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Mode</text>
+   <rect x="218" y="396" fill="#ffff80" width="81" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="258" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Tool</text>
+   <rect x="965" y="562" fill="#ffff80" width="84" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1007" y="589" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Point</text>
+   <rect x="981" y="254" fill="#ffff80" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1041" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Survey_Interp_Status</text>
+   <image x="981" y="292" width="10" height="10" xlink:href="Devi0_svg_Files/svg_bitmap1.png"/>
+</svg>

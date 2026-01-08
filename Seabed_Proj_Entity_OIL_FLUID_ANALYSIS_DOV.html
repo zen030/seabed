@@ -1,0 +1,623 @@
+<HTML>
+<HEAD><TITLE>Entity OIL_FLUID_ANALYSIS_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Oil_Fluid_Analysis_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Oil_Fluid_Analysis_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Oil Fluid Analysis DOV contains information about a set of laboratory procedures performed to identify the physical properties of oil samples.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="API_Oil_Gravity">API_Oil_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+API gravity of Oil. The measure of the density of liquid petroleum products; derived from relative  density in accordance with the following equation: API Gravity at 60 degrees F = [141.5 /relative density at 60 degrees F]  - 131.5. API Gravity is expressed in degrees API, 10 degrees API being equivalent to 1.0, the relative density of water."
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analysis_Date">Analysis_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Lab">Analysis_Lab</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The lab who performed the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analysis_Lab_Id">Analysis_Lab_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Analysis Lab Company.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Temperature">Analysis_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature that the analysis was performed at.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analyzed_By">Analyzed_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Business_Associate, or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "Finder\Upper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BSW">BSW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a volumetric basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="BSW_Id">BSW_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Completion_Name">Completion_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Density">Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Non_State_Pty_Set_Id">Fluid_Non_State_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html">Fluid_Non_State_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Sample_Acquisition_Id">Fluid_Sample_Acquisition_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html">Fluid_Sample_Acquisition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid_Sample Acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Sample_Id">Fluid_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_State_Pty_Set_Id">Fluid_State_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GOR">GOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The Gas to Oil Ratio.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pour_Point_Temperature">Pour_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The lowest temperature which permits a standard volume of product flow through an orifice in a specified time at atmospheric pressure.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Reid_Vapor_Pressure">Reid_Vapor_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The vapor pressure measured at 100 degrees farenheit.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Salt_Content">Salt_Content</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+The concentration of the material in the sample
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Salt_Content_Id">Salt_Content_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sampling_Date">Sampling_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sulfur_Content">Sulfur_Content</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+The concentration of the material in the sample
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sulfur_Content_Id">Sulfur_Content_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="True_Vapor_Pressure">True_Vapor_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure of the vapor over a liquid at equilibrium.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tubing_String_Id">Tubing_String_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tubing_String_Name">Tubing_String_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Viscosity">Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+A measure of the resistance of the sample to flow.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Completion_Id">Well_Completion_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html#_COLUMNS_">Well_Completion</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html#_COLUMNS_">Tubing_String</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html#_COLUMNS_">Fluid_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid Sample.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html#_COLUMNS_">Fluid_Sample_Acquisition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html">Fluid_Sample_Acquisition</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid_Sample Acquisition.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">BSW</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html#_COLUMNS_">Analysis_Lab</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Analysis Lab Company.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">Sulfur_Content</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">Salt_Content</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html#_COLUMNS_">Fluid_Non_State_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html">Fluid_Non_State_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Oil_Fluid_Analysis_DOV(ID, UBHI, BOREHOLE_NAME, COMPLETION_NAME, TUBING_STRING_NAME, SAMPLING_DATE, ANALYSIS_DATE, ANALYZED_BY, ANALYSIS_LAB, GOR, DENSITY, SULFUR_CONTENT, ANALYSIS_TEMPERATURE, API_OIL_GRAVITY, REID_VAPOR_PRESSURE, TRUE_VAPOR_PRESSURE, BSW, SALT_CONTENT, VISCOSITY, POUR_POINT_TEMPERATURE, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, WELL_COMPLETION_ID, TUBING_STRING_ID, FLUID_SAMPLE_ID, FLUID_SAMPLE_ACQUISITION_ID, FLUID_NON_STATE_PTY_SET_ID, FLUID_STATE_PTY_SET_ID, ANALYSIS_LAB_ID, SULFUR_CONTENT_ID, SALT_CONTENT_ID, BSW_ID) AS SELECT
+ fa.id                        Id,
+ bh.UBHI                      UBHI,
+ bh.Name                      Borehole_Name,
+ wc.name		      Completion_Name,
+ ts.name                      Tubing_String_Name,
+ fsa.end_date                 Sampling_Date,
+ fa.start_date                Analysis_Date,
+ fa.original_source           Analyzed_By,
+ co.name                      Analysis_Lab,
+ fsps.gor                     
+GOR,
+ fsps.density                 Density,
+ mc1.concentration            Sulfur_Content,
+ fa.analysis_temperature      Analysis_Temperature,
+ fsps.API_Oil_Gravity         API_Oil_Gravity,
+ fnsps.reid_vapor_pressure    Reid_Vapor_Pressure,
+ fsps.vapor_pressure          True_Vapor_Pressure,
+ mc3.volume_fraction          BSW,
+ mc2.concentration            Salt_Content,
+ fsps.viscosity               Viscosity,
+ fnsps.pour_point_temperature Pour_Point_Temperature,
+ fa.remarks                   Remarks,
+ fa.insert_date               Insert_Date,
+ fa.insert_user               Insert_User,
+ bh.Id                        Borehole_Id,
+ wc.Id                        Well_Completion_Id,
+ ts.Id                        Tubing_String_Id,
+ fs.Id                        Fluid_Sample_Id,
+ fsa.Id                       Fluid_Sample_Acquisition_Id,
+ fnsps.Id                     Fluid_Non_State_Pty_Set_Id,
+ fsps.Id                      Fluid_State_Pty_Set_Id,
+ co.Id                        Analysis_Lab_Id,
+ 
+mc1.Id                       Sulfur_Content_Id,
+ mc2.Id                       Salt_Content_Id,
+ mc3.Id                       BSW_Id
+from fluid_analysis           fa,
+     fluid_sample             fs,
+     borehole                 bh,
+     well_completion          wc,
+     tubing_string            ts,
+     fluid_state_pty_set      fsps,
+     fluid_non_state_pty_set  fnsps,
+     fluid_sample_acquisition fsa,
+     company                  co,
+     material_composition     mc1,
+     material_composition     mc2,
+     material_composition     mc3
+where bh.id = wc.borehole_id
+  and wc.tubing_string_id = ts.id (+)
+  and wc.id = fsa.acquired_from_facility_id
+  and fsa.acquired_from_facility_tbl = 'Well_Completion'
+  and fs.fluid_acquisition_id = fsa.id
+  and fa.fluid_sample_id = fs.id
+  and fsps.fluid_analysis_id(+) = fa.id
+  and fnsps.fluid_analysis_id(+) = fa.id
+  and fa.analysis_lab_id = co.id(+)
+  and fa.analysis_method = 'Oil Analysis'
+  and fs.material_type = 'Oil'
+  and 
+mc1.fluid_analysis_id(+) = fa.id
+  and mc1.component_material_type(+) = 'Sulfur'
+  and mc2.fluid_analysis_id(+) = fa.id
+  and mc2.component_material_type(+) = 'Salt'
+  and mc3.fluid_analysis_id(+) = fa.id
+  and mc3.component_material_type(+) = 'BSW'
+
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

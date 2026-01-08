@@ -1,0 +1,21 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Relation to Other Computing Program Elements</title>
+</head>
+
+<body>
+  <h2>Relation to Other Computing Program Elements</h2>
+
+  <p>Frameworks/Scheduler. Given that we want to expand the supported activities to describe graphs of program nodes and dataflow arcs, it becomes important that the primary responsibility for populating the specific activity model be taken by framework elements that understand the whole structure of the graph (for which there may not even be a program execution associated with the top level activity node). Others might refer to this application scheduler as a workflow manager.</p>
+
+  <p>Nevertheless, it may be necessary for applications to obtain details from their current specific activity instance, and it is possible that an interface will be needed for this. This may appear to the application as a seamless part of an interface to the framework elements that form the spawning environment.</p>
+
+  <p>The general style of GeoFrame applications was that they were described in a product registry, and once started, the applications either procedurally bound their inputs and outputs to data items in the repository or provided bits of HI functionality to enlist the user in this task. The prospect of connecting inputs in one program to outputs of another leads to the conclusion that some framework component must exist that has visibility of the entire computing graph, and does some of this binding work. This will probably remain an area where there is some latitude given to applications, so that when needed, the GeoFrame style of <font style="font-style:italic;">giving control to the application, and letting them</font> <font style="font-style:italic;">handle it from there</font> will be supported, but also a different style where the application cedes some of this control so that the result can be more easily incorporated into workflows, started up, bound to existing data instances, and generally handled in a standard manner.</p>
+</body>
+</html>

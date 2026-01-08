@@ -1,0 +1,526 @@
+<HTML>
+<HEAD><TITLE>Entity ACTIVITY_FACILITY_INVL in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Activity_Facility_Invl</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Activity_Facility_Invl</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A class that shows exactly where a facility is, how it got there, when it got there and what caused it to get there,  over a period of time
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="facility/WebHelp/index.htm">Facility</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><A HREF="Seabed_Proj_Entity_GENERIC_ACT_FAC_INVL.html">Generic_Act_Fac_Invl</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TUBULAR_UTILIZATION.html">Tubular_Utilization</A> 
+</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Id">Activity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The activity associated with this particular involvement. It could be the activity that installed the facility, the  activity that used the facility etc
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Activity_Role">Activity_Role</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACTIVITY_ROLE.html">R_Activity_Role</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The role that the activity plays in this involvement. It could be the installation activity, the removal activity or  utilization activity etc
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Tbl">Activity_Tbl</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Activity type
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Base_MD">Base_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured depth to the base of the facility.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+End date and time of the validity of this entry. For example for an installation activity this would be the installation  date and time and for a utilization activity this would be the end date and time of the period during which the facility  is utilized
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Facility_Id">Facility_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FACILITY.html">Facility</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The facility that is the target of the involvement. For example in an installation involvement it is the facility that  is installed
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Facility_Role">Facility_Role</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FACILITY_ROLE.html">R_Facility_Role</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The role that the facility plays in this involvement. It could be a gauge that performs the role of Primary Gauge.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Facility_Tbl">Facility_Tbl</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Facility type
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Position_Id">Position_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The position at which the facility is located. This should be normally used for facilities installed on the surface  (though it can be used for tracking the position of a downhole facility in case of a deviated well). The position of a  facility can change over time
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pressure">Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure at the facility during its utilization
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Site_Borehole_Id">Site_Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The borehole in which the facility (e.g. A permanent Gauge) is installed or used. In general, this should be used only  when a facility is installed or its depth is changed inside a borehole. For activities which utilize a downhole facility,  this should be used when the activity involves multiple boreholes. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Site_Field_Id">Site_Field_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html">Field</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The field in which the facility is installed. E.g. A separator can be associated to a field using this association
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Site_Well_Id">Site_Well_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The well at which the facility is installed. E.g. A Wellhead Facility can be associated to a well using this  relationship.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Start date and time of the validity of this entry. For example for an installation activity this would be the  installation date and time and for a utilization activity this would be the start date and time of the period during which  the facility is utilized
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sub_Type">Sub_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Sub type of Activity_Facility_Invl
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Temperature">Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at the facility during its utilization
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Top_MD">Top_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured depth to the top of the facility.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Utilized_Facility</A></TD>
+   <TD>
+The identifier of the facility utilized during the well test.  For example, a separator can be utilized during a well test.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_INTERPRETATION.html">Well_Test_Interpretation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_INTERPRETATION.html#_COLUMNS_">Utilized_Facility</A></TD>
+   <TD>
+The identifier of the facility that was used to collect the data for the interpretation results.  E.g. The Primary Pressure Gauge which recorded the pressure data used in interpretation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_TRACE.html">Well_Test_Trace</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_TRACE.html#_COLUMNS_">Utilized_Facility</A></TD>
+   <TD>
+The identifier of the equipment used during the well test to collect the well test trace data (source of the trace). E.g. A downhole pressure gauge used to record Pressures over time.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+The activity associated with this particular involvement. It could be the activity that installed the facility, the activity that used the facility etc
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_ACTIVITY_ROLE.html#_COLUMNS_">Activity_Role</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACTIVITY_ROLE.html">R_Activity_Role</A></TD>
+   <TD> 
+The role that the activity plays in this involvement. It could be the installation activity, the removal activity or utilization activity etc
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FACILITY.html#_COLUMNS_">Facility</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FACILITY.html">Facility</A></TD>
+   <TD> 
+The facility that is the target of the involvement. For example in an installation involvement it is the facility that is installed
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html#_COLUMNS_">Site_Well</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+   <TD> 
+The well at which the facility is installed. E.g. A Wellhead Facility can be associated to a well using this relationship.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Position</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD> 
+The position at which the facility is located. This should be normally used for facilities installed on the surface (though it can be used for tracking the position of a downhole facility in case of a deviated well). The position of a facility can change over time
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Site_Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+The borehole in which the facility (e.g. A permanent Gauge) is installed or used. In general, this should be used only when a facility is installed or its depth is changed inside a borehole. For activities which utilize a downhole facility, this should be used when the activity involves multiple boreholes. 
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html#_COLUMNS_">Site_Field</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html">Field</A></TD>
+   <TD> 
+The field in which the facility is installed. E.g. A separator can be associated to a field using this association
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FACILITY_ROLE.html#_COLUMNS_">Facility_Role</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FACILITY_ROLE.html">R_Facility_Role</A></TD>
+   <TD> 
+The role that the facility plays in this involvement. It could be a gauge that performs the role of Primary Gauge.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

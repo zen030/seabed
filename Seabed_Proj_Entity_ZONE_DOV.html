@@ -1,0 +1,426 @@
+<HTML>
+<HEAD><TITLE>Entity ZONE_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Zone_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Zone_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Zone DOV contains general information about a geologic zone within a borehole, such as average permeability, average porosity, and top depth.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Permeability">Average_Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+The permeability of the rock
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Average_Porosity">Average_Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+The porosity of the rock
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Water_Saturation">Average_Water_Saturation</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Volume_Ratio<BR>m3/m3</TD>
+   <TD>
+The average original fractional water saturation in this borehole zone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Base_Depth">Base_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+Measured Depth of the borehole point.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Point_Base_Id">Borehole_Point_Base_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole Point base.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Point_Top_Id">Borehole_Point_Top_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole Point top.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Geologic_Layer_Id">Geologic_Layer_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_LAYER.html">Stratigraphic_Layer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the geologic layer.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Informal_Zone_Name">Informal_Zone_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Net_Pay">Net_Pay</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The cumulative reservoir rock thickness capable of producing commercial hydrocarbons, excluding  non-producing portions, within this borehole zone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Net_Sand">Net_Sand</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The net thickness of reservoir lithology including only intervals with reservoir quality.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Permeability_Height">Permeability_Height</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Integrated_Permeability<BR>mD.m</TD>
+   <TD>
+The product of the permeability and the length of the permeable section across the zone.  This value is  often called Kh.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Reservoir_Zone_Pty_Set_Id">Reservoir_Zone_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html">Reservoir_Zone_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the reservoir zone pty set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Pty_Set_Id">Rock_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the rock pty set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Top_Depth">Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+Measured Depth of the borehole point.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Zone_Name">Zone_Name</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The standard or formal geologic layer name.  For lithostratigraphy this will be the identifier of the  formation name. An example is Austin for the Austin Chalk Formation.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Borehole_Point_Top</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole Point top.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html#_COLUMNS_">Rock_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the rock pty set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_LAYER.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_LAYER.html">Stratigraphic_Layer</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the geologic layer.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html#_COLUMNS_">Reservoir_Zone_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html">Reservoir_Zone_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the reservoir zone pty set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Borehole_Point_Base</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole Point base.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Zone_DOV(ID, UBHI, BOREHOLE_NAME, ZONE_NAME, INFORMAL_ZONE_NAME, TOP_DEPTH, BASE_DEPTH, NET_PAY, AVERAGE_WATER_SATURATION, AVERAGE_POROSITY, AVERAGE_PERMEABILITY, PERMEABILITY_HEIGHT, NET_SAND, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, BOREHOLE_POINT_TOP_ID, BOREHOLE_POINT_BASE_ID, GEOLOGIC_LAYER_ID, RESERVOIR_ZONE_PTY_SET_ID, ROCK_PTY_SET_ID) AS SELECT
+  bhz.Id                         Id,
+  bh.UBHI                        UBHI,
+  bh.Name                        Borehole_Name,
+  strat.Standard_Layer_Name      Zone_Name,
+  bhz.Name                       Informal_Zone_Name,
+  bhp_top.Md                     Top_Depth,
+  bhp_base.Md                    Base_Depth,
+  rzps.Net_Pay                   Net_Pay,
+  rzps.Avg_Water_Saturation      Average_Water_Saturation,
+  rops.Porosity                  Average_Porosity,
+  rops.Permeability              Average_Permeability,
+  rops.Permeability_Height       Permeability_Height,
+  rops.Net_Sand                  
+Net_Sand,
+  bhz.Remarks                    Remarks,
+  bhz.Insert_Date                Insert_Date,
+  bhz.Insert_User                Insert_User,
+  bh.Id                          Borehole_Id,
+  bhp_top.Id                     Borehole_Point_Top_Id,
+  bhp_base.Id                    Borehole_Point_Base_Id,
+  strat.Id                       Geologic_Layer_Id,
+  rzps.Id                        Reservoir_Zone_Pty_Set_Id,
+  rops.Id                        Rock_Pty_Set_Id
+FROM
+  borehole             bh,
+  borehole_zone        bhz,
+  borehole_point       bhp_base,
+  borehole_point       bhp_top,
+  stratigraphic_layer  strat,
+  reservoir_zone_pty_set rzps,
+  rock_pty_set         rops
+WHERE
+  bh.id = bhp_top.borehole_id AND
+  bhp_top.id = bhz.zone_top_id AND
+  bh.id = bhp_base.borehole_id AND
+  bhp_base.id = bhz.zone_base_id AND
+  bhz.id = rzps.reservoir_zone_id(+) AND
+  bhz.id = rops.rock_pty_zone_id(+) AND
+  bhz.geologic_layer_id = strat.id (+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

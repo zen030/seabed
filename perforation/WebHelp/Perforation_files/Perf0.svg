@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="212mm" xmlns="http://www.w3.org/2000/svg" height="157mm" version="1.1" viewBox="0 0 804 596" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="428,380 428,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="432,285 428,272 424,285" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="451" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="451" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforated_Interval</text>
+   <polyline fill="none" points="309,230 162,230" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="175,226 162,230 175,234" stroke="#0000ff" stroke-width="1"/>
+   <text x="296" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="217" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="217" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforation_Activity</text>
+   <polyline fill="none" points="329,272 329,471" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="325,457 329,471 333,457" stroke="#0000ff" stroke-width="1"/>
+   <text x="343" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="269" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="269" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforating_Gun_Type</text>
+   <polyline fill="none" points="532,115 664,115" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="650,119 664,115 650,111" stroke="#0000ff" stroke-width="1"/>
+   <text x="546" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="630" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="630" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="426,428 426,524" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="422,511 426,524 430,511" stroke="#0000ff" stroke-width="1"/>
+   <text x="440" y="440" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="403" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="403" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Status</text>
+   <polyline fill="none" points="89,185 89,99" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="89,99 95,112 82,112" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="521,272 521,524" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="517,511 521,524 525,511" stroke="#0000ff" stroke-width="1"/>
+   <text x="535" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="562" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="562" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Current_Status</text>
+   <polyline fill="none" points="85,361 85,464" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="81,451 85,464 89,451" stroke="#0000ff" stroke-width="1"/>
+   <text x="100" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="46" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="46" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Type</text>
+   <a target="_parent" xlink:href="Perf4.htm#1">
+      <rect x="386" y="380" fill="#ffffff" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="437" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perf_Interval_Status</text>
+      <line x1="386" x2="489" y1="397" y2="397" stroke="#0000ff" stroke-width="1"/>
+      <text x="390" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+      <text x="390" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   </a>
+   <rect x="15" y="185" fill="#ffffff" width="147" height="176" stroke="#0000ff" stroke-width="1"/>
+   <text x="88" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforation_Activity</text>
+   <line x1="15" x2="162" y1="202" y2="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Collar_Reference_MD</text>
+   <text x="20" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conveyed_Method</text>
+   <text x="20" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Surface_Flowing_Date</text>
+   <text x="20" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Surface_Pressure</text>
+   <text x="20" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Density</text>
+   <text x="20" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Level</text>
+   <text x="20" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrostatic_Pressure</text>
+   <text x="20" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Fluid_Level</text>
+   <text x="20" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logging_Activity_Desc</text>
+   <text x="20" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Perforation_Method</text>
+   <text x="20" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Difference</text>
+   <text x="20" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Surface_Pressure</text>
+   <rect x="309" y="15" fill="#ffffff" width="223" height="257" stroke="#0000ff" stroke-width="1"/>
+   <text x="420" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforated_Interval</text>
+   <line x1="309" x2="532" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="314" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Interval_MD</text>
+   <text x="314" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Carrier_Description</text>
+   <text x="314" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Carrier_Make</text>
+   <text x="314" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Charge_Make</text>
+   <text x="314" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Charge_Size</text>
+   <text x="314" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Charge_Type</text>
+   <text x="314" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gun_Size</text>
+   <text x="314" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inner_Diameter</text>
+   <text x="314" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Maximum_Diameter</text>
+   <text x="314" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Misrun_Flag</text>
+   <text x="314" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Angle</text>
+   <text x="314" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Angle_Method</text>
+   <text x="314" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Count</text>
+   <text x="314" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Density</text>
+   <text x="314" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Diameter</text>
+   <text x="314" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Length</text>
+   <text x="314" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shot_Phase</text>
+   <text x="314" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Successful_Shot_Count</text>
+   <text x="314" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Interval_MD</text>
+   <rect x="613" y="491" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="689" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="617" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="617" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Perforation</text>
+   <text x="617" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="617" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="761" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="617" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="613" x2="761" y1="566" y2="566" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="551" y2="551" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="536" y2="536" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="521" y2="521" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="506" y2="506" stroke="#0000ff" stroke-width="1"/>
+   <rect x="264" y="471" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="482" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Perforating_Gun</text>
+   <line x1="264" x2="363" y1="488" y2="488" stroke="#0000ff" stroke-width="1"/>
+   <rect x="664" y="21" fill="#ffffff" width="125" height="315" stroke="#0000ff" stroke-width="1"/>
+   <text x="726" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="664" x2="789" y1="38" y2="38" stroke="#0000ff" stroke-width="1"/>
+   <text x="668" y="48" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="668" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="668" y="74" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="668" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="668" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="668" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="668" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="668" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="668" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="668" y="165" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="668" y="178" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="668" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="668" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="668" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="668" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="668" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="668" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="668" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="668" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="668" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="668" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="668" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <image x="664" y="326" width="10" height="10" xlink:href="Perf0_svg_Files/svg_bitmap1.png"/>
+   <rect x="402" y="524" fill="#ffff80" width="147" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="475" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Perf_Interval_Status</text>
+   <line x1="402" x2="549" y1="541" y2="541" stroke="#0000ff" stroke-width="1"/>
+   <rect x="43" y="16" fill="#ffffff" width="91" height="83" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="88" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+   <text x="130" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="43" x2="134" y1="48" y2="48" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="48" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_MD</text>
+   <text x="48" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_MD</text>
+   <text x="48" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Successful_Flag</text>
+   <image x="43" y="89" width="10" height="10" xlink:href="Perf0_svg_Files/svg_bitmap1.png"/>
+   <rect x="36" y="464" fill="#ffff80" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="89" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Completion_Fluid</text>
+   <line x1="36" x2="142" y1="481" y2="481" stroke="#0000ff" stroke-width="1"/>
+</svg>

@@ -1,0 +1,61 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Fluid Analysis Domain Introduction</title>
+</head>
+
+<body>
+  <h2>Fluid Analysis Domain Introduction</h2>
+
+  <p>Fluid analysis is a set of laboratory procedures performed to identify the physical properties of fluid samples. Fluid analysis can be simple (like material composition) or very specialized and involve sophisticated fluid sampling and laboratory equipment (like PVT, asphaltene, and swelling). It is important to perform fluid analysis in order to determine if the fluid that is being produced, injected, purchased, or sold is acceptable to all parties; and to ensure the efficient production of fluids from a reservoir.</p>
+
+  <p>Pressure volume temperature (PVT) analysis and non-conventional reservoir fluid studies are laboratory procedures performed to identify physical properties of reservoir fluids.</p>
+
+  <p>The PVT reservoir fluid studies analyze the following:</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Fluid composition</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Flash vaporization (separation)</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Constant expansion composition/bubble-point determination</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Swelling test (composition/compressibility)</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Water analysis</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Asphaltene test</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Equilibrium constant determination</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Multiple components vaporization (composite liberation)</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Stock oil analysis</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Distillation of stock tank oil</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Micro element analysis of oil</p>
+
+  <p style="margin-left:45.00pt;margin-top:5.00pt;text-indent:32.00pt;">&nbsp;</p>
+
+  <h2>The following rules describe how to use the Fluid Analysis data model:</h2>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The samples that are used for a fluid analysis are acquired either from a Well Test, a Rock Sample, or a Fluid_Sample_Acquisition activity. The data for a fluid sample acquisition is stored in the Fluid_Sample_Acquisition class. A sample can be acquired from a Facility or a logical Measurement_Point.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The information about a fluid sample is stored in the Fluid_Sample class.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The fluid analysis information is stored in the Fluid_Analysis class. If this is a more complicated fluid analysis activity (like a PVT test), the Fluid_Analysis_Stage class also needs to be populated.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The "state" properties identified during a fluid analysis activity are stored in the Fluid_State_Pty_Set class. These are properties that are dependent on the pressure and temperature of the fluid.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The "non-state" properties identified during a fluid analysis activity are stored in the Fluid_Non_State_Pty_Set class.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The relative concentrations of materials in a fluid sample are stored in the Material_Concentration class.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Finally, if a fluid sample is split into multiple samples, or it is combined with other samples, the information describing this is stored in the Fluid_Processing_Sample class.</p>
+</body>
+</html>

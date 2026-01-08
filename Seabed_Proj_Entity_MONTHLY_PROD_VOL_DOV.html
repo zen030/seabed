@@ -1,0 +1,494 @@
+<HTML>
+<HEAD><TITLE>Entity MONTHLY_PROD_VOL_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Monthly_Prod_Vol_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Monthly_Prod_Vol_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Monthly Prod Vol DOV provides information about monthly allocated production volumes and days of production from a well for each of oil, water, condensate, and gas.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Completion_Name">Completion_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Condensate_Days_On">Condensate_Days_On</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time the specified material was being produced during the specified reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Condensate_Volume">Condensate_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Condensate_Volume_Id">Condensate_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Condensate Volume record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Days_On">Gas_Days_On</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time the specified material was being produced during the specified reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Volume">Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Volume_Id">Gas_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Volume record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_Days_On">Oil_Days_On</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time the specified material was being produced during the specified reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_Volume">Oil_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_Volume_Id">Oil_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Oil Volume record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Production_Date">Production_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date/time that represents the beginning of the production data set reporting period.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Production_Entity_Id">Production_Entity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Production Entity record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tubing_String_Id">Tubing_String_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tubing_String_Name">Tubing_String_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Water_Days_On">Water_Days_On</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time the specified material was being produced during the specified reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Water_Volume">Water_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Water_Volume_Id">Water_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Water Volume record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Completion_Id">Well_Completion_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html#_COLUMNS_">Tubing_String</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html#_COLUMNS_">Well_Completion</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html#_COLUMNS_">Production_Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Production Entity record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html#_COLUMNS_">Water_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Water Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html#_COLUMNS_">Gas_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Gas Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html#_COLUMNS_">Condensate_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Condensate Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html#_COLUMNS_">Oil_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_VOLUME.html">Production_Volume</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Oil Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Monthly_Prod_Vol_DOV(ID, UBHI, BOREHOLE_NAME, COMPLETION_NAME, TUBING_STRING_NAME, PRODUCTION_DATE, OIL_VOLUME, OIL_DAYS_ON, WATER_VOLUME, WATER_DAYS_ON, GAS_VOLUME, GAS_DAYS_ON, CONDENSATE_VOLUME, CONDENSATE_DAYS_ON, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, TUBING_STRING_ID, WELL_COMPLETION_ID, OIL_VOLUME_ID, WATER_VOLUME_ID, GAS_VOLUME_ID, CONDENSATE_VOLUME_ID, PRODUCTION_ENTITY_ID) AS SELECT
+ ph.Id                                       Id,  --Pk / Unique
+ bh.UBHI                                     UBHI,--Nk Mandatory
+ bh.Name                                     Borehole_Name,
+ wc.name                                     Completion_Name,
+ ts.name                                     Tubing_String_Name,
+ ph.start_date                               Production_Date,
+ pv_oil.volume                               Oil_Volume,
+ pv_oil.productive_duration/(3600*24)        Oil_Days_On,
+ pv_water.volume                             Water_Volume,
+ 
+pv_water.productive_duration/(3600*24)      Water_Days_On,
+ pv_gas.volume                               Gas_Volume,
+ pv_gas.productive_duration/(3600*24)        Gas_Days_On,
+ pv_condensate.volume                        Condensate_Volume,
+ pv_condensate.productive_duration/(3600*24) Condensate_Days_On,
+ ph.remarks                                  Remarks,
+ ph.insert_date                              Insert_Date,
+ ph.insert_user                              Insert_User,
+ bh.Id                                       Borehole_Id,
+ ts.Id                                       Tubing_String_Id,
+ wc.Id                                       Well_Completion_Id,
+ pv_oil.id                                   Oil_Volume_Id,
+ pv_water.id                                 Water_Volume_Id,
+ pv_gas.id                                   Gas_Volume_Id,
+ pv_condensate.id                            Condensate_Volume_Id,
+ pe.id					     Production_Entity_Id
+from production_header  ph,
+     borehole           
+bh,
+     well_completion    wc,
+     tubing_string      ts,
+     production_entity  pe,
+     production_volume  pv_oil,
+     production_volume  pv_water,
+     production_volume  pv_gas,
+     production_volume  pv_condensate
+  where bh.id = wc.borehole_id
+  and wc.tubing_string_id = ts.id(+)
+  and wc.id = pe.well_completion_id
+  and pe.id = ph.production_entity_id
+  and pe.Production_Entity_Subtype = 'Well_Completion'
+  and ph.Volume_Method_Code = 'Allocated'
+  and ph.Reporting_Period_Code = 'Monthly'
+  and ph.Version = '1'
+  and ph.id = pv_oil.production_header_id(+)
+  and pv_oil.material_type(+) = 'Oil'
+  and pv_oil.flow_direction_code(+) = 'Out'
+  and ph.id = pv_water.production_header_id (+)
+  and pv_water.material_type(+) = 'Water'
+  and pv_water.flow_direction_code(+) = 'Out'
+  and ph.id = pv_gas.production_header_id (+)
+  and pv_gas.material_type(+) = 'Gas'
+  and pv_gas.flow_direction_code(+) = 'Out'
+  and ph.id = pv_condensate.production_header_id (+)
+  and 
+pv_condensate.material_type(+) = 'Condensate'
+  and pv_condensate.flow_direction_code(+) = 'Out'
+  
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

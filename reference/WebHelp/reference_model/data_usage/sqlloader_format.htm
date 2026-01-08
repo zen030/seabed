@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>SQLLoader format</title>
+</head>
+
+<body>
+  <h2>SQLLoader format</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>This is an ORACLE SQLLoader file with the control and data included in the file.</p>
+
+  <p>Here is an example:</p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (c) Copyright 2002-2003 Schlumberger All Rights Reserved</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem ----------------------------------------------------------------------</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem � Copyright 2002-2003 Schlumberger. All rights reserved.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem&nbsp;</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem The contents of this file includes confidential proprietary information</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem in the form of computer programs, data structures and/or processing</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem algorithms, and is a trade secret of Schlumberger.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem It is licensed for use only on equipment designated within the license</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem agreement. All use, disclosure, modification and/or reproduction in any</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem form is prohibited without prior written consent of Schlumberger.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem -------------------------------------------------------------------------</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">load data</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">infile *</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">replace</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">into table R_Drill_Fluid</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">fields terminated by ','</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">trailing nullcols</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">(</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">Code optionally enclosed by '`',</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">Name optionally enclosed by '`',</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">Parent optionally enclosed by '`',</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">Description char (999) optionally enclosed by '`'</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">begindata</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">`WBM`,`Water-Based Mud`,``,`Water based flu � inhibitive, Polymer.`</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">`NI_WBM`,`</font><font style="font-family:'Courier'; font-size:9pt;">Non-Inhibitive � Fluid`,`WBM`,</font> <font style="font-family:'Courier'; font-size:9pt;">Those which � water dilution.`</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">`Clear_Water`,`Clear Water`,`NI_WBM`,`Clear wat � erate settling.`</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">`Native_Mud`,`Native Mud`,`NI_WBM`,`In some are � rosion control.`</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">`Bentonite_Water_Mud`,`Bentonite-Water Mud`,`NI_WBM`,`</font><font style="font-family:'Courier'; font-size:9pt;">Benton</font> <font style="font-family:'Courier'; font-size:9pt;">� per.`</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The first section of the file after the remarks contains commands to SQLLoader. The commands are:</p>
+
+  <p style="margin-left:135.00pt;text-indent:-111.25pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>load data&nbsp;Data is to be loaded.</p>
+
+  <p style="margin-left:135.00pt;text-indent:-111.25pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>infile * &nbsp;The name of the input file containing the data. In this example both the control information and the data are contained in the same file so * is used.</p>
+
+  <p style="margin-left:135.00pt;text-indent:-111.25pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>replace&nbsp;Existing data in the database is to be replaced.</p>
+
+  <p style="margin-left:135.00pt;text-indent:-111.25pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>into table R_Drill_Fluid &nbsp;The name of the table into which the reference data is to be loaded.</p>
+
+  <p style="margin-left:135.00pt;text-indent:-111.25pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>fields terminated by �,�&nbsp;Data fields are separated by a comma.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The next section is the description of the input record. In this example the columns to be loaded are Code, Name Parent, and Description and the character used to enclose the data has been specified as a back quote (`). It is recommended that the back quote be used because it is rarely used, while � and " could be expected to be in descriptions. The length of Description has been set to 999 characters because SQLLoader has a default limit of 255 characters for any string and descriptions may exceed that limit.</p>
+
+  <p>The last section is the data, enclosed and delimited as specified in the file.</p>
+
+  <p>There is no commit, enddata, or exit at the end of the file.</p>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="189mm" xmlns="http://www.w3.org/2000/svg" height="147mm" version="1.1" viewBox="0 0 715 559" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="312,463 312,364" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="312,364 319,377 306,377" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="312,302 312,254" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="312,254 319,268 306,268" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="271,346 157,346" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,342 157,346 170,350" stroke="#0000ff" stroke-width="1"/>
+   <text x="241" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="191" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="191" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <rect x="254" y="463" fill="#ffffff" width="116" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="312" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SDE_Layer_Parameter</text>
+   <line x1="254" x2="370" y1="480" y2="480" stroke="#0000ff" stroke-width="1"/>
+   <rect x="242" y="16" fill="#c0c0c0" width="141" height="238" stroke="#0000ff" stroke-width="1"/>
+   <text x="312" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parameter</text>
+   <text x="312" y="39" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Root)</text>
+   <text x="379" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="242" x2="383" y1="61" y2="61" stroke="#0000ff" stroke-width="1"/>
+   <text x="246" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valid_Parameter_Flag</text>
+   <text x="246" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Boolean_Value</text>
+   <text x="246" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Date_Value</text>
+   <text x="246" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Int_High_Limit_Clip_Flag</text>
+   <text x="246" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Int_Low_Limit_Clip_Flag</text>
+   <text x="246" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Integer_Value</text>
+   <text x="246" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Integer_Value_UOM</text>
+   <text x="246" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Num_Value</text>
+   <text x="246" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Num_Value</text>
+   <text x="246" y="187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit_Clip_Flag</text>
+   <text x="246" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit_Clip_Flag</text>
+   <text x="246" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Value</text>
+   <text x="246" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Value_UOM</text>
+   <text x="246" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">String_Value</text>
+   <image x="242" y="244" width="10" height="10" xlink:href="Spat6_svg_Files/svg_bitmap1.png"/>
+   <rect x="529" y="454" rx="11" ry="11" fill="#ffffff" width="171" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="616" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="533" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="533" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Spatial</text>
+   <text x="533" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 07 SDE Layer Parameter</text>
+   <text x="533" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="700" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="533" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="529" x2="700" y1="529" y2="529" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="700" y1="514" y2="514" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="700" y1="499" y2="499" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="700" y1="484" y2="484" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="700" y1="469" y2="469" stroke="#0000ff" stroke-width="1"/>
+   <rect x="271" y="302" fill="#c0c0c0" width="83" height="62" stroke="#0000ff" stroke-width="1"/>
+   <text x="312" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Parameter_Bulk</text>
+   <text x="312" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Root)</text>
+   <text x="350" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="271" x2="354" y1="347" y2="347" stroke="#0000ff" stroke-width="1"/>
+   <image x="271" y="354" width="10" height="10" xlink:href="Spat6_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="285" fill="#ffffff" width="142" height="128" stroke="#0000ff" stroke-width="1"/>
+   <text x="86" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <text x="86" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Bulk)</text>
+   <line x1="15" x2="157" y1="315" y2="315" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D1</text>
+   <text x="20" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D2</text>
+   <text x="20" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D3</text>
+   <text x="20" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bulk_Data</text>
+   <text x="20" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code_D1</text>
+   <text x="20" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code_D2</text>
+   <text x="20" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code_D3</text>
+   <text x="20" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code_P1</text>
+   <image x="15" y="403" width="10" height="10" xlink:href="Spat6_svg_Files/svg_bitmap1.png"/>
+</svg>

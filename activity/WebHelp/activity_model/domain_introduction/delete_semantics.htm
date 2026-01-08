@@ -1,0 +1,56 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Delete Semantics</title>
+</head>
+
+<body>
+  <h2>Delete Semantics</h2>
+
+  <p class="Body-Text" style="text-align:left;">Delete semantics normally reflect sensible business rules and database integrity issues such that deletion and modification of database object instances reflects the business rules governing the corresponding business-level objects with a minimum of programmatic overhead. The current implementation has a number of restrictions arising mostly from SQL Server restrictions and restrictions imposed at the database services level. These restrict the use of delete semantics: CASCADE and CONTROL. Additionally, the only delete semantics enforced across relationships implemented using assoc, are NULLIFY.</p>
+
+  <p>The following section documents the delete semantics within the Activity model, under the restrictions described above.</p>
+
+  <h2>CASCADE is generally used between strongly connected concrete type cliques:</h2>
+
+  <h1 style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:normal;">(Activity_Template, Activity_Parameter, Act_Tmpl_Data_Role, Act_Tmpl_BA_Role, Act_Tmpl_Data_Dependency &amp; Act_Tmpl_Dataflow_Arc) An exception is that the self-loop on Activity_Template representing the Super_Workflow relation is demoted to RESTRICT because of SQL Server restrictions on CASCADE.</font></h1>
+
+  <h2>RESTRICT</h2>
+
+  <h1 style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:normal;">Used between the activities and the corresponding templates:<br>
+  Activity -- Activity_Template<br>
+  Activity_BA_Invl -- Act_Tmpl_BA_Role</font></h1>
+
+  <h1 style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:normal;">Used between the project scope and reference scope tables:<br>
+  Act_Tmpl_BA_Role � R_BA_Activity_Role<br>
+  Activity_BA_Invl --R_BA_Activity_Role</font></h1>
+
+  <p class="Body-Text" style="margin-left:41.75pt;text-indent:-18.00pt;text-align:left;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Used for the Activity_Template self-loop for Super_Workflow mentioned <font style="color:red;">A.1 above</font>.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Used between the project scope and reference scope tables:<br>
+  Act_Tmpl_Data_Role � Meta_Entity</p>
+
+  <h2>NULLIFY used in all other cases.</h2>
+
+  <h1 style="margin-left:49.50pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Many cases where both referents must be able to exist independently:<br>
+  <font style="font-weight:normal;">Best_Practice_Act_Tmpl -- Activity_Template<br>
+  Activity_Template � collection<br>
+  Activity � Entity<br>
+  Activity_BA_Invl -- Business_Associate<br>
+  Activity -- Activity Fulfilled_Activity</font></h1>
+
+  <h1 style="margin-left:49.50pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>To break cases where cascade would be natural, but would potentially cause SQL Server implementation problems.<br>
+  <font style="font-weight:normal;">Act_Tmpl_Data_Dependency.Input_Invl<br>
+  Act_Tmpl_Dataflow_Arc.Flow_Source<br>
+  Act_Tmpl_Dataflow_Arc.Flow_Destination<br>
+  Activity_Dataflow_Arc.Source_Activity</font></h1>
+
+  <p class="Body-Text" style="margin-left:49.50pt;text-indent:-18.00pt;text-align:left;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:bold;">To accurately reflect cases where CASCADE would be more natural, but are not enforced because of limitation on assoc:</font><br>
+  Activity, Activity_BA_Invl, Activity_Remark &amp; Activity_Dataflow_Arc, Activity_Parameter, Activity self-loop to represent the Super_Activity relationship.</p>
+</body>
+</html>

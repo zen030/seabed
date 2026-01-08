@@ -1,0 +1,457 @@
+<HTML>
+<HEAD><TITLE>Entity DEVIATION_SURVEY_RAW_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Deviation_Survey_Raw_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Deviation_Survey_Raw_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. A deviation survey is performed on a borehole to trace exactly where in the earth the borehole is located. The Deviation Survey Raw DOV contains information about the uninterpreted (i.e., interpretation status = "RAW") survey data.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Azimuth_Reference_Id">Azimuth_Reference_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html">Azimuth_Reference</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the azimuth reference.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Azimuth_Reference_Type">Azimuth_Reference_Type</A></TD>
+   <TD><A Name="AZIMUTH_REF_TYPE">AZIMUTH_REF_TYPE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Azimuth Reference Type defines the type of North reference against which all deviation survey azimuths are measured. Typical values for azimuth reference type are "True", "Magnetic", "Grid" and "Plant".
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Array_Id">Bulk_Array_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the bulk array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="CRS">CRS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The projected or geographic coordinate system code.  Many coordinate systems are "local". They combine  2-D map coordinates referenced from this CRS attribute with a depth reference provided by R_Vertical_Reference.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coordinate_System_Id">Coordinate_System_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the coordinate system.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Coordinate_System_Name">Coordinate_System_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The name given to any object or data item, e.g. Name of Well, Name of Field, etc
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Declination_Correction">Declination_Correction</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The declination correction to be added to the raw azimuth to calculate azimuth referenced to true north  if NORTH_REFERENCE = "M"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Date">Survey_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date the survey was done.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Mode">Survey_Mode</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of survey run, such as single shot or multi shot.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Name">Survey_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Quality">Survey_Quality</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The quality of the survey, such as poor or good.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Source">Survey_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data  technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tie_In_Azimuth">Tie_In_Azimuth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The azimuth of the tie in point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tie_In_East_Offset">Tie_In_East_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The offset from the origin of the co-ordinate system to the tie-in point in an East-West direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tie_In_Inclination">Tie_In_Inclination</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The deviation angle of the tie in point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tie_In_MD">Tie_In_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The measured depth of the tie in point of the survey from the top-hole location.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tie_In_North_Offset">Tie_In_North_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The offset from the origin of the co-ordinate system to the tie-in point in an North-South direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tie_In_Point_Id">Tie_In_Point_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the deviation survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tie_In_TVD">Tie_In_TVD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+True vertical depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD> 
+Unique identifier for the bulk array.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Tie_In_Point</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the deviation survey.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html#_COLUMNS_">Azimuth_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html">Azimuth_Reference</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the azimuth reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+Unique identifier for the coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Deviation_Survey_Raw_DOV(ID, UBHI, BOREHOLE_NAME, SURVEY_SOURCE, SURVEY_NAME, COORDINATE_SYSTEM_ID, COORDINATE_SYSTEM_NAME, CRS, AZIMUTH_REFERENCE_TYPE, DECLINATION_CORRECTION, SURVEY_DATE, SURVEY_MODE, SURVEY_QUALITY, TIE_IN_MD, TIE_IN_AZIMUTH, TIE_IN_INCLINATION, TIE_IN_TVD, TIE_IN_EAST_OFFSET, TIE_IN_NORTH_OFFSET, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, BULK_ARRAY_ID, AZIMUTH_REFERENCE_ID, TIE_IN_POINT_ID) AS SELECT
+ ds.Id                      Id,
+ bh.UBHI                    UBHI,
+ bh.name                    Borehole_Name,
+ ds.source                  Survey_Source,
+ ds.Name                    Survey_Name,
+ cs.Id                      Coordinate_System_Id,
+ cs.Name                    Coordinate_System_Name,
+ cs.CRS                     CRS,
+ ar.Type                    Azimuth_Reference_Type,
+ ds.Declination_Correction  Declination_Correction,
+ ds.Survey_Date             Survey_Date,
+ ds.Survey_Mode             Survey_Mode,
+ ds.Survey_Quality        
+  Survey_Quality,
+ tip.Tie_In_MD              Tie_In_MD,
+ tip.Tie_In_Azimuth         Tie_In_Azimuth,
+ tip.Tie_In_Inclination     Tie_In_Inclination,
+ tip.Tie_In_TVD             Tie_In_TVD,
+ tip.Tie_In_East_Offset     Tie_In_East_Offset,
+ tip.Tie_In_North_Offset    Tie_In_North_Offset,
+ ds.Remarks                 Remarks,
+ ds.Insert_Date             Insert_Date,
+ ds.Insert_User             Insert_User,
+ bh.Id                      Borehole_Id,
+ ba.Id                      Bulk_Array_Id,
+ ar.Id                      Azimuth_Reference_Id,
+ tip.Deviation_Survey_Id    Tie_In_Point_Id
+FROM
+  Borehole bh,
+  Deviation_Survey ds,
+  Coordinate_System cs,
+  Azimuth_Reference ar,
+  Tie_In_Point tip,
+  Bulk_array ba
+WHERE
+  bh.Id = ds.Borehole_Id
+  and ds.Coordinate_System_Id = cs.Id
+  and cs.Azimuth_Reference_Id = ar.Id (+)
+  and ds.Id = Tip.Deviation_Survey_Id (+)
+  and ds.Interpretation_Status = 'RAW'
+  and ds.Deviation_Survey_Bulk_Data_Id = ba.Id(+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

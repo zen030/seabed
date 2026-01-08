@@ -1,0 +1,487 @@
+<HTML>
+<HEAD><TITLE>Entity MARKER_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Marker_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Marker_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. Log correlation provides the definition of well markers or picks that delineate important zones in a borehole. The Marker DOV provides basic information about well markers.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Absolute_X">Absolute_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Longitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Absolute_Y">Absolute_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Latitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Application_Name">Application_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+ID of the activity that was executing when the entity was created, for data created programmatically.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Conformity_Relationship">Conformity_Relationship</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The classification system for this stratigraphic surface.  For example, Bio, Chrono, Facies and Litho.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Dip">Dip</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The maximum vertical angle that a surface; e.g. a bedding or fault surface, makes with the horizontal,  measured perpendicular to the strike direction of the structure. Dip may be computed in several ways, including from logs,  from well-to-well correlation, fromgradients on interpreted time or depth surfaces (See Time_Dip and Depth_Dip), etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Dip_Azimuth">Dip_Azimuth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Azimuth of the direction of maximum dip of a surface; dip may be computed in several ways, including from  logs, from well-to-well correlation, from gradients on interpreted time or depth surfaces, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Informal_Surface_Name">Informal_Surface_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Informal surface name.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Interpreter">Interpreter</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Absolute_X">Original_Absolute_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+X coordinate, or longitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Absolute_Y">Original_Absolute_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Y coordinate, or latitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_CRS">Original_CRS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The code for the original projected or geographic coordinate system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Coord_System_Id">Original_Coord_System_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Coord_System_Name">Original_Coord_System_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The name of the Original Coordinate System.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pick_Depth">Pick_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+Measured Depth of the borehole point.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pick_Quality">Pick_Quality</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Value for a QC attribute set for a particular external object instance 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Position_Id">Position_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_Attribute_Id">QC_Attribute_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html">QC_Attribute_Value</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier of the Quality Context
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Binary spatial representation of the position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Stratigraphic_Surface_Id">Stratigraphic_Surface_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Stratigraphic Surface.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Surface_Name">Surface_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code for the standard or formal geologic surface name.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="TVD_SS">TVD_SS</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Elevation of the Position relative to the Coordinate System elevation reference. Elevations are positive going away from the center of the earth and negative going into the earth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html#_COLUMNS_">Stratigraphic_Surface</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Stratigraphic Surface.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html#_COLUMNS_">QC_Attribute</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_QC_ATTRIBUTE_VALUE.html">QC_Attribute_Value</A></TD>
+   <TD> 
+READ ONLY: Unique identifier of the Quality Context
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Position</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Position.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Marker_DOV(ID, UBHI, BOREHOLE_NAME, SURFACE_NAME, INFORMAL_SURFACE_NAME, INTERPRETER, PICK_DEPTH, PICK_QUALITY, APPLICATION_NAME, CONFORMITY_RELATIONSHIP, TVD_SS, SHAPE, ABSOLUTE_X, ABSOLUTE_Y, ORIGINAL_COORD_SYSTEM_ID, ORIGINAL_COORD_SYSTEM_NAME, ORIGINAL_CRS, ORIGINAL_ABSOLUTE_X, ORIGINAL_ABSOLUTE_Y, DIP_AZIMUTH, DIP, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, STRATIGRAPHIC_SURFACE_ID, POSITION_ID, QC_ATTRIBUTE_ID) AS SELECT
+ bp.Id                        Id,
+ bh.UBHI                      UBHI,
+ bh.Name                      Borehole_Name,
+ ss.standard_geologic_surface Surface_Name,
+ ss.Name		      Informal_Surface_Name,
+ bp.source                    Interpreter,
+ bp.MD                        Pick_Depth,
+ qc.Pick_List_Value           Pick_Quality,
+ bp.produced_by               Application_Name,
+ ss.strat_surface_type        Conformity_Relationship,
+ po.elevation                 TVD_SS,
+ po.shape                     Shape,
+ 
+decode(sds_spatial.sde_enabled(),1,nvl(po.Normal_Longitude,SDE.ST_X(po.shape)),po.Normal_Longitude) Absolute_X,
+ decode(sds_spatial.sde_enabled(),1,nvl(po.Normal_Latitude,SDE.ST_Y(po.shape)),po.Normal_Latitude) Absolute_Y,
+ po.original_coord_system_id  Original_Coord_System_Id,
+ cs.name                      Original_Coord_System_Name,
+ cs.crs                       Original_CRS,
+ po.original_x_longitude      Original_Absolute_X,
+ po.original_y_latitude       Original_Absolute_Y,
+ bp.dip_azimuth               Dip_Azimuth,
+ bp.dip_angle                 Dip,
+ bp.remarks                   Remarks,
+ bp.insert_date               Insert_Date,
+ bp.insert_user               Insert_User,
+ bh.Id                        Borehole_Id,
+ ss.Id                        Stratigraphic_Surface_Id,
+ po.Id                        Position_Id,
+ qc.Id                        QC_Attribute_Id
+from borehole               bh,
+     borehole_point         bp,
+     stratigraphic_surface  ss,
+     position               
+po,
+     qc_attribute_value     qc,
+     qc_attribute_value_ref qcr,
+     coordinate_system cs
+where bp.borehole_id = bh.id
+  and bp.well_marker_surface_id = ss.id
+  and bp.marker_xyz_position_id = po.id(+)
+  and bp.id = qcr.property_id(+)
+  and qc.attribute_name_context(+) = 'Pick Quality'
+  and qc.attribute_type(+) = 'Quality Class'
+  and qc.external_object_type_contxt(+) = 'Marker'
+  and qcr.entity_id = qc.id(+)
+  and qcr.property_code(+) = 'Seabed_Obj_Instance_Context'
+  and qcr.property_type(+) = 'Borehole_Point'
+  and po.original_coord_system_id=cs.id(+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

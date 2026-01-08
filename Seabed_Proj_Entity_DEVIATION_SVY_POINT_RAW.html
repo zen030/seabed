@@ -1,0 +1,300 @@
+<HTML>
+<HEAD><TITLE>Entity DEVIATION_SVY_POINT_RAW in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Deviation_Svy_Point_Raw</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Deviation_Svy_Point_Raw</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Extension of <A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html"> Deviation_Survey_Point</A>
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The raw data stored for a deviation survey point.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="deviation_survey/WebHelp/index.htm">Deviation_Survey</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#DEVIATION_SURVEY_POINT_ID">Deviation_Survey_Point_Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Axial_Gravity">Axial_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acceleration<BR>m/s2</TD>
+   <TD>
+Uncorrected gravitational field strength measured in axial direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Axial_Magnetic">Axial_Magnetic</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Magnetic_Flux_Density<BR>mT</TD>
+   <TD>
+Uncorrected magnetic field strength measured in axial direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Deviation_Survey_Point_Id">Deviation_Survey_Point_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html">Deviation_Survey_Point</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+An association to show the raw data associated with a Deviation Survey Point
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Run_Number">Run_Number</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The BHA or MWD run used to obtain the measurement
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tool_Calc_Mag_Dip">Tool_Calc_Mag_Dip</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The calculated magnetic dip value for the tool
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tool_Calc_Total_Gravity">Tool_Calc_Total_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acceleration<BR>m/s2</TD>
+   <TD>
+The calculated total gravity value for the tool
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tool_Calc_Total_Mag_Field">Tool_Calc_Total_Mag_Field</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Magnetic_Flux_Density<BR>mT</TD>
+   <TD>
+The calculated total magnetic field value for the tool
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tool_Dip_FAC">Tool_Dip_FAC</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The +/- tolerance value for the tool dip reading
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tool_Gravity_FAC">Tool_Gravity_FAC</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acceleration<BR>m/s2</TD>
+   <TD>
+The +/- tolerance value for the tool gravity reading
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tool_Magnetic_FAC">Tool_Magnetic_FAC</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Magnetic_Flux_Density<BR>mT</TD>
+   <TD>
+The +/- tolerance value for the tool magnetic reading
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Transverse_Gravity_1">Transverse_Gravity_1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acceleration<BR>m/s2</TD>
+   <TD>
+Uncorrected gravitational field strength measured in transverse direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Transverse_Gravity_2">Transverse_Gravity_2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acceleration<BR>m/s2</TD>
+   <TD>
+Uncorrected gravitational field strength measured in transverse direction, approximately normal to Transverse_Gravity_1
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Transverse_Magnetic_1">Transverse_Magnetic_1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Magnetic_Flux_Density<BR>mT</TD>
+   <TD>
+Uncorrected magnetic field strength measured in transverse direction
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Transverse_Magnetic_2">Transverse_Magnetic_2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Magnetic_Flux_Density<BR>mT</TD>
+   <TD>
+Uncorrected magnetic field strength measured in transverse direction, approx normal to Transverse_Magnetic_2
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html#_COLUMNS_">Deviation_Survey_Point</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html">Deviation_Survey_Point</A></TD>
+   <TD> 
+An association to show the raw data associated with a Deviation Survey Point
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

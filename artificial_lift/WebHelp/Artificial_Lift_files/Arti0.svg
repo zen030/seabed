@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="329mm" xmlns="http://www.w3.org/2000/svg" height="224mm" version="1.1" viewBox="0 0 1246 849" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="440,504 538,504" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="538,504 525,511 525,498" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="898,262 824,262" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="824,262 837,255 837,269" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1082,381 824,381" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="824,381 837,374 837,388" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="453,725 538,725" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="538,725 525,731 525,718" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="441,235 538,235" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="538,235 525,242 525,228" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1087,168 824,168" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="824,168 837,161 837,175" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="425,70 538,70" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="538,70 525,77 525,63" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="187,262 325,262" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="312,266 325,262 312,258" stroke="#0000ff" stroke-width="1"/>
+   <text x="203" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="268" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="268" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Control_Panel</text>
+   <polyline fill="none" points="186,724 314,724" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="300,728 314,724 300,720" stroke="#0000ff" stroke-width="1"/>
+   <text x="214" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="275" y="740" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="275" y="750" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transformer</text>
+   <polyline fill="none" points="898,700 812,700" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="812,700 826,694 826,707" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="714,694 639,694" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="639,694 652,688 652,701" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="724,220 639,220" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="639,220 652,214 652,227" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="885,72 824,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="824,72 837,65 837,79" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="118,329 118,460" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="114,447 118,460 122,447" stroke="#0000ff" stroke-width="1"/>
+   <text x="148" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="64" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="64" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measuring_Activity</text>
+   <polyline fill="none" points="118,677 118,510" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="122,523 118,510 114,523" stroke="#0000ff" stroke-width="1"/>
+   <text x="97" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="169" y="534" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="169" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measuring_Activity</text>
+   <polyline fill="none" points="325,199 273,199 273,90 184,90" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="198,86 184,90 198,94" stroke="#0000ff" stroke-width="1"/>
+   <text x="306" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="240" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="240" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Controller_Type_Cat</text>
+   <rect x="898" y="515" fill="#ffffff" width="106" height="281" stroke="#0000ff" stroke-width="1"/>
+   <text x="951" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Pump</text>
+   <line x1="898" x2="1004" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="902" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Stage_Count</text>
+   <text x="902" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Assembly_Coating</text>
+   <text x="902" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Configuration_Type</text>
+   <text x="902" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Engineering_Code</text>
+   <text x="902" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Housing_Metallurgy</text>
+   <text x="902" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Housing_Type</text>
+   <text x="902" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="902" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Stage_Count</text>
+   <text x="902" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Stage_Count</text>
+   <text x="902" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outer_Diameter</text>
+   <text x="902" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pump_Type</text>
+   <text x="902" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_SHP</text>
+   <text x="902" y="698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Volume</text>
+   <text x="902" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <text x="902" y="724" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Metallurgy</text>
+   <text x="902" y="737" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Size</text>
+   <text x="902" y="750" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Type</text>
+   <text x="902" y="763" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stage_Design</text>
+   <text x="902" y="776" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Trim_Type</text>
+   <text x="902" y="789" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="314" y="638" fill="#ffffff" width="139" height="164" stroke="#0000ff" stroke-width="1"/>
+   <text x="383" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transformer</text>
+   <line x1="314" x2="453" y1="655" y2="655" stroke="#0000ff" stroke-width="1"/>
+   <text x="318" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Transformer_Type</text>
+   <text x="318" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Capacity_Voltage</text>
+   <text x="318" y="691" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Impedance</text>
+   <text x="318" y="704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Voltage_Range</text>
+   <text x="318" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Frequency</text>
+   <text x="318" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_KVA</text>
+   <text x="318" y="743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Secondary_Taps_Desc</text>
+   <text x="318" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Secondary_Voltage_Range</text>
+   <text x="318" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tap_Count</text>
+   <text x="318" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tap_Voltage_Change</text>
+   <text x="318" y="795" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VSD_Rated_Flag</text>
+   <rect x="898" y="226" fill="#ffffff" width="106" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="951" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Intake</text>
+   <line x1="898" x2="1004" y1="243" y2="243" stroke="#0000ff" stroke-width="1"/>
+   <text x="903" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Intake_Type</text>
+   <text x="903" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Check_Valve_Flag</text>
+   <text x="903" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gas_Separator_Flag</text>
+   <text x="903" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outer_Diameter</text>
+   <rect x="1082" y="311" fill="#ffffff" width="120" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="1142" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Motor</text>
+   <line x1="1082" x2="1202" y1="328" y2="328" stroke="#0000ff" stroke-width="1"/>
+   <text x="1087" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Motor_Type</text>
+   <text x="1087" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lubrication_Description</text>
+   <text x="1087" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outer_Diameter</text>
+   <text x="1087" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pothead_Type</text>
+   <text x="1087" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Current</text>
+   <text x="1087" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Frequency</text>
+   <text x="1087" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_HP</text>
+   <text x="1087" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Voltage</text>
+   <text x="1087" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotor_Count</text>
+   <text x="1087" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stator_Winding_Code</text>
+   <rect x="327" y="397" fill="#ffffff" width="113" height="190" stroke="#0000ff" stroke-width="1"/>
+   <text x="383" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Cable</text>
+   <line x1="327" x2="440" y1="414" y2="414" stroke="#0000ff" stroke-width="1"/>
+   <text x="332" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cable_Type</text>
+   <text x="332" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Armor_Type</text>
+   <text x="332" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cable_Profile</text>
+   <text x="332" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conductor_Size</text>
+   <text x="332" y="476" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conductor_Size_Unit</text>
+   <text x="332" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Engineering_Code</text>
+   <text x="332" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Insulation_Description</text>
+   <text x="332" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="332" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pigtail_Description</text>
+   <text x="332" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pothead_Type</text>
+   <text x="332" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Voltage</text>
+   <text x="332" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <text x="332" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Splice_Count</text>
+   <rect x="1083" y="744" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1159" y="752" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1087" y="767" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1087" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Artificial_Lift</text>
+   <text x="1087" y="797" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 ESP Detail</text>
+   <text x="1087" y="812" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1231" y="812" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1087" y="827" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1083" x2="1231" y1="819" y2="819" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1083" x2="1231" y1="804" y2="804" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1083" x2="1231" y1="789" y2="789" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1083" x2="1231" y1="774" y2="774" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1083" x2="1231" y1="759" y2="759" stroke="#0000ff" stroke-width="1"/>
+   <rect x="538" y="20" fill="#ffffff" width="101" height="770" stroke="#0000ff" stroke-width="1"/>
+   <text x="588" y="31" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="635" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="538" x2="639" y1="51" y2="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="543" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="543" y="74" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="543" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="543" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="543" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="543" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Material_Type</text>
+   <text x="543" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <text x="543" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Serial_Number</text>
+   <text x="543" y="165" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Size_Description</text>
+   <image x="538" y="780" width="10" height="10" xlink:href="Arti0_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="Arti9.htm#1">
+      <rect x="325" y="177" fill="#ffffff" width="116" height="125" stroke="#0000ff" stroke-width="1"/>
+      <text x="383" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Control_Panel</text>
+      <line x1="325" x2="441" y1="194" y2="194" stroke="#0000ff" stroke-width="1"/>
+      <text x="330" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Panel_Type</text>
+      <text x="330" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Air_Conditioning_Flag</text>
+      <text x="330" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Class_Description</text>
+      <text x="330" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Enclosure_Rating</text>
+      <text x="330" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Current</text>
+      <text x="330" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_KVA</text>
+      <text x="330" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Power</text>
+      <text x="330" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Voltage</text>
+   </a>
+   <rect x="1087" y="133" fill="#ffffff" width="110" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="1142" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Protector</text>
+   <line x1="1087" x2="1197" y1="150" y2="150" stroke="#0000ff" stroke-width="1"/>
+   <text x="1091" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Protector_Type</text>
+   <text x="1091" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Chamber_Count</text>
+   <text x="1091" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elastomer_Material</text>
+   <text x="1091" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thrust_Bearing_Type</text>
+   <rect x="49" y="165" fill="#ffffff" width="138" height="164" stroke="#0000ff" stroke-width="1"/>
+   <text x="118" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Ctrl_Panel_Oper_Pty_Set</text>
+   <line x1="49" x2="187" y1="182" y2="182" stroke="#0000ff" stroke-width="1"/>
+   <text x="54" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_CT_Ratio</text>
+   <text x="54" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fuse_Capacity_Current</text>
+   <text x="54" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_CT_Ratio</text>
+   <text x="54" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Overload_Current</text>
+   <text x="54" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Overload_Percent</text>
+   <text x="54" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Underload_Current</text>
+   <text x="54" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Underload_Percent</text>
+   <text x="54" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VSD_Base_Frequency</text>
+   <text x="54" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VSD_High_Frequency</text>
+   <text x="54" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VSD_Low_Frequency</text>
+   <text x="54" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VSD_Operating_Frequency</text>
+   <rect x="50" y="677" fill="#ffffff" width="136" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="118" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transformer_Oper_Pty_Set</text>
+   <line x1="50" x2="186" y1="694" y2="694" stroke="#0000ff" stroke-width="1"/>
+   <text x="55" y="704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Fluctuation_Desc</text>
+   <text x="55" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Output_Current</text>
+   <text x="55" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Output_Voltage</text>
+   <text x="55" y="743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Supply_Capacity_Voltage</text>
+   <text x="55" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Supply_Low_Voltage</text>
+   <text x="55" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tap_Setting</text>
+   <rect x="714" y="644" fill="#ffffff" width="98" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="763" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Pump</text>
+   <text x="808" y="670" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="714" x2="812" y1="676" y2="676" stroke="#0000ff" stroke-width="1"/>
+   <text x="719" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydraulic_Power</text>
+   <text x="719" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mechanical_Power</text>
+   <text x="719" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Flow_Rate</text>
+   <text x="719" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <image x="714" y="730" width="10" height="10" xlink:href="Arti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="724" y="21" fill="#ffffff" width="100" height="448" stroke="#0000ff" stroke-width="1"/>
+   <text x="774" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Component</text>
+   <text x="820" y="47" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="724" x2="824" y1="53" y2="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="729" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Assembly_Coating</text>
+   <text x="729" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Configuration_Type</text>
+   <text x="729" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Engineering_Code</text>
+   <text x="729" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Housing_Metallurgy</text>
+   <text x="729" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="729" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_SHP</text>
+   <text x="729" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <text x="729" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Metallurgy</text>
+   <text x="729" y="167" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Size</text>
+   <text x="729" y="180" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shaft_Type</text>
+   <text x="729" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Trim_Type</text>
+   <text x="729" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="885" y="34" fill="#ffffff" width="131" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="950" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Gas_Device</text>
+   <line x1="885" x2="1016" y1="51" y2="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="890" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gas_Device_Type</text>
+   <text x="890" y="74" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Stage_Count</text>
+   <text x="890" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gas_Separator_Efficiency</text>
+   <text x="890" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outer_Diameter</text>
+   <rect x="341" y="15" fill="#ffffff" width="84" height="107" stroke="#0000ff" stroke-width="1"/>
+   <text x="383" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor</text>
+   <line x1="341" x2="425" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="346" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sensor_Type</text>
+   <text x="346" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Accuracy</text>
+   <text x="346" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="346" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Metallurgy</text>
+   <text x="346" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Range</text>
+   <text x="346" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <image x="341" y="112" width="10" height="10" xlink:href="Arti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="54" y="460" fill="#ffffff" width="128" height="50" stroke="#0000ff" stroke-width="1"/>
+   <text x="118" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Wellsite_Activity</text>
+   <line x1="54" x2="182" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <text x="59" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <image x="54" y="500" width="10" height="10" xlink:href="Arti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="51" y="34" fill="#ffff80" width="133" height="80" stroke="#0000ff" stroke-width="1"/>
+   <text x="117" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Acquisition_Device_Cat</text>
+   <line x1="51" x2="184" y1="51" y2="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="56" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Device_Version</text>
+   <text x="56" y="74" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">RW_Channel_Count</text>
+   <text x="56" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">R_Channel_Count</text>
+   <text x="56" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">W_Channel_Count</text>
+   <image x="51" y="104" width="10" height="10" xlink:href="Arti0_svg_Files/svg_bitmap1.png"/>
+</svg>

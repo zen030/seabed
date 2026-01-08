@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="231mm" xmlns="http://www.w3.org/2000/svg" height="178mm" version="1.1" viewBox="0 0 876 676" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="457,173 457,85" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="457,85 463,98 450,98" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="382,199 163,199" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="177,195 163,199 177,203" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="199" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="199" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="342,467 465,467 465,241" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="469,255 465,241 461,255" stroke="#0000ff" stroke-width="1"/>
+   <text x="370" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="520" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="520" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Maintenance_Activity</text>
+   <path d="M531,198 L570,198 A8,8 0 0,0 578,190 L578,141 A8,8 0 0,0 570,133 L520,133 A8,8 0 0,0 512,141 L512,173" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="508,160 512,173 516,160" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="516" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="516" y="124" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Activity</text>
+   <polyline fill="none" points="531,232 699,232" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="686,236 699,232 686,228" stroke="#0000ff" stroke-width="1"/>
+   <text x="559" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="645" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="645" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Maintenance_Type</text>
+   <polyline fill="none" points="274,423 274,327" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="274,327 280,340 267,340" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="205,468 108,468 108,228" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="112,241 108,228 104,241" stroke="#0000ff" stroke-width="1"/>
+   <text x="176" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="129" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="129" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <rect x="654" y="571" rx="11" ry="11" fill="#ffffff" width="207" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="759" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="658" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="658" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Facility</text>
+   <text x="658" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 20 Facility Maintenace Activities</text>
+   <text x="658" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="861" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="658" y="654" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="654" x2="861" y1="646" y2="646" stroke="#0000ff" stroke-width="1"/>
+   <line x1="654" x2="861" y1="631" y2="631" stroke="#0000ff" stroke-width="1"/>
+   <line x1="654" x2="861" y1="616" y2="616" stroke="#0000ff" stroke-width="1"/>
+   <line x1="654" x2="861" y1="601" y2="601" stroke="#0000ff" stroke-width="1"/>
+   <line x1="654" x2="861" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="173" fill="#ffffff" width="148" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="89" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <text x="159" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="163" y1="205" y2="205" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Facility_Equipment_Flag</text>
+   <rect x="382" y="173" fill="#ffffff" width="149" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="456" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Maint_Activity</text>
+   <line x1="382" x2="531" y1="190" y2="190" stroke="#0000ff" stroke-width="1"/>
+   <text x="387" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="401" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Maintenance_Description</text>
+   <rect x="205" y="423" fill="#ffffff" width="137" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="273" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Maint_Obs_Pty_Set</text>
+   <line x1="205" x2="342" y1="440" y2="440" stroke="#0000ff" stroke-width="1"/>
+   <text x="210" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="210" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="210" y="476" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="210" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="210" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="224" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Functionality_Test_Flag</text>
+   <text x="224" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Drop</text>
+   <text x="224" y="476" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Drop_Time</text>
+   <text x="224" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Pressure</text>
+   <text x="224" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Pressure_Time</text>
+   <rect x="699" y="209" fill="#ffff80" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="743" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Maint</text>
+   <line x1="699" x2="787" y1="226" y2="226" stroke="#0000ff" stroke-width="1"/>
+   <rect x="213" y="265" fill="#ffffff" width="122" height="62" stroke="#0000ff" stroke-width="1"/>
+   <text x="274" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Operating_Property_Set</text>
+   <text x="331" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="213" x2="335" y1="297" y2="297" stroke="#0000ff" stroke-width="1"/>
+   <text x="217" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="217" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="231" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="231" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <rect x="414" y="15" fill="#ffffff" width="85" height="70" stroke="#0000ff" stroke-width="1"/>
+   <text x="456" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Activity</text>
+   <text x="495" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="414" x2="499" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="419" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="419" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="433" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Time_Offset</text>
+   <text x="433" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Cost</text>
+   <image x="414" y="75" width="10" height="10" xlink:href="Faci19_svg_Files/svg_bitmap1.png"/>
+   <rect x="637" y="335" fill="#ffff80" width="79" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="676" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_String_Type</text>
+   <line x1="637" x2="716" y1="352" y2="352" stroke="#0000ff" stroke-width="1"/>
+</svg>

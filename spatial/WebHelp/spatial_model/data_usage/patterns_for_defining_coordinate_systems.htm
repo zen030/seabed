@@ -1,0 +1,17 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Patterns For Defining Coordinate Systems</title>
+</head>
+
+<body>
+  <h2>Patterns For Defining Coordinate Systems</h2>
+
+  <p>The example data shown in Table 5 above has a variety of coordinate systems for use in different situations. The instance with ID = "100001" is the "primary" coordinate system and is populated at project creation. It is used for the project default coordinate system and as the root coordinate system in chained local coordinate system. Instances ID = "100102" and ID = "100103" are chained local coordinate systems going from the "primary" coordinate system to the permanent and then the working coordinate system. They are referenced by a wel�s surface location and chained to the borehole�s working coordinate system. ID = "100100" and ID = "100101" are examples of 2D geodetic coordinate systems. ID = "100004" is a 3D (2D + 1-D ) geodetic coordinate system based on a datum other than WGS_1984. It includes a transformation code and can be used to tag the original transformation used to transform business data to the project default coordinate system. Instances ID = "100104" and ID = "100105" are chained local coordinate systems going from ID = "100004." These coordinate systems will be associated with incoming data that may have many different underlying coordinate systems and must be converted to the storage system.</p>
+</body>
+</html>

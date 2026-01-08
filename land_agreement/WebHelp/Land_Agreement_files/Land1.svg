@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="415mm" xmlns="http://www.w3.org/2000/svg" height="283mm" version="1.1" viewBox="0 0 1572 1070" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="666,625 885,625 885,708" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="881,695 885,708 889,695" stroke="#0000ff" stroke-width="1"/>
+   <text x="694" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="841" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="841" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Nominal_Position</text>
+   <polyline fill="none" points="1130,498 1130,679" stroke="#0000ff" stroke-width="1"/>
+   <path d="M1129,497 A29,25 0 0,0 1100,472" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <path d="M1093,715 A37,38 0 0,0 1130,676" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <text x="1068" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">This hooked symbol indicates </text>
+   <text x="1068" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">that the relations crossed by the </text>
+   <text x="1068" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">symbol are mutually exclusive. In</text>
+   <text x="1068" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> other words, for any given row in</text>
+   <text x="1068" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> Land_Desc_Component, there </text>
+   <text x="1068" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">can be one and only one </text>
+   <text x="1068" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">relationship  to a component </text>
+   <text x="1068" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">type such as </text>
+   <text x="1068" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel or </text>
+   <text x="1068" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale.</text>
+   <polyline fill="none" points="576,362 400,362" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="413,358 400,362 413,366" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="469" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="469" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Areal_Extent_OUOM</text>
+   <rect x="86" y="693" fill="#ffffff" width="672" height="358" stroke="#400040" stroke-width="1"/>
+   <rect x="1360" y="139" fill="#ffffff" width="196" height="806" stroke="#400040" stroke-width="1"/>
+   <polyline fill="none" points="366,841 204,841" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="217,837 204,841 217,845" stroke="#0000ff" stroke-width="1"/>
+   <text x="337" y="850" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="278" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="278" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Base_Geologic_Surface_Id</text>
+   <polyline fill="none" points="366,803 204,803" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="217,799 204,803 217,807" stroke="#0000ff" stroke-width="1"/>
+   <text x="349" y="814" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="273" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="273" y="792" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Top_Geologic_Surface_Id</text>
+   <rect x="15" y="78" fill="#ffffff" width="289" height="559" stroke="#400040" stroke-width="1"/>
+   <polyline fill="none" points="396,791 396,580 576,580" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="562,584 576,580 562,576" stroke="#0000ff" stroke-width="1"/>
+   <text x="377" y="784" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="521" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="521" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description_Id</text>
+   <polyline fill="none" points="429,791 429,763 567,763" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="554,767 567,763 554,759" stroke="#0000ff" stroke-width="1"/>
+   <text x="418" y="783" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="520" y="776" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="520" y="786" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer_Id</text>
+   <polyline fill="none" points="576,258 341,258" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="354,254 341,258 354,262" stroke="#0000ff" stroke-width="1"/>
+   <text x="560" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="418" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="418" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bounding_Area_Id</text>
+   <polyline fill="none" points="463,973 619,973" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="605,977 619,973 605,969" stroke="#0000ff" stroke-width="1"/>
+   <text x="478" y="967" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="570" y="990" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="570" y="1000" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Substance_Type</text>
+   <polyline fill="none" points="407,918 407,851" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="411,865 407,851 403,865" stroke="#0000ff" stroke-width="1"/>
+   <text x="388" y="909" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="437" y="869" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="437" y="879" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Zone</text>
+   <polyline fill="none" points="952,584 666,584" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="679,580 666,584 679,588" stroke="#0000ff" stroke-width="1"/>
+   <text x="935" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="737" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="737" y="573" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description_Id</text>
+   <polyline fill="none" points="1070,532 1180,532 1180,375 1375,375" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,379 1375,375 1362,371" stroke="#0000ff" stroke-width="1"/>
+   <text x="1084" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1296" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1296" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Id</text>
+   <polyline fill="none" points="1070,513 1170,513 1170,291 1374,291" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1361,295 1374,291 1361,287" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1298" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1298" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering_Id</text>
+   <polyline fill="none" points="617,228 617,146" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="621,159 617,146 613,159" stroke="#0000ff" stroke-width="1"/>
+   <text x="603" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="671" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="671" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description_Type</text>
+   <polyline fill="none" points="836,390 836,334 666,334" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="679,330 666,334 679,338" stroke="#0000ff" stroke-width="1"/>
+   <text x="824" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="737" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="737" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Overlap_Land_Desc_Id</text>
+   <polyline fill="none" points="346,926 186,926 186,845" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="190,859 186,845 182,859" stroke="#0000ff" stroke-width="1"/>
+   <text x="325" y="936" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="224" y="863" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="224" y="873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Top_Geologic_Surface_Id</text>
+   <polyline fill="none" points="346,964 134,964 134,845" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="138,859 134,845 130,859" stroke="#0000ff" stroke-width="1"/>
+   <text x="329" y="975" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="149" y="885" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="149" y="895" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Base_Geologic_Surface_Id</text>
+   <polyline fill="none" points="463,925 625,925 625,808" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="629,821 625,808 621,821" stroke="#0000ff" stroke-width="1"/>
+   <text x="480" y="917" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="669" y="832" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="669" y="842" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer_Id</text>
+   <polyline fill="none" points="1070,553 1194,553 1194,454 1374,454" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1361,458 1374,454 1361,450" stroke="#0000ff" stroke-width="1"/>
+   <text x="1084" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1289" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1289" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Request_Id</text>
+   <polyline fill="none" points="838,438 838,509 666,509" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="679,505 666,509 679,513" stroke="#0000ff" stroke-width="1"/>
+   <text x="826" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="723" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="723" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_2_Id</text>
+   <polyline fill="none" points="828,416 666,416" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="679,412 666,416 679,420" stroke="#0000ff" stroke-width="1"/>
+   <text x="812" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="723" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="723" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_1_Id</text>
+   <polyline fill="none" points="1070,495 1160,495 1160,225 1375,225" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,229 1375,225 1362,221" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1291" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1291" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel_Id</text>
+   <polyline fill="none" points="1070,571 1203,571 1203,506 1376,506" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1363,510 1376,506 1363,502" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1300" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1300" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan_Id</text>
+   <polyline fill="none" points="1070,634 1174,634 1174,788 1375,788" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,792 1375,788 1362,784" stroke="#0000ff" stroke-width="1"/>
+   <text x="1084" y="628" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1298" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1298" y="815" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sale_Deferral_Id</text>
+   <polyline fill="none" points="1070,592 1375,592" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,596 1375,592 1362,588" stroke="#0000ff" stroke-width="1"/>
+   <text x="1086" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1283" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1283" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule_Id</text>
+   <polyline fill="none" points="1070,654 1165,654 1165,857 1375,857" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,861 1375,857 1362,853" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1301" y="869" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1301" y="879" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="1070,673 1155,673 1155,923 1375,923" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1362,927 1375,923 1362,919" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="667" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1310" y="938" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1310" y="948" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Restriction_Id</text>
+   <polyline fill="none" points="294,508 576,508" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="562,512 576,508 562,504" stroke="#0000ff" stroke-width="1"/>
+   <text x="319" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="523" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="523" y="531" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description</text>
+   <polyline fill="none" points="1070,614 1187,614 1187,701 1375,701" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1361,705 1375,701 1361,697" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="606" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1305" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1305" y="732" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Id</text>
+   <polyline fill="none" points="896,390 896,174" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="900,187 896,174 892,187" stroke="#0000ff" stroke-width="1"/>
+   <text x="885" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="958" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="958" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_XREF_Type</text>
+   <rect x="576" y="228" fill="#ffffff" width="90" height="424" stroke="#0000ff" stroke-width="1"/>
+   <text x="621" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description</text>
+   <line x1="576" x2="666" y1="245" y2="245" stroke="#0000ff" stroke-width="1"/>
+   <text x="580" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Areal_Extent</text>
+   <text x="580" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="580" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="580" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="366" y="791" fill="#ffffff" width="78" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="405" y="802" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Zone</text>
+   <line x1="366" x2="444" y1="808" y2="808" stroke="#0000ff" stroke-width="1"/>
+   <text x="371" y="818" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Depth</text>
+   <text x="371" y="831" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Excluded_Flag</text>
+   <text x="371" y="844" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth</text>
+   <rect x="110" y="797" fill="#ffffff" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="157" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <line x1="110" x2="204" y1="814" y2="814" stroke="#0000ff" stroke-width="1"/>
+   <text x="114" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observation_Basis</text>
+   <image x="110" y="835" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="567" y="753" fill="#ffffff" width="136" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="635" y="764" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <line x1="567" x2="703" y1="770" y2="770" stroke="#0000ff" stroke-width="1"/>
+   <text x="572" y="780" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrocarbon_System_Role</text>
+   <text x="572" y="793" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithologic_Description</text>
+   <image x="567" y="798" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="165" y="208" fill="#ffffff" width="176" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="253" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <line x1="165" x2="341" y1="225" y2="225" stroke="#0000ff" stroke-width="1"/>
+   <text x="169" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_COORDINATE_SYSTEM_Id</text>
+   <text x="169" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_DATA_Id</text>
+   <text x="169" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <image x="165" y="266" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <text x="149" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area definition:  A geographic area of any type. An </text>
+   <text x="149" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">area is bounded by at least one poly-line. It could also</text>
+   <text x="149" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> have a more complex shape with holes defined by </text>
+   <text x="149" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">inner polygons with islands in the holes with their own </text>
+   <text x="149" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">outer polygons.  Areas may also include a set of </text>
+   <text x="149" y="392" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">polygons (multipolygon), each with its own exterior </text>
+   <text x="149" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">boundary as in a chain of islands.</text>
+   <text x="103" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">This can be </text>
+   <text x="103" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">used as a </text>
+   <text x="103" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">block lookup </text>
+   <text x="103" y="518" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">table.</text>
+   <rect x="195" y="484" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="244" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_Text</text>
+   <line x1="195" x2="294" y1="501" y2="501" stroke="#0000ff" stroke-width="1"/>
+   <text x="200" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Land_Description</text>
+   <text x="200" y="524" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <text x="112" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">From PPDM 3.7.  Many text </text>
+   <text x="112" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">descriptions can be </text>
+   <text x="112" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">associated with one land </text>
+   <text x="112" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">description.  Additionally, </text>
+   <text x="112" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">this is where metes and </text>
+   <text x="112" y="618" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">bounds are stored.</text>
+   <text x="116" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area is analogous to PPDM 3.7's </text>
+   <text x="116" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SP_POLYGON.  In PPDM, a </text>
+   <text x="116" y="183" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">single land description can </text>
+   <text x="116" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">reference many polygons so that </text>
+   <text x="116" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">inner and outer polygons can be </text>
+   <text x="116" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">described.  But because one Area </text>
+   <text x="116" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">record can describe complex </text>
+   <text x="116" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">shapes with holes, as well as </text>
+   <text x="116" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">discontiguous pieces of land, it is </text>
+   <text x="116" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">sufficient for a land description to </text>
+   <text x="116" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">reference only one Area record to </text>
+   <text x="116" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">sufficiently describe the surface </text>
+   <text x="116" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">areal extent.</text>
+   <text x="414" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM 3.7's </text>
+   <text x="414" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SPATIAL_DESCRIPTION.  The </text>
+   <text x="414" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description table contains the </text>
+   <text x="414" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">surface and sub-surface description of </text>
+   <text x="414" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">land. The surface description may be </text>
+   <text x="414" y="156" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">stated in terms of a legal survey system, </text>
+   <text x="414" y="166" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">metes and bounds, text, or polygon. The </text>
+   <text x="414" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">mineral zone description describes the </text>
+   <text x="414" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">minerals (substances) and subsurface </text>
+   <text x="414" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">definition (zones/formations).</text>
+   <text x="506" y="821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM </text>
+   <text x="506" y="831" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SP_MINERAL_ZONE.</text>
+   <text x="629" y="719" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM's </text>
+   <text x="629" y="729" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SP_ZONE_DEFINITION</text>
+   <rect x="619" y="947" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="677" y="958" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <line x1="619" x2="736" y1="964" y2="964" stroke="#0000ff" stroke-width="1"/>
+   <image x="619" y="985" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="346" y="918" fill="#ffffff" width="117" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="404" y="929" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Zone_Substance</text>
+   <line x1="346" x2="463" y1="935" y2="935" stroke="#0000ff" stroke-width="1"/>
+   <text x="351" y="945" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Depth</text>
+   <text x="351" y="958" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Excluded_Flag</text>
+   <text x="351" y="971" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth</text>
+   <text x="389" y="1019" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM 3.7 SP_ZONE_SUBSTANCE.  </text>
+   <text x="389" y="1029" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Allows for specific inclusion or exclusions of minerals</text>
+   <text x="389" y="1039" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> in particular intervals.</text>
+   <text x="645" y="1027" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM </text>
+   <text x="645" y="1037" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_SUBSTANCE</text>
+   <text x="237" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Objects in this box describe the subsurface component</text>
+   <text x="237" y="723" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> of a land description.</text>
+   <text x="160" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Objects in this box describe the surface component of a land</text>
+   <text x="160" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> description.</text>
+   <rect x="952" y="490" fill="#ffffff" width="118" height="190" stroke="#0000ff" stroke-width="1"/>
+   <text x="1011" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_Component</text>
+   <line x1="952" x2="1070" y1="507" y2="507" stroke="#0000ff" stroke-width="1"/>
+   <text x="956" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="1120" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Analogous to PPDM 3.7's </text>
+   <text x="1120" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SP_COMPONENT.  </text>
+   <text x="1120" y="65" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_Component is used to identify </text>
+   <text x="1120" y="75" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">the business objects that are defined by </text>
+   <text x="1120" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">this land description. The relationship </text>
+   <text x="1120" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">supports the business rules that an object </text>
+   <text x="1120" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">may have one or more spatial descriptions </text>
+   <text x="1120" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">and that a spatial description may describe</text>
+   <text x="1120" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> one or more business objects. It would be </text>
+   <text x="1120" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">common for example, for a land sale </text>
+   <text x="1120" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">offering and a land agreement to be </text>
+   <text x="1120" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">described using the same land description.</text>
+   <rect x="1375" y="331" fill="#ffffff" width="158" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="1454" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement</text>
+   <line x1="1375" x2="1533" y1="348" y2="348" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Expiry_Date</text>
+   <text x="1380" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Areal_Extent</text>
+   <text x="1380" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Number</text>
+   <text x="1380" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Amended_Expiry_Date</text>
+   <text x="1380" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Per_Unit_Price</text>
+   <rect x="828" y="390" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="874" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_XREF</text>
+   <line x1="828" x2="921" y1="407" y2="407" stroke="#0000ff" stroke-width="1"/>
+   <text x="832" y="417" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Overlap_Size</text>
+   <text x="832" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="1455" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Objects in this box represent some </text>
+   <text x="1455" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">business objects that can be </text>
+   <text x="1455" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">described by a land description.</text>
+   <rect x="1375" y="201" fill="#ffffff" width="155" height="38" stroke="#0000ff" stroke-width="1"/>
+   <text x="1452" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel</text>
+   <line x1="1375" x2="1530" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Validity_Flag</text>
+   <rect x="1374" y="248" fill="#ffffff" width="158" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="1453" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering</text>
+   <line x1="1374" x2="1532" y1="265" y2="265" stroke="#0000ff" stroke-width="1"/>
+   <text x="1379" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offering_Number</text>
+   <text x="1379" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Assigned_Agreement_Number</text>
+   <text x="1379" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bidding_Unit_Flag</text>
+   <text x="1379" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Withdrawn_Flag</text>
+   <image x="1374" y="313" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="559" y="98" fill="#ffff80" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="610" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Land_Description</text>
+   <line x1="559" x2="662" y1="115" y2="115" stroke="#0000ff" stroke-width="1"/>
+   <rect x="864" y="126" fill="#ffff80" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="917" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Land_Desc_XREF</text>
+   <line x1="864" x2="970" y1="143" y2="143" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1374" y="426" fill="#ffffff" width="159" height="45" stroke="#0000ff" stroke-width="1"/>
+   <text x="1453" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Request</text>
+   <line x1="1374" x2="1533" y1="443" y2="443" stroke="#0000ff" stroke-width="1"/>
+   <text x="1379" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Request_Description</text>
+   <text x="1379" y="466" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Request_Received_Date</text>
+   <image x="1374" y="461" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1376" y="481" fill="#ffffff" width="153" height="46" stroke="#0000ff" stroke-width="1"/>
+   <text x="1452" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan</text>
+   <line x1="1376" x2="1529" y1="497" y2="497" stroke="#0000ff" stroke-width="1"/>
+   <text x="1381" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_End_Date</text>
+   <text x="1381" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Start_Date</text>
+   <image x="1376" y="517" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1375" y="536" fill="#ffffff" width="153" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="1451" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule</text>
+   <line x1="1375" x2="1528" y1="553" y2="553" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_High_Value</text>
+   <text x="1380" y="576" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_Low_Value</text>
+   <text x="1380" y="589" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_Text</text>
+   <text x="1380" y="602" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1380" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Schedule_Number</text>
+   <image x="1375" y="612" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1375" y="756" fill="#ffffff" width="153" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="1451" y="767" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sale_Deferral</text>
+   <line x1="1375" x2="1528" y1="773" y2="773" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="783" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Deferral_Number</text>
+   <text x="1380" y="796" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Deferral_Text</text>
+   <image x="1375" y="801" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1375" y="642" fill="#ffffff" width="152" height="101" stroke="#0000ff" stroke-width="1"/>
+   <text x="1451" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale</text>
+   <line x1="1375" x2="1527" y1="659" y2="659" stroke="#0000ff" stroke-width="1"/>
+   <text x="1379" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sale_Number</text>
+   <text x="1379" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mock_Sale_Flag</text>
+   <text x="1379" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sale_Date</text>
+   <text x="1379" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Sale_Day</text>
+   <text x="1379" y="721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Sale_Month</text>
+   <text x="1379" y="734" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Sale_Year</text>
+   <image x="1375" y="733" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1375" y="821" fill="#ffffff" width="152" height="58" stroke="#0000ff" stroke-width="1"/>
+   <text x="1451" y="832" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation</text>
+   <line x1="1375" x2="1527" y1="838" y2="838" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="848" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Active_Flag</text>
+   <text x="1380" y="861" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Critical_Date</text>
+   <text x="1380" y="874" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <image x="1375" y="869" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="1375" y="891" fill="#ffffff" width="150" height="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="1450" y="902" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Restriction</text>
+   <line x1="1375" x2="1525" y1="908" y2="908" stroke="#0000ff" stroke-width="1"/>
+   <text x="1380" y="918" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1380" y="931" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Regulatory_Act_Name</text>
+   <text x="1380" y="944" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Restriction_Number</text>
+   <rect x="1398" y="965" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1474" y="973" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1402" y="988" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1402" y="1003" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Land_Agreement</text>
+   <text x="1402" y="1018" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Land Description</text>
+   <text x="1402" y="1033" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1546" y="1033" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1402" y="1048" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1398" x2="1546" y1="1040" y2="1040" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1398" x2="1546" y1="1025" y2="1025" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1398" x2="1546" y1="1010" y2="1010" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1398" x2="1546" y1="995" y2="995" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1398" x2="1546" y1="980" y2="980" stroke="#0000ff" stroke-width="1"/>
+   <rect x="319" y="321" fill="#ffff80" width="81" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="359" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <line x1="319" x2="400" y1="338" y2="338" stroke="#0000ff" stroke-width="1"/>
+   <text x="324" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="324" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="324" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="319" y="379" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="837" y="708" fill="#ffffff" width="114" height="120" stroke="#0000ff" stroke-width="1"/>
+   <text x="894" y="719" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <line x1="837" x2="951" y1="725" y2="725" stroke="#0000ff" stroke-width="1"/>
+   <text x="842" y="735" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elevation</text>
+   <text x="842" y="748" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Latitude</text>
+   <text x="842" y="761" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Longitude</text>
+   <text x="842" y="774" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Elevation</text>
+   <text x="842" y="787" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_X_Longitude</text>
+   <text x="842" y="800" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Y_Latitude</text>
+   <text x="842" y="813" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <image x="837" y="818" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+</svg>

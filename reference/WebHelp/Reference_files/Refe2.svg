@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="194mm" xmlns="http://www.w3.org/2000/svg" height="134mm" version="1.1" viewBox="0 0 735 510" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="475,198 355,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="355,72 369,77 359,87" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="469,284 469,414" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="465,400 469,414 473,400" stroke="#0000ff" stroke-width="1"/>
+   <text x="481" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="410" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="410" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Unit_Dimension_Code</text>
+   <path d="M525,214 L578,214 A8,8 0 0,0 586,206 L586,168 A8,8 0 0,0 578,160 L517,160 A8,8 0 0,0 509,168 L509,198" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="505,185 509,198 513,185" stroke="#0000ff" stroke-width="1"/>
+   <text x="544" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="505" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="505" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Property</text>
+   <polyline fill="none" points="211,178 314,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="314,72 310,87 300,77" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="241,241 413,241" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="399,245 413,241 399,237" stroke="#0000ff" stroke-width="1"/>
+   <text x="258" y="236" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="372" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="372" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Property</text>
+   <polyline fill="none" points="118,241 52,241 52,68" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="56,81 52,68 48,81" stroke="#0000ff" stroke-width="1"/>
+   <text x="98" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="80" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="80" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Data_Type</text>
+   <polyline fill="none" points="88,44 289,44" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="289,44 276,51 276,37" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="413" y="198" fill="#ffff80" width="112" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="469" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Property</text>
+   <line x1="413" x2="525" y1="215" y2="215" stroke="#0000ff" stroke-width="1"/>
+   <text x="417" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <text x="417" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Hierarchy</text>
+   <text x="417" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit</text>
+   <text x="417" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit</text>
+   <text x="417" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Semantic_Parent</text>
+   <rect x="421" y="414" fill="#ffff80" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="469" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit_Dimension</text>
+   <line x1="421" x2="517" y1="431" y2="431" stroke="#0000ff" stroke-width="1"/>
+   <text x="426" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <rect x="118" y="178" fill="#ffffff" width="123" height="127" stroke="#0000ff" stroke-width="1"/>
+   <text x="179" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Ref_Parameter_Entity</text>
+   <text x="237" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="118" x2="241" y1="210" y2="210" stroke="#0000ff" stroke-width="1"/>
+   <text x="122" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Availability</text>
+   <text x="122" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="122" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Boolean_Value</text>
+   <text x="122" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Integer_Value</text>
+   <text x="122" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Num_Value</text>
+   <text x="122" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_String_Value</text>
+   <text x="122" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Namespace</text>
+   <rect x="571" y="405" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="647" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="575" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="575" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Reference</text>
+   <text x="575" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 Properties</text>
+   <text x="575" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="719" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="575" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="571" x2="719" y1="480" y2="480" stroke="#0000ff" stroke-width="1"/>
+   <line x1="571" x2="719" y1="465" y2="465" stroke="#0000ff" stroke-width="1"/>
+   <line x1="571" x2="719" y1="450" y2="450" stroke="#0000ff" stroke-width="1"/>
+   <line x1="571" x2="719" y1="435" y2="435" stroke="#0000ff" stroke-width="1"/>
+   <line x1="571" x2="719" y1="420" y2="420" stroke="#0000ff" stroke-width="1"/>
+   <rect x="289" y="16" fill="#ffffff" width="89" height="56" stroke="#0000ff" stroke-width="1"/>
+   <text x="333" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reference_Entity</text>
+   <text x="374" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="289" x2="378" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="294" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code</text>
+   <image x="289" y="62" width="10" height="10" xlink:href="Refe2_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="20" fill="#ffff80" width="73" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="51" y="31" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Data_Type</text>
+   <line x1="15" x2="88" y1="37" y2="37" stroke="#0000ff" stroke-width="1"/>
+</svg>

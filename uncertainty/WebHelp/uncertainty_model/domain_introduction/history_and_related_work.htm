@@ -1,0 +1,25 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>History and Related Work</title>
+</head>
+
+<body>
+  <h2>History and Related Work</h2>
+
+  <p>There is currently much interest and energy around the subject of uncertainty, and it is driving a number of prototypes and near-products in the company. This section does not attempt to categorize these efforts, but narrowly addresses the issue of systematic support for uncertainty representation in selected repositories in the SIS product line.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">GeoFrame.</font> Support for uncertainty in GeoFrame was briefly investigated and summarized at the request of a customer in 1998. (A study document is available; see the Artifacts section, specifically the Related Data Models on the project tracking <font style="color:blue; text-decoration:underline;">web page</font> for this work) The findings included partial and uneven coverage both for uncertainty computation and representation. Uncertainty was addressed by parts of the Property hierarchy, a number of dedicated SDM (Schlumberger Data Model) data items, and some use of alternate data item versions. Some applications were quite rigorous in their handling of uncertainty (synthetics, geostatistics and Elan); some exploited stochastic descriptions for Monte Carlo case generation; some supported visualization of uncertainty as if it were arbitrary data (sometimes by abusing e.g. a grid for porosity or velocity to hold error estimates for the same purpose; most did little or nothing with uncertainty. Since there was no unified representation for uncertainty, there could be no systematic interoperability of uncertainty data, e.g. computed and stored by one program, and read and used by another.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">InfoTRAK.</font> The InfoTRAK Quality and Context models (which generated a Seabed model fragment with the same name) provided a systematic way to represent quality and fitness for data at the granularity of object (as opposed to attribute) or collections of objects. This was restricted to qualitative estimates.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Finder.</font> Finder uses a business-driven approach combining qualitative estimates together with storage of specific uncertainties (typically as a simple error-bar or tolerance) as explicit columns in its database tables.</p>
+
+  <p style="margin-top:0.00pt;">Seabed model fragments are now provided to tighten up and enhance the qualitative-estimates approach for Seabed data. These include the Uncertainty model (quantitative uncertainty estimates), and the Activity model (data activity, history tracking and auditing). Additionally, InfoTrak�s Quality and Context model is being incorporated into Seabed, and remains the preferred method for capturing qualitative information about data.</p>
+</body>
+</html>

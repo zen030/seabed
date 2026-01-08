@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example Data Usage</title>
+</head>
+
+<body>
+  <h2>Example Data Usage</h2>
+
+  <p>For the purpose of this example we will use a drill string with the following components:</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>560 m of 4-inch drill pipe with a 4-inch FH thread top and bottom</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>A BHA which is composed of the following:</p>
+
+  <p class="header" style="margin-left:72.00pt;text-indent:-18.00pt;"><font style="font-family:'Courier New'; font-size:9pt;">o</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>An 8 inch diameter, 0.5 m long bit sub with a 6.625 API top thread and a 7.625 inch bottom thread</p>
+
+  <p class="header" style="margin-left:72.00pt;text-indent:-18.00pt;"><font style="font-family:'Courier New'; font-size:9pt;">o</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>An 6.5 inch diameter, 1.09 m long crossover with a 4.5 inch IF top thread and a 6.625 inch API bottom thread</p>
+
+  <p style="margin-left:72.00pt;text-indent:-18.00pt;"><font style="font-family:'Courier New'; font-size:9pt;">o</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>An 6.5 inch diameter, 18.63 m long Drill collar with a 6.625 inch API top and bottom thread</p>
+
+  <p style="margin-left:72.00pt;text-indent:-18.00pt;"><font style="font-family:'Courier New'; font-size:9pt;">o</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>An 6.5 inch diameter, 0.52 m long crossover with a 4 inch IF top thread and a 4.5 inch IF bottom thread</p>
+
+  <p style="margin-left:72.00pt;text-indent:-18.00pt;"><font style="font-family:'Courier New'; font-size:9pt;">o</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>64m of heavy weight drill pipe</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>A 9.5 inch Baker PDC drill bit (model number HCR-605)</p>
+
+  <p>In SDS, we would create an entry in the Drill_String class. We would then create an entry in the appropriate class for each component and then "compose" the drill string of these components. Since we want to note the different types of thread that are on each component, then we would also create 2 facility_connector records for each component.</p>
+
+  <p class="Tip-Note-Heading">Facility_Composition</p>
+
+  <p>The class Facility_Composition allows you to define the composition of an assembly by defining its components. You can also describe the order in which they are composed by using the attribute Linear_Sequence. The convention used in drilling is that the first item to go in the hole is component #1, the second #2 etc.</p>
+</body>
+</html>

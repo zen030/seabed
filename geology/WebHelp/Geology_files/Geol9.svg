@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="317mm" xmlns="http://www.w3.org/2000/svg" height="238mm" version="1.1" viewBox="0 0 1199 900" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="897,244 1026,135" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1026,135 1020,149 1012,139" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="770,44 592,44" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="606,40 592,44 606,48" stroke="#0000ff" stroke-width="1"/>
+   <text x="754" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="672" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="672" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sub_Rock_Fluid_Feature</text>
+   <polyline fill="none" points="770,96 592,96" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="606,92 592,96 606,100" stroke="#0000ff" stroke-width="1"/>
+   <text x="755" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="667" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="667" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Rock_Fluid_Feature</text>
+   <polyline fill="none" points="887,106 887,244" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="883,231 887,244 891,231" stroke="#0000ff" stroke-width="1"/>
+   <text x="905" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="864" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="864" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">End_Reservoir_Analysis</text>
+   <polyline fill="none" points="789,106 789,244" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="785,231 789,244 793,231" stroke="#0000ff" stroke-width="1"/>
+   <text x="806" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="727" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="727" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Start_Reservoir_Analysis</text>
+   <polyline fill="none" points="302,403 302,450 141,450" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="155,446 141,450 155,454" stroke="#0000ff" stroke-width="1"/>
+   <text x="324" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="189" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="189" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Status</text>
+   <rect x="1007" y="786" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1083" y="794" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1011" y="809" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="1011" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Geology</text>
+   <text x="1011" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 10 Reservoir</text>
+   <text x="1011" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1155" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1011" y="869" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="1007" x2="1155" y1="861" y2="861" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1007" x2="1155" y1="846" y2="846" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1007" x2="1155" y1="831" y2="831" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1007" x2="1155" y1="816" y2="816" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1007" x2="1155" y1="801" y2="801" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="285,381 198,381" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="211,377 198,381 211,385" stroke="#0000ff" stroke-width="1"/>
+   <text x="268" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area_Outline</text>
+   <polyline fill="none" points="285,243 141,243" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="155,239 141,243 155,247" stroke="#0000ff" stroke-width="1"/>
+   <text x="269" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="203" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="203" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Class</text>
+   <polyline fill="none" points="285,309 141,309" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="155,305 141,309 155,313" stroke="#0000ff" stroke-width="1"/>
+   <text x="268" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="200" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="200" y="303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Drive</text>
+   <polyline fill="none" points="354,572 354,670" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="350,656 354,670 358,656" stroke="#0000ff" stroke-width="1"/>
+   <text x="365" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="318" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="318" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Alias_Type</text>
+   <polyline fill="none" points="354,524 354,403" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="358,417 354,403 350,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="338" y="516" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="378" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="378" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <polyline fill="none" points="391,201 440,114" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="440,114 440,129 428,123" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="766,251 423,251" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="437,247 423,251 437,255" stroke="#0000ff" stroke-width="1"/>
+   <text x="737" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="466" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="466" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <polyline fill="none" points="313,201 313,95" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="317,108 313,95 309,108" stroke="#0000ff" stroke-width="1"/>
+   <text x="296" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="328" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="328" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <polyline fill="none" points="875,412 875,332" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="879,345 875,332 871,345" stroke="#0000ff" stroke-width="1"/>
+   <text x="863" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="923" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="923" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Analysis</text>
+   <polyline fill="none" points="875,472 875,555" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="871,542 875,555 879,542" stroke="#0000ff" stroke-width="1"/>
+   <text x="887" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="838" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="838" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_State</text>
+   <polyline fill="none" points="574,306 574,384" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="570,371 574,384 578,371" stroke="#0000ff" stroke-width="1"/>
+   <text x="596" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="544" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="544" y="366" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Type</text>
+   <polyline fill="none" points="512,306 512,344 423,344" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="437,340 423,344 437,348" stroke="#0000ff" stroke-width="1"/>
+   <text x="526" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="458" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="458" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <polyline fill="none" points="915,291 1052,291" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1039,295 1052,291 1039,287" stroke="#0000ff" stroke-width="1"/>
+   <text x="943" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1000" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1000" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Depth_Datum</text>
+   <polyline fill="none" points="1121,392 1121,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1117,509 1121,522 1125,509" stroke="#0000ff" stroke-width="1"/>
+   <text x="1136" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="1073" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1073" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vertical_Reference</text>
+   <polyline fill="none" points="506,654 416,654 416,403" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="420,417 416,403 412,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="489" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="441" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="441" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <polyline fill="none" points="663,652 785,652 785,332" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="789,345 785,332 781,345" stroke="#0000ff" stroke-width="1"/>
+   <text x="676" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="809" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="809" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Analysis</text>
+   <polyline fill="none" points="588,296 766,296" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="752,300 766,296 752,292" stroke="#0000ff" stroke-width="1"/>
+   <text x="624" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="698" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="698" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Analysis</text>
+   <rect x="766" y="244" fill="#ffffff" width="149" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="840" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Analysis</text>
+   <line x1="766" x2="915" y1="261" y2="261" stroke="#0000ff" stroke-width="1"/>
+   <text x="770" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Analysis_Pressure</text>
+   <text x="770" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Analysis_Temperature</text>
+   <rect x="1026" y="15" fill="#ffffff" width="102" height="148" stroke="#0000ff" stroke-width="1"/>
+   <text x="1077" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="1077" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Activity)</text>
+   <text x="1124" y="54" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="1026" x2="1128" y1="60" y2="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="1031" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="1031" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="1031" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1031" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="1031" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="1031" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="1031" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="1026" y="153" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="287" fill="#ffff80" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="78" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Reservoir_Drive_Mech</text>
+   <line x1="15" x2="141" y1="304" y2="304" stroke="#0000ff" stroke-width="1"/>
+   <rect x="285" y="201" fill="#ffffff" width="138" height="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <line x1="285" x2="423" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+   <text x="289" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abandon_Date</text>
+   <rect x="314" y="524" fill="#ffffff" width="80" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Alias</text>
+   <line x1="314" x2="394" y1="541" y2="541" stroke="#0000ff" stroke-width="1"/>
+   <rect x="307" y="670" fill="#ffff80" width="93" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="353" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Reservoir_Alias</text>
+   <line x1="307" x2="400" y1="687" y2="687" stroke="#0000ff" stroke-width="1"/>
+   <rect x="21" y="333" fill="#ffffff" width="177" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="109" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <text x="109" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Spatial)</text>
+   <line x1="21" x2="198" y1="363" y2="363" stroke="#0000ff" stroke-width="1"/>
+   <text x="26" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_COORDINATE_SYSTEM_Id</text>
+   <text x="26" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_DATA_Id</text>
+   <text x="26" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <image x="21" y="404" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="47" y="215" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Reservoir_Class</text>
+   <text x="94" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="47" x2="141" y1="245" y2="245" stroke="#0000ff" stroke-width="1"/>
+   <image x="47" y="253" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="385" y="31" fill="#ffffff" width="207" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="488" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Fluid_Feature</text>
+   <line x1="385" x2="592" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <rect x="254" y="40" fill="#ffffff" width="79" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="53" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <text x="293" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Well)</text>
+   <line x1="254" x2="333" y1="70" y2="70" stroke="#0000ff" stroke-width="1"/>
+   <text x="258" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Discovery_Date</text>
+   <image x="254" y="85" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="837" y="555" fill="#ffff80" width="76" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="875" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fluid_State</text>
+   <text x="875" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="837" x2="913" y1="585" y2="585" stroke="#0000ff" stroke-width="1"/>
+   <image x="837" y="593" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="813" y="412" fill="#ffffff" width="125" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="875" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_State_Pty_Set</text>
+   <line x1="813" x2="938" y1="429" y2="429" stroke="#0000ff" stroke-width="1"/>
+   <text x="818" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Equilibrium_Flag</text>
+   <text x="818" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure</text>
+   <text x="818" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature</text>
+   <rect x="515" y="384" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="573" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <text x="573" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="515" x2="632" y1="414" y2="414" stroke="#0000ff" stroke-width="1"/>
+   <image x="515" y="422" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="499" y="273" fill="#ffffff" width="89" height="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="543" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Fluid</text>
+   <line x1="499" x2="588" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1052" y="246" fill="#ffffff" width="131" height="146" stroke="#0000ff" stroke-width="1"/>
+   <text x="1117" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <text x="1117" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Spatial)</text>
+   <line x1="1052" x2="1183" y1="276" y2="276" stroke="#0000ff" stroke-width="1"/>
+   <text x="1057" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CRS_Unique_Locator</text>
+   <text x="1057" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coordinate_System_Type</text>
+   <text x="1057" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_X</text>
+   <text x="1057" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Y</text>
+   <text x="1057" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Z</text>
+   <text x="1057" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">X_Offset</text>
+   <text x="1057" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Y_Offset</text>
+   <text x="1057" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Z_Offset</text>
+   <image x="1052" y="382" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="1063" y="522" fill="#ffff80" width="111" height="49" stroke="#0000ff" stroke-width="1"/>
+   <text x="1118" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Vertical_Reference</text>
+   <text x="1118" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Spatial)</text>
+   <line x1="1063" x2="1174" y1="552" y2="552" stroke="#0000ff" stroke-width="1"/>
+   <image x="1063" y="561" width="10" height="10" xlink:href="Geol9_svg_Files/svg_bitmap1.png"/>
+   <rect x="506" y="461" fill="#ffffff" width="157" height="424" stroke="#0000ff" stroke-width="1"/>
+   <text x="584" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Pty_Set</text>
+   <line x1="506" x2="663" y1="478" y2="478" stroke="#0000ff" stroke-width="1"/>
+   <text x="511" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abandonment_Pressure</text>
+   <text x="511" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abandonment_Temperature</text>
+   <text x="511" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abandonment_Z_Factor</text>
+   <text x="511" y="527" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Capillary_Number</text>
+   <text x="511" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Displacement_Efficiency</text>
+   <text x="511" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Displacement_Velocity</text>
+   <text x="511" y="566" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dykstra_Parsons_Coef</text>
+   <text x="511" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Eff_Length_Thickness_Ratio</text>
+   <text x="511" y="592" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Radius</text>
+   <text x="511" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="511" y="618" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Drainage_Radius</text>
+   <text x="511" y="631" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Equation_Geom_Factor</text>
+   <text x="511" y="644" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Diffusivity</text>
+   <text x="511" y="657" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GOC</text>
+   <text x="511" y="670" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GWC</text>
+   <text x="511" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gas_Gradient</text>
+   <text x="511" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gross_Pay_Thickness</text>
+   <text x="511" y="709" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gross_Thickness</text>
+   <text x="511" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrocarbon_Pore_Volume</text>
+   <text x="511" y="735" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Net_Pay_Thickness</text>
+   <text x="511" y="748" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Net_Thickness</text>
+   <text x="511" y="761" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">OWC</text>
+   <text x="511" y="774" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_Gradient</text>
+   <text x="511" y="787" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Pressure</text>
+   <text x="511" y="800" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Temperature</text>
+   <text x="511" y="813" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Z_Factor</text>
+   <text x="511" y="826" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Overburden_Pressure</text>
+   <text x="511" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Perm_Hztl</text>
+   <text x="511" y="852" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Perm_Thickness</text>
+   <text x="511" y="865" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Perm_Vert</text>
+   <text x="511" y="878" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Perm_Vert_Hztl_Ratio</text>
+   <text x="511" y="890" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pore_Volume</text>
+   <rect x="770" y="20" fill="#ffffff" width="143" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="841" y="31" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Fluid_Feat_Composite</text>
+   <line x1="770" x2="913" y1="37" y2="37" stroke="#0000ff" stroke-width="1"/>
+   <text x="775" y="47" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="775" y="60" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="775" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <text x="775" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness_Fraction</text>
+   <text x="775" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume_Fraction</text>
+   <rect x="42" y="417" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="91" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Reservoir_Status</text>
+   <line x1="42" x2="141" y1="434" y2="434" stroke="#0000ff" stroke-width="1"/>
+</svg>

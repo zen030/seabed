@@ -1,0 +1,151 @@
+<HTML>
+<HEAD><TITLE>Entity META_LINK_ATTRIBUTE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Meta_Link_Attribute</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Meta_Link_Attribute</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>External</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Relationships keys are defined in Meta_Link_Attribute table.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="meta/WebHelp/index.htm">Meta</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Meta
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY">Entity</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#LINK">Link</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#SOURCE_ATTRIBUTE">Source_Attribute</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#TARGET_ATTRIBUTE">Target_Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#LINK.html">Link</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SOURCE_ATTRIBUTE.html">Source_Attribute</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#TARGET_ATTRIBUTE.html">Target_Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Entity">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Link">Link</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Name of relationship property. Actual implementation for Link to Entity XYZ is XYZ_Id. Abstract relationships require XYZ_Type.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Attribute">Source_Attribute</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Name of the source attribute in the relationship.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Target_Attribute">Target_Attribute</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Name of the target attribute in the relationship.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html#_COLUMNS_">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD> 
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

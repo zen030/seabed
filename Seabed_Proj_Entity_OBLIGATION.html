@@ -1,0 +1,651 @@
+<HTML>
+<HEAD><TITLE>Entity OBLIGATION in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Obligation</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Obligation</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A condition or commitment that must be fulfilled in order to satisfy the terms of an agreement.  Obligations may be  financial (such as rental payments) or non-financial (such as reporting).
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="obligation/WebHelp/index.htm">Obligation</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#OBLIGATION_NUMBER.html">Obligation_Number</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag indicating if the obligation is currently active and must be met. The setting of this flag is determined by  conditions such as whether prior obligations have been met, whether a prerequisite condition has been fulfilled etc.  This  flag should be set to yes when the obligation has been triggered and there are requirements to be met.  If an obligation  has not yet been triggered, or if the conditions of the obligation have been met in full, this flag may be set to no.  Obligations that have been permanently fulfilled may be flagged by setting Fulfilled_Flag to yes.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Critical_Date">Critical_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date by which an obligation must be fulfilled.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Currency_Code">Currency_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The currency in which monetary amounts are expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date on which the obligation expired.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fulfilled_Date">Fulfilled_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date on which obligation was fulfilled.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fulfilled_Flag">Fulfilled_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that indicates whether or not the obligation has been fulfilled. For example, this may be used in the case where  all rental payments over a five year period have been made in advance, and indicates that there are no additional  obligations to incur.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fulfilled_Remark">Fulfilled_Remark</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Narrative comments about how the obligation was fulfilled. (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gross_Obligation_Cost">Gross_Obligation_Cost</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Total payment amount required to fulfill the obligation. (PPDM 3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Inspection_Required_Flag">Inspection_Required_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that denotes whether or not an inspection is required to verify that the obligation has been fulfilled.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Liability_Release_Date">Liability_Release_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date of release from liability for this obligation.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Life_Cycle_Stage">Life_Cycle_Stage</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The current stage in the life cycle of the obligation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Obligation_Category">Obligation_Category</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION_CATEGORY.html">R_Obligation_Category</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The broad category of obligation.  Examples are financial, reporting, work, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Obligation_Description">Obligation_Description</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of the obligation or commitment.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Obligation_Duration">Obligation_Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Length of time for which obligation is applicable.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Obligation_Duration_UOM">Obligation_Duration_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit in which the Obligation_Duration value is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Obligation_Frequency">Obligation_Frequency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The frequency with which this obligation is due.  (PPDM3.7)  For example, yearly, monthly, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Obligation_Number">Obligation_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value, either textual or numeric, that uniquely identifies an obligation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Obligation_Start_Date">Obligation_Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+the date on which work to fulfill an obligations started. This could be when a work program was initiated or when a  financial obligation was first paid.  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Obligation_Trigger_Code">Obligation_Trigger_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIG_TRIGGER.html">R_Oblig_Trigger</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The means by which this obligation is triggered and becomes active.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Obligation_Type">Obligation_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION.html">R_Obligation</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of obligation incurred, such as termination notice, surrender notice, rental, royalty, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Obligation_Value">Obligation_Value</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value, either textual or numeric, that identifies the number of obligations. For Example 3 wells, &gt; 10 Square Miles.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Payment_Flag">Payment_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that indicates whether or not obligation is for payment.  (Y= payment obligation)  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Potential_Obligation_Desc">Potential_Obligation_Desc</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Description of the condition or event which triggers the obligation. Could be a SQL query which queries the database to  determine whether the condition has been met (typically related to cost and production revenue)  (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Potential_Obligation_Flag">Potential_Obligation_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Indicator to identify if it is a potential obligation.  It signifies that this obligation is not currently an  obligation, but will become so when the obligation description has been fulfilled. (Y= potential obligation)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Regulatory_Act_Name">Regulatory_Act_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name or title of an act, piece of legislation or a regulation that has been set up to manage a restricted area such  as a bird sanctuary, migration route, fishery or logging reserve. (PPDM3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Resp_BA_Id">Resp_BA_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The business associate who is responsible for the fulfillment of this obligation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date on which the obligation became effective.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_INSTRUMENT.html">Instrument</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_INSTRUMENT.html#_COLUMNS_">Obligation</A></TD>
+   <TD>
+The actual document the obligation is defined in.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html">Land_Desc_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html#_COLUMNS_">Obligation</A></TD>
+   <TD>
+If the land description component is an obligation, this is the identifier of that obligation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_COMPONENT.html">Obligation_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_COMPONENT.html#_COLUMNS_">Obligation</A></TD>
+   <TD>
+The identifier of the obligation to which the obligation component is tied.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_PAYMENT.html">Obligation_Payment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_PAYMENT.html#_COLUMNS_">Obligation</A></TD>
+   <TD>
+The obligation that requires this payment.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REFERENCE.html">Obligation_Reference</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REFERENCE.html#_COLUMNS_">Referencing_Obligation</A></TD>
+   <TD>
+The obligation that is referencing another obligation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REFERENCE.html">Obligation_Reference</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REFERENCE.html#_COLUMNS_">Referenced_Obligation</A></TD>
+   <TD>
+The obligation that is referenced by another obligation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REMARK.html">Obligation_Remark</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_REMARK.html#_COLUMNS_">Obligation</A></TD>
+   <TD>
+The obligation to which this remark applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html#_COLUMNS_">Currency_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD> 
+The currency in which monetary amounts are expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION_CATEGORY.html#_COLUMNS_">Obligation_Category</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION_CATEGORY.html">R_Obligation_Category</A></TD>
+   <TD> 
+The broad category of obligation.  Examples are financial, reporting, work, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Obligation_Duration_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit in which the Obligation_Duration value is expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html#_COLUMNS_">Obligation_Frequency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD> 
+The frequency with which this obligation is due.  (PPDM3.7)  For example, yearly, monthly, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIG_TRIGGER.html#_COLUMNS_">Obligation_Trigger_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIG_TRIGGER.html">R_Oblig_Trigger</A></TD>
+   <TD> 
+The means by which this obligation is triggered and becomes active.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION.html#_COLUMNS_">Obligation_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_OBLIGATION.html">R_Obligation</A></TD>
+   <TD> 
+The type of obligation incurred, such as termination notice, surrender notice, rental, royalty, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html#_COLUMNS_">Resp_BA</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD> 
+The business associate who is responsible for the fulfillment of this obligation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

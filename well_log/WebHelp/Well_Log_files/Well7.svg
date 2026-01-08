@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="277mm" xmlns="http://www.w3.org/2000/svg" height="194mm" version="1.1" viewBox="0 0 1050 735" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <rect x="887" y="624" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="963" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="891" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="891" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Well_Log</text>
+   <text x="891" y="677" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 08 Log Image</text>
+   <text x="891" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1035" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="891" y="707" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="887" x2="1035" y1="699" y2="699" stroke="#0000ff" stroke-width="1"/>
+   <line x1="887" x2="1035" y1="684" y2="684" stroke="#0000ff" stroke-width="1"/>
+   <line x1="887" x2="1035" y1="669" y2="669" stroke="#0000ff" stroke-width="1"/>
+   <line x1="887" x2="1035" y1="654" y2="654" stroke="#0000ff" stroke-width="1"/>
+   <line x1="887" x2="1035" y1="639" y2="639" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="446,561 446,459" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="450,472 446,459 442,472" stroke="#0000ff" stroke-width="1"/>
+   <text x="433" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="476" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="476" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Image</text>
+   <polyline fill="none" points="507,611 655,611" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="642,615 655,611 642,607" stroke="#0000ff" stroke-width="1"/>
+   <text x="534" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="606" y="625" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="606" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Index_Type</text>
+   <polyline fill="none" points="638,336 458,336" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="471,332 458,336 471,340" stroke="#0000ff" stroke-width="1"/>
+   <text x="609" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="499" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="499" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document</text>
+   <polyline fill="none" points="770,331 913,331" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="899,335 913,331 899,327" stroke="#0000ff" stroke-width="1"/>
+   <text x="797" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="879" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="879" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Entity</text>
+   <polyline fill="none" points="708,421 708,561" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="704,547 708,561 712,547" stroke="#0000ff" stroke-width="1"/>
+   <text x="720" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="677" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="677" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Index_Type</text>
+   <polyline fill="none" points="299,561 299,459" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="299,459 304,468 299,478 294,468" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="284" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="325" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="325" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document</text>
+   <polyline fill="none" points="287,336 125,336" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="138,332 125,336 138,340" stroke="#0000ff" stroke-width="1"/>
+   <text x="258" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="179" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="179" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document_Type</text>
+   <polyline fill="none" points="955,153 955,272" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="955,272 948,259 962,259" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="503,84 335,84" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="348,80 335,84 348,88" stroke="#0000ff" stroke-width="1"/>
+   <text x="475" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="371" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="371" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="892,84 629,84" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="642,80 629,84 642,88" stroke="#0000ff" stroke-width="1"/>
+   <text x="838" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="838" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Channel_List</text>
+   <text x="688" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="688" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Channel_Set</text>
+   <rect x="415" y="561" fill="#ffffff" width="92" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="461" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Image_Part</text>
+   <text x="461" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Utility)</text>
+   <line x1="415" x2="507" y1="591" y2="591" stroke="#0000ff" stroke-width="1"/>
+   <text x="420" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Image_Row</text>
+   <text x="420" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Index</text>
+   <text x="420" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Image_Row</text>
+   <text x="420" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Index</text>
+   <image x="415" y="645" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="287" y="214" fill="#ffffff" width="171" height="245" stroke="#0000ff" stroke-width="1"/>
+   <text x="372" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document</text>
+   <text x="372" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Utility)</text>
+   <line x1="287" x2="458" y1="244" y2="244" stroke="#0000ff" stroke-width="1"/>
+   <text x="291" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Contributor</text>
+   <text x="291" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coverage</text>
+   <text x="291" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Creator</text>
+   <text x="291" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Body</text>
+   <text x="291" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Date</text>
+   <text x="291" y="319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Identifier</text>
+   <text x="291" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">File_Size</text>
+   <text x="291" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Media_Type</text>
+   <text x="291" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Path</text>
+   <text x="291" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Path</text>
+   <text x="291" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Publisher</text>
+   <text x="291" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Relative_Size_Indicator</text>
+   <text x="291" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rights</text>
+   <text x="291" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Language</text>
+   <text x="291" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Subject</text>
+   <text x="291" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Title</text>
+   <image x="287" y="449" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="655" y="561" fill="#ffff80" width="113" height="107" stroke="#0000ff" stroke-width="1"/>
+   <text x="711" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Property</text>
+   <text x="711" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="655" x2="768" y1="591" y2="591" stroke="#0000ff" stroke-width="1"/>
+   <text x="660" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Canonical_Unit</text>
+   <text x="660" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cumulative_Hierarchy</text>
+   <text x="660" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_High_Limit</text>
+   <text x="660" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_Low_Limit</text>
+   <text x="660" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Semantic_Parent</text>
+   <image x="655" y="658" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="638" y="252" fill="#ffffff" width="132" height="169" stroke="#0000ff" stroke-width="1"/>
+   <text x="704" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Entity_Doc_Involvement</text>
+   <text x="704" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Utility)</text>
+   <line x1="638" x2="770" y1="282" y2="282" stroke="#0000ff" stroke-width="1"/>
+   <text x="642" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Index</text>
+   <text x="642" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Index_Reference</text>
+   <text x="642" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Index</text>
+   <image x="638" y="411" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="913" y="272" fill="#c0c0c0" width="84" height="109" stroke="#0000ff" stroke-width="1"/>
+   <text x="955" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <text x="955" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Root)</text>
+   <text x="993" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="913" x2="997" y1="317" y2="317" stroke="#0000ff" stroke-width="1"/>
+   <text x="917" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Name</text>
+   <text x="917" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Source</text>
+   <text x="917" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Remarks</text>
+   <text x="917" y="366" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source</text>
+   <image x="913" y="371" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="242" y="561" fill="#ffffff" width="101" height="159" stroke="#0000ff" stroke-width="1"/>
+   <text x="292" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Image</text>
+   <text x="292" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Utility)</text>
+   <line x1="242" x2="343" y1="591" y2="591" stroke="#0000ff" stroke-width="1"/>
+   <text x="246" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Absolute_Scale_1</text>
+   <text x="246" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Absolute_Scale_2</text>
+   <text x="246" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">External_Reference</text>
+   <text x="246" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Log_Run</text>
+   <text x="246" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Log_Status</text>
+   <text x="246" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Relative_Scale_1</text>
+   <text x="246" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Relative_Scale_2</text>
+   <text x="246" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tape_Reference</text>
+   <text x="246" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tool_String</text>
+   <image x="242" y="710" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="204" y="23" fill="#ffffff" width="131" height="123" stroke="#0000ff" stroke-width="1"/>
+   <text x="269" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole</text>
+   <text x="269" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Well)</text>
+   <line x1="204" x2="335" y1="53" y2="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="209" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Number</text>
+   <text x="209" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">UBHI</text>
+   <text x="209" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Actual_Hole_Cost</text>
+   <text x="209" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Reason</text>
+   <text x="209" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status_Date</text>
+   <text x="209" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_PBTD</text>
+   <text x="209" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_TD_MD</text>
+   <image x="204" y="136" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="312" fill="#ffff80" width="110" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="70" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Document</text>
+   <text x="70" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Utility)</text>
+   <line x1="15" x2="125" y1="342" y2="342" stroke="#0000ff" stroke-width="1"/>
+   <image x="15" y="350" width="10" height="10" xlink:href="Well7_svg_Files/svg_bitmap1.png"/>
+   <rect x="892" y="16" fill="#ffffff" width="125" height="137" stroke="#0000ff" stroke-width="1"/>
+   <text x="954" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Channel</text>
+   <line x1="892" x2="1017" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="897" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Code</text>
+   <text x="897" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Namespace</text>
+   <text x="897" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Valid_Channel_Flag</text>
+   <text x="897" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Axis_Flag</text>
+   <text x="897" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Copy_Number</text>
+   <text x="897" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Copy_Number</text>
+   <text x="897" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Preferred</text>
+   <text x="897" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Preferred_Flag</text>
+   <text x="897" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rank</text>
+   <rect x="503" y="22" fill="#ffffff" width="126" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="566" y="33" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Log_Channel_Set</text>
+   <line x1="503" x2="629" y1="39" y2="39" stroke="#0000ff" stroke-width="1"/>
+   <text x="508" y="49" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Compound_Index_Offset</text>
+   <text x="508" y="62" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Direction</text>
+   <text x="508" y="75" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Encrypted_Flag</text>
+   <text x="508" y="88" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Index_Max</text>
+   <text x="508" y="101" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Index_Min</text>
+   <text x="508" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Index_Type</text>
+   <text x="508" y="127" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sample_Count</text>
+   <text x="508" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Spacing</text>
+</svg>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="284mm" xmlns="http://www.w3.org/2000/svg" height="202mm" version="1.1" viewBox="0 0 1076 767" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="279,555 118,555" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="132,551 118,555 132,559" stroke="#0000ff" stroke-width="1"/>
+   <text x="264" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="189" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="189" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Involvement_Type_Code</text>
+   <polyline fill="none" points="67,286 67,108" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="71,121 67,108 63,121" stroke="#0000ff" stroke-width="1"/>
+   <text x="49" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="102" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="102" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Alias_Type</text>
+   <polyline fill="none" points="343,531 343,334" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="347,347 343,334 339,347" stroke="#0000ff" stroke-width="1"/>
+   <text x="330" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="370" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="370" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility_Id</text>
+   <polyline fill="none" points="102,310 320,310" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="307,314 320,310 307,306" stroke="#0000ff" stroke-width="1"/>
+   <text x="115" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="290" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="290" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="445,531 445,334" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="449,347 445,334 441,347" stroke="#0000ff" stroke-width="1"/>
+   <text x="422" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="471" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="471" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="571,555 704,555" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="691,559 704,555 691,551" stroke="#0000ff" stroke-width="1"/>
+   <text x="598" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="645" y="573" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="645" y="583" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility_Status_Code</text>
+   <polyline fill="none" points="777,579 777,704" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="773,690 777,704 781,690" stroke="#0000ff" stroke-width="1"/>
+   <text x="789" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="750" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="750" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Fac_Status_Category_Code</text>
+   <polyline fill="none" points="403,121 403,285" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="399,272 403,285 407,272" stroke="#0000ff" stroke-width="1"/>
+   <text x="419" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="377" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="377" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="460,69 649,69" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="636,73 649,69 636,65" stroke="#0000ff" stroke-width="1"/>
+   <text x="488" y="66" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="621" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="621" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Activity</text>
+   <polyline fill="none" points="552,531 552,335 790,335" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="777,339 790,335 777,331" stroke="#0000ff" stroke-width="1"/>
+   <text x="540" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="728" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="728" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Triggering_Event</text>
+   <polyline fill="none" points="510,531 510,139 649,139" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="636,143 649,139 636,135" stroke="#0000ff" stroke-width="1"/>
+   <text x="498" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="598" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="598" y="165" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Triggering_Activity</text>
+   <rect x="320" y="285" fill="#ffffff" width="156" height="49" stroke="#0000ff" stroke-width="1"/>
+   <text x="398" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility</text>
+   <text x="472" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="320" x2="476" y1="317" y2="317" stroke="#0000ff" stroke-width="1"/>
+   <text x="325" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Facility_Equipment_Flag</text>
+   <rect x="32" y="286" fill="#ffffff" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="67" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility_Alias</text>
+   <line x1="32" x2="102" y1="303" y2="303" stroke="#0000ff" stroke-width="1"/>
+   <text x="36" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Alias_Name</text>
+   <rect x="430" y="531" fill="#ffffff" width="141" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="500" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Facility_Status</text>
+   <line x1="430" x2="571" y1="548" y2="548" stroke="#0000ff" stroke-width="1"/>
+   <text x="435" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Facility_Status_Code</text>
+   <text x="435" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Fac_Status_Category_Code</text>
+   <rect x="279" y="531" fill="#ffffff" width="109" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="333" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Fac_BA_Involvement</text>
+   <line x1="279" x2="388" y1="548" y2="548" stroke="#0000ff" stroke-width="1"/>
+   <rect x="718" y="704" fill="#ffff00" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="778" y="715" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Fac_Status_Category</text>
+   <line x1="718" x2="839" y1="721" y2="721" stroke="#0000ff" stroke-width="1"/>
+   <rect x="704" y="531" fill="#ffff00" width="142" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="775" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Facility_Status</text>
+   <line x1="704" x2="846" y1="548" y2="548" stroke="#0000ff" stroke-width="1"/>
+   <text x="709" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-decoration="underline">Facility_Status_Code</text>
+   <text x="709" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Life_Cycle_Sequence_Num</text>
+   <rect x="15" y="531" fill="#ffff00" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="66" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Facility_BA_Role</text>
+   <text x="66" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="15" x2="118" y1="561" y2="561" stroke="#0000ff" stroke-width="1"/>
+   <image x="15" y="569" width="10" height="10" xlink:href="Faci2_svg_Files/svg_bitmap1.png"/>
+   <rect x="35" y="60" fill="#ffff00" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="67" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Alias</text>
+   <text x="67" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="35" x2="99" y1="90" y2="90" stroke="#0000ff" stroke-width="1"/>
+   <image x="35" y="98" width="10" height="10" xlink:href="Faci2_svg_Files/svg_bitmap1.png"/>
+   <rect x="893" y="650" rx="11" ry="11" fill="#ffffff" width="168" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="979" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="897" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="897" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Facility</text>
+   <text x="897" y="703" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 03 Facility Involvements</text>
+   <text x="897" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1061" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="897" y="733" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="893" x2="1061" y1="725" y2="725" stroke="#0000ff" stroke-width="1"/>
+   <line x1="893" x2="1061" y1="710" y2="710" stroke="#0000ff" stroke-width="1"/>
+   <line x1="893" x2="1061" y1="695" y2="695" stroke="#0000ff" stroke-width="1"/>
+   <line x1="893" x2="1061" y1="680" y2="680" stroke="#0000ff" stroke-width="1"/>
+   <line x1="893" x2="1061" y1="665" y2="665" stroke="#0000ff" stroke-width="1"/>
+   <rect x="355" y="22" fill="#ffffff" width="105" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="407" y="33" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Activity_Facility_Invl</text>
+   <line x1="355" x2="460" y1="39" y2="39" stroke="#0000ff" stroke-width="1"/>
+   <text x="360" y="49" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Base_MD</text>
+   <text x="360" y="62" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="360" y="75" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Pressure</text>
+   <text x="360" y="88" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <text x="360" y="101" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Temperature</text>
+   <text x="360" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Top_MD</text>
+   <rect x="649" y="15" fill="#ffffff" width="102" height="148" stroke="#0000ff" stroke-width="1"/>
+   <text x="700" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Activity</text>
+   <text x="700" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Activity)</text>
+   <text x="747" y="54" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="649" x2="751" y1="60" y2="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="654" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Activity_State</text>
+   <text x="654" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Duration</text>
+   <text x="654" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="654" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">External_Reference</text>
+   <text x="654" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Internal_Reference</text>
+   <text x="654" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Purpose</text>
+   <text x="654" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <image x="649" y="153" width="10" height="10" xlink:href="Faci2_svg_Files/svg_bitmap1.png"/>
+   <rect x="790" y="231" fill="#ffffff" width="92" height="198" stroke="#0000ff" stroke-width="1"/>
+   <text x="836" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Event</text>
+   <text x="836" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Event)</text>
+   <line x1="790" x2="882" y1="261" y2="261" stroke="#0000ff" stroke-width="1"/>
+   <text x="795" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Contractor_Name</text>
+   <text x="795" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Detected_Date</text>
+   <text x="795" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Duration</text>
+   <text x="795" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="795" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Event_Location</text>
+   <text x="795" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Lost_Time_Flag</text>
+   <text x="795" y="349" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Mechanism</text>
+   <text x="795" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Preventable_Flag</text>
+   <text x="795" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scheduled_Flag</text>
+   <text x="795" y="388" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Shareable_Flag</text>
+   <text x="795" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <text x="795" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Summary</text>
+   <image x="790" y="419" width="10" height="10" xlink:href="Faci2_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,423 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Business Associate - Sample Business Associate Aliases</title>
+</head>
+
+<body>
+  <h2>Business Associate - Sample Business Associate Aliases</h2>
+
+  <p>A business associate may have multiple identifiers or aliases. For example, a citizen of the United States has a social security number and may also have a driver�s license with a unique number. A company may be assigned a unique identifier called a DUNS Number by Dun and Bradstreet. If it is a publicly traded company it will also have a stock ticker symbol. To provide flexibility in defining these alternative identifiers for business associates, a table called BA_Alias was created. Several reference tables support the BA_Alias table: R_BA_Alias_Source contains a list of the sources for aliases, such as the New York Stock Exchange (NYSE) as a source for stock ticker symbols; R_BA_Alias contains the definition of the aliases themselves such as the ticker symbol or social security number; and R_Valid_BA_Alias_Source contains the valid combinations of sources and aliases, for example, social security numbers are provided by the Social Security Administration. The following are samples of stock ticker symbols (whose source is the New York Stock Exchange) as aliases for the sample companies.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="304" cellspacing="0" cellpadding="1" style="margin-left:11.65pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="56.68%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Company</font></p>
+      </td>
+
+      <td width="43.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Ticker Symbol</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="56.68%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conoco Phillips</p>
+      </td>
+
+      <td width="43.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>COP</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="56.68%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Halliburton</p>
+      </td>
+
+      <td width="43.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>HAL</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="56.68%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Duke Energy</p>
+      </td>
+
+      <td width="43.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>DUK</p>
+      </td>
+    </tr>
+  </table>
+
+  <h3>Resulting Business Associates database contents � Sample BA Alias</h3>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="304" cellspacing="0" cellpadding="1" style="margin-left:11.25pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="23.35%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h6 style="text-align:center;"><font style="font-size:9pt;">ID</font></h6>
+      </td>
+
+      <td width="20.64%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">BUSINESS<br>
+        ASSOCIATE<br>
+        ID</font></p>
+      </td>
+
+      <td width="13.16%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Alias</font></p>
+      </td>
+
+      <td width="15.11%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Alias</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">Source</font></p>
+      </td>
+
+      <td width="27.74%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Alias</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">Type</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="23.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-270003</p>
+      </td>
+
+      <td width="20.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265000</p>
+      </td>
+
+      <td width="13.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>COP</p>
+      </td>
+
+      <td width="15.11%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NYSE</p>
+      </td>
+
+      <td width="27.74%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Ticker Symbol</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="23.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-270005</p>
+      </td>
+
+      <td width="20.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265028</p>
+      </td>
+
+      <td width="13.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>HAL</p>
+      </td>
+
+      <td width="15.11%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NYSE</p>
+      </td>
+
+      <td width="27.74%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Ticker Symbol</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="23.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-270007</p>
+      </td>
+
+      <td width="20.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265038</p>
+      </td>
+
+      <td width="13.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>DUK</p>
+      </td>
+
+      <td width="15.11%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NYSE</p>
+      </td>
+
+      <td width="27.74%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Ticker Symbol</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h3>Business Associate � Sample Business Associate Associations � Company Hierarchies</h3>
+
+  <p>A business associate may have different types of relationships with other business associates. For example, several business associates may form a partnership to fund the purchase of a lease and subsequent exploration and drilling. Associations can also be used to express a business hierarchy with subsidiaries. The following samples include: Halliburton is the sole owner of Sperry-Sun Drilling Services and Conoco Phillips is the sole owner of Conoco Norway. Conoco Phillips is part owner (31.3%) of Duke Energy Field Services along with Duke Energy, which owns 69.7%. In each case the reverse relationship is also shown, e.g., that Duke Energy Field Services is a subsidiary of both Conoco Phillips and Duke Energy.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h3>Resulting Business Associates database contents � Sample BA Association � Company Hierarchy</h3>
+
+  <p>The Hierarchy Flag column is set to "1" (i.e., "True") if you are defining a hierarchy and "0" (False) if you are not.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="348" cellspacing="0" cellpadding="1" style="margin-left:11.25pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="15.30%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h6 style="text-align:center;"><font style="font-size:9pt;">ID</font></h6>
+      </td>
+
+      <td width="16.12%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h6 style="text-align:center;"><font style="font-size:9pt;">Primary</font></h6>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">BA ID</font></p>
+      </td>
+
+      <td width="16.12%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Secondary</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">BA ID</font></p>
+      </td>
+
+      <td width="19.18%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Association</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">Role</font></p>
+      </td>
+
+      <td width="16.64%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Hierarchy</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">Flag</font></p>
+      </td>
+
+      <td width="16.64%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Percent</font></p>
+
+        <p style="text-align:center;"><font style="font-weight:bold;">Ownership</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265028</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265019</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Owner</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265000</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265004</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Owner</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265000</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265033</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Owner</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">31.3</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265019</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265028</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Subsidiary</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265004</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265000</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Subsidiary</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265033</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265000</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Subsidiary</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265038</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265033</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Owner</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">69.7</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TBD</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265033</p>
+      </td>
+
+      <td width="16.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>-265038</p>
+      </td>
+
+      <td width="19.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Subsidiary</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0</p>
+      </td>
+
+      <td width="16.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

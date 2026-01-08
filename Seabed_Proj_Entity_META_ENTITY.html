@@ -1,0 +1,392 @@
+<HTML>
+<HEAD><TITLE>Entity META_ENTITY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Meta_Entity</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Meta_Entity</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>External</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Entities are described via the Meta_Entity table.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="meta/WebHelp/index.htm">Meta</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Meta
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY">Entity</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY.html">Entity</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Completion_Date">Completion_Date</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Date/Time entity definition was last completed
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Long description of the Entity. Primary purpose is for documentation in Web Report.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Entity">Entity</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+This is the physical name of the object in the database. This is the public interface to the Entity via SQL.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Entity_Scope">Entity_Scope</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Scope of the Entity (i.e., where will it be created). Enumeration values: Project, Reference, Meta
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Entity_Type">Entity_Type</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Specifies how this entity is used. Enumeration values: Abstract, Table, View, Extension, External, Copy.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Events">Events</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Monitor events?
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Final">Final</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Is this Entity final (or can it be specialized)? 1 =&gt; TRUE and 0 =&gt; FALSE. Advanced feature from Oracle. Not currently exploited.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Generate">Generate</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Flag to determine if we should generate this entity?
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Instantiable">Instantiable</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Can this Entity be instantiated? 1 =&gt; TRUE and 0 =&gt; FALSE. The answer can only be FALSE, if the Entity has subtypes that can be instantiated. For example, in GF4 applications did not want Well_Marker to be instantiated.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="License">License</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Check license
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>INTEGER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Merge">Merge</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Include in Loader/Match/Merge Process?
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Modify_Date">Modify_Date</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Date/Time entity definition was last updated
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Logical Name of the Entity. Default value is Entity replacing spaces by underscores. Appropriate for display purposes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Parent">Parent</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Parent Entity in taxonomic (IsA) hierarchy. Used for inheritance of attributes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Primary_Submodel">Primary_Submodel</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Submodels are used to organize entities into meaningful groups. A submodel is grain size for making changes to the data model. It will also be the grain size for incremental rebuild.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Secured">Secured</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Will this table be secured by role access
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sub_Type_Count">Sub_Type_Count</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Number of immediate sub types in the taxonomic (IsA) hierarchy.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(2)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACT_TMPL_DATA_ROLE.html">Act_Tmpl_Data_Role</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACT_TMPL_DATA_ROLE.html#_COLUMNS_">Involved_Entity_Type</A></TD>
+   <TD>
+The entity that is designated to play this data role for this activity template.  In other words, the entity that will be "bound" to this data role.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html#_COLUMNS_">Activity_Subtype</A></TD>
+   <TD>
+The subtype of Activity used to record the activations of this activity template.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_EXTERNAL_OBJECT_INDEX.html">External_Object_Index</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_EXTERNAL_OBJECT_INDEX.html#_COLUMNS_">Type_Hint</A></TD>
+   <TD>
+The entity type code that the external  object would have if it were persisted in Seabed . Note, that this code is a hint; not in all cases will we find a matching Seabed type.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_META_ATTRIBUTE.html">Meta_Attribute</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_ATTRIBUTE.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_DEPEND.html">Meta_Depend</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_DEPEND.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_META_INDEX.html">Meta_Index</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_INDEX.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_INDEX_COLUMN.html">Meta_Index_Column</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_INDEX_COLUMN.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_META_INVERSE.html">Meta_Inverse</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_INVERSE.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_LINK.html">Meta_Link</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_LINK.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_META_LINK_ATTRIBUTE.html">Meta_Link_Attribute</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_LINK_ATTRIBUTE.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_NOTIFY.html">Meta_Notify</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_META_NOTIFY.html#_COLUMNS_">Entity</A></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_EXTERNAL_OBJECT.html">R_External_Object</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_EXTERNAL_OBJECT.html#_COLUMNS_">Seabed_Object_Type</A></TD>
+   <TD>
+If annotated object is a Seabed object, then this association defines the Seabed object type.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Restrict_To_Type</A></TD>
+   <TD>
+The entity type name controlled by this Uncertainty_System. If missing, it means that it is a property default common to multiple entity types.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

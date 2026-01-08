@@ -1,0 +1,27 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Modeling and Software Terminology</title>
+</head>
+
+<body>
+  <h2>Data Modeling and Software Terminology</h2>
+
+  <p style="margin-left:4.00pt;margin-right:4.00pt;margin-top:1.00pt;margin-bottom:1.00pt;">This topic provides an explanation of the data modeling and software development terminology and is provided for persons unfamiliar with the basic terms.</p>
+
+  <p style="margin-left:4.00pt;margin-right:4.00pt;margin-top:1.00pt;margin-bottom:1.00pt;">&nbsp;</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:bold;">Entities and Attributes</font>. Software Developers use data to represent real world entities, or things of interest to the business (people, places, and things). It is useful to structure the granularity of data to correspond to these real world entities so that data operations correspond to meaningful real word operations. The corresponding granularity of data is also called an <font style="font-weight:bold;">entity</font>, which is the smallest unit of data that can exist on its own. Hence, entities are used to represent information about vehicles, wells, business associates, and so on. This is typically done by defining a dedicated entity type for each class of use: one for vehicle, another for wells, and so on. <font style="font-weight:bold;">A</font><font style="font-weight:bold;">ttributes</font> of these entities are used to represent important characteristics of the entities, such as color, size, manufacture date, or name. For example, the entity representing a car may exist on its own, but an individual attribute does not. The color of the car has no meaning except as it exists as part of the car�s corresponding record or entity.</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:bold;">Types and Instances</font>. Types of data are described as classes, object classes<font style="font-style:italic;">,</font> object types<font style="font-style:italic;">,</font> or entity types. Since a database implements data of a particular type in a table, there is a structural similarity between an object type and its constituent data members, and a table structured as a set of columns containing attributes. The terms object, instance of a class, and row in a table are used more or less interchangeably to refer to an instance of data. The act of creating an instance of a type is called <font style="font-weight:bold;">instantiation</font>. In the diagrams and examples in this document, types of data will be denoted by providing the type name (for example, Polyline or Well). An instance will display as the type name followed by a four-digit number indicating an <font style="font-weight:bold;">Id</font>, making it possible to distinguish it from other instances of the same type (for example, <font style="font-weight:bold;">Well Marker</font> <font style="font-weight:bold;">0149</font>). This corresponds to the Seabed convention that most object types (and all subtypes of Entity) have a numeric Id (surrogate key) as the primary key.</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font style="font-weight:bold;">Relationships between Entities</font>. Relationships exist among data entities just as they exist among real world entities. Relationships are also represented in the data. A later section will explain the choices available for implementing associations, and when it is appropriate to use each one. The terms <font style="font-weight:bold;">relationship</font> and <font style="font-weight:bold;">association</font> are used interchangeably for this concept of a relation between entities.</p>
+
+  <p class="Normal-Indent">The collection of all descriptions of the entities, attributes, and relations, together with the rules for usage for a repository is called a <font style="font-weight:bold;">schema</font><font style="font-weight:bold; font-style:italic;">,</font> <font style="font-weight:bold;">data model</font>, or just <font style="font-weight:bold;">model</font>. A repository schema, or data model, is similar to a roadmap, or pattern that applies to all possible uses and states of a repository. Interest of the data model to a particular subject area can also be restricted, which is known as a <font style="font-weight:bold;">submodel</font>, such as the activity schema, the well model, and so forth.</p>
+</body>
+</html>

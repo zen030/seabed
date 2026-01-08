@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="230mm" xmlns="http://www.w3.org/2000/svg" height="184mm" version="1.1" viewBox="0 0 873 697" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="333,253 333,350" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="329,337 333,350 337,337" stroke="#0000ff" stroke-width="1"/>
+   <text x="357" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="280" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="280" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Preparation_Method</text>
+   <polyline fill="none" points="323,229 129,229" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="143,225 129,229 143,233" stroke="#0000ff" stroke-width="1"/>
+   <text x="294" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="181" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="181" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Id</text>
+   <polyline fill="none" points="427,438 427,253" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="431,266 427,253 423,266" stroke="#0000ff" stroke-width="1"/>
+   <text x="415" y="427" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="475" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="475" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Preparation</text>
+   <polyline fill="none" points="473,460 613,460 613,586" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="609,573 613,586 617,573" stroke="#0000ff" stroke-width="1"/>
+   <text x="501" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="557" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="557" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Prep_Condition_UOM</text>
+   <polyline fill="none" points="322,460 187,460 187,596" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,583 187,596 191,583" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="469" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="149" y="557" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="149" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Prep_Condition</text>
+   <polyline fill="none" points="397,205 397,151" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="397,151 403,164 390,164" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="678,229 471,229" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="485,225 471,229 485,233" stroke="#0000ff" stroke-width="1"/>
+   <text x="650" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="553" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="553" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Preparation</text>
+   <polyline fill="none" points="750,253 750,405" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="746,392 750,405 754,392" stroke="#0000ff" stroke-width="1"/>
+   <text x="771" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="690" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="690" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Analysis</text>
+   <polyline fill="none" points="264,620 561,620" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="547,624 561,620 547,616" stroke="#0000ff" stroke-width="1"/>
+   <text x="291" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="492" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="492" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Default_UOM</text>
+   <rect x="561" y="586" fill="#ffff80" width="80" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="601" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <line x1="561" x2="641" y1="603" y2="603" stroke="#0000ff" stroke-width="1"/>
+   <text x="565" y="613" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="565" y="626" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="565" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="561" y="644" width="10" height="10" xlink:href="Rock0_svg_Files/svg_bitmap1.png"/>
+   <rect x="119" y="596" fill="#ffff80" width="145" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="191" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Lab_Procedure_Condition</text>
+   <line x1="119" x2="264" y1="613" y2="613" stroke="#0000ff" stroke-width="1"/>
+   <rect x="322" y="438" fill="#ffffff" width="151" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="397" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Prep_Condition</text>
+   <line x1="322" x2="473" y1="455" y2="455" stroke="#0000ff" stroke-width="1"/>
+   <text x="326" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Prep_Condition_Value_String</text>
+   <text x="326" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Prep_Condition_Remarks</text>
+   <rect x="323" y="205" fill="#ffffff" width="148" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="397" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Preparation</text>
+   <line x1="323" x2="471" y1="222" y2="222" stroke="#0000ff" stroke-width="1"/>
+   <text x="327" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Prep_Method_Order_Number</text>
+   <rect x="18" y="149" fill="#ffffff" width="111" height="159" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample</text>
+   <line x1="18" x2="129" y1="166" y2="166" stroke="#0000ff" stroke-width="1"/>
+   <text x="23" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Depth</text>
+   <text x="23" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth</text>
+   <text x="23" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Box_Number</text>
+   <text x="23" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cabinet_Number</text>
+   <text x="23" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Opr_Sample_Number</text>
+   <text x="23" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Other_Services_Desc</text>
+   <text x="23" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rack_Number</text>
+   <text x="23" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Row_Number</text>
+   <text x="23" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Condition</text>
+   <text x="23" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Storage_Location</text>
+   <image x="18" y="298" width="10" height="10" xlink:href="Rock0_svg_Files/svg_bitmap1.png"/>
+   <rect x="249" y="350" fill="#ffff80" width="128" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sample_Prep_Method</text>
+   <line x1="249" x2="377" y1="367" y2="367" stroke="#0000ff" stroke-width="1"/>
+   <rect x="346" y="16" fill="#ffffff" width="101" height="135" stroke="#0000ff" stroke-width="1"/>
+   <text x="396" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="443" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="346" x2="447" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="351" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="351" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="351" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="351" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="351" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="351" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="351" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="346" y="141" width="10" height="10" xlink:href="Rock0_svg_Files/svg_bitmap1.png"/>
+   <rect x="682" y="405" fill="#ffffff" width="136" height="114" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Analysis</text>
+   <text x="814" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="682" x2="818" y1="437" y2="437" stroke="#0000ff" stroke-width="1"/>
+   <text x="687" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Analysis_Order_Number</text>
+   <text x="687" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Analyst_List_Txt</text>
+   <text x="687" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Digital_Format_Avail_Flag</text>
+   <text x="687" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lab_File_Number</text>
+   <text x="687" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lab_Name</text>
+   <text x="687" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_State_Desc</text>
+   <rect x="668" y="592" rx="11" ry="11" fill="#ffffff" width="189" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="764" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="672" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="672" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Rock_Sample_Analysis</text>
+   <text x="672" y="645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Rock Sample Preparation</text>
+   <text x="672" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="857" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="672" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="668" x2="857" y1="667" y2="667" stroke="#0000ff" stroke-width="1"/>
+   <line x1="668" x2="857" y1="652" y2="652" stroke="#0000ff" stroke-width="1"/>
+   <line x1="668" x2="857" y1="637" y2="637" stroke="#0000ff" stroke-width="1"/>
+   <line x1="668" x2="857" y1="622" y2="622" stroke="#0000ff" stroke-width="1"/>
+   <line x1="668" x2="857" y1="607" y2="607" stroke="#0000ff" stroke-width="1"/>
+   <rect x="678" y="205" fill="#ffffff" width="145" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Analysis_Prep</text>
+   <line x1="678" x2="823" y1="222" y2="222" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="375" fill="#ffff80" width="104" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="67" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Analysis_Subtype</text>
+   <line x1="15" x2="119" y1="392" y2="392" stroke="#0000ff" stroke-width="1"/>
+</svg>

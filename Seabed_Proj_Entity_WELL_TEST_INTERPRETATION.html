@@ -1,0 +1,1313 @@
+<HTML>
+<HEAD><TITLE>Entity WELL_TEST_INTERPRETATION in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Well_Test_Interpretation</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Well_Test_Interpretation</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>An interpretation of the data acquired during a well test. An interpretation generally results in the generation of  characteristics for the well, or well completion and/or characteristics of the region within the radius of investigation  of the well test.  Note that an interpretation does not store characteristics of the material that is being tested.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="well_testing/WebHelp/index.htm">Well_Testing</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Observer_Gauge_Dist">Active_Observer_Gauge_Dist</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance between the active and the observer gauges.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Activity_State">Activity_State</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The current state, or status, of the activity.  Activity state is a refinement of the lifecycle indicator  Existence_Kind.  For example, a drilling job whose Existence_Kind is "Actual" could have an activity state of "turning to  the right", "suspended due to weather", or "tool makeup or breakdown".  An activity whose Existence_Kind is "Required"  could have State values like "under investigation", "proposed" and "AFE approved".  Note:  The valid list of activity  states will vary from one kind of activity to another, so the values entered into this column are not validated via a  lookup table. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Template_Id">Activity_Template_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the activity template which activates or characterizes the Activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Average_Back_Pressure">Average_Back_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The average pressure within a system caused by fluid friction or an induced resistance to flow through the system. Most  process facilities require a minimum system pressure to operate efficiently. The necessary back-pressure is often created  and controlled by a valve that is set to operate under the desired range of conditions.  [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Darcy_Pressure">Average_Darcy_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The average Darcy pressure.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Average_Pressure_Gradient">Average_Pressure_Gradient</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure_Per_Length<BR>kPa/m</TD>
+   <TD>
+The change in pressure per unit of depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Reservoir_Pressure">Average_Reservoir_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The average reservoir pressure computed from the plotted gauge information.  &lt;or&gt; The pressure that would be obtained if  all fluid motion ceases in a given volume of reservoir. It also is the pressure to which a well will ultimately rise if  shut in for an infinite period. [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Average_Tubing_Gradient">Average_Tubing_Gradient</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure_Per_Length<BR>kPa/m</TD>
+   <TD>
+The pressure change per unit of the depth in the tubing.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Backpressure_Coefficient">Backpressure_Coefficient</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The coefficient of the backpressure equation, which is the deliverability equation developed from multi-rate or  isochronal testing of gas wells.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Backpressure_Exponent">Backpressure_Exponent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value of the exponent of the backpressure curve, which is the deliverability equation developed from multi-rate or  isochronal testing of gas wells.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Boundary_Distance">Boundary_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The extent to which the borehole affects the surrounding area.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Calc_Absolute_Open_Flow">Calc_Absolute_Open_Flow</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_Flowrate<BR>m3/h</TD>
+   <TD>
+The calculated flow rate that a system may provide in the absence of restrictions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Calculated_Formation_EMW">Calculated_Formation_EMW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The calculated formation equivalent mud weight.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Comm_Test_Gauge_Slope">Comm_Test_Gauge_Slope</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The slope of the straight line portion of the semilog plot of Delta P vs. time.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Comm_Test_Pressure_Gradient">Comm_Test_Pressure_Gradient</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure_Per_Length<BR>kPa/m</TD>
+   <TD>
+The change in pressure per unit of depth for a communication test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Comm_Test_Response">Comm_Test_Response</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Measure response for a communication test. Expressed as percent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Confidence_Limit">Confidence_Limit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Final extrapolated confidence limit (percentage). Indicates the degree of confidence  associated with extrapolated  reservoir pressure.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Corrected_Datum_Depth">Corrected_Datum_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The depth corrected to datum.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Crush_Damage_Ratio">Crush_Damage_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The crush damage ratio.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Crush_Zone_Diameter">Crush_Zone_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The extent of the area surrounding a perforation tunnel where the action of the perforating charge has altered the  formation structure and permeability. Although it is generally damaging to production, the severity or extent of the  crushed zone depends greatly on the characteristics of the formation.  [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cumulative_Prod_Inj_Time">Cumulative_Prod_Inj_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Last stabilized production/injection time prior to shutin
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Darcy_Productivity_Index">Darcy_Productivity_Index</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate_Per_Pressure<BR>m3/(d.kPa)</TD>
+   <TD>
+The Darcy ratio of flow rate to pressure drop (between the reservoir and bottom hole pressures) .
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Datum_Depth_BHP">Datum_Depth_BHP</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The bottom hole pressure at the datum depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Delta_Pressure">Delta_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+A change in pressure, with an increase in pressure defined as a positive value. When defined between two points, the  from and to directions must be defined by the association between the points.  [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Drainage_Area">Drainage_Area</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Area<BR>m2</TD>
+   <TD>
+The reservoir area or volume drained by the well [Oilfield Glossary].
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Drainage_Radius">Drainage_Radius</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The radius, measured from a wellbore, of a circular area of a reservoir which is drained by a single well.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Drop_In_Annulus_Pressure">Drop_In_Annulus_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The drop in annulus pressure usually during DST tests.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Duration">Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the activity. For planned activities, this would be expected duration.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Effective_Permeability">Effective_Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+The measure of the capacity of a single fluid to flow through a rock when the pore spaces of the rock are not completely  filled or saturated with the fluid. [POSC] &lt;or&gt; The ability to preferentially flow or transmit a particular fluid when  other immiscible fluids are present in the reservoir (e.g., effective permeability of gas in a gas-water reservoir). The  relative saturations of the fluids as well as the nature of the reservoir affect the effective permeability. [Oilfield  Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Effective_Porosity">Effective_Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+The fraction of the bulk volume of a solid material composed of void space which is sufficiently interconnected to  support fluid flow. [POSC] &lt;or&gt; The interconnected pore volume or void space in a rock that contributes to fluid flow or  permeability in a reservoir. Effective porosity excludes isolated pores and pore volume occupied by water adsorbed on clay  minerals or other grains. Total porosity is the total void space in the rock whether or not it contributes to fluid flow.  Effective porosity is typically less than total porosity. [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Effective_Radius">Effective_Radius</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The characteristic radius of an object. This may be an average radius or a radius calculated from performance  information (as with a completion interval). [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Effective_Wellbore_Length">Effective_Wellbore_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The effective length of wellbore exposed for the test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Estimated_Damage_Ratio">Estimated_Damage_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Undamaged permeability of the reservoir divided by the permeability measured during a DST. Reflects the skin damage. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="External_Reference">External_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used by an external organization to reference this activity.  For example, if an external organization  is hired to perform this activity, this column could be used to store the work order or purchase order number that  organization uses to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Extrapolated_DD_Pressure">Extrapolated_DD_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Extrapolated pressure from Horner plot at datum depth (P*).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Extrapolated_Gauge_Pressure">Extrapolated_Gauge_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Extrapolated pressure from Horner plot at gauge depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Final_Obs_Pressure">Final_Obs_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The final pressure observed in the string.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flow_Efficiency">Flow_Efficiency</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value that results when the actual productivity index is divided by the productivity index predicted from Darcy's  law. Flow efficiency is greater than 1 in a stimulated well (skin &lt; 0) and less than 1 for a damaged completion (skin &gt;  0). [Oilfield Review]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Formation_Thickness">Formation_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The thickness of the tested formation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Formation_Volume_Factor">Formation_Volume_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The ratio of the volume of fluid under reservoir conditions compared with the volume under standard temperature and  pressure conditions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gauge_Depth_BHP">Gauge_Depth_BHP</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The bottom hole pressure at the gauge depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gauge_Slope_End_Point">Gauge_Slope_End_Point</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The time offset for the end point of the straight line section on a Horner Plot, at which the slope is calculated.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gauge_Slope_Start_Point">Gauge_Slope_Start_Point</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The time offset for the starting point of the straight line section on a Horner Plot, at which the slope is calculated.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Geologic_Layer_Id">Geologic_Layer_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The layer that was targeted during the well test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Horner_Slope">Horner_Slope</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure_Per_Time<BR>kPa/h</TD>
+   <TD>
+The slope of the chosen straight-line section of a Horner plot. It is used to determine permeability thickness, kh, of  the producing zone in the vicinity of the wellbore. [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Horner_Time">Horner_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Used for horner calculations.  The point in time when the horner slope started going straight.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Injectivity_Index">Injectivity_Index</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate_Per_Pressure<BR>m3/(d.kPa)</TD>
+   <TD>
+The ratio of flow rate to pressure drop for fluids being injected. Used for water or gas wells, and is the barrels of  fluid injected per day per psi decline in bottomhole flowing pressure.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Internal_Reference">Internal_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used internally within the organization to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Interporosity_Flow_Coef">Interporosity_Flow_Coef</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The coefficient variable used to determine how easily the fluids flow through the porous materials surrounding the  borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Interpretation_Method">Interpretation_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TEST_ANALYSIS_METHOD.html">R_Test_Analysis_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method used in the interpretation results of the well test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Max_Reservoir_Pressure">Max_Reservoir_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The extrapolated maximum reservoir pressure (initial shut-in pressure) of the fluids within the pores of a reservoir,  usually hydrostatic pressure, or the pressure exerted by a column of water from the formation's depth to sea level.  Because reservoir pressure changes as fluids are produced from a reservoir, the pressure should be described as measured  at a specific time, such as initial reservoir pressure.  It is computed from the plotted gauge information.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Middle_Depth_Pressure">Middle_Depth_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Pressure at depth at the middle of tested interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Middle_MD">Middle_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Depth at the middle of the tested interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mobility">Mobility</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mobility<BR>mD/cP</TD>
+   <TD>
+The characteristic of a fluid in a permeable system that is calculated as the effective permeability divided by fluid  viscosity. [POSC] 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mobility_Quality_Desc">Mobility_Quality_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text that is used to describe the mobility quality of the materials being produced by the borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Net_Payzone_Thickness">Net_Payzone_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The net thickness of the payzone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="One_Hour_DD_Pressure">One_Hour_DD_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Curve extrapolated pressure at one hour at datum depth
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="One_Hour_Gauge_Pressure">One_Hour_Gauge_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Curve extrapolated pressure at one hour at gauge depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Permeability">Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+The measure of the capacity of a porous material to permit fluid flow. [POSC] &lt;or&gt; The ability, or measurement of a  rock's ability, to transmit fluids, typically measured in darcies or millidarcies. Formations that transmit fluids  readily, such as sandstones, are described as permeable and tend to have many large, well-connected pores. Impermeable  formations, such as shales and siltstones, tend to be finer grained or of a mixed grain size, with smaller, fewer, or less  interconnected pores. [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Permeability_Quality_Desc">Permeability_Quality_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text that described the permeability quality of the rock surrounding the borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Permeability_Thickness">Permeability_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The product of permeability and thickness at an interface between two bodies capable of exchanging fluids, such as a  well completion between a reservoir and a well. [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pore_Pressure">Pore_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The static pressure of fluids within the pore space of a porous material. [POSC] &lt;or&gt; The pressure of fluids within the  pores of a reservoir, usually hydrostatic pressure, or the pressure exerted by a column of water from the formation's  depth to sea level. When impermeable rocks such as shales form as sediments are compacted, their pore fluids cannot always  escape and must then support the total overlying rock column, leading to anomalously high formation pressures. [Oilfield  Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Porosity">Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+The fraction of the total volume of a solid object occupied by pore space. [POSC] &lt;or&gt; The percentage of pore volume or  void space, or that volume within rock that can contain fluids. [Oilfield Glossary]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Preferred_Flag">Preferred_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Indicates whether or not the well test interpretation properties that are stored in this record are the preferred  values.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pressure_Datum_Desc">Pressure_Datum_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of the pressure datum.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pressure_Datum_MD">Pressure_Datum_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Depth of the Pressure Datum.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Productivity_Index">Productivity_Index</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate_Per_Pressure<BR>m3/(d.kPa)</TD>
+   <TD>
+The ratio of flow rate to pressure drop. Used for oil wells, PI is the barrels of oil produced per day per psi decline  in bottomhole flowing pressure. [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Productivity_Index_SS">Productivity_Index_SS</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate_Per_Pressure<BR>m3/(d.kPa)</TD>
+   <TD>
+The ratio of flow rate to pressure drop at semi steady state.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pseudo_Skin_Factor">Pseudo_Skin_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Indicates the effect of high velocity and turbulence on the skin factor, especially important for gas reservoirs that  produce under constant bottomhole pressure conditions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Purpose">Purpose</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of purpose of the activity or its stage
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Radius_Investigated">Radius_Investigated</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The radius of investigation (the distance from the hole that was investigated by the testing apparatus).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Reservoir_Boundary_Distance">Reservoir_Boundary_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The boundary distance that the borehole being tested affects the surrounding reservoir.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Reservoir_DD_Pressure">Reservoir_DD_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Reservoir pressure calculated at datum depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Reservoir_Gauge_Pressure">Reservoir_Gauge_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Reservoir pressure calculated at gauge depth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sequence_Number">Sequence_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A number that can be used to distinguish a specific interpretation for a well test when there are several  interpretations.  It can also be used to represent the order in which the interpretation occurred for a well test.
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Skin_Effect">Skin_Effect</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The term that accounts for additional pressure drops in the immediate vicinity of a well in well performance  calculations, such as transient pressure test analysis. Positive skin effects indicate damaged conditions. Negative skin  effects indicate stimulated conditions. [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Skin_Partial_Penetration">Skin_Partial_Penetration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The term that accounts for additional pressure drops in the immediate vicinity of a well due to the borehole not  completely penetrating the producing formation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Slope_Four_Point_Test">Slope_Four_Point_Test</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Slope of Four Point Test
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be expected start  date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Storativity_Ratio">Storativity_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Storativity Ratio.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Time_Offset">Time_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The time offset from the start of the program that this activity is scheduled to start at. This is normally used while  planning a job.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Compressibility">Total_Compressibility</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The compressibility of the formation and existing fluids. Calculated by (Ct = Cf + Sw*Cw + So*Co + Sg+Cg)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Transient_Period">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code or name that indicates whether the activity is executed daily, monthly, on demand, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Triggering_Event_Id">Triggering_Event_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the event that triggered the start of this activity.  Events can trigger activities.  For example, an  explosion event could trigger a firefighting activity.  Note that this value should not conflict with, or be confused  with, the value in Activity_Status.Triggering_Event.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="True_Skin_Factor">True_Skin_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The factor related purely to the reservoir damage or stimulation, regardless of the completion type and other mechanical  types. This can be changed by Acid stimulation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Turbulence_Ind_Const">Turbulence_Ind_Const</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The constant used to calculated the turbulence index.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Utilized_Facility_Id">Utilized_Facility_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the facility that was used to collect the data for the interpretation results.  E.g. The Primary  Pressure Gauge which recorded the pressure data used in interpretation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Vert_To_Horiz_Permeability">Vert_To_Horiz_Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+A ratio of the permeability measured in the direction of the earth vertical to the permeability measured in the  direction of the earth horizontal.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vertical_Fracture_Slope">Vertical_Fracture_Slope</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The slope of the vertical fracture.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Vertical_Mobility">Vertical_Mobility</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mobility<BR>mD/cP</TD>
+   <TD>
+Vertical mobility. The ratio of the vertical permeability to fluid viscosity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vertical_Permeability">Vertical_Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+Permeability measured in the direction of the earth vertical. [POSC]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Water_Saturation">Water_Saturation</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The fraction of water in a given pore space.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Test_Id">Well_Test_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST.html">Well_Test</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the well test whose data is being interpreted via this interpretation.  An interpretation can be  performed either for a well test or a well test stage.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Test_Stage_Id">Well_Test_Stage_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the well test stage whose data is being interpreted via this interpretation.  An analysis can be  performed either for a well test or a well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Wellbore_Storage">Wellbore_Storage</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Distortions in the reservoir response due to borehole storage. The characteristic trends are an early unit slope trend  with pressure change and the derivative overlain on the log-log plot, followed by a "hump" in the pressure derivative that  gradually disappears as reservoir trends become recognizable. Complex behavior in the borehole, such as borehole phase  distribution, can result in a more complex transient trend. A crucial part of the transient analysis is to distinguish the  effects of borehole storage from the interpretable reservoir response. [Oilfield Review]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Xf1_Length">Xf1_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The half-length of the first fracture (Xf1).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Xf2_Length">Xf2_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The half-length of the second fracture (Xf2).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html#_COLUMNS_">Activity_Template</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Fulfilled_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD> 
+The layer that was targeted during the well test.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Well_Test_Stage</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD> 
+The identifier of the well test stage whose data is being interpreted via this interpretation.  An analysis can be performed either for a well test or a well test stage.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Super_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html#_COLUMNS_">Utilized_Facility</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+   <TD> 
+The identifier of the facility that was used to collect the data for the interpretation results.  E.g. The Primary Pressure Gauge which recorded the pressure data used in interpretation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_TEST_ANALYSIS_METHOD.html#_COLUMNS_">Interpretation_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TEST_ANALYSIS_METHOD.html">R_Test_Analysis_Method</A></TD>
+   <TD> 
+The method used in the interpretation results of the well test.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html#_COLUMNS_">Triggering_Event</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html#_COLUMNS_">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST.html#_COLUMNS_">Well_Test</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST.html">Well_Test</A></TD>
+   <TD> 
+The identifier of the well test whose data is being interpreted via this interpretation.  An interpretation can be performed either for a well test or a well test stage.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

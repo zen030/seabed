@@ -1,0 +1,651 @@
+<HTML>
+<HEAD><TITLE>Entity CHECKSHOT_SURVEY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Checkshot_Survey</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Checkshot_Survey</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The checkshot is used to associate travel time (a measure of velocity) with each of a number of depths in a well. This  can be used to understand the velocity relationship between depths and two-way acoustic travel times. This is an important  bridge between seismic data and the known geophysical properties in the vicinity of the well.  (Geoshare DM)
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="velocity/WebHelp/index.htm">Velocity</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_VELOCITY_FUNCTION.html">Velocity_Function</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Acquisition_Date">Acquisition_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which the checkshot survey was run.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Area_Of_Validity_Id">Area_Of_Validity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The area in which the velocity function is considered valid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The borehole in which the checkshot was acquired or is attributed to.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Array_Id">Bulk_Array_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The bulk array that stores the time depth pairs of a checkshot survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Corrected_Time_Flag">Corrected_Time_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+This flag denotes whether the time picks in the checkshot are  times corrected for source offset and elevation(1) or raw  uncorrected times(0).
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Correction_Velocity">Correction_Velocity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acoustic_Velocity<BR>m/s</TD>
+   <TD>
+The velocity used to correct this function to the datum.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Datum_Elevation">Datum_Elevation</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The elevation of the datum to which the velocity - Z pairs are referenced. This may differ from the Seismic Reference  Datum.  The elevation is relative to the Vertical_Reference of the Velocity_Set
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Depth_Property">Depth_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The depth property used for Velocity_Datum_Depth time-depth pairs, for example, True_Vertical_Depth or Measured_Depth.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Depth_Vertical_Reference_Id">Depth_Vertical_Reference_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The coordinate system in which the checkshot depth datum is defined as the vertical reference. 
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Index_Correction">Index_Correction</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Delta index correction value in the same units as the INDEX channel (time or depth). This value, when added to the INDEX  vector values can be used for correction from the function datum to the set datum this correction can be performed even if  the  Datum_Elevation is null. Times are always two-way acoustic travel times. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Interpretation_Status">Interpretation_Status</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SURVEY_INTERP_STATUS.html">R_Survey_Interp_Status</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The interpretation status of the checkshot survey. For example Raw, Processed
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Logging_Activity_Id">Logging_Activity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html">Logging_Activity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The logging activity corresponding to the checkshot acquisition and processing.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Deviation_Survey_Id">Original_Deviation_Survey_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The original deviation survey used for processing the checkshot survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Preferred_Flag">Preferred_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Denotes whether this is the preferred checkshot to use for this borehole.
+   </TD>
+   <TD><A NAME="1<BR>0"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Raw_Checkshot_Survey_Id">Raw_Checkshot_Survey_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The raw checkshot survey from which a processed survey is computed, if available.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Synthetic_Point_Depth">Synthetic_Point_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+ A point located between the top checkshot and the vertical reference in the  depth coordinate system. It is used with  the synthetic  point velocity improve the velocity in the layer between the synthetic point and the top checkshot.  If  a  checkshot survey is acquired in a vertical well in 1000 ft of water  with a depth vertical reference given as sea level  and the first checkshot is at 2000 ft,  1000  ft  would be entered as the Synthetic_Point_Depth  and 5000 ft/s as the  velocity_to_datum to get a better estimate of the velocity in the layer from 1000 - 2000 ft.  This assumes a 5000 ft/s  water velocity. The depth is vertical depth relative to the Vertical_Reference in the Depth_Coordinate_System.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Synthetic_Point_Velocity">Synthetic_Point_Velocity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acoustic_Velocity<BR>m/s</TD>
+   <TD>
+The average velocity from the depth vertical reference to the Synthetic_Point_Depth. This is used with the  Synthetic_Point_Depth to improve the velocity of the layer between the between the Synthetic_Point_Depth and the top  checkshot. The velocity is typically obtained from a priori knowledge of the near surface. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Time_Property">Time_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The time property used for time-depth pairs, One_Way_Time or Two_Way_Time.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Time_Vertical_Reference_Id">Time_Vertical_Reference_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The coordinate system in which the time datum is defined as the vertical reference. This is an elevation not a time  value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Value_Property">Value_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The property of the function value, such as interval velocity or two way time.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Velocity_Set_Id">Velocity_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html">Velocity_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The collection of velocities to which this velocity location belongs, if any.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Velocity_Source">Velocity_Source</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VELOCITY_SOURCE.html">R_Velocity_Source</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The source of the velocity data.  Seismic, Seismic DMO, Seismic Migration, Pseudo Velocity, Sonic Log, Borehole  (VSP,checkshot), Computed, and Refraction are the options.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Work_Order_Number">Work_Order_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The  ID number used by the vendor to reference the survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Raw_Checkshot_Survey</A></TD>
+   <TD>
+The raw checkshot survey from which a processed survey is computed, if available.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_ENERGY_SOURCE.html">Seismic_Energy_Source</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_ENERGY_SOURCE.html#_COLUMNS_">Checkshot</A></TD>
+   <TD>
+The checkshot that the source was used to acquire.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_STUDY_CHECKSHOT_SURVEY.html">Study_Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_STUDY_CHECKSHOT_SURVEY.html#_COLUMNS_">Checkshot</A></TD>
+   <TD>
+The identifier of a checkshot survey  that is an element of the study.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_TIME_DEPTH_PAIR.html">Time_Depth_Pair</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_TIME_DEPTH_PAIR.html#_COLUMNS_">Checkshot</A></TD>
+   <TD>
+The checkshot to  which the time-depth pairs belong. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD> 
+The bulk array that stores the time depth pairs of a checkshot survey.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Depth_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD> 
+The depth property used for Velocity_Datum_Depth time-depth pairs, for example, True_Vertical_Depth or Measured_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Depth_Vertical_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+The coordinate system in which the checkshot depth datum is defined as the vertical reference. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SURVEY_INTERP_STATUS.html#_COLUMNS_">Interpretation_Status</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SURVEY_INTERP_STATUS.html">R_Survey_Interp_Status</A></TD>
+   <TD> 
+The interpretation status of the checkshot survey. For example Raw, Processed
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Time_Vertical_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+The coordinate system in which the time datum is defined as the vertical reference. This is an elevation not a time value.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Time_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD> 
+The time property used for time-depth pairs, One_Way_Time or Two_Way_Time.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html#_COLUMNS_">Velocity_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html">Velocity_Set</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Original_Deviation_Survey</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD> 
+The original deviation survey used for processing the checkshot survey.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Raw_Checkshot_Survey</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+   <TD> 
+The raw checkshot survey from which a processed survey is computed, if available.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+The borehole in which the checkshot was acquired or is attributed to.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html#_COLUMNS_">Area_Of_Validity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Value_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_VELOCITY_SOURCE.html#_COLUMNS_">Velocity_Source</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VELOCITY_SOURCE.html">R_Velocity_Source</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html#_COLUMNS_">Logging_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html">Logging_Activity</A></TD>
+   <TD> 
+The logging activity corresponding to the checkshot acquisition and processing.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

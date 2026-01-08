@@ -1,0 +1,580 @@
+<HTML>
+<HEAD><TITLE>Entity LOG_CHANNEL in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Log_Channel</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Log_Channel</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A measured or computed quantity that occurs as a sequence of samples indexed against time, depth, or some other physical  dimension of a well.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="well_log/WebHelp/index.htm">Well_Log</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#LOG_CHANNEL_SET_ID.html">Log_Channel_Set_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#CODE.html">Code</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#NAMESPACE.html">Namespace</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#PREFERRED.html">Preferred</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#RANK.html">Rank</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#NAME.html">Name</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="API_Curve_Modifier">API_Curve_Modifier</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_API_CURVE_MODIFIER.html">R_API_Curve_Modifier</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The code of the API curve modifier describing the pass from which the curve is derived, such as Main, Repeat(1),  Repeat(2) and Calibration.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Axis_Flag">Axis_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag value to indicate if this channel describes a coordinate axes of an array. 1 = Channel is an axis. 0 = Channel is   not an axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Copy_Number">Borehole_Copy_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The system generated sequence for the number of channels with this code loaded to this borehole. This number will not be  reused if the channel is deleted. It is not shareable across projects.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html">R_Log_Channel</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Copy_Number">Copy_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+For a curve mnemonic that appears more than once in a file, this number uniquely identifies the occurrence of the  mnemonic in the file. (A DLIS parameter)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Data_Format">Data_Format</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_FORMAT.html">R_Data_Format</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Internal storage format of  data. Examples are 32-BIT FLOAT,  and  Exponential
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Data_Type">Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html">R_Data_Type</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the data type (integer, float, etc) of the values of the log channel. In a DLIS format file, this is  the Representation Code (RCODE).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Discrete_Value_Set_Id">Discrete_Value_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DISCRETE_VALUE_SET.html">Discrete_Value_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The discrete value set used to map integer values found in the bulk array storing the log channel to names.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Log_Channel_Set_Id">Log_Channel_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The Log_Channel_Set that contains this Log_Channel
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Log_Channel_Type">Log_Channel_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CHANNEL_TYPE.html">R_Channel_Type</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of log channel. Examples are Core and Discrete.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Log_Tool_Id">Log_Tool_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_TOOL.html">Log_Tool</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The tool for this log channel.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Namespace">Namespace</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html">R_Log_Channel</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Preferred">Preferred</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The source of preferred usage. This attribute has been deprecated effective 2012.1 release of this product. It will be  removed in a later version.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Preferred_Flag">Preferred_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Denotes whether this is the preferred log to use for this borehole among same type logs
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Process_History_Summary">Process_History_Summary</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROCESS_HISTORY_SUMMARY.html">R_Process_History_Summary</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Summary of the log channel processing that was applied to this log channel.  Examples are, Edited, Raw, Composite and  Digitized.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Property_UOM">Property_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit for the measurement as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rank">Rank</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+An integer that defines the relative position of a Log_Channel in a sequentially ordered Log_Channel_Set.
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Valid_Channel_Flag">Valid_Channel_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag value that states whether or not this instance of the channel is valid.  This allows questionable data to be  preserved for cleanup or validation at a later time.  An example of an invalid channel occurs when incoming data attempts  to load an array with an invalid or missing unit of measure.  The flag value is 1 (TRUE) if the channel is valid and 0  (FALSE) if the channel is invalid by some test.  The default value is 1, stating that the parameter is valid.  Error  messages or comments addressing invalid parameter data should be made in the Remarks attribute. Invalid channels with  AXIS_FLAG = 1 (TRUE) should be rejected at load time and never be added to the database.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_STATISTICS.html">Log_Channel_Statistics</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_VELOCITY.html">Borehole_Velocity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_VELOCITY.html#_COLUMNS_">Log_Channel</A></TD>
+   <TD>
+The log channel which contains a velocity log for this borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_ALIAS.html">Log_Channel_Alias</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_ALIAS.html#_COLUMNS_">Log_Channel</A></TD>
+   <TD>
+An association used to define a number of aliases for a log channel.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_REMARK.html">Log_Channel_Remark</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_REMARK.html#_COLUMNS_">Log_Channel</A></TD>
+   <TD>
+The log channel set to which the remarks belong.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_TOOL.html#_COLUMNS_">Log_Tool</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_TOOL.html">Log_Tool</A></TD>
+   <TD> 
+The tool for this log channel.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_CHANNEL_TYPE.html#_COLUMNS_">Log_Channel_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CHANNEL_TYPE.html">R_Channel_Type</A></TD>
+   <TD> 
+The type of log channel. Examples are Core and Discrete.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Property_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit for the measurement as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROCESS_HISTORY_SUMMARY.html#_COLUMNS_">Process_History_Summary</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROCESS_HISTORY_SUMMARY.html">R_Process_History_Summary</A></TD>
+   <TD> 
+Summary of the log channel processing that was applied to this log channel.  Examples are, Edited, Raw, Composite and Digitized.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html#_COLUMNS_">Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html">R_Data_Type</A></TD>
+   <TD> 
+The identifier of the data type (integer, float, etc) of the values of the log channel. In a DLIS format file, this is the Representation Code (RCODE).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html#_COLUMNS_">Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html">R_Log_Channel</A></TD>
+   <TD> 
+The channel catalog code that most completely characterizes the Log_Channel.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_FORMAT.html#_COLUMNS_">Data_Format</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_FORMAT.html">R_Data_Format</A></TD>
+   <TD> 
+Internal storage format of  data. Examples are 32-BIT FLOAT,  and  Exponential
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Log_Channel_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+   <TD> 
+The Log_Channel_Set that contains this Log_Channel
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DISCRETE_VALUE_SET.html#_COLUMNS_">Discrete_Value_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DISCRETE_VALUE_SET.html">Discrete_Value_Set</A></TD>
+   <TD> 
+The discrete value set used to map integer values found in the bulk array storing the log channel to names.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_API_CURVE_MODIFIER.html#_COLUMNS_">API_Curve_Modifier</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_API_CURVE_MODIFIER.html">R_API_Curve_Modifier</A></TD>
+   <TD> 
+The code of the API curve modifier describing the pass from which the curve is derived, such as Main, Repeat(1), Repeat(2) and Calibration.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="249mm" xmlns="http://www.w3.org/2000/svg" height="190mm" version="1.1" viewBox="0 0 943 720" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polygon fill="#0000ff" points="793,392 676,604 894,604 792,392 793,415 793,415" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polygon fill="#ffffff" points="17,411 17,505 242,505 242,420 233,411" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <line x1="242" x2="233" y1="420" y2="420" stroke="#0000ff" stroke-width="1"/>
+   <line x1="233" x2="233" y1="420" y2="411" stroke="#0000ff" stroke-width="1"/>
+   <text x="26" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Color Legend:</text>
+   <text x="26" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dark Blue - Activity tree (see notes below)</text>
+   <text x="26" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Blue - Activities</text>
+   <text x="26" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Green - Activity Templates</text>
+   <text x="26" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Yellow - Catalogs (reference entities)</text>
+   <polyline fill="none" points="307,343 135,343 135,289" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="139,302 135,289 131,302" stroke="#0000ff" stroke-width="1"/>
+   <text x="290" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="178" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="178" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Subtype</text>
+   <polyline fill="none" points="355,368 355,459" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="351,446 355,459 359,446" stroke="#0000ff" stroke-width="1"/>
+   <text x="380" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="306" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="306" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transient_Period</text>
+   <polyline fill="none" points="728,403 728,483 398,483" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="411,479 398,483 411,487" stroke="#0000ff" stroke-width="1"/>
+   <text x="741" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="461" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="461" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transient_Period</text>
+   <path d="M439,265 L464,265 A8,8 0 0,0 472,257 L472,213 A8,8 0 0,0 464,205 L421,205 A8,8 0 0,0 413,213 L413,244" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="409,230 413,244 417,230" stroke="#0000ff" stroke-width="1"/>
+   <text x="455" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="410" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="410" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Workflow</text>
+   <path d="M854,325 L886,325 A8,8 0 0,0 894,317 L894,282 A8,8 0 0,0 886,274 L844,274 A8,8 0 0,0 836,282 L836,300" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="832,286 836,300 840,286" stroke="#0000ff" stroke-width="1"/>
+   <text x="871" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="835" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="835" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Activity</text>
+   <path d="M749,300 L749,275 A8,8 0 0,0 741,267 L700,267 A8,8 0 0,0 692,275 L692,308 A8,8 0 0,0 700,316 L724,316" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="711,320 724,316 711,312" stroke="#0000ff" stroke-width="1"/>
+   <text x="730" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="674" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="674" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fulfilled_Activity</text>
+   <polyline fill="none" points="906,631 906,464 848,464 848,403" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="852,417 848,403 844,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="888" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="881" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="881" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Id</text>
+   <polyline fill="none" points="724,355 439,355" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="453,351 439,355 453,359" stroke="#0000ff" stroke-width="1"/>
+   <text x="710" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="496" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="496" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Template</text>
+   <polyline fill="none" points="792,530 792,403" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="792,403 799,417 785,417" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="307" y="244" fill="#80ff80" width="132" height="124" stroke="#0000ff" stroke-width="1"/>
+   <text x="373" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Template</text>
+   <line x1="307" x2="439" y1="261" y2="261" stroke="#0000ff" stroke-width="1"/>
+   <text x="312" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Command_Arg_String</text>
+   <text x="312" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Expected_Duration</text>
+   <text x="312" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Order_In_Superworkflow</text>
+   <text x="312" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Goal</text>
+   <text x="312" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Supplier_Name</text>
+   <text x="312" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Supplier_Product_Name</text>
+   <text x="312" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Supplier_Product_Version</text>
+   <text x="312" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Workstep_Flag</text>
+   <rect x="829" y="631" fill="#80ffff" width="99" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="878" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Remark</text>
+   <line x1="829" x2="928" y1="648" y2="648" stroke="#0000ff" stroke-width="1"/>
+   <text x="834" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <text x="834" y="671" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="834" y="684" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="542" y="615" rx="11" ry="11" fill="#ffffff" width="258" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="673" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="546" y="638" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="546" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Activity</text>
+   <text x="546" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Activity_Template and Activity Structure</text>
+   <text x="546" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="800" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="546" y="698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="542" x2="800" y1="690" y2="690" stroke="#0000ff" stroke-width="1"/>
+   <line x1="542" x2="800" y1="675" y2="675" stroke="#0000ff" stroke-width="1"/>
+   <line x1="542" x2="800" y1="660" y2="660" stroke="#0000ff" stroke-width="1"/>
+   <line x1="542" x2="800" y1="645" y2="645" stroke="#0000ff" stroke-width="1"/>
+   <line x1="542" x2="800" y1="630" y2="630" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#ffffff" points="485,15 485,205 888,205 888,25 878,15" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <line x1="888" x2="878" y1="25" y2="25" stroke="#0000ff" stroke-width="1"/>
+   <line x1="878" x2="878" y1="25" y2="15" stroke="#0000ff" stroke-width="1"/>
+   <text x="494" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hierarchy is evident on both the workflow/pattern side, and on the </text>
+   <text x="494" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">activity/activation side. That is, a workflow can be defined in terms of </text>
+   <text x="494" y="88" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">subworkflows, and activities can consist of subactivities.</text>
+   <text x="494" y="98" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'"> </text>
+   <text x="494" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">An activity may also be related to another activity as the fulfillment of that </text>
+   <text x="494" y="118" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">activity, as when a well drilling operation executes, or is the fulfillment of a well </text>
+   <text x="494" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">planning activity.</text>
+   <text x="494" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'"> </text>
+   <text x="494" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">All entities in the Activity model are subtypes of Entity unless otherwise indicated;</text>
+   <text x="494" y="158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'"> an example is Generic_Activity, which is a subtype of Activity.</text>
+   <rect x="724" y="300" fill="#80ffff" width="130" height="103" stroke="#0000ff" stroke-width="1"/>
+   <text x="789" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="850" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="724" x2="854" y1="332" y2="332" stroke="#0000ff" stroke-width="1"/>
+   <text x="729" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="729" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="729" y="368" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="729" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="729" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="729" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <rect x="79" y="37" fill="#ffff80" width="185" height="252" stroke="#0000ff" stroke-width="1"/>
+   <text x="171" y="48" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meta_Entity</text>
+   <line x1="79" x2="264" y1="54" y2="54" stroke="#0000ff" stroke-width="1"/>
+   <text x="83" y="64" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity</text>
+   <text x="83" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Completion_Date</text>
+   <text x="83" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Description</text>
+   <text x="83" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity_Scope</text>
+   <text x="83" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity_Type</text>
+   <text x="83" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Events</text>
+   <text x="83" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final</text>
+   <text x="83" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Generate</text>
+   <text x="83" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Instantiable</text>
+   <text x="83" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">License</text>
+   <text x="83" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Merge</text>
+   <text x="83" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Modify_Date</text>
+   <text x="83" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="83" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Parent</text>
+   <text x="83" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Submodel</text>
+   <text x="83" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Secured</text>
+   <text x="83" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Type_Count</text>
+   <image x="79" y="279" width="10" height="10" xlink:href="Acti1_svg_Files/svg_bitmap1.png"/>
+   <polygon fill="#ffffff" points="15,521 15,670 532,670 532,530 523,521" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <line x1="532" x2="523" y1="530" y2="530" stroke="#0000ff" stroke-width="1"/>
+   <line x1="523" x2="523" y1="530" y2="521" stroke="#0000ff" stroke-width="1"/>
+   <text x="25" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">The abstract (i.e. for which there is no database table) Activity has a significant number of concrete (i.e. </text>
+   <text x="25" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">for which there is a dedicated database table) subtypes. This tree of subtypes is indicated by the blue </text>
+   <text x="25" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">triangle under Activity. These inherit all the behavior and attributes of Activity, but typically go on to </text>
+   <text x="25" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">define other data members and associations with specific types of entities using standard Seabed </text>
+   <text x="25" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">association mechanisms.</text>
+   <text x="25" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'"> </text>
+   <text x="25" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">A distinguished concrete subtype called Generic_Activity is provided for any uses of Activity which require </text>
+   <text x="25" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">a concrete database table, but do not need further subtyping to add additional attributes and </text>
+   <text x="25" y="618" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">associations.</text>
+   <rect x="296" y="459" fill="#ffff80" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="347" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Transient_Period</text>
+   <line x1="296" x2="398" y1="476" y2="476" stroke="#0000ff" stroke-width="1"/>
+   <image x="296" y="497" width="10" height="10" xlink:href="Acti1_svg_Files/svg_bitmap1.png"/>
+   <rect x="745" y="530" fill="#80ffff" width="85" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="787" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Activity</text>
+   <line x1="745" x2="830" y1="547" y2="547" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="557" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+</svg>

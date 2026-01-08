@@ -1,0 +1,755 @@
+<HTML>
+<HEAD><TITLE>Entity R_UNIT in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">R_Unit</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>R_Unit</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Symbols and conversion factors for all allowed units of measure in RP66, such as m, ft, gm, sec, etc. 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="reference/WebHelp/index.htm">Reference</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Reference
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE.html">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY.html">Reference_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY_PARENT.html">Reference_Entity_Parent</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+1 = use without restriction. 0 = avoid use - the value has been deprecated and may be removed in a later release. 
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A textual definition of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The spelled-out name of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Offset">Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Offset for unit conversion
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Scale">Scale</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Scale factor for unit conversion
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Standard_Form">Standard_Form</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Complete Unit Expression
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Unit_Dimension_Code">Unit_Dimension_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html">R_Unit_Dimension</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Dimension to which this unit applies
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Elevation_Unit</A></TD>
+   <TD>
+The identifier of the unit of measure in which the original elevation is expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Linear_Unit</A></TD>
+   <TD>
+The unit of measurement on a plane or a projected coordinate system, often meters or feet. (ESRI GIS Dictionary)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html">Corrected_Prod_Volume</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html#_COLUMNS_">Temperature_Base_UOM</A></TD>
+   <TD>
+The Unit of Measure associated with the Temperature Base
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html">Corrected_Prod_Volume</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html#_COLUMNS_">Pressure_Base_UOM</A></TD>
+   <TD>
+The Unit of Measure associated with the Pressure Base
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html">Geophysical_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html#_COLUMNS_">Length_OUOM</A></TD>
+   <TD>
+The unit in which the length measurements in the tape or file are given. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html">Geophysical_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html#_COLUMNS_">Time_OUOM</A></TD>
+   <TD>
+The unit in which the time measurements are given in the original tape or file. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_INDEXED_PARAMETER.html">Indexed_Parameter</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_INDEXED_PARAMETER.html#_COLUMNS_">Index_UOM</A></TD>
+   <TD>
+The unit of measure for the index.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT.html">Land_Agreement</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT.html#_COLUMNS_">Agreement_Areal_Extent_OUOM</A></TD>
+   <TD>
+The identifier of the original unit of measure (OUOM) (for example, acre or hectare) for the areal extent.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html">Land_Description</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html#_COLUMNS_">Areal_Extent_OUOM</A></TD>
+   <TD>
+The identifier of the original unit of measure (OUOM) (for example, acre or hectare) for the areal extent.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE_BID.html">Land_Sale_Bid</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_SALE_BID.html#_COLUMNS_">Bid_Per_Unit_UOM</A></TD>
+   <TD>
+The unit of measure in which the Bid_Amount_Per_Unit is expressed.  For example per hectare, per acre, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL.html">Log_Channel</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL.html#_COLUMNS_">Property_UOM</A></TD>
+   <TD>
+The unit for the measurement as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Index_UOM</A></TD>
+   <TD>
+The unit for the index axis as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_INVENTORY.html">Material_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MATERIAL_INVENTORY.html#_COLUMNS_">UOM</A></TD>
+   <TD>
+The unit measurement of the material (e.g. pounds, kg, gallon)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG.html">Measurement_Tag</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG.html#_COLUMNS_">Measurement_Tag_UOM</A></TD>
+   <TD>
+The unit of measure in which the value for the measurement tag is stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION.html">Obligation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION.html#_COLUMNS_">Obligation_Duration_UOM</A></TD>
+   <TD>
+The unit in which the Obligation_Duration value is expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_1_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_1_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_7_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_7_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_6_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_6_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_5_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_5_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_4_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_4_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_10_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_10_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_9_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_9_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_8_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_8_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_11_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_11_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_2_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_2_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html">PVT_Curve_Data</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PVT_CURVE_DATA.html#_COLUMNS_">Property_3_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_3_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html">Production_Header</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html#_COLUMNS_">Tubing_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the tubing choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html">Production_Header</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html#_COLUMNS_">Casing_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the casing choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_COORDINATE_REF_SYSTEM.html">R_Coordinate_Ref_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_COORDINATE_REF_SYSTEM.html#_COLUMNS_">Linear_Unit</A></TD>
+   <TD>
+The unit of measurement on a plane or a projected coordinate system, often meters or feet. (ESRI GIS Dictionary)
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_LAB_PROCEDURE_CONDITION.html">R_Lab_Procedure_Condition</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_LAB_PROCEDURE_CONDITION.html#_COLUMNS_">Default_UOM</A></TD>
+   <TD>
+The identifier of the unit of measure in which the lab procedure condition is normally measured such as kilograms, degrees Celsius, etc. This is the default value but the actual unit of measure for a given lab procedure condition is stored with the lab procedure condition itself.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_TAG_CAT.html">R_Measurement_Tag_Cat</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_TAG_CAT.html#_COLUMNS_">Measurement_Tag_UOM</A></TD>
+   <TD>
+The unit of measure in which the value for the measurement tag is stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PACKAGING.html">R_Packaging</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_PACKAGING.html#_COLUMNS_">Package_UOM</A></TD>
+   <TD>
+The unit of measure for the amount of package.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html">R_Tubular_Cat</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html#_COLUMNS_">Nom_Linear_Weight_UOM</A></TD>
+   <TD>
+The unit of measure associated with the Nominal Linear Weight
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html">R_Tubular_Cat</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html#_COLUMNS_">Nom_Outside_Diameter_UOM</A></TD>
+   <TD>
+The unit of measure associated with the Nominal Outside Diameter
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html">R_Tubular_Cat</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_CAT.html#_COLUMNS_">Nom_Inside_Diameter_UOM</A></TD>
+   <TD>
+The unit of measure associated with the Nominal Inside Diameter
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_ALIAS.html">R_Unit_Alias</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_UNIT_ALIAS.html#_COLUMNS_">Standard_Form</A></TD>
+   <TD>
+Standard Form (RP66) of the Unit
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_ASSIGNMENT.html">R_Unit_Assignment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_UNIT_ASSIGNMENT.html#_COLUMNS_">Unit_Code</A></TD>
+   <TD>
+Unit Symbol assigned to the Unit Measurement in the specified Unit System
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE.html">Rate_Schedule</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE.html#_COLUMNS_">Basis_UOM</A></TD>
+   <TD>
+The unit in which the values in Basis_High_Value and Basis_Low_Value are expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_DETAIL.html">Rate_Schedule_Detail</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_DETAIL.html#_COLUMNS_">Rate_Amount_UOM</A></TD>
+   <TD>
+The unit in which the Rate_Amount is stored.  I.e., percentage, per hectare, per km, per acre, etc.  If no value is stored in Rate_Amount_UOM, then the rate amount is a flat amount.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVE_QTY.html">Reserve_Qty</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESERVE_QTY.html#_COLUMNS_">Reserve_Qty_UOM</A></TD>
+   <TD>
+The identifier of the unit of measure in which all the reserve quantities are expressed. Reserve quantities are typically expressed in units of mass, or volume, or volume of oil equivalent (VOE).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS_CONDITION.html">SCAL_Analysis_Condition</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS_CONDITION.html#_COLUMNS_">Analysis_Condition_UOM</A></TD>
+   <TD>
+The unit of measure in which the Analysis_Condition_Value_String is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS_RESULT.html">SCAL_Analysis_Result</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS_RESULT.html#_COLUMNS_">SCAL_Property_UOM</A></TD>
+   <TD>
+The unit of measure in which the SCAL_Property_Value_String value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_4_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_4_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_3_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_3_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_2_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_2_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_5_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_5_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_6_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_6_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html">SCAL_Curve_Data_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_CURVE_DATA_SET.html#_COLUMNS_">Property_1_UOM</A></TD>
+   <TD>
+The unit of measure in which the Property_1_Value value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SAMPLE_PREP_CONDITION.html">Sample_Prep_Condition</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SAMPLE_PREP_CONDITION.html#_COLUMNS_">Prep_Condition_UOM</A></TD>
+   <TD>
+The unit of measure in which the Prep_Condition_Value_String value is specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html">Seismic_Dataset</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html#_COLUMNS_">Domain_Unit</A></TD>
+   <TD>
+The unit of measurement for the domain of the dataset. The values for the sample attributes First_Sample_Offset and Sample_Interval must be expressed in the unit of measurement specified here.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WG_GEOPHYSICAL_INVENTORY.html">WG_Geophysical_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WG_GEOPHYSICAL_INVENTORY.html#_COLUMNS_">Linear_Unit</A></TD>
+   <TD>
+The unit of measurement on a plane or a projected coordinate system, often meters or feet. (ESRI GIS Dictionary)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WG_SEISMIC_ENTLMNT_ITEM.html">WG_Seismic_Entlmnt_Item</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WG_SEISMIC_ENTLMNT_ITEM.html#_COLUMNS_">Item_Size_UOM</A></TD>
+   <TD>
+The unit of measure for the size of the entitlement  item. If the item is a line the unit of measure must be a unit of length. If the item is a license (described by a polygon) the unit of measure must be a unit of area.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WS_FLUID_ADDITIVE_USED.html">WS_Fluid_Additive_Used</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WS_FLUID_ADDITIVE_USED.html#_COLUMNS_">Concentration_UOM</A></TD>
+   <TD>
+The unit of measure for the concentration
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Tubing_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the tubing choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Casing_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the casing choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Bottom_Hole_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the bottom hole choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Separator_Choke_Size_UOM</A></TD>
+   <TD>
+The unit of measure in which the separator choke will be stored.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html#_COLUMNS_">Unit_Dimension_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html">R_Unit_Dimension</A></TD>
+   <TD> 
+Dimension to which this unit applies
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

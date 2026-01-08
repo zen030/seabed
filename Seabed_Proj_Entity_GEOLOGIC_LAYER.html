@@ -1,0 +1,631 @@
+<HTML>
+<HEAD><TITLE>Entity GEOLOGIC_LAYER in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Geologic_Layer</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Geologic_Layer</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A three-dimensional geologic feature. 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="geology/WebHelp/index.htm">Geology</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_FEATURE.html">Geologic_Feature</A> 
+, 
+<A HREF="Seabed_Proj_Entity_FEATURE.html">Feature</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_FACIES.html">Geologic_Facies</A> 
+, 
+<A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_LAYER.html">Stratigraphic_Layer</A> 
+</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Base_Strat_Surface_Id">Base_Strat_Surface_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the unique identifier of the base bounding surface.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Color">Default_Color</A></TD>
+   <TD><A Name="COLOR_RGB">COLOR_RGB</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Default color to be used when rendering this geologic feature.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fauna">Fauna</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FAUNA.html">R_Fauna</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The fauna found in this geologic layer.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Field_Id">Field_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html">Field</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Association between Field and Geologic_Layer
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Geologic_Age">Geologic_Age</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Geologic_Time<BR>Ma</TD>
+   <TD>
+The minimum geologic age of the feature in millions of years.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Geologic_Age_Duration">Geologic_Age_Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Geologic_Time<BR>Ma</TD>
+   <TD>
+The duration of the geologic event.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Hydrocarbon_System_Role">Hydrocarbon_System_Role</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The characteristic role this geologic unit portrays in hydrocarbon system.  The roles include, source, carrier,  reservoir, seal or combination. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lithologic_Description">Lithologic_Description</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A free text description of the lithology or mix of  assorted Lithology contained in this layer.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Primary_Lithology">Primary_Lithology</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The primary lithology that defines this Geologic Layer. An example is Chalk for the Austin Chalk Formation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Standard_Layer_Name">Standard_Layer_Name</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GEOLOGIC_LAYER.html">R_Geologic_Layer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The standard or formal geologic layer name.  For lithostratigraphy this will be the identifier of the formation name. An  example is Austin for the Austin Chalk Formation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sub_Type">Sub_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Sub type of Geologic_Layer
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Top_Strat_Surface_Id">Top_Strat_Surface_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the unique identifier of the top bounding surface.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Type_Locality_Id">Type_Locality_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A type locality is the place where the geologic layer is best known or most clearly defined.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_RESULT.html">Borehole_Seismic_Result</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_RESULT.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The layer to which the velocity results applies.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+Geologic layer which is intersected by the borehole across this borehole zone.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER_PARM.html">Geologic_Layer_Parm</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER_PARM.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The unique identifier of the layer to which the parameter or property applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER_TIME.html">Geologic_Layer_Time</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER_TIME.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The geologic layer related to a geochronologic time.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_KICK.html">Kick</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_KICK.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The geologic layer where the kick occurred.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_ZONE.html">Land_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_ZONE.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The identifier of a geologic layer.  If a land zone is described in terms of a named formation or zone, this can be used to store the reference to it.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_ZONE_SUBSTANCE.html">Land_Zone_Substance</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_ZONE_SUBSTANCE.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The identifier of a geologic layer.  If a zone is described in terms of a named formation or zone, this can be used to store the reference to it.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_COLUMN_ASSEMBLY.html">Layer_Column_Assembly</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_COLUMN_ASSEMBLY.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The layer occurring in these Strat columns
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_COMPOSITE.html">Layer_Composite</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_COMPOSITE.html#_COLUMNS_">Sub_Layer</A></TD>
+   <TD>
+A layer which is part of another layer.  This is the part fraction of the whole-part relationship.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_COMPOSITE.html">Layer_Composite</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_COMPOSITE.html#_COLUMNS_">Super_Layer</A></TD>
+   <TD>
+A layer which has other layers as parts. This is the whole portion of the whole-part relationship.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_EVENT_ENVIRONMENT.html">Layer_Event_Environment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_EVENT_ENVIRONMENT.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The unique identifier of the geologic layer that was part of the environment in which the event occurred.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_SYNONYM.html">Layer_Synonym</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_SYNONYM.html#_COLUMNS_">Geologic_Layer_Synonym</A></TD>
+   <TD>
+A layer alias which is the same meaning as the key layer, but which has a different name.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAYER_SYNONYM.html">Layer_Synonym</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAYER_SYNONYM.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The primary layer which is the same as another layer with a different name.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY.html">Lithology</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGY.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The geologic layer associated with this lithology.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PALEONTOLOGY.html">Paleontology</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PALEONTOLOGY.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The name of layer pertaining to this paleontology.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_FLUID_FEATURE.html">Rock_Fluid_Feature</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ROCK_FLUID_FEATURE.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The stratigraphic layer that contains this reservoir or aquifer.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_STRATIGRAPHY.html">Rock_Sample_Stratigraphy</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_STRATIGRAPHY.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+Name of layer penetrated by the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html">Spatial_Correlation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+Only pairs of points that belong to this facies will be used in the variogram calculation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_STYLOLITE.html">Stylolite</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_STYLOLITE.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The geologic layer to which to this stylolite belongs.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_INTERPRETATION.html">Well_Test_Interpretation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_INTERPRETATION.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD>
+The layer that was targeted during the well test.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Type_Locality</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD> 
+A type locality is the place where the geologic layer is best known or most clearly defined.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_GEOLOGIC_LAYER.html#_COLUMNS_">Standard_Layer_Name</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GEOLOGIC_LAYER.html">R_Geologic_Layer</A></TD>
+   <TD> 
+The standard or formal geologic layer name.  For lithostratigraphy this will be the identifier of the formation name. An example is Austin for the Austin Chalk Formation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html#_COLUMNS_">Primary_Lithology</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD> 
+The primary lithology that defines this Geologic Layer. An example is Chalk for the Austin Chalk Formation.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html#_COLUMNS_">Top_Strat_Surface</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD> 
+Reference to the unique identifier of the top bounding surface.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_FAUNA.html#_COLUMNS_">Fauna</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FAUNA.html">R_Fauna</A></TD>
+   <TD> 
+The fauna found in this geologic layer.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html#_COLUMNS_">Base_Strat_Surface</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_STRATIGRAPHIC_SURFACE.html">Stratigraphic_Surface</A></TD>
+   <TD> 
+Reference to the unique identifier of the base bounding surface.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html#_COLUMNS_">Field</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html">Field</A></TD>
+   <TD> 
+Association between Field and Geologic_Layer
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

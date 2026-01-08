@@ -1,0 +1,603 @@
+<HTML>
+<HEAD><TITLE>Entity SAMPLE_SHOW_DESC in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Sample_Show_Desc</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Sample_Show_Desc</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>An observation, made from a rock sample, of migrated hydrocarbons.  It is usually observed as a visual stain, solvent  fluorescence when viewed with an ultraviolet light, or as an odor. Multiple sample show descriptions can be specified for  a single rock sample as: 1)  multiple depth intervals within a rock sample, 2)  multiple authors can enter descriptions of  the same depth interval within a rock sample, and 3)  one author can enter multiple descriptions of the same depth  interval within a rock sample.  
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="rock_sample_description/WebHelp/index.htm">Rock_Sample_Description</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Author">Author</A></TD>
+   <TD><A Name="USER_NAME">USER_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The author of the show description.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cut_Desc">Cut_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free form text that describes the visual response of a solvent wet sample examined under white light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cut_Fluorescence_Color">Cut_Fluorescence_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the color of the hydrocarbon fluorescence observed on a sample immersed in solvent.  Example  values are; WHITE, PALE BLUE, GOLD, YELLOW, and NONE. Mineral fluorescence is reported as NONE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cut_Fluorescence_Desc">Cut_Fluorescence_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free form text that describes the visual response of a solvent wet sample examined under ultraviolet light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cut_Fluorescence_Intensity">Cut_Fluorescence_Intensity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html">R_Fluorescence_Intensity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The fluorescence intensity level observed during examination under ultraviolet light with the application of an organic  solvent like carbon tetra-chloride.  Examples include, BRIGHT, DULL, PALE and  NONE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluorescence_Percent">Fluorescence_Percent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The percent of hydrocarbon fluorescence visible relative to the complete sample when viewed under ultraviolet light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lithology_Id">Lithology_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY.html">Lithology</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The description of the show used in the description of lithology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nat_Fluorescence_Color">Nat_Fluorescence_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the color of the hydrocarbon fluorescence observed on a dry sample surface.  Example values  are; White, Pale Blue, Gold, Yellow, and None. Mineral fluorescence is reported as None.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nat_Fluorescence_Desc">Nat_Fluorescence_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free form text that describes the visual response of a dry sample examined under ultraviolet light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nat_Fluorescence_Intensity">Nat_Fluorescence_Intensity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html">R_Fluorescence_Intensity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The fluorescence intensity level observed during examination under ultraviolet light on a dry sample surface.  Examples  include, BRIGHT, DULL, PALE and  NONE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Odor_Desc">Odor_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text comments that describe the nature and strength of hydrocarbon odor on a sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Sample_Id">Rock_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A number that uniquely identifies the rock sample on which a show was observed.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_Show_Desc_Date">Sample_Show_Desc_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which the sample show was described.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Abundance">Show_Abundance</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_ABUNDANCE.html">R_Show_Abundance</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the show abundance descriptor.  Show abundance describes the frequency of the show.  Examples include  ABUNDANT, COMMON, NO SHOWS and TRACE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Show_Desc">Show_Desc</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text comments to store remarks about a show.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Distribution">Show_Distribution</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_DISTRIBUTION.html">R_Show_Distribution</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the observed show distribution.  Show distribution describes the geometry of a show.  Examples include  SOLID, SPOTTY, STREAKY and NONE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Show_Flow_Rate">Show_Flow_Rate</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_FLOW_RATE.html">R_Show_Flow_Rate</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the observed show flow rate.  A show flow rate describes the reactivity of solvents with rock sample  hydrocarbons.  Examples include BLEEDING, DEAD OIL, LIVE SHOW, STREAMING and BLOOMING
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Interval_Base_Depth">Show_Interval_Base_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Base depth of the sample show observation, as measured by its original acquisition method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Show_Interval_Top_Depth">Show_Interval_Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Top depth of the sample show observation, as measured by its original acquisition method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Length">Show_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The length of cored interval that exhibits the indicated quality and type of show.  This length should equal the  difference between the show interval top and base depth measurements.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Show_Quality">Show_Quality</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_QUALITY.html">R_Show_Quality</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the visual estimation of the quality of the show.  A show quality describes the value or worth of the show.  Examples include GOOD, FAIR, WEAK and NONE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Type">Show_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW.html">R_Show</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the type of observed show.  A show type describes the expected source of hydrocarbons observed in the show.  Examples include OIL, GAS OIL, NONE, COAL and GAS.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Solvent_Cut_Color">Solvent_Cut_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The color of the solvent observed under white light after reaction with the sample. Example values are; Black, Coffee,  Tea, Straw Yellow and Pale Yellow. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Stain_Desc">Stain_Desc</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free form text that describes the visual response of a dry sample examined under white light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Stain_Percent">Stain_Percent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The percent of hydrocarbon fluorescence visible relative to the complete sample when viewed under white light.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_FLOW_RATE.html#_COLUMNS_">Show_Flow_Rate</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_FLOW_RATE.html">R_Show_Flow_Rate</A></TD>
+   <TD> 
+The name of the observed show flow rate.  A show flow rate describes the reactivity of solvents with rock sample hydrocarbons.  Examples include BLEEDING, DEAD OIL, LIVE SHOW, STREAMING and BLOOMING
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_QUALITY.html#_COLUMNS_">Show_Quality</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_QUALITY.html">R_Show_Quality</A></TD>
+   <TD> 
+The name of the visual estimation of the quality of the show.  A show quality describes the value or worth of the show. Examples include GOOD, FAIR, WEAK and NONE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_DISTRIBUTION.html#_COLUMNS_">Show_Distribution</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_DISTRIBUTION.html">R_Show_Distribution</A></TD>
+   <TD> 
+The name of the observed show distribution.  Show distribution describes the geometry of a show.  Examples include SOLID, SPOTTY, STREAKY and NONE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_ABUNDANCE.html#_COLUMNS_">Show_Abundance</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW_ABUNDANCE.html">R_Show_Abundance</A></TD>
+   <TD> 
+The name of the show abundance descriptor.  Show abundance describes the frequency of the show.  Examples include ABUNDANT, COMMON, NO SHOWS and TRACE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW.html#_COLUMNS_">Show_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SHOW.html">R_Show</A></TD>
+   <TD> 
+The name of the type of observed show.  A show type describes the expected source of hydrocarbons observed in the show. Examples include OIL, GAS OIL, NONE, COAL and GAS.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html#_COLUMNS_">Rock_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD> 
+A number that uniquely identifies the rock sample on which a show was observed.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html#_COLUMNS_">Cut_Fluorescence_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD> 
+A value that represents the color of the hydrocarbon fluorescence observed on a sample immersed in solvent.  Example values are; WHITE, PALE BLUE, GOLD, YELLOW, and NONE. Mineral fluorescence is reported as NONE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html#_COLUMNS_">Cut_Fluorescence_Intensity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html">R_Fluorescence_Intensity</A></TD>
+   <TD> 
+The fluorescence intensity level observed during examination under ultraviolet light with the application of an organic solvent like carbon tetra-chloride.  Examples include, BRIGHT, DULL, PALE and  NONE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY.html#_COLUMNS_">Lithology</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY.html">Lithology</A></TD>
+   <TD> 
+The description of the show used in the description of lithology.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html#_COLUMNS_">Nat_Fluorescence_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD> 
+A value that represents the color of the hydrocarbon fluorescence observed on a dry sample surface.  Example values are; White, Pale Blue, Gold, Yellow, and None. Mineral fluorescence is reported as None.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html#_COLUMNS_">Nat_Fluorescence_Intensity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUORESCENCE_INTENSITY.html">R_Fluorescence_Intensity</A></TD>
+   <TD> 
+The fluorescence intensity level observed during examination under ultraviolet light on a dry sample surface.  Examples include, BRIGHT, DULL, PALE and  NONE.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html#_COLUMNS_">Solvent_Cut_Color</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_SHOW_COLOR.html">R_Sample_Show_Color</A></TD>
+   <TD> 
+The color of the solvent observed under white light after reaction with the sample. Example values are; Black, Coffee, Tea, Straw Yellow and Pale Yellow. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

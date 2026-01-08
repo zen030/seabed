@@ -1,0 +1,102 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Generic_Act_Fac_Invl</title>
+</head>
+
+<body>
+  <h2>Generic_Act_Fac_Invl</h2>
+
+  <p>This view allows you to specify any facility as having an "involvement" with any activity. In this example, you want to specify that the Well_Test_Stage activity had an involvement of type "Utilization" with the Separator facility. This is also where you specify the temperature and pressure of the separator during the well test.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="624" cellspacing='0' cellpadding="1">
+    <tr valign="top">
+      <td width="8.48%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="17.09%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Activity_Tbl</font></p>
+      </td>
+
+      <td width="10.26%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Activity_Id</font></p>
+      </td>
+
+      <td width="10.35%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Activity_Role</font></p>
+      </td>
+
+      <td width="10.45%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Facility_Tbl</font></p>
+      </td>
+
+      <td width="10.67%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Facility_<br>
+        Id</font></p>
+      </td>
+
+      <td width="10.58%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Facility_Role</font></p>
+      </td>
+
+      <td width="10.58%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Temper-ature</font></p>
+      </td>
+
+      <td width="11.54%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Pressure</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.48%" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">105645</p>
+      </td>
+
+      <td width="17.09%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Well_Test_Stage</p>
+      </td>
+
+      <td width="10.26%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">105987</p>
+      </td>
+
+      <td width="10.35%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Utilization</p>
+      </td>
+
+      <td width="10.45%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Separator</p>
+      </td>
+
+      <td width="10.67%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">104888</p>
+      </td>
+
+      <td width="10.58%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Separator</p>
+      </td>
+
+      <td width="10.58%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">68.2</p>
+      </td>
+
+      <td width="11.54%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">11.3</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, you should populate the Well_Test_Fluid_Recovery view to specify the amount of the individual materials recovered. The Well_Test_Fluid_Recovery view stores data about a flow amount or flow rate of an <font style="font-style:italic;">individual</font> material recovered or injected during a well test stage. In other words, if a fluid that is recovered during a well test contains oil, water, and gas, there are three well test fluid recovery records � one for oil, one for water, and one for gas.</p>
+</body>
+</html>

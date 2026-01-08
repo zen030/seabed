@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="159mm" xmlns="http://www.w3.org/2000/svg" height="116mm" version="1.1" viewBox="0 0 604 441" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="285,234 285,197 286,197 286,160" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="286,160 292,173 279,173" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="323,244 491,244" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="478,248 491,244 478,240" stroke="#0000ff" stroke-width="1"/>
+   <text x="337" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="436" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="436" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforated_Interval</text>
+   <polyline fill="none" points="287,378 287,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="291,285 287,272 283,285" stroke="#0000ff" stroke-width="1"/>
+   <text x="269" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="345" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="345" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gravel_Packing_Activity</text>
+   <polyline fill="none" points="228,378 228,160" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="228,160 235,173 221,173" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="63,272 63,384" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="59,370 63,384 67,370" stroke="#0000ff" stroke-width="1"/>
+   <text x="76" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="42" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="42" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid</text>
+   <polyline fill="none" points="64,234 64,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="68,77 64,63 60,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="50" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="130" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="130" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Pumping_Schedule</text>
+   <polyline fill="none" points="337,102 491,102" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="478,106 491,102 478,98" stroke="#0000ff" stroke-width="1"/>
+   <text x="349" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="436" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="436" y="132" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Section</text>
+   <rect x="241" y="234" fill="#ffffff" width="82" height="38" stroke="#0000ff" stroke-width="1"/>
+   <text x="282" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gravel_Packing</text>
+   <rect x="208" y="44" fill="#ffffff" width="129" height="116" stroke="#0000ff" stroke-width="1"/>
+   <text x="272" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+   <text x="333" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="208" y="150" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="18" y="384" fill="#ffffff" width="75" height="40" stroke="#0000ff" stroke-width="1"/>
+   <text x="55" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Fluid</text>
+   <text x="89" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="18" y="414" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="491" y="223" fill="#ffffff" width="98" height="38" stroke="#0000ff" stroke-width="1"/>
+   <text x="540" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Perforated_Interval</text>
+   <image x="491" y="251" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="491" y="84" fill="#ffffff" width="93" height="39" stroke="#0000ff" stroke-width="1"/>
+   <text x="537" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Section</text>
+   <image x="491" y="113" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="18" y="15" fill="#ffffff" width="163" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="99" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Pumping_Schedule</text>
+   <image x="18" y="53" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="168" y="378" fill="#ffffff" width="185" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="260" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gravel_Packing_Stage</text>
+   <rect x="15" y="234" fill="#ffffff" width="115" height="38" stroke="#0000ff" stroke-width="1"/>
+   <text x="72" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Pumping_Detail</text>
+   <image x="15" y="262" width="10" height="10" xlink:href="Stim2_svg_Files/svg_bitmap1.png"/>
+   <rect x="405" y="331" rx="11" ry="11" fill="#ffffff" width="179" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="496" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="409" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="409" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Stimulation</text>
+   <text x="409" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 Gravel Pack High Level</text>
+   <text x="409" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="584" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="409" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="405" x2="584" y1="406" y2="406" stroke="#0000ff" stroke-width="1"/>
+   <line x1="405" x2="584" y1="391" y2="391" stroke="#0000ff" stroke-width="1"/>
+   <line x1="405" x2="584" y1="376" y2="376" stroke="#0000ff" stroke-width="1"/>
+   <line x1="405" x2="584" y1="361" y2="361" stroke="#0000ff" stroke-width="1"/>
+   <line x1="405" x2="584" y1="346" y2="346" stroke="#0000ff" stroke-width="1"/>
+</svg>

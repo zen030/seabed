@@ -1,0 +1,162 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Examples of Layer and Time Correlations</title>
+</head>
+
+<body>
+  <h2>Examples of Layer and Time Correlations</h2>
+
+  <p>The footprint of the data model used to load the stratigraphic time correlation examples are shown in the Figure 6 below. The physical database will include; R_GEOCHRONOLOGY, GEOLOGIC_LAYER and the cross reference table GEOLOGIC_LAYER_TIME.</p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">6</font> <font style="font-weight:bold;">Layer / Time correlations</font></p>
+
+  <p><img src="../../images/ebx_276449040.gif" border="0" height="196" width="795" alt="images\ebx_276449040.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Reference Scope Data - R_GEOCHRONOLOGY</p>
+
+  <p>Standard geochronologic definitions must exist in order for the geologic time data to be loaded. Out of the box, these are pre-populated with the commonly accepted values. Additions or modifications must be added separately.</p>
+
+  <p><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">7</font> <font style="font-weight:bold;">R_GEOCHRONOLOGY example values</font></p>
+
+  <table width="588" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="9.18%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">CODE<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="8.16%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+
+      <td width="13.27%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">PARENT_<br>
+        UNIT</font></p>
+      </td>
+
+      <td width="13.27%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">INTERVAL_<br>
+        TYPE</font></p>
+      </td>
+
+      <td width="10.35%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">START_TIME</font></p>
+      </td>
+
+      <td width="8.16%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">END_TIME</font></p>
+      </td>
+
+      <td width="15.16%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">DESCRIPTION</font></p>
+      </td>
+
+      <td width="11.22%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ACTIVE_<br>
+        FLAG</font></p>
+      </td>
+
+      <td width="11.22%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">SOURCE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.18%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Danian</p>
+      </td>
+
+      <td width="8.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="13.27%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Paleocene</p>
+      </td>
+
+      <td width="13.27%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Age</p>
+      </td>
+
+      <td width="10.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>66.4</p>
+      </td>
+
+      <td width="8.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>63.6</p>
+      </td>
+
+      <td width="15.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>This is an early Paleocene Age</p>
+      </td>
+
+      <td width="11.22%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="11.22%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>OSDD</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Project Scope Data - GEOLOGIC_LAYER</p>
+
+  <p>GELOGIC_LAYER is the base table for all types of layers, which are implemented as views. Previously described instances for STRATIGRAPHIC_LAYER will be used in this example.</p>
+
+  <p class="Tip-Note-Heading">Project Scope Data - GEOLOGIC_LAYER_TIME</p>
+
+  <p>Geologic_Layer_Time is a cross reference table that resolves the many to many relationship between a geologic layer and the span of time for it�s deposition.</p>
+
+  <p><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">8</font> <font style="font-weight:bold;">GEOLOGIC_LAYER_TIME example values</font></p>
+
+  <table width="408" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="22.27%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ID<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="33.61%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">GEOLOGIC_LAYER_ID</font></p>
+      </td>
+
+      <td width="44.12%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">GEOCHRONOLOGIC_TIME</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="22.27%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100119</p>
+      </td>
+
+      <td width="33.61%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100101</p>
+      </td>
+
+      <td width="44.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Danian</p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="Tip-Note-Heading">Layer/Time Loading Sequence</p>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Valid R_GEOCHRONOLOGY data is provided and loaded at project create time. If additions are needed they must be made to the Data Dictionary.</h2>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>The GEOLOGIC_LAYER instance is loaded in the project area by the user or administrator during the course of their work. If necessary, separate arrangements must be made to share this data across projects.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create an instance of GEOLOGIC_LAYER_TIME with foreign key references to R_GEOCHRONOLOGY for the geologic time interval and to GEOCHRONOLOGIC_LAYER for the specific layer. Repeat as needed to cover the entire span of time needed. Time intervals should be given in the smallest increments known.</p>
+</body>
+</html>

@@ -1,0 +1,821 @@
+<HTML>
+<HEAD><TITLE>Entity LITHOLOGY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Lithology</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Lithology</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A description of the origin, form, composition, and genesis of rock samples.  Both free-text and structured (i.e.,  code-based) descriptions of lithology, fabric, sedimentary structures, digenesis, and visible porosity can be specified.  The description may apply to the rock as a whole or to a rock sample fraction.  All attributes of the description are  considered part of a cohesive narrative.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="rock_sample_description/WebHelp/index.htm">Rock_Sample_Description</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Author">Author</A></TD>
+   <TD><A Name="USER_NAME">USER_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The author of the rock sample description.  The geologist who specified the data in this record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Depositional_Environment">Depositional_Environment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DEPOSITIONAL_ENVIRON.html">R_Depositional_Environ</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the environment of deposition of the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fracture_Condition">Fracture_Condition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_CONDITION.html">R_Fracture_Condition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the fracture condition observed in the rock sample.  A fracture condition is used to describe the fracture  state of a rock sample.  Examples include, CLOSED, OPEN and VUGGY.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fracture_Geometry">Fracture_Geometry</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_GEOMETRY.html">R_Fracture_Geometry</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the fracture geometry observed in the rock sample.  A fracture geometry is used to describe the geometry of  a fracture in a rock sample.  Examples include LINEAR and PLANAR.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fracture_Origin">Fracture_Origin</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_ORIGIN.html">R_Fracture_Origin</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the observed fracture origin.  A fracture origin is used to describe the cause of a fracture in a rock  sample.  Examples include, HYDRAULIC, INDUCED and NATURAL.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Framework_Percent">Framework_Percent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Volume of framework expressed as a percent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Geologic_Layer_Id">Geologic_Layer_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The geologic layer associated with this lithology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Grain_Rounding">Grain_Rounding</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_ROUNDING.html">R_Grain_Rounding</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the grain rounding of the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Grain_Sorting">Grain_Sorting</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SORTING.html">R_Grain_Sorting</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the grain sorting of the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Grain_Sphericity">Grain_Sphericity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SPHERICITY.html">R_Grain_Sphericity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the type of grain sphericity in  the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Litho_Zone_Fraction_Id">Litho_Zone_Fraction_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHO_ZONE_FRACTION.html">Litho_Zone_Fraction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The lithologic zone fraction that these descriptions reference.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lithologic_Log_Id">Lithologic_Log_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html">Lithologic_Log</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The descriptive record of lithology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lithology_Base_Depth">Lithology_Base_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Base depth of a lithology description interval, as measured by its original acquisition method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lithology_Desc_Date">Lithology_Desc_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date when the lithology was described.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lithology_Top_Depth">Lithology_Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Top depth of a lithology description interval, as measured by its original acquisition method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lithology_Type">Lithology_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the predominant lithology of the sample.  Examples include  Sandstone, Shale, Limestone.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Porosity_Length">Porosity_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+A measurement that represents the sum of the visually observable porous interval lengths within this sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Primary_Age">Primary_Age</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Age code for top formation of cored interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Primary_Form">Primary_Form</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Top formation of cored interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Primary_Porosity">Primary_Porosity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html">R_Porosity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the primary type of porosity that was visually observed in this sample.  Example values  are; Intergranular and Fenestral.  Many authors reserve primary porosity types to those related to depositional  processes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rock_Matrix">Rock_Matrix</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ROCK_MATRIX.html">R_Rock_Matrix</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the matrix of the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Matrix_Percent">Rock_Matrix_Percent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Rock matrix volume expressed as a percent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rock_Profile">Rock_Profile</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Identifies the type of rock weathering or borehole profile associated with the particular described interval. Examples  of the rock profiles can be recessive, cliff, etc. (PPDM 3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Pty_Set_Id">Rock_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The rock property set that the lithologic description references.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rock_Sample_Fraction_Id">Rock_Sample_Fraction_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_FRACTION.html">Rock_Sample_Fraction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The rock sample fraction that these descriptions reference.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Sample_Id">Rock_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A number that uniquely identifies the rock sample described by the rock sample description.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_Hardness">Sample_Hardness</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_HARDNESS.html">R_Sample_Hardness</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name the sample hardness that describes this rock sample.  A sample hardness is used to describe the level of  induration of a rock sample.  Examples include, HARD, INDURATED, CONSOLIDATED, FRIABLE and UNCONSOLIDATED.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Secondary_Porosity">Secondary_Porosity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html">R_Porosity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the secondary type of porosity that was visually observed in this sample.  Example values  are; Solution and Fracture.  Many authors reserve secondary porosity types to those related to post-depositional  processes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Solid_Hydrocarbon_Percent">Solid_Hydrocarbon_Percent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Volume of hydrocarbons expressed as a percent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Solid_Hydrocarbon_Type">Solid_Hydrocarbon_Type</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of solid hydrocarbon type such as pyrobitumen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Thin_Bed_Flag">Thin_Bed_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag  indicating if the described interval contains thinner rock intervals. For example, a lithologic interval may be  comprised of interbedded shale and sandstone setting the thin bed indicator to 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_REMARKS.html">Lithology_Remarks</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_COLOR.html">Lithologic_Color</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_COLOR.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The lithology to which the color description applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_DIAGENESIS.html">Lithologic_Diagenesis</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_DIAGENESIS.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The lithologic description of which the description of diagenesis is a part.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_GRAIN_SIZE.html">Lithologic_Grain_Size</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_GRAIN_SIZE.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The lithology to which the grain size description applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_POROSITY.html">Lithologic_Porosity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_POROSITY.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The major rock description of which this porosity description is a part.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_CACO3_GRAINS.html">Lithology_CaCO3_Grains</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_CACO3_GRAINS.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The rock description that these carbonate particles reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_MINERALS.html">Lithology_Minerals</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_MINERALS.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The rock description that these minerals reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_SED_STRUCTURES.html">Lithology_Sed_Structures</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGY_SED_STRUCTURES.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The rock description that these sedimentary structures reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SAMPLE_SHOW_DESC.html">Sample_Show_Desc</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SAMPLE_SHOW_DESC.html#_COLUMNS_">Lithology</A></TD>
+   <TD>
+The description of the show used in the description of lithology.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html#_COLUMNS_">Lithologic_Log</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html">Lithologic_Log</A></TD>
+   <TD> 
+The descriptive record of lithology.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_GEOMETRY.html#_COLUMNS_">Fracture_Geometry</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_GEOMETRY.html">R_Fracture_Geometry</A></TD>
+   <TD> 
+The name of the fracture geometry observed in the rock sample.  A fracture geometry is used to describe the geometry of a fracture in a rock sample.  Examples include LINEAR and PLANAR.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html#_COLUMNS_">Rock_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A></TD>
+   <TD> 
+The rock property set that the lithologic description references.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html#_COLUMNS_">Rock_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD> 
+A number that uniquely identifies the rock sample described by the rock sample description.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_FRACTION.html#_COLUMNS_">Rock_Sample_Fraction</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_FRACTION.html">Rock_Sample_Fraction</A></TD>
+   <TD> 
+The rock sample fraction that these descriptions reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_HARDNESS.html#_COLUMNS_">Sample_Hardness</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SAMPLE_HARDNESS.html">R_Sample_Hardness</A></TD>
+   <TD> 
+The name the sample hardness that describes this rock sample.  A sample hardness is used to describe the level of induration of a rock sample.  Examples include, HARD, INDURATED, CONSOLIDATED, FRIABLE and UNCONSOLIDATED.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html#_COLUMNS_">Secondary_Porosity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html">R_Porosity</A></TD>
+   <TD> 
+A value that represents the secondary type of porosity that was visually observed in this sample.  Example values are; Solution and Fracture.  Many authors reserve secondary porosity types to those related to post-depositional processes.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHO_ZONE_FRACTION.html#_COLUMNS_">Litho_Zone_Fraction</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LITHO_ZONE_FRACTION.html">Litho_Zone_Fraction</A></TD>
+   <TD> 
+The lithologic zone fraction that these descriptions reference.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SORTING.html#_COLUMNS_">Grain_Sorting</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SORTING.html">R_Grain_Sorting</A></TD>
+   <TD> 
+A value that represents the grain sorting of the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_ROUNDING.html#_COLUMNS_">Grain_Rounding</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_ROUNDING.html">R_Grain_Rounding</A></TD>
+   <TD> 
+A value that represents the grain rounding of the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD> 
+The geologic layer associated with this lithology.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_ORIGIN.html#_COLUMNS_">Fracture_Origin</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_ORIGIN.html">R_Fracture_Origin</A></TD>
+   <TD> 
+The name of the observed fracture origin.  A fracture origin is used to describe the cause of a fracture in a rock sample.  Examples include, HYDRAULIC, INDUCED and NATURAL.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html#_COLUMNS_">Primary_Porosity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_POROSITY.html">R_Porosity</A></TD>
+   <TD> 
+A value that represents the primary type of porosity that was visually observed in this sample.  Example values are; Intergranular and Fenestral.  Many authors reserve primary porosity types to those related to depositional processes.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html#_COLUMNS_">Lithology_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD> 
+A value that represents the predominant lithology of the sample.  Examples include  Sandstone, Shale, Limestone.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_ROCK_MATRIX.html#_COLUMNS_">Rock_Matrix</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ROCK_MATRIX.html">R_Rock_Matrix</A></TD>
+   <TD> 
+A value that represents the matrix of the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_DEPOSITIONAL_ENVIRON.html#_COLUMNS_">Depositional_Environment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DEPOSITIONAL_ENVIRON.html">R_Depositional_Environ</A></TD>
+   <TD> 
+A value that represents the environment of deposition of the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_CONDITION.html#_COLUMNS_">Fracture_Condition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FRACTURE_CONDITION.html">R_Fracture_Condition</A></TD>
+   <TD> 
+The name of the fracture condition observed in the rock sample.  A fracture condition is used to describe the fracture state of a rock sample.  Examples include, CLOSED, OPEN and VUGGY.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SPHERICITY.html#_COLUMNS_">Grain_Sphericity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_SPHERICITY.html">R_Grain_Sphericity</A></TD>
+   <TD> 
+A value that represents the type of grain sphericity in  the rock sample.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

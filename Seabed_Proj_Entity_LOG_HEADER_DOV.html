@@ -1,0 +1,493 @@
+<HTML>
+<HEAD><TITLE>Entity LOG_HEADER_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Log_Header_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Log_Header_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. A well log is a record of information about the geological formations that have been drilled through. The Log Header DOV provides basic information about well logs.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Axis_Flag">Axis_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A flag value to indicate if this channel describes a coordinate axes of an array. 1 = Channel is an axis.  0 = Channel is  not an axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Trace_Version">Borehole_Trace_Version</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The system generated sequence for the number of channels with this code loaded to this borehole. This number will not be reused if the channel is deleted. It is not shareable across projects.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Array_Id">Bulk_Array_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the bulk array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Direction">Direction</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Direction attribute specifies the behavior of the signed value of the Index. If this Attribute is  absent, then Index direction is unknown or irrelevant. Options are DECREASING (Index decreases monotonically) or  INCREASING (Index increases monotonically).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Index_Maximum">Index_Maximum</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Specifies the maximum value of the Index Channel.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Index_Minimum">Index_Minimum</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Specifies the minimum value of the Index Channel.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Index_Type">Index_Type</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The index type attribute specifies the type of Index, if present. Typical options include ANGULAR-DRIFT  (Index measures angle about the Vertical Generatrix), BOREHOLE-DEPTH, (Index measures depth along the borehole)  NON-STANDARD (Index is not a standard measurement), RADIAL-DRIFT (Index measures distance from the Vertical Generatrix),  TIME (Index measures elapsed time), VERTICAL-DEPTH (Index measures depth along the Vertical Generatrix).  If index type is  absent, then there is no Index Channel and attributes Direction and Spacing provide the implicit index method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Index_UOM">Index_UOM</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit for the index axis as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Log_Channel_Set_Id">Log_Channel_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the log channel set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Preferred_Flag">Preferred_Flag</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The source of preferred usage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Process_History">Process_History</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Summary of the log channel processing that was applied to this log channel.  Examples are, Edited, Raw,  Composite and Digitized.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rank">Rank</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The rank of a Log_Channel in a Log_Channel_Set
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_Count">Sample_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of valid (not null) data values in the log channel.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sampling_Rate">Sampling_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The Spacing attribute can be used to indicate a constant spacing of the Index. Its value is the signed  difference of the later minus the earlier Index between any (and every) two successive channels of a given set. Thus, the  Spacing Attribute is negative if the Index is decreasing (e.g., an up log) and is positive if the Index is increasing  (e.g., a down log).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Service_Name">Service_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the service associated with the object
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data  technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Trace_Version">Source_Trace_Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The curve version number meaningful to the user or in the exchange file.  This is not the version number  of the acquisition or processing software used to produce or modify the data. 
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Trace_Code">Trace_Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Trace_Maximum">Trace_Maximum</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Maximum value of data
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Trace_Minimum">Trace_Minimum</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Minimum value of data
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Trace_Name">Trace_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Trace_Namespace">Trace_Namespace</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is  considered to be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Unit_Of_Measure">Unit_Of_Measure</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The unit for the measurement as stored in the bulk data or offline on the original tape.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Valid_Channel_Flag">Valid_Channel_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A flag value that states whether or not this instance of the channel is valid.  This allows questionable  data to be preserved for cleanup or validation at a later time.  An example of an invalid channel occurs when incoming  data attempts to load an array with an invalid or missing unit of measure.  The flag value is 1 (TRUE) if the channel is valid and 0 (FALSE) if the channel is invalid by some test.  The default value is 1, stating that the parameter is valid. Error messages or comments addressing invalid parameter data should be made in the Remarks attribute. Invalid channels with AXIS_FLAG = 1 (TRUE) should be rejected at load time and never be added to the database.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the bulk array.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Log_Channel_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the log channel set.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Log_Header_DOV(ID, UBHI, BOREHOLE_NAME, TRACE_NAME, TRACE_CODE, SERVICE_NAME, TRACE_NAMESPACE, UNIT_OF_MEASURE, BOREHOLE_TRACE_VERSION, SOURCE_TRACE_VERSION, PREFERRED_FLAG, AXIS_FLAG, RANK, PROCESS_HISTORY, TRACE_MINIMUM, TRACE_MAXIMUM, VALID_CHANNEL_FLAG, DIRECTION, INDEX_MINIMUM, INDEX_MAXIMUM, INDEX_UOM, SAMPLING_RATE, SAMPLE_COUNT, INDEX_TYPE, SOURCE, REMARKS, INSERT_DATE, INSERT_USER, BULK_ARRAY_ID, BOREHOLE_ID, LOG_CHANNEL_SET_ID) AS select
+  lc.Id                      Id,
+  bh.UBHI                    UBHI,
+  bh.Name                    Borehole_Name,
+  lc.Name                    Trace_Name,
+  lc.Code                    Trace_Code,
+  lr.Name                    Service_Name,
+  lc.Namespace               Trace_Namespace,
+  lc.Property_UOM            Unit_Of_Measure,
+  lc.Borehole_Copy_Number    Borehole_Trace_Version,
+  lc.Version                 Source_Trace_Version,
+  lc.Preferred               Preferred_Flag,
+  lc.Axis_Flag               Axis_Flag,
+ 
+ lc.Rank                    Rank,
+  lc.Process_History_Summary Process_History,
+  lcStat.Min_Value           Trace_Minimum,
+  lcStat.Max_Value           Trace_Maximum,
+  lc.Valid_Channel_Flag      Valid_Channel_Flag,
+  lcSet.Direction	     Direction,
+  lcSet.Index_Min            Index_Minimum,
+  lcSet.Index_Max            Index_Maximum,
+  lcSet.Index_UOM            Index_UOM,
+  lcSet.Spacing              Sampling_Rate,
+  lcStat.Sample_Count        Sample_Count,
+  lcSet.Index_Type           Index_Type,
+  lc.Source                  Source,
+  lc.Remarks                 Remarks,
+  lc.Insert_Date             Insert_Date,
+  lc.Insert_User             Insert_User,
+  lcSet.Bulk_Array_Id        Bulk_Array_Id,
+  bh.Id                      Borehole_Id,
+  lcSet.Id                   Log_Channel_Set_Id
+from
+  borehole bh,
+  log_channel_set lcSet,
+  log_channel lc,
+  log_channel_statistics lcStat,
+  logging_run lr,
+  logging_pass lp
+where bh.id = lcSet.borehole_id
+  and lcSet.id = 
+lc.log_channel_set_id
+  and nvl(lc.Rank, -1) != 1
+  and lc.id = lcStat.log_channel_id (+)
+  and lcSet.log_acq_activity_id = lp.id (+)
+  and lp.logging_run_id = lr.id (+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

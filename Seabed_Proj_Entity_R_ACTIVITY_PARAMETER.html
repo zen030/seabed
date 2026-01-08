@@ -1,0 +1,427 @@
+<HTML>
+<HEAD><TITLE>Entity R_ACTIVITY_PARAMETER in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">R_Activity_Parameter</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>R_Activity_Parameter</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A classification of an activity parameter that, when instantiated, will have an actual value.  For example, a parameter  classification can have an upper limit and lower limit defined for it.  When it is instantiated for a specific activity,  it has an actual value that will fall between that upper and lower limit. 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="activity/WebHelp/index.htm">Activity</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Reference
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE.html">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_REF_PARAMETER_ENTITY.html">Ref_Parameter_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY.html">Reference_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY_PARENT.html">Reference_Entity_Parent</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+1 = use without restriction. 0 = avoid use - the value has been deprecated and may be removed in a later release. 
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Availability">Availability</A></TD>
+   <TD><A Name="OSDD_AVAILABILITY">OSDD_AVAILABILITY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Availability class from Customer Data Delivery Initiative (CDDI)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(16)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Category">Category</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A classification of the parameter indicating the group or category that this parameter is a member of. For example,  logging activities may have parameters associated with log quality control.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Data_Type">Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html">R_Data_Type</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A mnemonic code or abbreviation that defines the data type of the parameter. Examples include boolean, integer, float,  etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Boolean_Value">Default_Boolean_Value</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Provides the expected value for a boolean parameter.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_Integer_Value">Default_Integer_Value</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Provides an expected value for an integer parameter.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Num_Value">Default_Num_Value</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Provides an expected value for a numeric parameter.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_String_Value">Default_String_Value</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Provides an expected value for a string parameter requires a value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A textual definition of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="High_Limit_Incl_Flag">High_Limit_Incl_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+If Y, then the allowable numeric value interval includes the upper limit stored in R_Property.Num_High_Limit.  For use  only when an appropriate domain is not provided, or to further constrain a defined domain interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Initial_Num_Value">Initial_Num_Value</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+An initial numeric value, which can be established by the workflow designer, or overridden through workflow startup  interaction with the operator. The semantics of null are inherited from the database NULL. I.e. to indicate that the value  is null, either do not set an initial value, or explicitly write a NULL to it. See also the Null_Allowed_Flag. If a  parameter associated with a Activity_Template has a NULL initial value, and a Null_Allowed_Flag=N, then both the  Initial_Num_Value, and the Activity_Parameter.Num_Value must be given values at application startup time, e.g. through  interaction.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Initial_Str_Value">Initial_Str_Value</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+An initial string value, which can be established by the workflow designer, or overridden through workflow startup  interaction with the operator.  The semantics of null are inherited from the database NULL. I.e. to indicate that the  value is null, either do not set an initial value, or explicitly write a NULL to it. See also the Null_Allowed_Flag. If a  parameter associated with a Activity_Template has a NULL initial value, and a Null_Allowed_Flag=N, then both the  Initial_Str_Value, and the Activity_Parameter.String_Value must be given values at application startup time, e.g. through  interaction.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Interaction_Help">Interaction_Help</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A short description explaining the use of the parameter in the workflow. Useful for guiding a user through the process  of setting a value for the parameter when needed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Low_Limit_Incl_Flag">Low_Limit_Incl_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+If Y, then the allowable numeric value interval includes the lower limit in R_Property.Num_Low_Limit. For use only when  Seabed does not provide an appropriate domain, or to further constrain a Seabed-defined domain interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The spelled-out name of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Namespace">Namespace</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The company, authority or application that defined or specified the data structure for this parameter and is considered  to be responsible for it. For example, SLB, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Null_Allowed_Flag">Null_Allowed_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Indicates whether the parameter can be set to a null value (i.e. the database NULL value). This controls both workflow  startup and Activity_Parameter objects associated with active activity objects.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Parameter_Domain">Parameter_Domain</A></TD>
+   <TD><A Name="VALUE_DOMAIN_CODE">VALUE_DOMAIN_CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The domain of the parameter. Domain encompasses data type (e.g. float versus string) and optionally value constraints  such as numeric limits or string enumerations. Seabed-provided examples are BIOTURBATION_TYPE, IADC_BIT_CODE,  INTERPOLATION_METHOD, Int32, Float64 and String64. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Property">Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A characteristic of an object that can be measured or described.  Examples include, Acoustic Velocity and Wellbore  Shape.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Unit_Fixed_Flag">Unit_Fixed_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Set by workflow designer to true to constrain the unit of the parameter at application startup to be the initial value  of Activity_Parameter.Num_Value_UOM. If false or absent, Activity_Parameter.Num_Value_UOM can take on any value consistent  with R_Property.Name.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>Many
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PARAMETER_ENUM.html">Activity_Parameter_Enum</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PARAMETER.html">Activity_Parameter</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PARAMETER.html#_COLUMNS_">Parameter_Type</A></TD>
+   <TD>
+The parameter type that classifies this parameter.  In other words, the parameter type that defines the default value, high and low limit values, initial value, value domain, etc. for this parameter.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_WG_ACTIVITY_PARAMETER.html">R_WG_Activity_Parameter</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_WG_ACTIVITY_PARAMETER.html#_COLUMNS_">Activity_Parameter</A></TD>
+   <TD>
+The activity parameter definition that this instance extends
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WG_WORK_ORDER_PARM.html">WG_Work_Order_Parm</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WG_WORK_ORDER_PARM.html#_COLUMNS_">Parameter_Type</A></TD>
+   <TD>
+The definition of the parameter used in the work order process.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html#_COLUMNS_">Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DATA_TYPE.html">R_Data_Type</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="498mm" xmlns="http://www.w3.org/2000/svg" height="556mm" version="1.1" viewBox="0 0 1882 2104" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="823,496 1053,496" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1040,500 1053,496 1040,492" stroke="#0000ff" stroke-width="1"/>
+   <text x="838" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="995" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="995" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Type</text>
+   <polyline fill="none" points="869,1090 1135,1090" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1094 1135,1090 1122,1086" stroke="#0000ff" stroke-width="1"/>
+   <text x="885" y="1082" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1068" y="1104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1068" y="1114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage_Type</text>
+   <polyline fill="none" points="1410,648 823,648" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="836,644 823,648 836,652" stroke="#0000ff" stroke-width="1"/>
+   <text x="1392" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="859" y="628" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="859" y="638" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <polyline fill="none" points="520,1895 308,1895" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="322,1891 308,1895 322,1899" stroke="#0000ff" stroke-width="1"/>
+   <text x="503" y="1908" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="362" y="1874" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="362" y="1884" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_Type</text>
+   <polyline fill="none" points="1410,874 869,874" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="883,870 869,874 883,878" stroke="#0000ff" stroke-width="1"/>
+   <text x="1391" y="891" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="931" y="853" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="931" y="863" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage</text>
+   <polyline fill="none" points="433,892 632,892" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="619,896 632,892 619,888" stroke="#0000ff" stroke-width="1"/>
+   <text x="460" y="888" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="588" y="906" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="588" y="916" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage</text>
+   <polyline fill="none" points="433,934 532,934 532,1042" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="528,1029 532,1042 536,1029" stroke="#0000ff" stroke-width="1"/>
+   <text x="460" y="931" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="498" y="1014" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="498" y="1024" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Trace_Type</text>
+   <polyline fill="none" points="751,773 751,662" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="755,676 751,662 747,676" stroke="#0000ff" stroke-width="1"/>
+   <text x="716" y="760" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="778" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="778" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <polyline fill="none" points="520,1689 295,1689" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="309,1685 295,1689 309,1693" stroke="#0000ff" stroke-width="1"/>
+   <text x="491" y="1698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="366" y="1668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="366" y="1678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Flow_Direction_Code</text>
+   <polyline fill="none" points="823,579 1053,579" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1040,583 1053,579 1040,575" stroke="#0000ff" stroke-width="1"/>
+   <text x="837" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="987" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="987" y="604" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Reason_Code</text>
+   <path d="M1121,496 L1163,496 A8,8 0 0,0 1171,488 L1171,445 A8,8 0 0,0 1163,437 L1111,437 A8,8 0 0,0 1103,445 L1103,472" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1099,459 1103,472 1107,459" stroke="#0000ff" stroke-width="1"/>
+   <text x="1147" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1098" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1098" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Well_Test_Type</text>
+   <polyline fill="none" points="654,1698 753,1698 753,1513" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="757,1526 753,1513 749,1526" stroke="#0000ff" stroke-width="1"/>
+   <text x="681" y="1694" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="797" y="1538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="797" y="1548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage</text>
+   <polyline fill="none" points="406,870 406,622 679,622" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="666,626 679,622 666,618" stroke="#0000ff" stroke-width="1"/>
+   <text x="393" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="640" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="640" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <polyline fill="none" points="344,953 344,1079" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="340,1065 344,1079 348,1065" stroke="#0000ff" stroke-width="1"/>
+   <text x="356" y="966" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="281" y="1045" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="281" y="1055" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Trace_Bulk_Data</text>
+   <polyline fill="none" points="654,1873 869,1873" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="856,1877 869,1873 856,1869" stroke="#0000ff" stroke-width="1"/>
+   <text x="681" y="1869" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="795" y="1891" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="795" y="1901" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Volume_Method_Code</text>
+   <polyline fill="none" points="357,475 357,359" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="361,372 357,359 353,372" stroke="#0000ff" stroke-width="1"/>
+   <text x="344" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="383" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="383" y="392" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="403,487 513,487 513,393" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="517,406 513,393 509,406" stroke="#0000ff" stroke-width="1"/>
+   <text x="431" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="554" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="554" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Completion</text>
+   <polyline fill="none" points="403,524 679,524" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="666,528 679,524 666,520" stroke="#0000ff" stroke-width="1"/>
+   <text x="431" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="640" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="640" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <polyline fill="none" points="403,551 511,551 511,804 632,804" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="619,808 632,804 619,800" stroke="#0000ff" stroke-width="1"/>
+   <text x="433" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="587" y="818" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="587" y="828" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage</text>
+   <polyline fill="none" points="654,1737 1400,1737" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1386,1741 1400,1737 1386,1733" stroke="#0000ff" stroke-width="1"/>
+   <text x="677" y="1729" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1342" y="1754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1342" y="1764" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Utilized_Facility</text>
+   <polyline fill="none" points="1510,1362 1510,1677" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1506,1663 1510,1677 1514,1663" stroke="#0000ff" stroke-width="1"/>
+   <text x="1522" y="1387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1467" y="1645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1467" y="1655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Utilized_Facility</text>
+   <polyline fill="none" points="420,953 420,1578 1425,1578 1425,1677" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1421,1663 1425,1677 1429,1663" stroke="#0000ff" stroke-width="1"/>
+   <text x="434" y="967" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1380" y="1644" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1380" y="1654" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Utilized_Facility</text>
+   <polyline fill="none" points="1481,1798 1481,1892" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1477,1879 1481,1892 1485,1879" stroke="#0000ff" stroke-width="1"/>
+   <text x="1503" y="1819" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="1446" y="1863" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1446" y="1873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Role</text>
+   <polyline fill="none" points="1562,1702 1664,1702 1664,1505" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1668,1519 1664,1505 1660,1519" stroke="#0000ff" stroke-width="1"/>
+   <text x="1590" y="1698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="1685" y="1519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1685" y="1529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="869,1284 1136,1284" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1288 1136,1284 1122,1280" stroke="#0000ff" stroke-width="1"/>
+   <text x="898" y="1277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1044" y="1301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1044" y="1311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bottom_Hole_Choke_Size_UOM</text>
+   <polyline fill="none" points="869,1348 1136,1348" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1352 1136,1348 1122,1344" stroke="#0000ff" stroke-width="1"/>
+   <text x="897" y="1340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1067" y="1361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1067" y="1371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_Choke_Size_UOM</text>
+   <polyline fill="none" points="869,1459 1136,1459" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1463 1136,1459 1122,1455" stroke="#0000ff" stroke-width="1"/>
+   <text x="897" y="1452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1063" y="1473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1063" y="1483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tubing_Choke_Size_UOM</text>
+   <polyline fill="none" points="869,1400 1136,1400" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1404 1136,1400 1122,1396" stroke="#0000ff" stroke-width="1"/>
+   <text x="898" y="1394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1058" y="1416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1058" y="1426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Separator_Choke_Size_UOM</text>
+   <polyline fill="none" points="1621,326 1800,326 1800,430" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1796,417 1800,430 1804,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="1648" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1758" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1758" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <polyline fill="none" points="679,487 614,487 614,393" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="618,406 614,393 610,406" stroke="#0000ff" stroke-width="1"/>
+   <text x="660" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="662" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="662" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Completion_Id</text>
+   <polyline fill="none" points="744,460 744,148 419,148" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="432,144 419,148 432,152" stroke="#0000ff" stroke-width="1"/>
+   <text x="730" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="465" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="465" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="869,1170 1136,1170" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1122,1174 1136,1170 1122,1166" stroke="#0000ff" stroke-width="1"/>
+   <text x="897" y="1167" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1072" y="1184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1072" y="1194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_State_Code</text>
+   <polyline fill="none" points="29,1246 29,1898 191,1898" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="178,1902 191,1898 178,1894" stroke="#0000ff" stroke-width="1"/>
+   <text x="41" y="1271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="141" y="1913" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="141" y="1923" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_Type</text>
+   <polyline fill="none" points="77,1246 77,1798 202,1798" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="188,1802 202,1798 188,1794" stroke="#0000ff" stroke-width="1"/>
+   <text x="88" y="1271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="146" y="1811" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="146" y="1821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_Disposition</text>
+   <polyline fill="none" points="132,1246 132,1690 204,1690" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="191,1694 204,1690 191,1686" stroke="#0000ff" stroke-width="1"/>
+   <text x="143" y="1271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="143" y="1711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="143" y="1721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Flow_Direction_Code</text>
+   <polyline fill="none" points="188,918 313,918" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="313,918 303,923 294,918 303,913" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="217" y="914" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="260" y="936" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="260" y="946" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Trace</text>
+   <polyline fill="none" points="520,1798 298,1798" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="311,1794 298,1798 311,1802" stroke="#0000ff" stroke-width="1"/>
+   <text x="506" y="1811" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="367" y="1779" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="367" y="1789" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_Disposition</text>
+   <polyline fill="none" points="1621,587 1797,587 1797,670" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1793,657 1797,670 1801,657" stroke="#0000ff" stroke-width="1"/>
+   <text x="1648" y="583" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1740" y="652" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1740" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interpretation_Method</text>
+   <polyline fill="none" points="188,631 346,631 346,870" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="342,857 346,870 350,857" stroke="#0000ff" stroke-width="1"/>
+   <text x="216" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="300" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="300" y="849" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Trace</text>
+   <polyline fill="none" points="606,393 1646,1457" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1646,1457 1631,1452 1641,1443" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="294,199 250,199 250,1873" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="246,1860 250,1873 254,1860" stroke="#0000ff" stroke-width="1"/>
+   <text x="266" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="189" y="1855" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="189" y="1865" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Nominal_Prod_Material</text>
+   <polyline fill="none" points="568,312 568,201 419,201" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="432,197 419,201 432,205" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="461" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="461" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="419,197 443,197 443,20 357,20 357,44" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="353,31 357,44 361,31" stroke="#0000ff" stroke-width="1"/>
+   <text x="447" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="312" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="312" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tie_In_Borehole</text>
+   <polyline fill="none" points="1400,1735 357,1735 357,359" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="361,372 357,359 353,372" stroke="#0000ff" stroke-width="1"/>
+   <text x="1371" y="1745" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="394" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="394" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Site_Borehole</text>
+   <polyline fill="none" points="1242,615 1242,561 823,561" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="836,557 823,561 836,565" stroke="#0000ff" stroke-width="1"/>
+   <text x="1228" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="866" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="866" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <rect x="1135" y="1066" fill="#ffff80" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1186" y="1077" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Well_Test_Stage</text>
+   <line x1="1135" x2="1237" y1="1083" y2="1083" stroke="#0000ff" stroke-width="1"/>
+   <rect x="313" y="870" fill="#ffffff" width="120" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="373" y="881" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Trace</text>
+   <line x1="313" x2="433" y1="887" y2="887" stroke="#0000ff" stroke-width="1"/>
+   <text x="317" y="897" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Measured_Depth</text>
+   <text x="317" y="910" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="1053" y="472" fill="#ffff80" width="68" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1087" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Well_Test</text>
+   <line x1="1053" x2="1121" y1="489" y2="489" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1605" y="1457" fill="#ffffff" width="128" height="48" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="1669" y="1468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <line x1="1605" x2="1733" y1="1474" y2="1474" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="1610" y="1484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Facility_Equipment_Flag</text>
+   <image x="1605" y="1495" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="191" y="1873" fill="#ffff80" width="117" height="45" stroke="#0000ff" stroke-width="1"/>
+   <text x="249" y="1884" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <line x1="191" x2="308" y1="1890" y2="1890" stroke="#0000ff" stroke-width="1"/>
+   <image x="191" y="1908" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="520" y="1631" fill="#ffffff" width="134" height="283" stroke="#0000ff" stroke-width="1"/>
+   <text x="587" y="1642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Fluid_Recovery</text>
+   <line x1="520" x2="654" y1="1648" y2="1648" stroke="#0000ff" stroke-width="1"/>
+   <text x="524" y="1658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Oil_Gravity</text>
+   <text x="524" y="1671" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Concentration</text>
+   <text x="524" y="1684" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Density</text>
+   <text x="524" y="1697" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Energy</text>
+   <text x="524" y="1710" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Field_Factor</text>
+   <text x="524" y="1723" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Rate</text>
+   <text x="524" y="1736" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Level</text>
+   <text x="524" y="1749" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gravity</text>
+   <text x="524" y="1762" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liquid_Pressure_Gradient</text>
+   <text x="524" y="1775" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mass</text>
+   <text x="524" y="1788" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Moles</text>
+   <text x="524" y="1801" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure</text>
+   <text x="524" y="1814" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Base</text>
+   <text x="524" y="1827" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Salinity</text>
+   <text x="524" y="1840" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Steam_Quality</text>
+   <text x="524" y="1853" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature</text>
+   <text x="524" y="1866" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature_Base</text>
+   <text x="524" y="1879" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Viscosity</text>
+   <text x="524" y="1892" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume</text>
+   <text x="524" y="1905" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">pH</text>
+   <rect x="478" y="1042" fill="#ffff80" width="101" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="528" y="1053" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Well_Test_Trace</text>
+   <line x1="478" x2="579" y1="1059" y2="1059" stroke="#0000ff" stroke-width="1"/>
+   <rect x="679" y="460" fill="#ffffff" width="144" height="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="751" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test</text>
+   <line x1="679" x2="823" y1="476" y2="476" stroke="#0000ff" stroke-width="1"/>
+   <text x="684" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Interval_MD</text>
+   <text x="684" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Condition_Desc</text>
+   <text x="684" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Conditioned_Flag</text>
+   <text x="684" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="684" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Fluid_Level</text>
+   <text x="684" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Fluid_Level</text>
+   <text x="684" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Packer_Release_Date</text>
+   <text x="684" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Packer_Set_Date</text>
+   <text x="684" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Problem_Description</text>
+   <text x="684" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reverse_Circulation_Flag</text>
+   <text x="684" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stimulated_Flag</text>
+   <text x="684" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Surface_Pressure</text>
+   <text x="684" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Surface_Temperature</text>
+   <text x="684" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Interval_MD</text>
+   <rect x="632" y="773" fill="#ffffff" width="237" height="740" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="784" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Stage</text>
+   <line x1="632" x2="869" y1="790" y2="790" stroke="#0000ff" stroke-width="1"/>
+   <text x="637" y="800" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stage_Number</text>
+   <text x="637" y="813" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_BH_Pressure</text>
+   <text x="637" y="826" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_BH_Temperature</text>
+   <text x="637" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Casing_Pressure</text>
+   <text x="637" y="852" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Casing_Temperature</text>
+   <text x="637" y="865" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Flow_Rate</text>
+   <text x="637" y="878" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Hydro_Pressure</text>
+   <text x="637" y="891" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Tubing_Pressure</text>
+   <text x="637" y="904" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Tubing_Temperature</text>
+   <text x="637" y="917" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_WH_Pressure</text>
+   <text x="637" y="930" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_WH_Temperature</text>
+   <text x="637" y="943" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BSW</text>
+   <text x="637" y="956" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Interval_MD</text>
+   <text x="637" y="969" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Hole_Choke_Size</text>
+   <text x="637" y="982" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CGR</text>
+   <text x="637" y="995" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Choke_Size</text>
+   <text x="637" y="1008" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">DST_Blow_Type</text>
+   <text x="637" y="1021" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_BH_Pressure</text>
+   <text x="637" y="1034" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_BH_Temperature</text>
+   <text x="637" y="1047" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Casing_Pressure</text>
+   <text x="637" y="1060" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Casing_Temperature</text>
+   <text x="637" y="1073" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Flow_Rate</text>
+   <text x="637" y="1086" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Fluid_Level</text>
+   <text x="637" y="1099" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Hydro_Pressure</text>
+   <text x="637" y="1112" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Pressure</text>
+   <text x="637" y="1125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Temperature</text>
+   <text x="637" y="1138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_WH_Pressure</text>
+   <text x="637" y="1151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_WH_Temperature</text>
+   <text x="637" y="1164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GLR</text>
+   <text x="637" y="1176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GOR</text>
+   <text x="637" y="1189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_BH_Pressure</text>
+   <text x="637" y="1202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_BH_Temperature</text>
+   <text x="637" y="1215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Casing_Pressure</text>
+   <text x="637" y="1228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Casing_Temperature</text>
+   <text x="637" y="1241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Flow_Rate</text>
+   <text x="637" y="1254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Fluid_Level</text>
+   <text x="637" y="1267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Hydro_Pressure</text>
+   <text x="637" y="1280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Pressure</text>
+   <text x="637" y="1293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Temperature</text>
+   <text x="637" y="1306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_WH_Pressure</text>
+   <text x="637" y="1319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_WH_Temperature</text>
+   <text x="637" y="1332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Orifice_Size</text>
+   <text x="637" y="1345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Produced_GLR</text>
+   <text x="637" y="1358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Produced_GOR</text>
+   <text x="637" y="1371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Productive_Duration</text>
+   <text x="637" y="1384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sand_Cut</text>
+   <text x="637" y="1397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Separator_Choke_Size</text>
+   <text x="637" y="1410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stroke_Rate</text>
+   <text x="637" y="1423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Time_To_Surface</text>
+   <text x="637" y="1436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Interval_MD</text>
+   <text x="637" y="1449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tubing_Choke_Size</text>
+   <text x="637" y="1462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WCR</text>
+   <text x="637" y="1475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WGR</text>
+   <text x="637" y="1488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WOR</text>
+   <text x="637" y="1501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Water_Cut</text>
+   <rect x="499" y="312" fill="#ffffff" width="134" height="81" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="566" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Completion</text>
+   <line x1="499" x2="633" y1="329" y2="329" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="504" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Interval_MD</text>
+   <text x="504" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_Reference_MD</text>
+   <text x="504" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Isolation_Location</text>
+   <text x="504" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Interval_MD</text>
+   <image x="499" y="383" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1672" y="1999" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1748" y="2007" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1676" y="2022" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1676" y="2037" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Well_Testing</text>
+   <text x="1676" y="2052" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="1676" y="2067" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1820" y="2067" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1676" y="2082" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1672" x2="1820" y1="2074" y2="2074" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1672" x2="1820" y1="2059" y2="2059" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1672" x2="1820" y1="2044" y2="2044" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1672" x2="1820" y1="2029" y2="2029" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1672" x2="1820" y1="2014" y2="2014" stroke="#0000ff" stroke-width="1"/>
+   <rect x="204" y="1668" fill="#ffff80" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="249" y="1679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Flow_Direction</text>
+   <line x1="204" x2="295" y1="1685" y2="1685" stroke="#0000ff" stroke-width="1"/>
+   <image x="204" y="1706" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1053" y="552" fill="#ffff80" width="109" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1107" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Well_Test_Reason</text>
+   <line x1="1053" x2="1162" y1="569" y2="569" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1439" y="1892" fill="#ffff80" width="83" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1480" y="1903" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Role</text>
+   <line x1="1439" x2="1522" y1="1909" y2="1909" stroke="#0000ff" stroke-width="1"/>
+   <image x="1439" y="1930" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1410" y="259" fill="#ffffff" width="211" height="1103" stroke="#0000ff" stroke-width="1"/>
+   <text x="1515" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Interpretation</text>
+   <line x1="1410" x2="1621" y1="276" y2="276" stroke="#0000ff" stroke-width="1"/>
+   <text x="1415" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Active_Observer_Gauge_Dist</text>
+   <text x="1415" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Back_Pressure</text>
+   <text x="1415" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Darcy_Pressure</text>
+   <text x="1415" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Pressure_Gradient</text>
+   <text x="1415" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Reservoir_Pressure</text>
+   <text x="1415" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Tubing_Gradient</text>
+   <text x="1415" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Backpressure_Coefficient</text>
+   <text x="1415" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Backpressure_Exponent</text>
+   <text x="1415" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Boundary_Distance</text>
+   <text x="1415" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Calc_Absolute_Open_Flow</text>
+   <text x="1415" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Calculated_Formation_EMW</text>
+   <text x="1415" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Comm_Test_Gauge_Slope</text>
+   <text x="1415" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Comm_Test_Pressure_Gradient</text>
+   <text x="1415" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Comm_Test_Response</text>
+   <text x="1415" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Confidence_Limit</text>
+   <text x="1415" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Corrected_Datum_Depth</text>
+   <text x="1415" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Crush_Damage_Ratio</text>
+   <text x="1415" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Crush_Zone_Diameter</text>
+   <text x="1415" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Prod_Inj_Time</text>
+   <text x="1415" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Darcy_Productivity_Index</text>
+   <text x="1415" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Datum_Depth_BHP</text>
+   <text x="1415" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Delta_Pressure</text>
+   <text x="1415" y="572" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drainage_Area</text>
+   <text x="1415" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drainage_Radius</text>
+   <text x="1415" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drop_In_Annulus_Pressure</text>
+   <text x="1415" y="611" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Permeability</text>
+   <text x="1415" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Porosity</text>
+   <text x="1415" y="637" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Radius</text>
+   <text x="1415" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Wellbore_Length</text>
+   <text x="1415" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Estimated_Damage_Ratio</text>
+   <text x="1415" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extrapolated_DD_Pressure</text>
+   <text x="1415" y="689" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extrapolated_Gauge_Pressure</text>
+   <text x="1415" y="702" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Obs_Pressure</text>
+   <text x="1415" y="715" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Efficiency</text>
+   <text x="1415" y="728" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_Thickness</text>
+   <text x="1415" y="741" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_Volume_Factor</text>
+   <text x="1415" y="754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gauge_Depth_BHP</text>
+   <text x="1415" y="767" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gauge_Slope_End_Point</text>
+   <text x="1415" y="780" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gauge_Slope_Start_Point</text>
+   <text x="1415" y="792" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Horner_Slope</text>
+   <text x="1415" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Horner_Time</text>
+   <text x="1415" y="818" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injectivity_Index</text>
+   <text x="1415" y="831" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Interporosity_Flow_Coef</text>
+   <text x="1415" y="844" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Reservoir_Pressure</text>
+   <text x="1415" y="857" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Middle_Depth_Pressure</text>
+   <text x="1415" y="870" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Middle_MD</text>
+   <text x="1415" y="883" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mobility</text>
+   <text x="1415" y="896" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mobility_Quality_Desc</text>
+   <text x="1415" y="909" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Net_Payzone_Thickness</text>
+   <text x="1415" y="922" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">One_Hour_DD_Pressure</text>
+   <text x="1415" y="935" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">One_Hour_Gauge_Pressure</text>
+   <text x="1415" y="948" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Permeability</text>
+   <text x="1415" y="961" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Permeability_Quality_Desc</text>
+   <text x="1415" y="974" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Permeability_Thickness</text>
+   <text x="1415" y="987" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pore_Pressure</text>
+   <text x="1415" y="1000" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Porosity</text>
+   <text x="1415" y="1013" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Preferred_Flag</text>
+   <text x="1415" y="1026" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Datum_Desc</text>
+   <text x="1415" y="1039" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Datum_MD</text>
+   <text x="1415" y="1052" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Productivity_Index</text>
+   <text x="1415" y="1065" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Productivity_Index_SS</text>
+   <text x="1415" y="1078" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pseudo_Skin_Factor</text>
+   <text x="1415" y="1091" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Radius_Investigated</text>
+   <text x="1415" y="1104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reservoir_Boundary_Distance</text>
+   <text x="1415" y="1117" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reservoir_DD_Pressure</text>
+   <text x="1415" y="1130" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reservoir_Gauge_Pressure</text>
+   <text x="1415" y="1143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <text x="1415" y="1156" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Skin_Effect</text>
+   <text x="1415" y="1169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Skin_Partial_Penetration</text>
+   <text x="1415" y="1182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slope_Four_Point_Test</text>
+   <text x="1415" y="1195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Storativity_Ratio</text>
+   <text x="1415" y="1208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Time_Offset</text>
+   <text x="1415" y="1221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Compressibility</text>
+   <text x="1415" y="1234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">True_Skin_Factor</text>
+   <text x="1415" y="1247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Turbulence_Ind_Const</text>
+   <text x="1415" y="1260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vert_To_Horiz_Permeability</text>
+   <text x="1415" y="1273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertical_Fracture_Slope</text>
+   <text x="1415" y="1286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertical_Mobility</text>
+   <text x="1415" y="1299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertical_Permeability</text>
+   <text x="1415" y="1312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Water_Saturation</text>
+   <text x="1415" y="1325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Wellbore_Storage</text>
+   <text x="1415" y="1338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Xf1_Length</text>
+   <text x="1415" y="1351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Xf2_Length</text>
+   <rect x="285" y="1079" fill="#ffffff" width="106" height="22" stroke="#0000ff" stroke-width="1"/>
+   <text x="338" y="1090" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <line x1="285" x2="391" y1="1096" y2="1096" stroke="#0000ff" stroke-width="1"/>
+   <text x="290" y="1106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D1</text>
+   <image x="285" y="1091" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <polygon fill="#ff8080" points="1703,787 1703,892 1847,892 1847,796 1837,787" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <line x1="1847" x2="1837" y1="796" y2="796" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1837" x2="1837" y1="796" y2="787" stroke="#0000ff" stroke-width="1"/>
+   <text x="1713" y="817" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Equipment used during:</text>
+   <text x="1713" y="827" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">------------------------------------</text>
+   <text x="1713" y="837" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">1) Well Test</text>
+   <text x="1713" y="847" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">2) Well Test Stage</text>
+   <text x="1713" y="857" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">3) Well Test Interpretation</text>
+   <text x="1713" y="867" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">4) Well Test Trace</text>
+   <rect x="310" y="475" fill="#ffffff" width="93" height="82" stroke="#0000ff" stroke-width="1"/>
+   <text x="356" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Site</text>
+   <line x1="310" x2="403" y1="492" y2="492" stroke="#0000ff" stroke-width="1"/>
+   <rect x="294" y="44" fill="#ffffff" width="125" height="315" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="356" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="294" x2="419" y1="61" y2="61" stroke="#c0c0c0" stroke-width="1"/>
+   <text x="299" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="299" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="299" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="299" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="299" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="299" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="299" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="299" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="299" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="299" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="299" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="299" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="299" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="299" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="299" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="299" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="299" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="299" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="299" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="299" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="299" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="299" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <image x="294" y="349" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1400" y="1677" fill="#ffffff" width="162" height="121" stroke="#0000ff" stroke-width="1"/>
+   <text x="1481" y="1688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Facility_Invl</text>
+   <line x1="1400" x2="1562" y1="1694" y2="1694" stroke="#0000ff" stroke-width="1"/>
+   <text x="1404" y="1704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_MD</text>
+   <text x="1404" y="1717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1404" y="1730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure</text>
+   <text x="1404" y="1743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="1404" y="1756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature</text>
+   <text x="1404" y="1769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_MD</text>
+   <image x="1400" y="1788" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1136" y="1267" fill="#ffff80" width="161" height="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="1216" y="1278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <line x1="1136" x2="1297" y1="1284" y2="1284" stroke="#0000ff" stroke-width="1"/>
+   <text x="1140" y="1294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="1140" y="1307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="1140" y="1320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="1136" y="1460" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1731" y="430" fill="#ffffff" width="136" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="1799" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <line x1="1731" x2="1867" y1="447" y2="447" stroke="#0000ff" stroke-width="1"/>
+   <text x="1736" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrocarbon_System_Role</text>
+   <text x="1736" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithologic_Description</text>
+   <image x="1731" y="475" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1136" y="1141" fill="#ffff80" width="76" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1174" y="1152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fluid_State</text>
+   <line x1="1136" x2="1212" y1="1158" y2="1158" stroke="#0000ff" stroke-width="1"/>
+   <image x="1136" y="1179" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="835" fill="#ffffff" width="173" height="411" stroke="#0000ff" stroke-width="1"/>
+   <text x="101" y="846" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Trace_Hdr_Summary</text>
+   <line x1="15" x2="188" y1="852" y2="852" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="862" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Flow_Rate</text>
+   <text x="20" y="875" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Fluid_Level</text>
+   <text x="20" y="888" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Pressure</text>
+   <text x="20" y="901" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Temperature</text>
+   <text x="20" y="914" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Volume</text>
+   <text x="20" y="927" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Increment</text>
+   <text x="20" y="940" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="20" y="953" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Flow_Rate</text>
+   <text x="20" y="966" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Fluid_Level</text>
+   <text x="20" y="979" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Pressure</text>
+   <text x="20" y="992" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Temperature</text>
+   <text x="20" y="1005" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Volume</text>
+   <text x="20" y="1018" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Flow_Rate</text>
+   <text x="20" y="1031" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Fluid_Level</text>
+   <text x="20" y="1044" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Pressure</text>
+   <text x="20" y="1057" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Temperature</text>
+   <text x="20" y="1070" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Volume</text>
+   <text x="20" y="1083" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Flow_Rate</text>
+   <text x="20" y="1096" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Fluid_Level</text>
+   <text x="20" y="1109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Pressure</text>
+   <text x="20" y="1122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Temperature</text>
+   <text x="20" y="1135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Volume</text>
+   <text x="20" y="1148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Flow_Rate</text>
+   <text x="20" y="1161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Fluid_Level</text>
+   <text x="20" y="1174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Pressure</text>
+   <text x="20" y="1187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Temperature</text>
+   <text x="20" y="1200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Volume</text>
+   <text x="20" y="1213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observation_Increment</text>
+   <text x="20" y="1226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Point_Count</text>
+   <text x="20" y="1239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="202" y="1775" fill="#ffff80" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="204" y="1786" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">R_Material_Disposition</text>
+   <line x1="202" x2="298" y1="1792" y2="1792" stroke="#0000ff" stroke-width="1"/>
+   <image x="202" y="1813" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="869" y="1851" fill="#ffff80" width="100" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="919" y="1862" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Volume_Method</text>
+   <line x1="869" x2="969" y1="1868" y2="1868" stroke="#0000ff" stroke-width="1"/>
+   <image x="869" y="1889" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="Well6.htm#1">
+      <rect x="1735" y="670" fill="#ffff80" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="1798" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Test_Analysis_Method</text>
+      <line x1="1735" x2="1862" y1="687" y2="687" stroke="#0000ff" stroke-width="1"/>
+   </a>
+   <rect x="35" y="527" fill="#ffffff" width="153" height="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="111" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Trace_Data</text>
+   <line x1="35" x2="188" y1="544" y2="544" stroke="#0000ff" stroke-width="1"/>
+   <text x="40" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Absolute_Time</text>
+   <text x="40" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Pressure</text>
+   <text x="40" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Flowrate</text>
+   <text x="40" y="593" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Level</text>
+   <text x="40" y="606" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrostatic_Pressure</text>
+   <text x="40" y="619" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">MD</text>
+   <text x="40" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observaton_Number</text>
+   <text x="40" y="644" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure</text>
+   <text x="40" y="657" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Point_Gradient</text>
+   <text x="40" y="670" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="40" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Resistivity</text>
+   <text x="40" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature</text>
+   <text x="40" y="709" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Time_Offset</text>
+   <text x="40" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tubing_Pressure</text>
+   <rect x="1174" y="615" fill="#ffffff" width="135" height="437" stroke="#0000ff" stroke-width="1"/>
+   <text x="1241" y="626" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Test_Summary</text>
+   <line x1="1174" x2="1309" y1="632" y2="632" stroke="#0000ff" stroke-width="1"/>
+   <text x="1179" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_BH_Temperature</text>
+   <text x="1179" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Flow_Rate</text>
+   <text x="1179" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Communication_Flag</text>
+   <text x="1179" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drainage_Area</text>
+   <text x="1179" y="694" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_BH_Pressure</text>
+   <text x="1179" y="707" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Flow_Rate</text>
+   <text x="1179" y="720" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Flowing_Pressure</text>
+   <text x="1179" y="733" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Shut_In_Pressure</text>
+   <text x="1179" y="746" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Temperature</text>
+   <text x="1179" y="759" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Flow_Rate</text>
+   <text x="1179" y="772" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Pressure</text>
+   <text x="1179" y="785" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_WH_Pressure</text>
+   <text x="1179" y="798" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flowline_Pressure</text>
+   <text x="1179" y="811" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Flow_Rate</text>
+   <text x="1179" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Flowing_Pressure</text>
+   <text x="1179" y="837" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Shut_In_Pressure</text>
+   <text x="1179" y="850" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Temperature</text>
+   <text x="1179" y="863" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Flow_Rate</text>
+   <text x="1179" y="876" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Pressure</text>
+   <text x="1179" y="889" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_WH_Pressure</text>
+   <text x="1179" y="902" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Last_Shutin_Date</text>
+   <text x="1179" y="915" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mean_Depth</text>
+   <text x="1179" y="928" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Non_Darcy_Skin</text>
+   <text x="1179" y="941" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape_Factor</text>
+   <text x="1179" y="954" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shrinkage_Factor</text>
+   <text x="1179" y="967" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stabilized_Flow_Period</text>
+   <text x="1179" y="980" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stimulated_Flag</text>
+   <text x="1179" y="993" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Hole_Diameter</text>
+   <text x="1179" y="1006" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Valve_Depth</text>
+   <text x="1179" y="1019" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Well_Distance</text>
+   <text x="1179" y="1032" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Well_Length</text>
+   <text x="1179" y="1045" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Well_Offset</text>
+</svg>

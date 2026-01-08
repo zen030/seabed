@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="242mm" xmlns="http://www.w3.org/2000/svg" height="153mm" version="1.1" viewBox="0 0 918 581" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="112,200 112,69" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="116,82 112,69 108,82" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="158" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="158" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parameter_Name</text>
+   <polyline fill="none" points="162,224 277,224" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="263,228 277,224 263,220" stroke="#0000ff" stroke-width="1"/>
+   <text x="178" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="233" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="233" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone</text>
+   <polyline fill="none" points="397,224 535,224" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="522,228 535,224 522,220" stroke="#0000ff" stroke-width="1"/>
+   <text x="411" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="478" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="478" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone_Set</text>
+   <polyline fill="none" points="587,69 587,201" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="583,187 587,201 591,187" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="532" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="532" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone_Set</text>
+   <polyline fill="none" points="587,249 587,330" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="583,317 587,330 591,317" stroke="#0000ff" stroke-width="1"/>
+   <text x="601" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="542" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="542" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Set_Type</text>
+   <polyline fill="none" points="638,225 775,225" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="761,229 775,225 761,221" stroke="#0000ff" stroke-width="1"/>
+   <text x="653" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="718" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="718" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Set_Continuity</text>
+   <polyline fill="none" points="587,378 587,463" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="583,449 587,463 591,449" stroke="#0000ff" stroke-width="1"/>
+   <text x="601" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="544" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="544" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Set_Class</text>
+   <polyline fill="none" points="641,45 774,45" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="761,49 774,45 761,41" stroke="#0000ff" stroke-width="1"/>
+   <text x="658" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="725" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="725" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parameter_Name</text>
+   <polyline fill="none" points="112,248 112,406" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="108,393 112,406 116,393" stroke="#0000ff" stroke-width="1"/>
+   <text x="124" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="64" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="64" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measuring_Activity</text>
+   <rect x="63" y="200" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="112" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Parameter</text>
+   <line x1="63" x2="162" y1="217" y2="217" stroke="#0000ff" stroke-width="1"/>
+   <text x="68" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="68" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="82" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Preferred_Flag</text>
+   <text x="82" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Count</text>
+   <rect x="62" y="21" fill="#ffff80" width="100" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="112" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Zone_Parameter</text>
+   <line x1="62" x2="162" y1="38" y2="38" stroke="#0000ff" stroke-width="1"/>
+   <image x="62" y="59" width="10" height="10" xlink:href="Well3_svg_Files/svg_bitmap1.png"/>
+   <rect x="277" y="181" fill="#ffffff" width="120" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="337" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone</text>
+   <line x1="277" x2="397" y1="198" y2="198" stroke="#0000ff" stroke-width="1"/>
+   <text x="281" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="281" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="281" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="281" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="281" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="295" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Diameter</text>
+   <text x="295" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="295" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Thickness</text>
+   <text x="295" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cored_Flag</text>
+   <text x="295" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tested_Flag</text>
+   <rect x="711" y="476" rx="11" ry="11" fill="#ffffff" width="191" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="808" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="715" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="715" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Well_Marker</text>
+   <text x="715" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 04 Borehole Zone Parameter</text>
+   <text x="715" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="902" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="715" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="711" x2="902" y1="551" y2="551" stroke="#0000ff" stroke-width="1"/>
+   <line x1="711" x2="902" y1="536" y2="536" stroke="#0000ff" stroke-width="1"/>
+   <line x1="711" x2="902" y1="521" y2="521" stroke="#0000ff" stroke-width="1"/>
+   <line x1="711" x2="902" y1="506" y2="506" stroke="#0000ff" stroke-width="1"/>
+   <line x1="711" x2="902" y1="491" y2="491" stroke="#0000ff" stroke-width="1"/>
+   <rect x="535" y="201" fill="#ffffff" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone_Set</text>
+   <line x1="535" x2="638" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+   <rect x="532" y="21" fill="#ffffff" width="109" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Set_Parameter</text>
+   <line x1="532" x2="641" y1="38" y2="38" stroke="#0000ff" stroke-width="1"/>
+   <rect x="553" y="330" fill="#ffff80" width="67" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Zone_Set</text>
+   <line x1="553" x2="620" y1="347" y2="347" stroke="#0000ff" stroke-width="1"/>
+   <rect x="775" y="201" fill="#ffff80" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="835" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Zone_Set_Continuity</text>
+   <line x1="775" x2="896" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+   <rect x="538" y="463" fill="#ffff80" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Zone_Set_Class</text>
+   <line x1="538" x2="635" y1="480" y2="480" stroke="#0000ff" stroke-width="1"/>
+   <rect x="774" y="21" fill="#ffff80" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="835" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Zone_Set_Parameter</text>
+   <line x1="774" x2="896" y1="38" y2="38" stroke="#0000ff" stroke-width="1"/>
+   <rect x="70" y="406" fill="#ffffff" width="85" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="112" y="417" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Activity</text>
+   <line x1="70" x2="155" y1="423" y2="423" stroke="#0000ff" stroke-width="1"/>
+   <text x="75" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="89" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <image x="70" y="444" width="10" height="10" xlink:href="Well3_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="209mm" xmlns="http://www.w3.org/2000/svg" height="207mm" version="1.1" viewBox="0 0 791 783" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="581,380 581,580" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="577,567 581,580 585,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="603" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="524" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="524" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geochronologic_Time</text>
+   <polyline fill="none" points="582,332 582,235" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="586,248 582,235 578,248" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="623" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="623" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <polyline fill="none" points="437,371 437,233" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="441,246 437,233 433,246" stroke="#0000ff" stroke-width="1"/>
+   <text x="416" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="480" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="480" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <polyline fill="none" points="438,419 438,580" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="434,567 438,580 442,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="457" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="381" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="381" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geochronologic_Time</text>
+   <polyline fill="none" points="292,461 292,580" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="288,567 292,580 296,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="304" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="235" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="235" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geochronologic_Time</text>
+   <polyline fill="none" points="293,413 293,233" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="297,246 293,233 289,246" stroke="#0000ff" stroke-width="1"/>
+   <text x="272" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="349" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="349" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Fluid_Feature</text>
+   <polyline fill="none" points="128,505 128,580" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="124,567 128,580 132,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="140" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="72" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="72" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geochronologic_Time</text>
+   <polyline fill="none" points="128,457 128,233" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="132,247 128,233 124,247" stroke="#0000ff" stroke-width="1"/>
+   <text x="114" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="193" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="193" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Geologic_Feature</text>
+   <polyline fill="none" points="163,185 300,90" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="300,90 293,103 286,92" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="425,185 377,90" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="377,90 389,99 377,105" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="548,187 409,90" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="409,90 424,92 416,103" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="302,185 340,90" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="340,90 341,105 329,100" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <path d="M669,605 L699,605 A8,8 0 0,0 707,597 L707,544 A8,8 0 0,0 699,536 L646,536 A8,8 0 0,0 638,544 L638,580" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="634,567 638,580 642,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="682" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="640" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="640" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Unit</text>
+   <rect x="294" y="15" fill="#ffffff" width="123" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="355" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="413" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="294" x2="417" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="298" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="298" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="298" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <rect x="104" y="580" fill="#ffff80" width="565" height="62" stroke="#0000ff" stroke-width="1"/>
+   <text x="386" y="591" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Geochronology</text>
+   <line x1="104" x2="669" y1="597" y2="597" stroke="#0000ff" stroke-width="1"/>
+   <text x="108" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Time</text>
+   <text x="108" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Interval_Type</text>
+   <text x="108" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Time</text>
+   <rect x="242" y="185" fill="#ffffff" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Fluid_Feature</text>
+   <line x1="242" x2="344" y1="202" y2="202" stroke="#0000ff" stroke-width="1"/>
+   <rect x="514" y="187" fill="#ffffff" width="137" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="582" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <line x1="514" x2="651" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="519" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrocarbon_System_Role</text>
+   <text x="519" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithologic_Description</text>
+   <rect x="390" y="185" fill="#ffffff" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="437" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <line x1="390" x2="484" y1="202" y2="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="394" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observation_Basis</text>
+   <rect x="60" y="185" fill="#ffffff" width="136" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="128" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Geologic_Feature</text>
+   <line x1="60" x2="196" y1="202" y2="202" stroke="#0000ff" stroke-width="1"/>
+   <text x="65" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="65" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="226" y="413" fill="#ffffff" width="133" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="292" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Fluid_Feature_Time</text>
+   <line x1="226" x2="359" y1="430" y2="430" stroke="#0000ff" stroke-width="1"/>
+   <rect x="525" y="332" fill="#ffffff" width="114" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="582" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer_Time</text>
+   <line x1="525" x2="639" y1="349" y2="349" stroke="#0000ff" stroke-width="1"/>
+   <rect x="375" y="371" fill="#ffffff" width="124" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="437" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface_Time</text>
+   <line x1="375" x2="499" y1="388" y2="388" stroke="#0000ff" stroke-width="1"/>
+   <rect x="55" y="457" fill="#ffffff" width="147" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="128" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Geol_Feature_Time</text>
+   <line x1="55" x2="202" y1="474" y2="474" stroke="#0000ff" stroke-width="1"/>
+   <rect x="627" y="678" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="703" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="631" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="631" y="716" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Geology</text>
+   <text x="631" y="731" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 08 Geochronology</text>
+   <text x="631" y="746" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="775" y="746" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="631" y="761" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="627" x2="775" y1="753" y2="753" stroke="#0000ff" stroke-width="1"/>
+   <line x1="627" x2="775" y1="738" y2="738" stroke="#0000ff" stroke-width="1"/>
+   <line x1="627" x2="775" y1="723" y2="723" stroke="#0000ff" stroke-width="1"/>
+   <line x1="627" x2="775" y1="708" y2="708" stroke="#0000ff" stroke-width="1"/>
+   <line x1="627" x2="775" y1="693" y2="693" stroke="#0000ff" stroke-width="1"/>
+</svg>

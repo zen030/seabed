@@ -1,0 +1,622 @@
+<HTML>
+<HEAD><TITLE>Entity LAND_AGREEMENT in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Land_Agreement</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Land_Agreement</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A legally enforceable agreement between two or more business associates, whereby land-related rights and obligations are  defined for one or more business associates.  
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="land_agreement/WebHelp/index.htm">Land_Agreement</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#AGREEMENT_NUMBER.html">Agreement_Number</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Actual_Expiry_Date">Actual_Expiry_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which this land agreement actually expires, was terminated, or was relinquished.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Agreement_Areal_Extent">Agreement_Areal_Extent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Area<BR>m2</TD>
+   <TD>
+The number of measurement units, according to the land agreement, that represents the areal extent of the agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Agreement_Areal_Extent_OUOM">Agreement_Areal_Extent_OUOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the original unit of measure (OUOM) (for example, acre or hectare) for the areal extent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Agreement_Number">Agreement_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A number assigned to the agreement.  For example, it could be the number assigned to the agreement by the regulatory  agency having jurisdiction over mineral activity in the area where the agreement grants rights.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Amended_Expiry_Date">Amended_Expiry_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date at which the agreement is currently expected to terminate.  If the expiry date is amended, this is the amended  date.  (POSC 2.2)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bonus_Per_Unit_Price">Bonus_Per_Unit_Price</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The bonus price per unit of area.  For example, if the areal extent of the property is specified in acres, this is the  bonus price per acre.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bonus_Price">Bonus_Price</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The bonus price paid in consideration for this land agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Effective_Date">Effective_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which this contract becomes effective.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Execution_Date">Execution_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which the contract was executed, usually the date of the signing of the last signatory.  (POSC 2.2)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Government_Agency_BA_Id">Government_Agency_BA_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the government agency recording this agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Land_Agreement_Category">Land_Agreement_Category</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT_CATEGORY.html">R_Land_Agreement_Category</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that specifies the broad category into which this land agreement falls.  Land_Agreement_Type should be used to  store a more narrow typing within a category.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Land_Agreement_Currency">Land_Agreement_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The currency in which the monetary amounts associated with this land agreement are specified.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Land_Agreement_Type">Land_Agreement_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT.html">R_Land_Agreement</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of land agreement.  Land_Agreement_Category can be used to specify a broad category, while this attribute can  be used to store a more narrow typing within a category.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Land_Sale_Offering_Id">Land_Sale_Offering_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE_OFFERING.html">Land_Sale_Offering</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The land sale offering through which this land agreement was acquired.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Expiry_Date">Original_Expiry_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The original date that the contract was to terminate.  If the contract is extended, this date does not change.  (POSC  2.2)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Primary_Term_Years">Primary_Term_Years</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The initial period (in years) of a land agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Publicly_Available_Flag">Publicly_Available_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether the data in this agreement is publicly available.  Valid values are:  1 (True) - the data  is publicly available; and 0 (false) - the data is not publicly available.  A null value implies that it is not known  whether the data is publicly available.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AGREEMENT_REFERENCE.html">Agreement_Reference</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_AGREEMENT_REFERENCE.html#_COLUMNS_">Referenced_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement that is referenced by another agreement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_AGREEMENT_REFERENCE.html">Agreement_Reference</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_AGREEMENT_REFERENCE.html#_COLUMNS_">Referencing_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement that is referencing another land agreement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_INTEREST_SET_COMPONENT.html">Interest_Set_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_INTEREST_SET_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If the interest set component is a land agreement, this is the identifier of that land agreement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_ALIAS.html">Land_Agreement_Alias</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_ALIAS.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement to which this alias name applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_PARCEL.html">Land_Agreement_Parcel</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_PARCEL.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The land agreement that includes this land agreement parcel.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_REMARK.html">Land_Agreement_Remark</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_REMARK.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The land agreement to which this remark applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html">Land_Agreement_Status</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement to which this status applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html">Land_Desc_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If the land description component is a land agreement, this is the identifier of that land agreement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_NDC_BOREHOLE.html">NDC_Borehole</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_NDC_BOREHOLE.html#_COLUMNS_">License</A></TD>
+   <TD>
+The License referred to by the borehole. Usage Notes: The association to Land_Agreement to identify the License is deprecated in Seabed release 2011.1. In a future release of Seabed this association will be removed. As part of the project upgrade process for Seabed 2011.1, any License data in NDC_Borehole will be copied into the new intersection table, Position_Xref. If you are storing Licenses or other Land Agreements, you must begin transitioning your process to the new intersection table, Position_Xref, as soon as possible to avoid problems when this association between NDC_Borehole and Land_Agreement is removed.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_OBLIGATION_COMPONENT.html">Obligation_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OBLIGATION_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If the obligation component is a land agreement, then this stores the identifier of that land agreement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OPER_DESIG_COMPONENT.html">Oper_Desig_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OPER_DESIG_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If this operator designation component is a land agreement, this is the identifier of that land agreement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION_XREF.html">Position_Xref</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POSITION_XREF.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The unique identifier of the Land_Agreement that is associated with the Position.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement that is represented by the production entity.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_COMPONENT.html">Rate_Schedule_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RATE_SCHEDULE_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If the rate schedule component is a land agreement, this is the identifier of that land agreement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RESTRICTION_COMPONENT.html">Restriction_Component</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESTRICTION_COMPONENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+If the restriction component is a land agreement, then this stores the identifier of that land agreement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION_AGREEMENT.html">Well_Completion_Agreement</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION_AGREEMENT.html#_COLUMNS_">Land_Agreement</A></TD>
+   <TD>
+The identifier of the land agreement (i.e., lease, concession, license) that governs this well completion.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT_CATEGORY.html#_COLUMNS_">Land_Agreement_Category</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT_CATEGORY.html">R_Land_Agreement_Category</A></TD>
+   <TD> 
+A value that specifies the broad category into which this land agreement falls.  Land_Agreement_Type should be used to store a more narrow typing within a category.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html#_COLUMNS_">Land_Agreement_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD> 
+The currency in which the monetary amounts associated with this land agreement are specified.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE_OFFERING.html#_COLUMNS_">Land_Sale_Offering</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE_OFFERING.html">Land_Sale_Offering</A></TD>
+   <TD> 
+The land sale offering through which this land agreement was acquired.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT.html#_COLUMNS_">Land_Agreement_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAND_AGREEMENT.html">R_Land_Agreement</A></TD>
+   <TD> 
+The type of land agreement.  Land_Agreement_Category can be used to specify a broad category, while this attribute can be used to store a more narrow typing within a category.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html#_COLUMNS_">Government_Agency_BA</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD> 
+The identifier of the government agency recording this agreement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Agreement_Areal_Extent_OUOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The identifier of the original unit of measure (OUOM) (for example, acre or hectare) for the areal extent.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

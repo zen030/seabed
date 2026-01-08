@@ -1,0 +1,617 @@
+<HTML>
+<HEAD><TITLE>Entity WELL_TEST_FLUID_RECOVERY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Well_Test_Fluid_Recovery</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Well_Test_Fluid_Recovery</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A flow amount or flow rate of an individual material recovered or injected during a well test stage.  For example, if a  fluid that is recovered during a well test contains oil, water, and gas, there are three well test fluid recovery records.   Note that if multi-stage separation is utilized, there will be a separate record for each separator and for each type of  material recovered.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="well_testing/WebHelp/index.htm">Well_Testing</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#WELL_TEST_STAGE_ID.html">Well_Test_Stage_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_TYPE.html">Material_Type</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#UTILIZED_FACILITY_ID.html">Utilized_Facility_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="API_Oil_Gravity">API_Oil_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+API gravity of Oil. The measure of the density of liquid petroleum products; derived from relative density in  accordance with the following equation: API Gravity at 60 degrees F = [141.5 /relative density at 60 degrees F] - 131.5.  API Gravity is expressed in degrees API, 10 degrees API being equivalent to 1.0, the relative density of water."
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Concentration">Concentration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+The concentration of the fluid per total fluid volume. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Density">Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the material recovered during the well test/well test stage.  The density of the material should be used  to determine mass from the actual volume value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Energy">Energy</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Energy<BR>keV</TD>
+   <TD>
+The energy of the material recovered during the well test/well test stage.  Note:  This attribute is added to this class  as a denormalization so that a fluid analysis record does not have to be created to determine this information.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Field_Factor">Field_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The ratio of the Total Measured Volume (Total output fluid) that is recovered to the total Theoretical volume (Total  Input Fluid). This value can be greater than one. It is stored only for a measurement node. It is a part of back  allocation results and is stored with allocated data.  FF = Total Measured Volume (Output) /Total Theoretical Volume  (Input).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Flow_Direction_Code">Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that specifies whether the volume is being produced from the well or being injected into the well during the  well test stage.  Valid values are:  In, Out.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flow_Rate">Flow_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The flow rate of the material recovered during the well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Level">Fluid_Level</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The level of the fluid that is left in the borehole, when the fluid has not flowed to the surface.  This typically  occurs when a drillstem test is performed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gravity">Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of the material at a given temperature to the weight of an equal volume of a  standard substance at the same temperature.  In determining the specific gravity of gases, the comparison is made with the  standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Liquid_Pressure_Gradient">Liquid_Pressure_Gradient</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure_Per_Length<BR>kPa/m</TD>
+   <TD>
+The change in pressure in the fluid as a function of depth. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mass">Mass</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The mass of the material recovered during the well test/well test stage.  Note:  This attribute is added to this class  as a denormalization so that a fluid analysis record does not have to be created to determine this information.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Material_Disposition">Material_Disposition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The description of how a material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Material_Type">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of material that is recovered in the well test stage.  For example, oil, water, gas, condensate, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Moles">Moles</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of moles for the material recovered during the well test/well test stage.  Note:  This attribute is added to  this class as a denormalization so that a fluid sample does not have to be created to determine this information.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pressure">Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The actual pressure of the material recovered during the well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pressure_Base">Pressure_Base</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure that represents the pressure basis in which the volume is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Salinity">Salinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Trace_Concentration<BR>ppm</TD>
+   <TD>
+A measurement to determine the amount of salts present in the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Steam_Quality">Steam_Quality</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Indicates the steam quality (The mass fraction of water in the vapor phase with respect to the total mass of water in  both the vapor and liquid phases) in a steam injectivity test  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Temperature">Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The actual temperature of the material recovered during the well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Temperature_Base">Temperature_Base</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature that represents the temperature basis in which the volume is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Utilized_Facility_Id">Utilized_Facility_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the facility utilized during the well test.  For example, a separator can be utilized during a well  test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Viscosity">Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+A measure of the resistance of the sample to flow.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Volume">Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual volume that  was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Volume_Method_Code">Volume_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VOLUME_METHOD.html">R_Volume_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of method used to determine the volume of fluids recovered during a well test.  Example values are: Measured,  Calculated, and Normalized.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Test_Stage_Id">Well_Test_Stage_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the well test stage during which the fluid was recovered.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="pH">pH</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Indicates the degree of acidity of the material. A value of 7 denotes a neutral  fluid, lower values correspond to  acidic fluids and higher values to basic fluids
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Oil_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Oil Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Water_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Water Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Condensate_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Condensate Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Gas_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Gas_Lift_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Lift Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html#_COLUMNS_">Material_Disposition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD> 
+The description of how a material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html#_COLUMNS_">Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD> 
+A value that specifies whether the volume is being produced from the well or being injected into the well during the well test stage.  Valid values are:  In, Out.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html#_COLUMNS_">Utilized_Facility</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+   <TD> 
+The identifier of the facility utilized during the well test.  For example, a separator can be utilized during a well test.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Well_Test_Stage</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD> 
+The identifier of the well test stage during which the fluid was recovered.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_VOLUME_METHOD.html#_COLUMNS_">Volume_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VOLUME_METHOD.html">R_Volume_Method</A></TD>
+   <TD> 
+The type of method used to determine the volume of fluids recovered during a well test.  Example values are: Measured, Calculated, and Normalized.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+The type of material that is recovered in the well test stage.  For example, oil, water, gas, condensate, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

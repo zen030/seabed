@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="114mm" xmlns="http://www.w3.org/2000/svg" height="99mm" version="1.1" viewBox="0 0 434 375" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="73,187 73,70" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="77,83 73,70 69,83" stroke="#0000ff" stroke-width="1"/>
+   <text x="57" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="119" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="119" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Recorder_Type</text>
+   <polyline fill="none" points="129,208 269,208" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="256,212 269,208 256,204" stroke="#0000ff" stroke-width="1"/>
+   <text x="146" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="224" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="224" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Recorder_Cat</text>
+   <polyline fill="none" points="288,171 288,70" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="292,83 288,70 284,83" stroke="#0000ff" stroke-width="1"/>
+   <text x="273" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="331" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="331" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Recorder_Type</text>
+   <rect x="29" y="15" fill="#ffff80" width="280" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="169" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Recorder</text>
+   <line x1="29" x2="309" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <rect x="269" y="171" fill="#ffff80" width="118" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="328" y="182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Recorder_Cat</text>
+   <line x1="269" x2="387" y1="188" y2="188" stroke="#0000ff" stroke-width="1"/>
+   <text x="274" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Pressure_Accuracy</text>
+   <text x="274" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rated_Pressure</text>
+   <text x="274" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rated_Temperature</text>
+   <text x="274" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Temperature_Accuracy</text>
+   <rect x="15" y="187" fill="#ffffff" width="114" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="72" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Recorder</text>
+   <line x1="15" x2="129" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Calibration_Date</text>
+   <text x="20" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Range</text>
+   <rect x="270" y="270" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="346" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="274" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="274" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Facility</text>
+   <text x="274" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 11 Recorder</text>
+   <text x="274" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="418" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="274" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="270" x2="418" y1="345" y2="345" stroke="#0000ff" stroke-width="1"/>
+   <line x1="270" x2="418" y1="330" y2="330" stroke="#0000ff" stroke-width="1"/>
+   <line x1="270" x2="418" y1="315" y2="315" stroke="#0000ff" stroke-width="1"/>
+   <line x1="270" x2="418" y1="300" y2="300" stroke="#0000ff" stroke-width="1"/>
+   <line x1="270" x2="418" y1="285" y2="285" stroke="#0000ff" stroke-width="1"/>
+</svg>

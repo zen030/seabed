@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="265mm" xmlns="http://www.w3.org/2000/svg" height="203mm" version="1.1" viewBox="0 0 1005 767" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="605,434 749,434" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="736,438 749,434 736,430" stroke="#0000ff" stroke-width="1"/>
+   <text x="633" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="705" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="705" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="605,120 752,120" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="738,124 752,120 738,116" stroke="#0000ff" stroke-width="1"/>
+   <text x="633" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="720" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="720" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="267,373 513,373" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="500,377 513,373 500,369" stroke="#0000ff" stroke-width="1"/>
+   <text x="295" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="452" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="452" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Production_Entity</text>
+   <polyline fill="none" points="207,397 207,582" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="203,569 207,582 211,569" stroke="#0000ff" stroke-width="1"/>
+   <text x="219" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="184" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="184" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Property</text>
+   <polyline fill="none" points="244,349 244,292 389,292" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="376,296 389,292 376,288" stroke="#0000ff" stroke-width="1"/>
+   <text x="232" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="329" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="329" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Time_Series_Type</text>
+   <polyline fill="none" points="239,397 239,476 386,476" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="372,480 386,476 372,472" stroke="#0000ff" stroke-width="1"/>
+   <text x="251" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="333" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="333" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Time_Interval</text>
+   <polyline fill="none" points="173,349 103,250" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="103,250 116,257 105,265" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="86,250 86,430" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="82,417 86,430 90,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="98" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="56" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="56" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Bulk_Array</text>
+   <polyline fill="none" points="127,207 168,188" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="168,188 159,200 153,188" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="834" y="662" rx="11" ry="11" fill="#ffffff" width="151" height="90" stroke="#400040" stroke-width="1"/>
+   <text x="911" y="670" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="838" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="838" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Production</text>
+   <text x="838" y="715" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 05 Time Series Data</text>
+   <text x="838" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="985" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="838" y="745" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="834" x2="985" y1="737" y2="737" stroke="#400040" stroke-width="1"/>
+   <line x1="834" x2="985" y1="722" y2="722" stroke="#400040" stroke-width="1"/>
+   <line x1="834" x2="985" y1="707" y2="707" stroke="#400040" stroke-width="1"/>
+   <line x1="834" x2="985" y1="692" y2="692" stroke="#400040" stroke-width="1"/>
+   <line x1="834" x2="985" y1="677" y2="677" stroke="#400040" stroke-width="1"/>
+   <rect x="749" y="272" fill="#ffffff" width="241" height="327" stroke="#0000ff" stroke-width="1"/>
+   <text x="869" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole</text>
+   <text x="869" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Well)</text>
+   <line x1="749" x2="990" y1="302" y2="302" stroke="#0000ff" stroke-width="1"/>
+   <text x="754" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="754" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="768" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Number</text>
+   <text x="768" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">UBHI</text>
+   <text x="768" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Actual_Hole_Cost</text>
+   <text x="768" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Reason</text>
+   <text x="768" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status_Date</text>
+   <text x="768" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_PBTD</text>
+   <text x="768" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_TD_MD</text>
+   <text x="768" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_TD_TVD</text>
+   <text x="768" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Final_Drill_Date</text>
+   <text x="768" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Formation_At_TD</text>
+   <text x="768" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Hole_Condition</text>
+   <text x="768" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Initial_Completion_Date</text>
+   <text x="768" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Injection_Date</text>
+   <text x="768" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Kickoff_Method</text>
+   <text x="768" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Logger_PBTD</text>
+   <text x="768" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Logger_TD_MD</text>
+   <text x="768" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Logger_TD_TVD</text>
+   <text x="768" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Plan_Hole_Cost</text>
+   <text x="768" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Production_Date</text>
+   <text x="768" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Spud_Date</text>
+   <text x="768" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Total_Depth_Date</text>
+   <text x="768" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Whipstock_Depth</text>
+   <text x="892" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="892" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="892" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <text x="892" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <text x="892" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <text x="892" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="892" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="892" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="892" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <image x="749" y="589" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="513" y="34" fill="#ffffff" width="92" height="564" stroke="#0000ff" stroke-width="1"/>
+   <text x="559" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Production_Entity</text>
+   <line x1="513" x2="605" y1="51" y2="51" stroke="#0000ff" stroke-width="1"/>
+   <rect x="752" y="33" fill="#ffffff" width="234" height="159" stroke="#0000ff" stroke-width="1"/>
+   <text x="869" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Well</text>
+   <text x="869" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Well)</text>
+   <line x1="752" x2="986" y1="63" y2="63" stroke="#0000ff" stroke-width="1"/>
+   <text x="756" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="112" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="756" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="770" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">UWI</text>
+   <text x="770" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status</text>
+   <text x="770" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status_Date</text>
+   <text x="770" y="112" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Drill_Slot_Name</text>
+   <text x="770" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">H2S_Flag</text>
+   <text x="770" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Security_Classification</text>
+   <text x="770" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Spud_Date</text>
+   <text x="770" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Standard_Pressure</text>
+   <text x="770" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Standard_Temperature</text>
+   <text x="888" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="888" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="888" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="888" y="112" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <text x="888" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="888" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="888" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="888" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="888" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <image x="752" y="182" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="147" y="349" fill="#ffffff" width="120" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="207" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Time_Series</text>
+   <line x1="147" x2="267" y1="366" y2="366" stroke="#0000ff" stroke-width="1"/>
+   <text x="152" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="152" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="166" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <text x="166" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="224" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="224" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <rect x="115" y="582" fill="#ffff80" width="234" height="107" stroke="#0000ff" stroke-width="1"/>
+   <text x="232" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Property</text>
+   <text x="232" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="115" x2="349" y1="612" y2="612" stroke="#0000ff" stroke-width="1"/>
+   <text x="119" y="622" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="119" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="119" y="648" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="119" y="661" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="119" y="674" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="133" y="622" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <text x="133" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Hierarchy</text>
+   <text x="133" y="648" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit</text>
+   <text x="133" y="661" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit</text>
+   <text x="133" y="674" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Semantic_Parent</text>
+   <text x="245" y="622" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: VARCHAR2(255)</text>
+   <text x="245" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: VARCHAR2(2000)</text>
+   <text x="245" y="648" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: NUMBER</text>
+   <text x="245" y="661" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: NUMBER</text>
+   <text x="245" y="674" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: VARCHAR2(64)</text>
+   <image x="115" y="679" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="389" y="264" fill="#ffff80" width="92" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="435" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Time_Series</text>
+   <line x1="389" x2="481" y1="281" y2="281" stroke="#0000ff" stroke-width="1"/>
+   <rect x="386" y="458" fill="#ffff80" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="437" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Transient_Period</text>
+   <text x="437" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="386" x2="488" y1="488" y2="488" stroke="#0000ff" stroke-width="1"/>
+   <image x="386" y="496" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="168" y="15" fill="#c0c0c0" width="263" height="224" stroke="#0000ff" stroke-width="1"/>
+   <text x="299" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Parameter</text>
+   <text x="299" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Root)</text>
+   <line x1="168" x2="431" y1="45" y2="45" stroke="#0000ff" stroke-width="1"/>
+   <text x="173" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="173" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="187" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Valid_Parameter_Flag</text>
+   <text x="187" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Boolean_Value</text>
+   <text x="187" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Date_Value</text>
+   <text x="187" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Int_High_Limit_Clip_Flag</text>
+   <text x="187" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Int_Low_Limit_Clip_Flag</text>
+   <text x="187" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Integer_Value</text>
+   <text x="187" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Integer_Value_UOM</text>
+   <text x="187" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Max_Num_Value</text>
+   <text x="187" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Min_Num_Value</text>
+   <text x="187" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_High_Limit_Clip_Flag</text>
+   <text x="187" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_Low_Limit_Clip_Flag</text>
+   <text x="187" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_Value</text>
+   <text x="187" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Num_Value_UOM</text>
+   <text x="187" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">String_Value</text>
+   <text x="327" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="327" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="327" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="327" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="327" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="327" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(1)</text>
+   <text x="327" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="327" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="327" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(2000)</text>
+   <image x="168" y="229" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="430" fill="#ffffff" width="142" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="86" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Bulk_Array</text>
+   <text x="86" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Bulk)</text>
+   <line x1="15" x2="157" y1="460" y2="460" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Size_D1</text>
+   <text x="34" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Size_D2</text>
+   <text x="34" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Size_D3</text>
+   <text x="34" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Bulk_Data</text>
+   <text x="110" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="110" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="110" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="110" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: BLOB</text>
+   <image x="15" y="493" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+   <rect x="44" y="202" fill="#c0c0c0" width="83" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="85" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parameter_Bulk</text>
+   <text x="85" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Root)</text>
+   <line x1="44" x2="127" y1="232" y2="232" stroke="#0000ff" stroke-width="1"/>
+   <image x="44" y="240" width="10" height="10" xlink:href="Prod3_svg_Files/svg_bitmap1.png"/>
+</svg>

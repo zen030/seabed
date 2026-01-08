@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="221mm" xmlns="http://www.w3.org/2000/svg" height="154mm" version="1.1" viewBox="0 0 836 583" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="259,400 259,467" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="255,454 259,467 263,454" stroke="#0000ff" stroke-width="1"/>
+   <text x="276" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="236" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="236" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity_In_Model_Role</text>
+   <polyline fill="none" points="324,375 387,375 387,445" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="383,431 387,445 391,431" stroke="#0000ff" stroke-width="1"/>
+   <text x="351" y="368" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="365" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="365" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <polyline fill="none" points="259,352 259,282" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="263,295 259,282 255,295" stroke="#0000ff" stroke-width="1"/>
+   <text x="238" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="302" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="302" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model</text>
+   <polyline fill="none" points="90,391 90,470" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="86,456 90,470 94,456" stroke="#0000ff" stroke-width="1"/>
+   <text x="105" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="67" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="67" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Type_Of</text>
+   <polyline fill="none" points="300,275 463,275 463,445" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="459,431 463,445 467,431" stroke="#0000ff" stroke-width="1"/>
+   <text x="344" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="344" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model</text>
+   <text x="449" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="449" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Part_Domain_Model</text>
+   <polyline fill="none" points="554,211 554,265 553,265 553,305" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="549,292 553,305 557,292" stroke="#0000ff" stroke-width="1"/>
+   <text x="571" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="512" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..*</text>
+   <text x="512" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Global_Feature</text>
+   <polyline fill="none" points="694,280 629,280 629,211" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="633,225 629,211 625,225" stroke="#0000ff" stroke-width="1"/>
+   <text x="676" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="641" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="641" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Feature_Synonym</text>
+   <polyline fill="none" points="772,257 772,197 703,197" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="717,193 703,197 717,201" stroke="#0000ff" stroke-width="1"/>
+   <text x="756" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="737" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="737" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Feature</text>
+   <polyline fill="none" points="775,69 775,156 703,156" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="717,152 703,156 717,160" stroke="#0000ff" stroke-width="1"/>
+   <text x="790" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="733" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="733" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sub_Type</text>
+   <polyline fill="none" points="680,43 634,43 634,136" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="630,123 634,136 638,123" stroke="#0000ff" stroke-width="1"/>
+   <text x="665" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="620" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="620" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Type</text>
+   <polyline fill="none" points="219,266 90,266 90,343" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="86,330 90,343 94,330" stroke="#0000ff" stroke-width="1"/>
+   <text x="203" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="71" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="71" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model_Type</text>
+   <polyline fill="none" points="259,138 259,218" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="255,204 259,218 263,204" stroke="#0000ff" stroke-width="1"/>
+   <text x="245" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="277" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="277" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Associated_Domain_Model</text>
+   <polyline fill="none" points="574,136 574,47 478,47" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="492,43 478,47 492,51" stroke="#0000ff" stroke-width="1"/>
+   <text x="558" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="527" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="527" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Context_SEM</text>
+   <polyline fill="none" points="300,239 453,239 453,68" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="457,81 453,68 449,81" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="472" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="472" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_SEM</text>
+   <polyline fill="none" points="259,90 259,44 414,44" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="401,48 414,44 401,40" stroke="#0000ff" stroke-width="1"/>
+   <text x="247" y="79" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="366" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="366" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Associated_SEM</text>
+   <rect x="629" y="437" rx="11" ry="11" fill="#ffffff" width="182" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="722" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="633" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="633" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: SEM_Model_Management</text>
+   <text x="633" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="633" y="505" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="811" y="505" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="633" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="629" x2="811" y1="512" y2="512" stroke="#0000ff" stroke-width="1"/>
+   <line x1="629" x2="811" y1="497" y2="497" stroke="#0000ff" stroke-width="1"/>
+   <line x1="629" x2="811" y1="482" y2="482" stroke="#0000ff" stroke-width="1"/>
+   <line x1="629" x2="811" y1="467" y2="467" stroke="#0000ff" stroke-width="1"/>
+   <line x1="629" x2="811" y1="452" y2="452" stroke="#0000ff" stroke-width="1"/>
+   <text x="25" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Interpretation_Model</text>
+   <text x="25" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Structural_Framework</text>
+   <text x="25" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Property_Model</text>
+   <rect x="381" y="445" fill="#c0c0c0" width="123" height="98" stroke="#0000ff" stroke-width="1"/>
+   <text x="442" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <text x="500" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="381" x2="504" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <text x="385" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="385" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="385" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="385" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">...</text>
+   <image x="381" y="533" width="10" height="10" xlink:href="SEM_0_svg_Files/svg_bitmap1.png"/>
+   <rect x="414" y="20" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="446" y="31" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">SEM</text>
+   <line x1="414" x2="478" y1="37" y2="37" stroke="#0000ff" stroke-width="1"/>
+   <a target="_parent" xlink:href="SEM_4.htm#1">
+      <rect x="219" y="218" fill="#ffffff" width="81" height="64" stroke="#0000ff" stroke-width="1"/>
+      <text x="259" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model</text>
+      <line x1="219" x2="300" y1="235" y2="235" stroke="#0000ff" stroke-width="1"/>
+   </a>
+   <rect x="501" y="136" fill="#ffffff" width="202" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="602" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Feature_In_Model</text>
+   <line x1="501" x2="703" y1="153" y2="153" stroke="#0000ff" stroke-width="1"/>
+   <text x="505" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="505" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="505" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <rect x="188" y="90" fill="#ffffff" width="142" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="101" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model_SEM_Assoc</text>
+   <line x1="188" x2="330" y1="107" y2="107" stroke="#0000ff" stroke-width="1"/>
+   <rect x="492" y="305" fill="#ffffff" width="122" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="553" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="610" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="492" x2="614" y1="337" y2="337" stroke="#0000ff" stroke-width="1"/>
+   <text x="496" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="496" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="496" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <image x="492" y="378" width="10" height="10" xlink:href="SEM_0_svg_Files/svg_bitmap1.png"/>
+   <rect x="694" y="257" fill="#ffffff" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="757" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Feat_In_Mod_Syn_Assoc</text>
+   <line x1="694" x2="821" y1="274" y2="274" stroke="#0000ff" stroke-width="1"/>
+   <rect x="680" y="21" fill="#ffffff" width="137" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="748" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Feat_In_Mod_Assoc</text>
+   <line x1="680" x2="817" y1="38" y2="38" stroke="#0000ff" stroke-width="1"/>
+   <rect x="28" y="470" fill="#ffff80" width="124" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="90" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Domain_Model_Class</text>
+   <line x1="28" x2="152" y1="487" y2="487" stroke="#0000ff" stroke-width="1"/>
+   <rect x="43" y="343" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="90" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Domain_Model</text>
+   <line x1="43" x2="137" y1="360" y2="360" stroke="#0000ff" stroke-width="1"/>
+   <rect x="195" y="352" fill="#ffffff" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity_In_Domain_Model</text>
+   <line x1="195" x2="324" y1="369" y2="369" stroke="#0000ff" stroke-width="1"/>
+   <rect x="196" y="467" fill="#ffff80" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Entity_In_Model_Role</text>
+   <line x1="196" x2="323" y1="484" y2="484" stroke="#0000ff" stroke-width="1"/>
+</svg>

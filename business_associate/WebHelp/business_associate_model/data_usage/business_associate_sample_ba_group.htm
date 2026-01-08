@@ -1,0 +1,186 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Business Associate - Sample BA Group</title>
+</head>
+
+<body>
+  <h2>Business Associate - Sample BA Group</h2>
+
+  <p>A Business Associate group (BA Group) is an arbitrary grouping of business associates. Examples include work teams of people and loose aggregations of companies such as consortiums. This example defines a group that is the crew of a seismic boat, the Neptune Pride, docked at Pier 31, Slip 12 in Galveston, Texas. In a later section we will assign the members of the crew to the group. The group definition is loaded via the BA_Group view. The Name is populated in the BA_Group view itself. The Primary Address, City, State, Zip, and Country Code go into the Physical Address view. The Address Role (for this example, "Headquarters") is loaded into the Address_Role view for the physical address. Also note that for BA_Group it is necessary to define the Business Associate Type � in this case the type is "Work Team". The Unique Identifier is a concatenated field defined by the user and must be unique within BA_Group.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h3>Resulting Business Associates database contents � Sample BA Group</h3>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>BA_Group View</h2>
+
+  <table width="510" cellspacing="0" cellpadding="1" style="margin-left:11.25pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="13.95%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="27.04%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h6 style="text-align:center;"><font style="font-size:9pt;">NAME</font></h6>
+      </td>
+
+      <td width="31.78%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">UNIQUE<br>
+        ID</font></p>
+      </td>
+
+      <td width="13.10%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">SUB TYPE</font></p>
+      </td>
+
+      <td width="14.13%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">BUSINESS<br>
+        ASSOCIATE<br>
+        TYPE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="13.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265051</p>
+      </td>
+
+      <td width="27.04%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Neptune Pride Boat Crew</p>
+      </td>
+
+      <td width="31.78%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NEPTUNEPRIDEBOATCREW</p>
+      </td>
+
+      <td width="13.10%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>BA_Group</p>
+      </td>
+
+      <td width="14.13%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Work Team</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Physical Address View</h2>
+
+  <table width="600" cellspacing="0" cellpadding="1" style="margin-left:11.25pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="13.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="14.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">BUSINESS<br>
+        ASSOCIATE ID</font></p>
+      </td>
+
+      <td width="12.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">CITY_NAME</font></p>
+      </td>
+
+      <td width="10.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">COUNTRY CODE</font></p>
+      </td>
+
+      <td width="12.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">LINE1_TEXT</font></p>
+      </td>
+
+      <td width="9.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">POSTAL_CODE</font></p>
+      </td>
+
+      <td width="12.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">STATE<br>
+        PROVINCE CODE</font></p>
+      </td>
+
+      <td width="18.00%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">SUB_TYPE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="13.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265052</p>
+      </td>
+
+      <td width="14.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265051</p>
+      </td>
+
+      <td width="12.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Pier 31, Slip 12</p>
+      </td>
+
+      <td width="10.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Galveston</p>
+      </td>
+
+      <td width="12.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>TX</p>
+      </td>
+
+      <td width="9.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="12.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>US</p>
+      </td>
+
+      <td width="18.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Physical_Address</p>
+      </td>
+    </tr>
+  </table>
+
+  <h2>Address Role View</h2>
+
+  <table width="209" cellspacing="0" cellpadding="1" style="margin-left:11.25pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="34.06%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="26.88%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ADDRESS<br>
+        ID</font></p>
+      </td>
+
+      <td width="39.06%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ADDRESS<br>
+        ROLE TYPE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.06%" height="14" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265574</p>
+      </td>
+
+      <td width="26.88%" height="14" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">-265052</p>
+      </td>
+
+      <td width="39.06%" height="14" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Headquarters</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

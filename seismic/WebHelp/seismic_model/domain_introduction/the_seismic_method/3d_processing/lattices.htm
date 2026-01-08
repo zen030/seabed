@@ -1,0 +1,219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Lattices</title>
+</head>
+
+<body>
+  <h2>Lattices</h2>
+
+  <p>Since the sampling of the 3D cube is regular, it is not necessary to specify the location of each inline-crossline-time triplet. This can be accomplished by defining three-dimensional lattice, which can be decomposed into a two-dimensional lattice used to describe the inline-crossline locations in X and Y values on the surface, termed a flat lattice, with a third axis in time or depth to describe the sampling in the z direction. There are several methods that could be used to define a lattice, but the method chosen is to define the corner points. The figure is illustrates how this I done for the two-dimensional flat lattice.</p>
+
+  <p><img src="../../../../images/img00001.gif" border="0" height="456" width="575" alt="images\img00001.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">36</font> <font style="font-weight:bold;">Lattice example</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The I and J axes for the lattice always begin at 0 and increase monotonically and the number of units that the lattice extends in the I and J directions is also specified to give the extent of the lattice. The first corner point, where I and J both equal 0, is called Point_0_0. The second corner point, where I is maximum and J=0, is named Point_I_0. Similarly the third point used where J is maximum and I=0 is named Point_0_J. The inline and crossline directions are assigned to one of the axis by means of description attributes. The inline and crossline numbers are then treated as annotation on the appropriate axes by specifying the inline and crossline number corresponding to Point_0_0 and the increment by which the annotation changes for one unit of change on the I or J axis. The values of the attributes used to define the lattice above are given in the table below.</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_0_0_Position.Original_X_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">500,001</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_0_0_Position.Original_Y_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">3,000,001</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_I_0_Position.Original_X_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">500063.90920164045902</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_I_0_Position.Original_Y_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">3000094.2667269124422</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_0_J_Position.Original_X_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">500216.16857009168298</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">Point_0_J_Position.Original_Y_Longitude</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#a50021;">2999935.2163664373842</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">I_Axis_Description</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">Crossline</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">I_Count</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">10</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">I_Annotation_At_0_0</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">10.5</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">I_Annotation_Increment</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:red;">0.5</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">J_Axis_Description</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">Inline</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">J_Count</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">10</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">J_Annotation_At_0_0</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">20</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">J_Annotation_Increment</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">1</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>To extend the lattice include a third dimension of depth or time a third axis, the K axis, is used. The attributes used correspond to those used for the I and J axes with the exception that the axis description is not given and is derived from the depth or time unit. To define a cube lattice that extended from 0 to 6 seconds with samples every 2 ms with the surface geometry given above the additional attributes in the table below must be specified.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">K_Count</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">3001</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">K_Annotation_At_0_0</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">0</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="49.38%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">K_Annotation_Increment</font></p>
+      </td>
+
+      <td width="50.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="color:#0066cc;">2</font></p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

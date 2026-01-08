@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="267mm" xmlns="http://www.w3.org/2000/svg" height="182mm" version="1.1" viewBox="0 0 1013 690" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <rect x="829" y="568" rx="11" ry="11" fill="#ffffff" width="168" height="89" stroke="#0000ff" stroke-width="1"/>
+   <text x="915" y="576" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="833" y="591" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="833" y="606" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Work_Order</text>
+   <text x="833" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 02 Work Order Selection</text>
+   <text x="833" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="997" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="833" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="829" x2="997" y1="642" y2="642" stroke="#0000ff" stroke-width="1"/>
+   <line x1="829" x2="997" y1="627" y2="627" stroke="#0000ff" stroke-width="1"/>
+   <line x1="829" x2="997" y1="613" y2="613" stroke="#0000ff" stroke-width="1"/>
+   <line x1="829" x2="997" y1="598" y2="598" stroke="#0000ff" stroke-width="1"/>
+   <line x1="829" x2="997" y1="583" y2="583" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="502,297 390,297 390,160" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="394,173 390,160 386,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="486" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="435" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="435" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="607,330 874,330 874,277" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="878,291 874,277 870,291" stroke="#0000ff" stroke-width="1"/>
+   <text x="622" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="909" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="909" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Line</text>
+   <polyline fill="none" points="502,369 70,369 70,160" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="74,173 70,160 66,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="488" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="101" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="101" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Survey_3D</text>
+   <polyline fill="none" points="579,272 579,156" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="583,169 579,156 575,169" stroke="#0000ff" stroke-width="1"/>
+   <text x="576" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="636" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="636" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Geophysical_Inventory</text>
+   <polyline fill="none" points="607,287 731,287 731,156" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="735,169 731,156 727,169" stroke="#0000ff" stroke-width="1"/>
+   <text x="619" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="770" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="770" y="183" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_2D</text>
+   <polyline fill="none" points="502,332 224,332 224,159" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="228,172 224,159 220,172" stroke="#0000ff" stroke-width="1"/>
+   <text x="486" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="269" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="269" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_3D</text>
+   <polyline fill="none" points="554,498 554,565" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="550,551 554,565 558,551" stroke="#0000ff" stroke-width="1"/>
+   <text x="567" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="502" y="534" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="502" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Work_Order_Process</text>
+   <polyline fill="none" points="554,450 554,386" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="554,386 561,400 547,400" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="497,612 303,612" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="316,608 303,612 316,616" stroke="#0000ff" stroke-width="1"/>
+   <text x="486" y="625" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="348" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="348" y="604" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Work_Order</text>
+   <polyline fill="none" points="607,374 875,374" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="861,378 875,374 861,370" stroke="#0000ff" stroke-width="1"/>
+   <text x="634" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="793" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="793" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Alternative_Navigation_Id</text>
+   <rect x="502" y="272" fill="#ffffff" width="105" height="114" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Selection_Item</text>
+   <text x="603" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="502" x2="607" y1="304" y2="304" stroke="#0000ff" stroke-width="1"/>
+   <rect x="326" y="27" fill="#ffffff" width="145" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="398" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Dataset</text>
+   <text x="398" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="326" x2="471" y1="57" y2="57" stroke="#0000ff" stroke-width="1"/>
+   <text x="331" y="67" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Compression_Factor</text>
+   <text x="331" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Property_Name</text>
+   <text x="331" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Rank</text>
+   <text x="331" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Unique_Locator</text>
+   <text x="331" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Version</text>
+   <text x="331" y="132" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Domain_Type</text>
+   <text x="331" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Sample_Offset</text>
+   <text x="331" y="158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Fold</text>
+   <image x="326" y="150" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="502" y="23" fill="#ffffff" width="127" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="565" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Geophysical_Inventory</text>
+   <text x="565" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="502" x2="629" y1="53" y2="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="506" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author</text>
+   <text x="506" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Barcode</text>
+   <text x="506" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cable_Count</text>
+   <text x="506" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Container_Flag</text>
+   <text x="506" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Shipment_Number</text>
+   <text x="506" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="506" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_File</text>
+   <text x="506" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_Shot_Id</text>
+   <image x="502" y="146" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="819" y="16" fill="#ffffff" width="162" height="261" stroke="#0000ff" stroke-width="1"/>
+   <text x="900" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Line</text>
+   <text x="900" y="39" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="819" x2="981" y1="46" y2="46" stroke="#0000ff" stroke-width="1"/>
+   <text x="823" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">CDP_Increment</text>
+   <text x="823" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Calculated_Line_Length</text>
+   <text x="823" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Calculated_Shot_Interval</text>
+   <text x="823" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coordinate_Sys</text>
+   <text x="823" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coordinate_Sys_Unit</text>
+   <text x="823" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="823" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Shotpoint</text>
+   <text x="823" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="823" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Internal_Reference</text>
+   <text x="823" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_CDP</text>
+   <text x="823" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Shotpoint</text>
+   <text x="823" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Index_Type</text>
+   <text x="823" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Rank</text>
+   <text x="823" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nominal_Line_Length</text>
+   <text x="823" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nominal_Shot_Interval</text>
+   <text x="823" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Project</text>
+   <text x="823" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Proprietary_Flag</text>
+   <text x="823" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Purchased_Flag</text>
+   <image x="819" y="267" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="27" fill="#ffffff" width="128" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Survey_3D</text>
+   <text x="79" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="15" x2="143" y1="57" y2="57" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="67" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">COUNTRY_NAME</text>
+   <text x="20" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Calculated_Area</text>
+   <text x="20" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="20" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nominal_Area</text>
+   <image x="15" y="150" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="164" y="26" fill="#ffffff" width="131" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="229" y="39" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_3D</text>
+   <text x="229" y="49" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="164" x2="295" y1="56" y2="56" stroke="#0000ff" stroke-width="1"/>
+   <text x="168" y="66" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cable_Count</text>
+   <text x="168" y="79" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cable_Spacing</text>
+   <text x="168" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Spacing</text>
+   <text x="168" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Shot_Line_Interval</text>
+   <text x="168" y="118" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Shot_Line_Length</text>
+   <text x="168" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Swath_Count</text>
+   <text x="168" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Trace_Per_Sp</text>
+   <image x="164" y="149" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="665" y="23" fill="#ffffff" width="131" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="730" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_2D</text>
+   <text x="730" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="665" x2="796" y1="53" y2="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="670" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Signal_Frequency</text>
+   <text x="670" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Length</text>
+   <text x="670" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Pattern</text>
+   <text x="670" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Stagger_Distance</text>
+   <text x="670" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Width</text>
+   <text x="670" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">String_Interval</text>
+   <text x="670" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Strings_Per_Group</text>
+   <image x="665" y="146" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+   <rect x="483" y="450" fill="#ffffff" width="142" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Work_Order_Process_Item</text>
+   <line x1="483" x2="625" y1="467" y2="467" stroke="#0000ff" stroke-width="1"/>
+   <rect x="497" y="565" fill="#ffffff" width="114" height="95" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="576" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Work_Order_Process</text>
+   <line x1="497" x2="611" y1="581" y2="581" stroke="#0000ff" stroke-width="1"/>
+   <text x="502" y="591" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sequence_Number</text>
+   <text x="502" y="604" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Warning_Level</text>
+   <text x="502" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Delivery_Date</text>
+   <text x="502" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Master_Instruction</text>
+   <text x="502" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Process_Count</text>
+   <text x="502" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Process_Instruction</text>
+   <rect x="179" y="550" fill="#ffffff" width="124" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="241" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Work_Order</text>
+   <line x1="179" x2="303" y1="567" y2="567" stroke="#0000ff" stroke-width="1"/>
+   <text x="184" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Account_Code</text>
+   <text x="184" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Printed_Flag</text>
+   <text x="184" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Delivery_Date</text>
+   <text x="184" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">GIS_Reference_Number</text>
+   <text x="184" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Header_Location</text>
+   <text x="184" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Job_Number</text>
+   <text x="184" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Master_Instruction</text>
+   <text x="184" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Project_Name</text>
+   <rect x="875" y="345" fill="#ffffff" width="116" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="933" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Alternative_Navigation</text>
+   <text x="933" y="368" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Seismic)</text>
+   <line x1="875" x2="991" y1="375" y2="375" stroke="#0000ff" stroke-width="1"/>
+   <text x="879" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Point</text>
+   <text x="879" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Point</text>
+   <text x="879" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Rank</text>
+   <text x="879" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Point_Increment</text>
+   <image x="875" y="429" width="10" height="10" xlink:href="Work1_svg_Files/svg_bitmap1.png"/>
+</svg>

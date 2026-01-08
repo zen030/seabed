@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="235mm" xmlns="http://www.w3.org/2000/svg" height="156mm" version="1.1" viewBox="0 0 891 593" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="97,171 97,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="101,77 97,63 93,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="76" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="129" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="129" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plan_Stage</text>
+   <polyline fill="none" points="127,171 127,157 403,157" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="390,161 403,157 390,153" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="150" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="345" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="345" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan_Id</text>
+   <polyline fill="none" points="447,410 447,497" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="443,483 447,497 451,483" stroke="#0000ff" stroke-width="1"/>
+   <text x="459" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="393" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="393" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description_Id</text>
+   <polyline fill="none" points="447,362 447,167" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="451,180 447,167 443,180" stroke="#0000ff" stroke-width="1"/>
+   <text x="427" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="500" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="500" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan_Id</text>
+   <polyline fill="none" points="667,184 667,157 491,157" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="504,153 491,157 504,161" stroke="#0000ff" stroke-width="1"/>
+   <text x="655" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="553" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="553" y="150" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan</text>
+   <polyline fill="none" points="719,232 719,337" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="715,324 719,337 723,324" stroke="#0000ff" stroke-width="1"/>
+   <text x="735" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="667" y="319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="667" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Made_By_BA_Id</text>
+   <polyline fill="none" points="719,184 719,74" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="723,87 719,74 715,87" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="781" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="781" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sale_Plan_Remark_Type</text>
+   <rect x="403" y="119" fill="#ffffff" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="447" y="130" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan</text>
+   <line x1="403" x2="491" y1="136" y2="136" stroke="#0000ff" stroke-width="1"/>
+   <text x="408" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_End_Date</text>
+   <text x="408" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Start_Date</text>
+   <rect x="15" y="171" fill="#ffffff" width="129" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan_Stage</text>
+   <line x1="15" x2="144" y1="188" y2="188" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Completion_Date</text>
+   <text x="20" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Start_Date</text>
+   <text x="20" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Completion_Date</text>
+   <text x="20" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Start_Date</text>
+   <rect x="40" y="16" fill="#ffff80" width="135" height="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="107" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Land_Sale_Plan_Stage</text>
+   <line x1="40" x2="175" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <rect x="387" y="362" fill="#ffffff" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="447" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_Component</text>
+   <line x1="387" x2="508" y1="379" y2="379" stroke="#0000ff" stroke-width="1"/>
+   <text x="391" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <image x="387" y="400" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="402" y="497" fill="#ffffff" width="90" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="447" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description</text>
+   <line x1="402" x2="492" y1="514" y2="514" stroke="#0000ff" stroke-width="1"/>
+   <text x="407" y="524" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Areal_Extent</text>
+   <text x="407" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="407" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="407" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="402" y="568" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="655" y="184" fill="#ffffff" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="719" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Plan_Remark</text>
+   <line x1="655" x2="784" y1="201" y2="201" stroke="#0000ff" stroke-width="1"/>
+   <text x="659" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="659" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="670" y="337" fill="#ffffff" width="98" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="719" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <line x1="670" x2="768" y1="354" y2="354" stroke="#0000ff" stroke-width="1"/>
+   <text x="675" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="675" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="675" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="675" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="670" y="408" width="10" height="10" xlink:href="Land1_svg_Files/svg_bitmap1.png"/>
+   <rect x="648" y="26" fill="#ffff80" width="142" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="719" y="37" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Land_Sale_Plan_Remark</text>
+   <line x1="648" x2="790" y1="43" y2="43" stroke="#0000ff" stroke-width="1"/>
+   <rect x="728" y="475" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="804" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="732" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="732" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Land_Sale</text>
+   <text x="732" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Land Sale Plan</text>
+   <text x="732" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="876" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="732" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="728" x2="876" y1="550" y2="550" stroke="#0000ff" stroke-width="1"/>
+   <line x1="728" x2="876" y1="535" y2="535" stroke="#0000ff" stroke-width="1"/>
+   <line x1="728" x2="876" y1="520" y2="520" stroke="#0000ff" stroke-width="1"/>
+   <line x1="728" x2="876" y1="505" y2="505" stroke="#0000ff" stroke-width="1"/>
+   <line x1="728" x2="876" y1="490" y2="490" stroke="#0000ff" stroke-width="1"/>
+</svg>

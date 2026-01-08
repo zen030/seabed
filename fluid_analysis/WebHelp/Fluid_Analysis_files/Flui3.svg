@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="150mm" xmlns="http://www.w3.org/2000/svg" height="124mm" version="1.1" viewBox="0 0 567 471" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="237,380 237,240" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="241,254 237,240 233,254" stroke="#0000ff" stroke-width="1"/>
+   <text x="224" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="279" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="279" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Sample</text>
+   <polyline fill="none" points="87,380 87,242" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="91,255 87,242 83,255" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="134" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="134" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Processing</text>
+   <polyline fill="none" points="88,191 88,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="92,77 88,63 84,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="146" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="146" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Processing_Type</text>
+   <rect x="15" y="191" fill="#ffffff" width="145" height="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Processing</text>
+   <line x1="15" x2="160" y1="208" y2="208" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure</text>
+   <text x="20" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Temperature</text>
+   <rect x="366" y="366" rx="11" ry="11" fill="#ffffff" width="186" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="461" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="370" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="370" y="404" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Fluid_Analysis</text>
+   <text x="370" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 04 Fluid Sample Processing</text>
+   <text x="370" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="552" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="370" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="366" x2="552" y1="441" y2="441" stroke="#0000ff" stroke-width="1"/>
+   <line x1="366" x2="552" y1="426" y2="426" stroke="#0000ff" stroke-width="1"/>
+   <line x1="366" x2="552" y1="411" y2="411" stroke="#0000ff" stroke-width="1"/>
+   <line x1="366" x2="552" y1="396" y2="396" stroke="#0000ff" stroke-width="1"/>
+   <line x1="366" x2="552" y1="381" y2="381" stroke="#0000ff" stroke-width="1"/>
+   <rect x="58" y="380" fill="#ffffff" width="213" height="71" stroke="#0000ff" stroke-width="1"/>
+   <text x="164" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Processing_Sample</text>
+   <line x1="58" x2="271" y1="397" y2="397" stroke="#0000ff" stroke-width="1"/>
+   <text x="63" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Input_Output_Flag</text>
+   <text x="63" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="30" y="15" fill="#ffff80" width="116" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="88" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fluid_Processing</text>
+   <line x1="30" x2="146" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <rect x="187" y="192" fill="#ffffff" width="123" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="248" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Sample</text>
+   <line x1="187" x2="310" y1="209" y2="209" stroke="#0000ff" stroke-width="1"/>
+   <text x="191" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fpv_Factor</text>
+   <text x="191" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Number</text>
+   <text x="191" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume</text>
+</svg>

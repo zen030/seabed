@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="116mm" xmlns="http://www.w3.org/2000/svg" height="112mm" version="1.1" viewBox="0 0 438 426" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="137,257 359,257" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="346,261 359,257 346,253" stroke="#0000ff" stroke-width="1"/>
+   <text x="153" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="302" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="302" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Remark_Type</text>
+   <polyline fill="none" points="76,201 76,111" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="80,124 76,111 72,124" stroke="#0000ff" stroke-width="1"/>
+   <text x="62" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="103" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="103" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">IT_Object</text>
+   <a target="_parent" xlink:href="Util10.htm#1">
+      <rect x="15" y="201" fill="#ffffff" width="122" height="112" stroke="#0000ff" stroke-width="1"/>
+      <text x="76" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Additional_Remarks</text>
+      <line x1="15" x2="137" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+      <text x="20" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+      <text x="20" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+      <text x="20" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+      <text x="20" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Size_Indicator</text>
+      <text x="20" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks_CLOB</text>
+      <text x="20" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+      <text x="20" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   </a>
+   <rect x="359" y="233" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="391" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Remark</text>
+   <line x1="359" x2="423" y1="250" y2="250" stroke="#0000ff" stroke-width="1"/>
+   <image x="359" y="271" width="10" height="10" xlink:href="Util1_svg_Files/svg_bitmap1.png"/>
+   <rect x="36" y="15" fill="#c0c0c0" width="81" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="76" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">IT_Object</text>
+   <text x="113" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="36" x2="117" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="41" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Id</text>
+   <text x="41" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Existence_Kind</text>
+   <text x="41" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version</text>
+   <text x="41" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">GUID</text>
+   <image x="36" y="101" width="10" height="10" xlink:href="Util1_svg_Files/svg_bitmap1.png"/>
+   <rect x="223" y="321" rx="11" ry="11" fill="#ffffff" width="160" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="227" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="227" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Utility</text>
+   <text x="227" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Additional Remarks</text>
+   <text x="227" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="383" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="227" y="404" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="223" x2="383" y1="396" y2="396" stroke="#0000ff" stroke-width="1"/>
+   <line x1="223" x2="383" y1="381" y2="381" stroke="#0000ff" stroke-width="1"/>
+   <line x1="223" x2="383" y1="366" y2="366" stroke="#0000ff" stroke-width="1"/>
+   <line x1="223" x2="383" y1="351" y2="351" stroke="#0000ff" stroke-width="1"/>
+   <line x1="223" x2="383" y1="336" y2="336" stroke="#0000ff" stroke-width="1"/>
+</svg>

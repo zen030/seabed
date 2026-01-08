@@ -1,0 +1,392 @@
+<HTML>
+<HEAD><TITLE>Entity LEASE_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Lease_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Lease_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Lease DOV.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Acquisition_Date">Acquisition_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which the contract was executed, usually the date of the signing of the last signatory.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Area_Id">Area_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+If the surface boundaries of a land description are described in terms of an area, this is the identifier for that area.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Areal_Extent">Areal_Extent</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Area<BR>m2</TD>
+   <TD>
+The number of measurement units, according to the land agreement, that represents the areal extent of the agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Areal_Extent_Units">Areal_Extent_Units</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the original unit of measure (UOUM) (for example, acre or hectare) for the areal extent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Expiration_Date">Expiration_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date on which this land agreement actually expires, was terminated, or was relinquished.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Land_Agreement_Status_Id">Land_Agreement_Status_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html">Land_Agreement_Status</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Land Agreement Status.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Land_Desc_Component_Id">Land_Desc_Component_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html">Land_Desc_Component</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Land Desc Component.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Land_Description_Id">Land_Description_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html">Land_Description</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Land Description.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Land_Sale_Id">Land_Sale_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE.html">Land_Sale</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Land Sale.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lease_Name">Lease_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Lease Name
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lease_Number">Lease_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A number assigned to the agreement. For example, it could be the number assigned to the agreement by the regulatory agency having jurisdiction over mineral activity in the area where the agreement grants rights.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Price">Price</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The bonus price paid in consideration for this land agreement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Price_Per_Unit">Price_Per_Unit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The bonus price per unit of area.  For example, if the areal extent of the property is specified in acres, this is the  bonus price per acre.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sale_Date">Sale_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date the actual sale occurs.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sale_Number">Sale_Number</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that uniquely identifies a land sale.  The value can be numerical or textual.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Binary spatial representation of the Lease Boundary
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Status">Status</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: The status of the land agreement. Examples are: expired, terminated, cancelled, relinquished, in primary term, held by production, held by drilling operations, under suspension, held by pending litigation, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html#_COLUMNS_">Land_Desc_Component</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESC_COMPONENT.html">Land_Desc_Component</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Land Desc Component.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE.html#_COLUMNS_">Land_Sale</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_SALE.html">Land_Sale</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Land Sale.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html#_COLUMNS_">Land_Agreement_Status</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_AGREEMENT_STATUS.html">Land_Agreement_Status</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Land Agreement Status.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html#_COLUMNS_">Area</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD> 
+If the surface boundaries of a land description are described in terms of an area, this is the identifier for that area.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html#_COLUMNS_">Land_Description</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html">Land_Description</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Land Description.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Lease_DOV(ID, LEASE_NUMBER, LEASE_NAME, SALE_NUMBER, SALE_DATE, EXPIRATION_DATE, ACQUISITION_DATE, PRICE, PRICE_PER_UNIT, AREAL_EXTENT, AREAL_EXTENT_UNITS, STATUS, SHAPE, INSERT_DATE, INSERT_USER, LAND_DESC_COMPONENT_ID, LAND_SALE_ID, LAND_DESCRIPTION_ID, AREA_ID, LAND_AGREEMENT_STATUS_ID) AS select  la.id                                                   Id,
+        la.agreement_number                                     Lease_Number,
+        la.name                                                 Lease_Name,
+        ls.sale_number                                          Sale_Number,
+        ls.sale_date                                            Sale_Date,
+        la.actual_expiry_date                                   Expiration_Date,
+        la.execution_date                                       Acquisition_Date,
+        la.bonus_price                                          Price,
+        la.bonus_per_unit_price                                 
+Price_Per_Unit,
+        la.agreement_areal_extent                               Areal_Extent,
+        la.agreement_areal_extent_ouom                          Areal_Extent_Units,
+        las.status_code                                         Status,
+        area.shape                                              Shape,
+        la.insert_date                                          Insert_Date,
+        la.insert_user                                          Insert_User,
+        ldc.id                                                  Land_Desc_Component_Id,
+        ls.id                                                   Land_Sale_Id,
+        ld.id                                                   Land_Description_Id,
+        area.Id                                                 Area_Id,
+        las.Id                                                  Land_Agreement_Status_Id
+     from land_agreement la,
+          land_desc_component ldc,
+          land_sale ls,
+          
+land_description ld,
+          area area,
+          land_agreement_status las
+    where la.id = ldc.land_agreement_id(+)
+      and ldc.land_sale_id = ls.id(+)
+      and ldc.land_description_id=ld.id(+)
+      and ld.bounding_area_id = area.id(+)
+      and la.id = las.land_agreement_id(+)
+      and nvl(las.start_date(+), sysdate) <= sysdate
+      and nvl(las.end_date(+), sysdate) >= sysdate
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

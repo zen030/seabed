@@ -1,0 +1,530 @@
+<HTML>
+<HEAD><TITLE>Entity FLUID_NON_STATE_PTY_SET in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Fluid_Non_State_Pty_Set</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Fluid_Non_State_Pty_Set</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The properties of a material identified during a particular fluid analysis that are not dependent on the state of the  pressure and the temperature of the material.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="fluid_analysis/WebHelp/index.htm">Fluid_Analysis</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_SAMPLE_ID.html">Fluid_Sample_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_TYPE.html">Material_Type</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_ANALYSIS_ID.html">Fluid_Analysis_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_ANALYSIS_STAGE_ID.html">Fluid_Analysis_Stage_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BSW">BSW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The BSW content of the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="BSW_Free">BSW_Free</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The BSW content of the fluid free of water.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coulter_Count">Coulter_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The quantity of cells in the fluid as determined by the Coulter method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Crude_Char_Factor">Crude_Char_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The characterization factor developed by USBM for crude oils; defined as the cube root of the molal average boiling  point (degrees Rankine) divided by the specific gravity at 60 degrees Fahrenheit.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Distillation_Recovery">Distillation_Recovery</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of fluid that was recovered by distillation
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fire_Point_Temperature">Fire_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature observed in the fluid at which it will continue to burn for at least 5 seconds after ignition by an open  flame.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flash_Point_Temperature">Flash_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The lowest temperature at which the sample can vaporize to form an ignitable mixture in air.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Analysis_Id">Fluid_Analysis_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html">Fluid_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid analysis activity that resulted in these fluid "non-state" properties being recorded.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Analysis_Stage_Id">Fluid_Analysis_Stage_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html">Fluid_Analysis_Stage</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid analysis stage that resulted in these fluid "non-state" properties being recorded.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Loss_Volume">Fluid_Loss_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+Fluid loss.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Sample_Id">Fluid_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid sample described by this set of fluid properties.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Hardness">Hardness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+A measurement of the hardness of water.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Heat_Content">Heat_Content</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Heat_Capacity<BR>J/(kg.K)</TD>
+   <TD>
+The total amount of energy contained in the sample (enthalpy).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Latent_Heat_Vaporization">Latent_Heat_Vaporization</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Energy<BR>keV</TD>
+   <TD>
+The amount of thermal energy required to convert a unit mass of liquid, at its boiling point to vapor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mass">Mass</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The mass of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Material_Type">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes the material whose non-state properties are being measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Methylene_Blue_Capacity">Methylene_Blue_Capacity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cation_Exchange_Capacity<BR>0.01 meq/g</TD>
+   <TD>
+A measure of the cation exchange capacity of a fluid as determined by the Methylene Blue Test (MBT). This is a measure  of the clay content within a water based mud, which can be equated typically to the bentonite content.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Molecular_Weight">Molecular_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The sum of all the atomic weights of the constituent atoms of a molecule of the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pour_Point_Temperature">Pour_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The lowest temperature which permits a standard volume of product flow through an orifice in a specified time at  atmospheric pressure.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Redox_Potential">Redox_Potential</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Electric_Potential<BR>V</TD>
+   <TD>
+The electrical potential associated with the oxidation or reduction of a substance, such as an element or molecule.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Reid_Vapor_Pressure">Reid_Vapor_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The vapor pressure measured at 100 degrees Fahrenheit.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A general description or remark of the properties of a fluid analysis that are not state dependent.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Residue_Pour_Point_Temp">Residue_Pour_Point_Temp</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The pour point temperature of the residue.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Salinity">Salinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Trace_Concentration<BR>ppm</TD>
+   <TD>
+A measurement to determine the amount of salts present in the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="TDS_Calculated">TDS_Calculated</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+The Total Dissolved Solids (TDS) calculated in the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Turbidity">Turbidity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Turbidity quantifies the degree to which light traveling through a water column is scattered by the suspended organic  (including algae) and inorganic particles.  Turbidity is typically expressed in NTU (Nephelometric Turbidity Units).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html">Gas_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Fluid_Non_State_Pty_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html">Oil_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Fluid_Non_State_Pty_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html#_COLUMNS_">Fluid_Analysis</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html">Fluid_Analysis</A></TD>
+   <TD> 
+The identifier of the fluid analysis activity that resulted in these fluid "non-state" properties being recorded.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html#_COLUMNS_">Fluid_Analysis_Stage</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html">Fluid_Analysis_Stage</A></TD>
+   <TD> 
+The identifier of the fluid analysis stage that resulted in these fluid "non-state" properties being recorded.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html#_COLUMNS_">Fluid_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD> 
+The identifier of the fluid sample described by this set of fluid properties.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+A value that describes the material whose non-state properties are being measured.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

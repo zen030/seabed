@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="210mm" xmlns="http://www.w3.org/2000/svg" height="146mm" version="1.1" viewBox="0 0 796 552" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="189,57 527,57" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="513,61 527,57 513,53" stroke="#0000ff" stroke-width="1"/>
+   <text x="209" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="466" y="35" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="466" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Triggering_Event</text>
+   <polyline fill="none" points="166,263 166,160" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,173 166,160 162,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="181" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="191" y="178" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="191" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <polyline fill="none" points="177,303 571,303 571,200" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="575,213 571,200 567,213" stroke="#0000ff" stroke-width="1"/>
+   <text x="205" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="619" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="619" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Triggering_Event</text>
+   <polyline fill="none" points="177,278 254,247" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="254,247 244,258 239,246" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="116,263 116,160" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="120,173 116,160 112,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="104" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="64" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="64" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Triggering_Activity</text>
+   <rect x="88" y="33" fill="#80ffff" width="101" height="127" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="44" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="185" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="88" x2="189" y1="65" y2="65" stroke="#0000ff" stroke-width="1"/>
+   <text x="93" y="75" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="93" y="88" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="93" y="101" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="93" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="93" y="127" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="93" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="93" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="527" y="15" fill="#ffffff" width="92" height="185" stroke="#0000ff" stroke-width="1"/>
+   <text x="573" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Event</text>
+   <line x1="527" x2="619" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="531" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Contractor_Name</text>
+   <text x="531" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Detected_Date</text>
+   <text x="531" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="531" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="531" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Event_Location</text>
+   <text x="531" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lost_Time_Flag</text>
+   <text x="531" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mechanism</text>
+   <text x="531" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Preventable_Flag</text>
+   <text x="531" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scheduled_Flag</text>
+   <text x="531" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shareable_Flag</text>
+   <text x="531" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="531" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Summary</text>
+   <image x="527" y="190" width="10" height="10" xlink:href="Acti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="100" y="263" fill="#ffffff" width="77" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Status</text>
+   <line x1="100" x2="177" y1="280" y2="280" stroke="#0000ff" stroke-width="1"/>
+   <text x="105" y="290" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Status</text>
+   <text x="105" y="303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="254" y="182" fill="#ff80ff" width="111" height="70" stroke="#0000ff" stroke-width="1"/>
+   <text x="309" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transient_Association</text>
+   <text x="361" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="254" x2="365" y1="214" y2="214" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="259" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="254" y="242" width="10" height="10" xlink:href="Acti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="596" y="447" rx="11" ry="11" fill="#ffffff" width="185" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="690" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="600" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="600" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Activity</text>
+   <text x="600" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 Activity Triggering Event</text>
+   <text x="600" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="781" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="600" y="530" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="596" x2="781" y1="522" y2="522" stroke="#0000ff" stroke-width="1"/>
+   <line x1="596" x2="781" y1="507" y2="507" stroke="#0000ff" stroke-width="1"/>
+   <line x1="596" x2="781" y1="492" y2="492" stroke="#0000ff" stroke-width="1"/>
+   <line x1="596" x2="781" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <line x1="596" x2="781" y1="462" y2="462" stroke="#0000ff" stroke-width="1"/>
+</svg>

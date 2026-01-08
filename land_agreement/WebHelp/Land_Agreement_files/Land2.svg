@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="304mm" xmlns="http://www.w3.org/2000/svg" height="213mm" version="1.1" viewBox="0 0 1152 808" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="485,213 634,213" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="621,217 634,213 621,209" stroke="#0000ff" stroke-width="1"/>
+   <text x="501" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="584" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="584" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="422,188 422,101 189,101" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="202,97 189,101 202,105" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="255" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="255" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering_Id</text>
+   <polyline fill="none" points="366,215 189,215" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="202,211 189,215 202,219" stroke="#0000ff" stroke-width="1"/>
+   <text x="349" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="245" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="245" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Id</text>
+   <polyline fill="none" points="703,558 703,355" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="707,368 703,355 699,368" stroke="#0000ff" stroke-width="1"/>
+   <text x="688" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="744" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="744" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="752,586 966,586" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="953,590 966,586 953,582" stroke="#0000ff" stroke-width="1"/>
+   <text x="778" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="908" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="908" y="613" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Made_By_BA_Id</text>
+   <polyline fill="none" points="653,586 416,586" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="429,582 416,586 429,590" stroke="#0000ff" stroke-width="1"/>
+   <text x="622" y="602" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="474" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="474" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Remark_Type</text>
+   <polyline fill="none" points="1015,266 1015,366" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1011,352 1015,366 1019,352" stroke="#0000ff" stroke-width="1"/>
+   <text x="1028" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="969" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="969" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description_Id</text>
+   <polyline fill="none" points="422,236 422,406 189,406" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="202,402 189,406 202,410" stroke="#0000ff" stroke-width="1"/>
+   <text x="441" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="271" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="271" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel_Id</text>
+   <polyline fill="none" points="955,237 771,237" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="784,233 771,237 784,241" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="824" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="824" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <rect x="366" y="188" fill="#ffffff" width="119" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="425" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Component</text>
+   <line x1="366" x2="485" y1="205" y2="205" stroke="#0000ff" stroke-width="1"/>
+   <text x="370" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <image x="366" y="226" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="634" y="66" fill="#ffffff" width="137" height="289" stroke="#0000ff" stroke-width="1"/>
+   <text x="702" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation</text>
+   <line x1="634" x2="771" y1="83" y2="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="639" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Active_Flag</text>
+   <text x="639" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Critical_Date</text>
+   <text x="639" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="639" y="132" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Date</text>
+   <text x="639" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Flag</text>
+   <text x="639" y="158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Remark</text>
+   <text x="639" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gross_Obligation_Cost</text>
+   <text x="639" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inspection_Required_Flag</text>
+   <text x="639" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liability_Release_Date</text>
+   <text x="639" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Life_Cycle_Stage</text>
+   <text x="639" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Description</text>
+   <text x="639" y="236" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Duration</text>
+   <text x="639" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Number</text>
+   <text x="639" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Start_Date</text>
+   <text x="639" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Value</text>
+   <text x="639" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Payment_Flag</text>
+   <text x="639" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Potential_Obligation_Desc</text>
+   <text x="639" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Potential_Obligation_Flag</text>
+   <text x="639" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Regulatory_Act_Name</text>
+   <text x="639" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="634" y="345" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="51" fill="#ffffff" width="174" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="102" y="62" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering</text>
+   <line x1="15" x2="189" y1="68" y2="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offering_Number</text>
+   <text x="20" y="91" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Assigned_Agreement_Number</text>
+   <text x="20" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bidding_Unit_Flag</text>
+   <text x="20" y="117" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Withdrawn_Flag</text>
+   <image x="15" y="122" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="21" y="165" fill="#ffffff" width="168" height="165" stroke="#0000ff" stroke-width="1"/>
+   <text x="105" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement</text>
+   <line x1="21" x2="189" y1="182" y2="182" stroke="#0000ff" stroke-width="1"/>
+   <text x="26" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Expiry_Date</text>
+   <text x="26" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Areal_Extent</text>
+   <text x="26" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Number</text>
+   <text x="26" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Amended_Expiry_Date</text>
+   <text x="26" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Per_Unit_Price</text>
+   <text x="26" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Price</text>
+   <text x="26" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="26" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Execution_Date</text>
+   <text x="26" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Expiry_Date</text>
+   <text x="26" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Term_Years</text>
+   <text x="26" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Publicly_Available_Flag</text>
+   <rect x="653" y="558" fill="#ffffff" width="99" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="702" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Remark</text>
+   <line x1="653" x2="752" y1="575" y2="575" stroke="#0000ff" stroke-width="1"/>
+   <text x="658" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="658" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="653" y="603" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="966" y="545" fill="#ffffff" width="98" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="1015" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <line x1="966" x2="1064" y1="562" y2="562" stroke="#0000ff" stroke-width="1"/>
+   <text x="971" y="572" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="971" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="971" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="971" y="611" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="966" y="616" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="304" y="562" fill="#ffff80" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="360" y="573" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Obligation_Remark</text>
+   <line x1="304" x2="416" y1="579" y2="579" stroke="#0000ff" stroke-width="1"/>
+   <image x="304" y="600" width="10" height="10" xlink:href="Land2_svg_Files/svg_bitmap1.png"/>
+   <rect x="955" y="218" fill="#ffffff" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1015" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Desc_Component</text>
+   <line x1="955" x2="1076" y1="235" y2="235" stroke="#0000ff" stroke-width="1"/>
+   <text x="959" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="970" y="366" fill="#ffffff" width="90" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="1015" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Description</text>
+   <line x1="970" x2="1060" y1="383" y2="383" stroke="#0000ff" stroke-width="1"/>
+   <text x="975" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Areal_Extent</text>
+   <text x="975" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="975" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="975" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="26" y="382" fill="#ffffff" width="163" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="107" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel</text>
+   <line x1="26" x2="189" y1="399" y2="399" stroke="#0000ff" stroke-width="1"/>
+   <text x="31" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Validity_Flag</text>
+   <text x="1003" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Note:  Please refer to the obligation </text>
+   <text x="1003" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">diagram in the obligation package to see </text>
+   <text x="1003" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">the complete obligation structure.  Not all </text>
+   <text x="1003" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">obligation entities are referenced in this </text>
+   <text x="1003" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">diagram.</text>
+   <rect x="988" y="703" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1064" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="992" y="726" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="992" y="741" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Land_Agreement</text>
+   <text x="992" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 Land Obligation</text>
+   <text x="992" y="771" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1136" y="771" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="992" y="786" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="988" x2="1136" y1="778" y2="778" stroke="#0000ff" stroke-width="1"/>
+   <line x1="988" x2="1136" y1="763" y2="763" stroke="#0000ff" stroke-width="1"/>
+   <line x1="988" x2="1136" y1="748" y2="748" stroke="#0000ff" stroke-width="1"/>
+   <line x1="988" x2="1136" y1="733" y2="733" stroke="#0000ff" stroke-width="1"/>
+   <line x1="988" x2="1136" y1="718" y2="718" stroke="#0000ff" stroke-width="1"/>
+</svg>

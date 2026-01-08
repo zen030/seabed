@@ -1,0 +1,69 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Introduction to the Quality and Context Sub-Model</title>
+</head>
+
+<body>
+  <h2>Introduction to the Quality and Context Sub-Model</h2>
+
+  <p>These tools required a generic data annotation and classification model, both for objects stored within the Seabed data base, and for objects residing in external data bases, such as GeoFrame, OpenWorks and other Seabed data base instances.</p>
+
+  <p>It has also been extended to be used more easily with objects residing in a local Seabed data base instance.</p>
+
+  <h2>Main elements</h2>
+
+  <p>The Quality and Context sub model consists of several main concepts</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Entities representing internal and external data objects</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>A configurable quality classification scheme</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>A scheme for collecting external and/or internal object instances</p>
+
+  <h3>Object references</h3>
+
+  <p>For internal Seabed objects, QC annotation is attached to the "Entity" super-class. All subtypes of "Entity" are therefore candidates for having annotation associated with it.</p>
+
+  <p>For external objects, there is a special class called External_Object_Index. This class contains a special Instance_SK (surrogate key) attribute, which is a unique identifier for objects residing in an external database. Project databases like GeoFrame and OpenWorks will have such unique identifiers for their object instances. The External_Object_Index needs to be populated by extracting identifiers from the external data base, or maintained by loader and data maintenance utilities. The External_Object_Index also has a multi-part, concatenated Instance_NK (natural key), so that the external database may be browsed without doing remote lookup.</p>
+
+  <p>The object types (such as "Well", "Borehole", etc.) is stored in R_External_Object. This information is used to configure Quality classification attributes specifically for each data type.</p>
+
+  <p>The corresponding Seabed object type is stored in the Meta_Entity class. There is an optional association from R_External_Object to Meta_Entity, so that also local Seabed classes may be configured.</p>
+
+  <p>Although the scheme allows annotation of "any" entity, it is assumed to be configured for "main" entities, like Well, Deviation_Survey, etc.</p>
+
+  <h3>Configuration of quality classifications</h3>
+
+  <p>The entities R_QC_Reference_Value, R_QC_Attribute_Use, R_QC_Attribute_name and R_QC_Attribute contain meta-information that define the use of Quality and Context attributes. Such schemes will typically vary with each customer, so these reference tables are typically used to tailor the QC attributes to the customer's working procedures.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_1837452632.gif" border="0" height="518" width="697" alt="images\ebx_1837452632.gif"></p>
+
+  <p>The diagram shows how to define to sets of QC attributes "Purpose" and "Quality_Classification" in R_QC_Attribute (instances 01 and 02).</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>For the "Purpose" group, attributes "Project_Name" and "Authorized_By" are defined. For "Quality_Classification", there is the attribute "Quality_Control_Procedure". These are defined in R_QC_Attribute_Name.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>R_QC_Attribute_Use specifies that "Project_Name" and "Authorized_By" are applicable for the object type "Well".</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>R_QC_Reference_Value specifies that "Project_Name" will be validated against the list of projects: "Statfjord_Redetermination_2002" and "Troll_License_Application_2002". The "Authorized_By" attribute has a NULL in the validation field, which is interpreted as a business rule that no validation will take place. This will be accepted as a general string value, such as "Statfjord Chief Geologist".</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The only Class that will be populated for a specific annotation will be QC_Attribute_Value. It is shown here that data for Well 33/7-A was used for the project "Statfjord Redetermination_2002", Authorized by "Bill Quinlivan".</p>
+
+  <h3>Select List</h3>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Object instances may be collected in a Select_List. The Select_List may contain heterogeneous object types.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Object instances in a select list may be used as candidates for unload, entitlement setting, QC annotation, and so on.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The data model only describes how the instances may be collected. The Select List is then used as an argument for modules that will perform the necessary operation.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>An object instance, such as well 33/1-A, may be a member of multiple select lists.</p>
+</body>
+</html>

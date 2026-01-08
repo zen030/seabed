@@ -1,0 +1,19 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Hierarchy in Activities</title>
+</head>
+
+<body>
+  <h2>Hierarchy in Activities</h2>
+
+  <p>This topic shows the activation of the superworkflow defined in the previous topic, and shows the instance diagrams. The color-coding follows the hierarchic workflow diagram above. Activity corresponds to Workflow (blue), and Activity_Dataflow_Arc corresponds to Act_Tmpl_Dataflow_Arc (green). The associations with data instances are not shown, but follow exactly the simple Activity example above.</p>
+
+  <p>The predominant feature of the activity graph is its similarity to the workflow graph. The structural similarity would be even stronger, except that depending on activation decisions and processing steps taken, individual sub workflows may be deemed unnecessary in a given situation (hence the corresponding activity would not be instantiated), and a given sub workflow may be replicated more than one time. For example, if a superworkflow definition indicates that a given named data role may be bound to any number of instances of a seismic dataset at activation time, and that the data is immediately processed by a workflow step like Verify_Ownership, which only accepts a single dataset, then if the workflow is started in a case where four seismic datasets are provided on input, then there may be four copies of the Verify_Ownership activity record.</p>
+</body>
+</html>

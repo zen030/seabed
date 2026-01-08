@@ -1,0 +1,700 @@
+<HTML>
+<HEAD><TITLE>Entity PRODUCTION_CALC_PTY_SET in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Production_Calc_Pty_Set</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Production_Calc_Pty_Set</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A collection of properties whose values are used in the calculation of production data.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="prt/WebHelp/index.htm">PRT</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#PRODUCTION_ENTITY_ID.html">Production_Entity_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#START_DATE.html">Start_Date</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_BSW">Default_BSW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The default percentage of basic sediment and water in the fluid whose volumes are recorded for this production entity.  This can be overridden on the production volumes record if the actual BSW is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_CGR">Default_CGR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Gas_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of condensate volume to gas volume in the fluid whose volumes are recorded for this production entity.   This can be overridden on the production volumes record if the actual CGR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_Confidence_Factor">Default_Confidence_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A number that indicates the default uncertainty factor of the production volumes recorded in association with this  production entity.  The value is between 0 and 1, 1 being completely certain and 0 being completely uncertain of the  accuracy of the measurements that contribute to the volume calculations.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_GLR">Default_GLR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of gas volume to liquid volume in the fluid whose volumes are recorded for this production entity.  This can be overridden on the production volumes record if the actual GLR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_GOR">Default_GOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of gas volume to oil volume in the fluid whose volumes are recorded for this production entity.  This  can be overridden on the production volumes record if the actual GOR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Sand_Cut">Default_Sand_Cut</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+The default ratio of sand volume to total liquid volume in the fluid whose volumes are recorded for this production  entity.  This can be overridden on the production volumes record if the actual Sand Cut is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_Test_Separator_Id">Default_Test_Separator_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SEPARATOR.html">Separator</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the test separator that is used, by default, to separate and measure fluids flowing from this  production entity during well testing.  (For cases where portable separators are used.  It allows for identification of  the meter or meters that measured well test volumes; which in turn allows for identification of the meter properties  whose values are needed to perform production calculations.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_WCR">Default_WCR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of water volume to condensate volume in the fluid whose volumes are recorded for this production  entity.  This can be overridden on the production volumes record if the actual WCR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_WGR">Default_WGR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Gas_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of water volume to gas volume in the fluid whose volumes are recorded for this production entity.  This can be overridden on the production volumes record if the actual WGR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_WOR">Default_WOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of water volume to oil volume in the fluid whose volumes are recorded for this production entity.  This can be overridden on the production volumes record if the actual WOR is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Default_Water_Cut">Default_Water_Cut</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The default ratio of water volume to total liquid volume in the fluid whose volumes are recorded for this production  entity.  This can be overridden on the production volumes record if the actual Water Cut is known.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Display_Pressure_Base_Name">Display_Pressure_Base_Name</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the pressure base in which volumes associated with this production entity are displayed.  If it is specified  for a facility, it applies to all facilities attached to that facility.  It can be overridden at the individual facility  level.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Display_Temp_Base_Name">Display_Temp_Base_Name</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the temperature base in which volumes associated with this production entity are displayed.  If it is  specified for a facility, it applies to all facilities attached to that facility.  It can be overridden at the individual  facility level.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The last date the production calculation properties are in effect.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fac_Flow_Direction_Code">Fac_Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Represents whether this production entity is measuring fluid flowing in or out of the production entity (facility) to  which it is attached.  For example, a meter might measure fluid flowing out of a well.   In that case, the flow direction  specified in association with that meter would be "out". 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Yield_Factor">Gas_Yield_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+A ratio that represents the amount of gas volume shrinkage.  (Only valid for production entities that are meters.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Material_Disposition_Code">Material_Disposition_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Represents how this volume of material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Measured_Material_Type">Measured_Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of material whose volumes are measured at this production entity.  This is only valid for production entities  that are used to collect measurements (like meters, tanks, measurement points).  Example values are:  Oil, Water, Gas.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Meter_Flow_Calc_Method_Code">Meter_Flow_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_FLOW_CALC_METHOD.html">R_Meter_Flow_Calc_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method used to calculate flow through this orifice meter.  Example values are:  AGA3 and ISO5167.  (Only valid for  production entities that are orifice meters.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Meter_Tap_Location_Code">Meter_Tap_Location_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP_LOCATION.html">R_Meter_Tap_Location</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The location of the meter tap used to measure static pressure - relative to the orifice.  Example values are:  upstream,  downstream.  (This is only valid for production entities that are orifice meters.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Meter_Tap_Type">Meter_Tap_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP.html">R_Meter_Tap</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The configuration of the pressure tap for a meter.  Example tap types are Flanged, Pipe, Corner, DandD/2.  (This is only  valid for production entities that are orifice meters.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Prod_Entity_Purpose_Code">Prod_Entity_Purpose_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_ENTITY_PURPOSE.html">R_Prod_Entity_Purpose</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The context in which readings recorded against this production entity are used.  In other words, the purpose specifies  whether readings are used in production calculations, used in allocation calculations, or used for reference only.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Prod_Vol_Calc_Method_Code">Prod_Vol_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_VOL_CALC_METHOD.html">R_Prod_Vol_Calc_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method used to calculate production volumes for this production entity.  For example, volumes for a well can be  calculated from well test results or from meter readings.  Example values are:  Well Test, Performance Curve, Measurement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Production_Entity_Id">Production_Entity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the production entity to which the production calculation values apply.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The start date from which the production calculation properties take effect.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Temp_Corr_Enabled_Flag">Temp_Corr_Enabled_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that indicates whether or not, when entering a production volume amount for this production entity, the volume  value is automatically corrected to the specified base temperature/pressure amount.  Valid values are:  1 - automatic  correction is enabled; and 0 - automatic correction is not enabled.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Use_BSW_Flag">Use_BSW_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the BSW value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Use_CGR_Flag">Use_CGR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the CGR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Use_GLR_Flag">Use_GLR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the GLR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Use_GOR_Flag">Use_GOR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the GOR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Use_Gas_Yield_Factor_Flag">Use_Gas_Yield_Factor_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the Gas Yield Factor value is used to calculate production volumes for this  production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Use_WCR_Flag">Use_WCR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the WCR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Use_WGR_Flag">Use_WGR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the WGR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Use_WOR_Flag">Use_WOR_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not the WOR value is used to calculate production volumes for this production entity.  Valid values are 1(true) = value is used; 0 (false) = value is not used.
+   </TD>
+   <TD><A NAME="0<BR>0">No<BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Z_Factor_Calc_Method_Code">Z_Factor_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_Z_FACTOR_CALC_METHOD.html">R_Z_Factor_Calc_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method used to calculate the z factor for gas flowing through this meter.  Example values are:  AGA 8, Redlich  Kwong, and Gravity Correlation.  (This is only valid for production entities that are gas meters.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEPARATOR.html#_COLUMNS_">Default_Test_Separator</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SEPARATOR.html">Separator</A></TD>
+   <TD> 
+The identifier of the test separator that is used, by default, to separate and measure fluids flowing from this production entity during well testing.  (For cases where portable separators are used.  It allows for identification of the meter or meters that measured well test volumes; which in turn allows for identification of the meter properties whose values are needed to perform production calculations.)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html#_COLUMNS_">Fac_Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD> 
+Represents whether this production entity is measuring fluid flowing in or out of the production entity (facility) to which it is attached.  For example, a meter might measure fluid flowing out of a well.   In that case, the flow direction specified in association with that meter would be "out". 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Measured_Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+The type of material whose volumes are measured at this production entity.  This is only valid for production entities that are used to collect measurements (like meters, tanks, measurement points).  Example values are:  Oil, Water, Gas.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html#_COLUMNS_">Material_Disposition_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD> 
+Represents how this volume of material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_FLOW_CALC_METHOD.html#_COLUMNS_">Meter_Flow_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_FLOW_CALC_METHOD.html">R_Meter_Flow_Calc_Method</A></TD>
+   <TD> 
+The method used to calculate flow through this orifice meter.  Example values are:  AGA3 and ISO5167.  (Only valid for production entities that are orifice meters.)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_Z_FACTOR_CALC_METHOD.html#_COLUMNS_">Z_Factor_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_Z_FACTOR_CALC_METHOD.html">R_Z_Factor_Calc_Method</A></TD>
+   <TD> 
+The method used to calculate the z factor for gas flowing through this meter.  Example values are:  AGA 8, Redlich Kwong, and Gravity Correlation.  (This is only valid for production entities that are gas meters.)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP.html#_COLUMNS_">Meter_Tap_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP.html">R_Meter_Tap</A></TD>
+   <TD> 
+The configuration of the pressure tap for a meter.  Example tap types are Flanged, Pipe, Corner, DandD/2.  (This is only valid for production entities that are orifice meters.)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_ENTITY_PURPOSE.html#_COLUMNS_">Prod_Entity_Purpose_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_ENTITY_PURPOSE.html">R_Prod_Entity_Purpose</A></TD>
+   <TD> 
+The context in which readings recorded against this production entity are used.  In other words, the purpose specifies whether readings are used in production calculations, used in allocation calculations, or used for reference only.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_VOL_CALC_METHOD.html#_COLUMNS_">Prod_Vol_Calc_Method_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROD_VOL_CALC_METHOD.html">R_Prod_Vol_Calc_Method</A></TD>
+   <TD> 
+The method used to calculate production volumes for this production entity.  For example, volumes for a well can be calculated from well test results or from meter readings.  Example values are:  Well Test, Performance Curve, Measurement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html#_COLUMNS_">Production_Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+   <TD> 
+The identifier of the production entity to which the production calculation values apply.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP_LOCATION.html#_COLUMNS_">Meter_Tap_Location_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_METER_TAP_LOCATION.html">R_Meter_Tap_Location</A></TD>
+   <TD> 
+The location of the meter tap used to measure static pressure - relative to the orifice.  Example values are:  upstream, downstream.  (This is only valid for production entities that are orifice meters.)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

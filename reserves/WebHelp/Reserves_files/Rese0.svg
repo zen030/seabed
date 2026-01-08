@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="318mm" xmlns="http://www.w3.org/2000/svg" height="245mm" version="1.1" viewBox="0 0 1205 927" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="948,639 948,734" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="944,721 948,734 952,721" stroke="#0000ff" stroke-width="1"/>
+   <text x="970" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="904" y="704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="904" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Material</text>
+   <polyline fill="none" points="811,463 811,371" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="815,385 811,371 807,385" stroke="#0000ff" stroke-width="1"/>
+   <text x="798" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="859" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="859" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Qty_UOM</text>
+   <polyline fill="none" points="950,463 950,185" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="954,199 950,185 946,199" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="988" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="988" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Analysis_Id</text>
+   <polyline fill="none" points="791,531 621,531" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="635,527 621,531 635,535" stroke="#0000ff" stroke-width="1"/>
+   <text x="775" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="689" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="689" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Entity_Class_Id</text>
+   <polyline fill="none" points="822,639 822,734" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="818,721 822,734 826,721" stroke="#0000ff" stroke-width="1"/>
+   <text x="836" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="782" y="703" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="782" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_State</text>
+   <polyline fill="none" points="945,137 945,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="949,76 945,63 941,76" stroke="#0000ff" stroke-width="1"/>
+   <text x="923" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="993" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="993" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Change_Reason</text>
+   <polyline fill="none" points="896,152 442,152" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="455,148 442,152 455,156" stroke="#0000ff" stroke-width="1"/>
+   <text x="867" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="502" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="502" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Entity</text>
+   <polygon fill="#ffffff" points="513,785 513,869 696,869 696,795 687,785" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <line x1="696" x2="687" y1="795" y2="795" stroke="#0000ff" stroke-width="1"/>
+   <line x1="687" x2="687" y1="795" y2="785" stroke="#0000ff" stroke-width="1"/>
+   <text x="522" y="815" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Reserve Confidence Level values:</text>
+   <text x="522" y="825" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Proven (1P)</text>
+   <text x="522" y="835" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Probable (2P - 50% probable)</text>
+   <text x="522" y="845" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Possible (3P - 10% possible)</text>
+   <polyline fill="none" points="330,568 159,568" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="172,564 159,568 172,572" stroke="#0000ff" stroke-width="1"/>
+   <text x="315" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="233" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="233" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Entity_Subtype</text>
+   <polyline fill="none" points="330,209 156,209" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,205 156,209 170,213" stroke="#0000ff" stroke-width="1"/>
+   <text x="301" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="196" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="196" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field_Id</text>
+   <polyline fill="none" points="330,131 156,131" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,127 156,131 170,135" stroke="#0000ff" stroke-width="1"/>
+   <text x="301" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="206" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="206" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir_Id</text>
+   <polyline fill="none" points="330,327 157,327" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,323 157,327 170,331" stroke="#0000ff" stroke-width="1"/>
+   <text x="301" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="196" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="196" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="330,464 159,464" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="172,460 159,464 172,468" stroke="#0000ff" stroke-width="1"/>
+   <text x="314" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="211" y="440" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="211" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Collection_Id</text>
+   <polyline fill="none" points="89,851 89,757" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="93,770 89,757 85,770" stroke="#0000ff" stroke-width="1"/>
+   <text x="74" y="843" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="138" y="778" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="138" y="788" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Header</text>
+   <polyline fill="none" points="159,700 330,700" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="316,704 330,700 316,696" stroke="#0000ff" stroke-width="1"/>
+   <text x="175" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="267" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="267" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Entity</text>
+   <polyline fill="none" points="995,161 1089,161" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1089,161 1075,168 1075,155" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="568,510 568,251 442,251" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="455,247 442,251 455,255" stroke="#0000ff" stroke-width="1"/>
+   <text x="553" y="504" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="498" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="498" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Entity_Id</text>
+   <polyline fill="none" points="568,558 568,672" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="564,659 568,672 572,659" stroke="#0000ff" stroke-width="1"/>
+   <text x="579" y="583" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="523" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="523" y="652" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Classification</text>
+   <rect x="963" y="822" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1039" y="830" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="967" y="845" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="967" y="860" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Reserves</text>
+   <text x="967" y="875" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 01 Main</text>
+   <text x="967" y="890" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1111" y="890" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="967" y="905" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="963" x2="1111" y1="897" y2="897" stroke="#0000ff" stroke-width="1"/>
+   <line x1="963" x2="1111" y1="882" y2="882" stroke="#0000ff" stroke-width="1"/>
+   <line x1="963" x2="1111" y1="867" y2="867" stroke="#0000ff" stroke-width="1"/>
+   <line x1="963" x2="1111" y1="852" y2="852" stroke="#0000ff" stroke-width="1"/>
+   <line x1="963" x2="1111" y1="837" y2="837" stroke="#0000ff" stroke-width="1"/>
+   <rect x="330" y="106" fill="#ffffff" width="112" height="717" stroke="#0000ff" stroke-width="1"/>
+   <text x="386" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Entity</text>
+   <text x="386" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Production)</text>
+   <line x1="330" x2="442" y1="136" y2="136" stroke="#0000ff" stroke-width="1"/>
+   <image x="330" y="813" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="54" y="527" fill="#ffff80" width="105" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="106" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Entity</text>
+   <text x="106" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Production)</text>
+   <line x1="54" x2="159" y1="557" y2="557" stroke="#0000ff" stroke-width="1"/>
+   <image x="54" y="585" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="77" y="176" fill="#ffffff" width="79" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="116" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <text x="116" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Well)</text>
+   <line x1="77" x2="156" y1="206" y2="206" stroke="#0000ff" stroke-width="1"/>
+   <text x="81" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Discovery_Date</text>
+   <image x="77" y="214" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="78" y="98" fill="#ffffff" width="78" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="117" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reservoir</text>
+   <text x="117" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Geology)</text>
+   <line x1="78" x2="156" y1="128" y2="128" stroke="#0000ff" stroke-width="1"/>
+   <text x="82" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abandon_Date</text>
+   <image x="78" y="136" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="38" y="260" fill="#ffffff" width="119" height="150" stroke="#0000ff" stroke-width="1"/>
+   <text x="97" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <text x="97" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Well)</text>
+   <line x1="38" x2="157" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <text x="43" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UWI</text>
+   <text x="43" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="43" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="43" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drill_Slot_Name</text>
+   <text x="43" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H2S_Flag</text>
+   <text x="43" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Security_Classification</text>
+   <text x="43" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="43" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Pressure</text>
+   <text x="43" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Temperature</text>
+   <image x="38" y="400" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="95" y="439" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="127" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Collection</text>
+   <text x="127" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Root)</text>
+   <line x1="95" x2="159" y1="469" y2="469" stroke="#0000ff" stroke-width="1"/>
+   <image x="95" y="477" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="634" fill="#ffffff" width="144" height="123" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Header</text>
+   <text x="87" y="657" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Production)</text>
+   <line x1="15" x2="159" y1="664" y2="664" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="674" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="20" y="687" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BSW</text>
+   <text x="20" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Hole_Pressure</text>
+   <text x="20" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Hole_Temperature</text>
+   <text x="20" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CGR</text>
+   <text x="20" y="738" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Choke_Size</text>
+   <text x="20" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Pressure</text>
+   <image x="15" y="747" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="22" y="851" fill="#ffffff" width="137" height="46" stroke="#0000ff" stroke-width="1"/>
+   <text x="90" y="864" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Production_Volume</text>
+   <text x="90" y="874" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Production)</text>
+   <line x1="22" x2="159" y1="881" y2="881" stroke="#0000ff" stroke-width="1"/>
+   <text x="27" y="891" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Oil_Gravity</text>
+   <image x="22" y="887" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1089" y="92" fill="#ffffff" width="101" height="139" stroke="#0000ff" stroke-width="1"/>
+   <text x="1139" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="1139" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Activity)</text>
+   <text x="1186" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="1089" x2="1190" y1="137" y2="137" stroke="#0000ff" stroke-width="1"/>
+   <text x="1093" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="1093" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="1093" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1093" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="1093" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="1093" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="1093" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="1089" y="221" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="896" y="137" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="945" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Analysis</text>
+   <line x1="896" x2="995" y1="154" y2="154" stroke="#0000ff" stroke-width="1"/>
+   <rect x="791" y="463" fill="#ffffff" width="184" height="176" stroke="#0000ff" stroke-width="1"/>
+   <text x="883" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Qty</text>
+   <line x1="791" x2="975" y1="480" y2="480" stroke="#0000ff" stroke-width="1"/>
+   <text x="796" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="796" y="503" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Expiry_Date</text>
+   <text x="796" y="516" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Qty_In_Place</text>
+   <text x="796" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remaining_Qty_In_Place</text>
+   <text x="796" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Revision_Qty</text>
+   <text x="796" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ultimate_Econ_Recovery_Qty</text>
+   <rect x="893" y="734" fill="#ffff80" width="117" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="951" y="747" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <text x="951" y="757" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="893" x2="1010" y1="764" y2="764" stroke="#0000ff" stroke-width="1"/>
+   <image x="893" y="792" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="505" y="672" fill="#ffff80" width="125" height="64" stroke="#0000ff" stroke-width="1"/>
+   <text x="567" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Reserve_Classification</text>
+   <line x1="505" x2="630" y1="689" y2="689" stroke="#0000ff" stroke-width="1"/>
+   <text x="509" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Confidence_Level</text>
+   <text x="509" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Developed_Flag</text>
+   <text x="509" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Flag</text>
+   <rect x="514" y="510" fill="#ffffff" width="107" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="567" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Reserve_Entity_Class</text>
+   <line x1="514" x2="621" y1="527" y2="527" stroke="#0000ff" stroke-width="1"/>
+   <text x="518" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="518" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Expiry_Date</text>
+   <rect x="753" y="217" fill="#ffff80" width="112" height="154" stroke="#0000ff" stroke-width="1"/>
+   <text x="809" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <text x="809" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="753" x2="865" y1="247" y2="247" stroke="#0000ff" stroke-width="1"/>
+   <text x="758" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="758" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="758" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="753" y="361" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <rect x="771" y="734" fill="#ffff80" width="76" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="809" y="747" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fluid_State</text>
+   <text x="809" y="757" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="771" x2="847" y1="764" y2="764" stroke="#0000ff" stroke-width="1"/>
+   <image x="771" y="792" width="10" height="10" xlink:href="Rese0_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="Rese4.htm#1">
+      <rect x="896" y="15" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="945" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Change_Reason</text>
+      <line x1="896" x2="995" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   </a>
+</svg>

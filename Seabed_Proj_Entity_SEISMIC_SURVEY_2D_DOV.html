@@ -1,0 +1,356 @@
+<HTML>
+<HEAD><TITLE>Entity SEISMIC_SURVEY_2D_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Seismic_Survey_2D_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Seismic_Survey_2D_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. A survey, performed on land or on sea in 2D mode is an exploration activity of acquiring, processing, and/or interpreting seismic data. The Seismic Survey 2D DOV provides basic information about a seismic survey such as the owner of the data and the area where the survey took place.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Application_Project_Id">Application_Project_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Application Project.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Application_Project_Name">Application_Project_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="License_Holder_Id">License_Holder_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the License Holder Company.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="License_Holder_Name">License_Holder_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the owner (i.e., the license holder) of the survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Project_Datastore_Id">Project_Datastore_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html">Project_Datastore</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Project Datastore.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Project_Datastore_Name">Project_Datastore_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of a database of the seismic data belonging to the interpretation project.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Area_Name">Survey_Area_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Area where the survey has been conducted. Examples: "Gulf of MEXICO", "North Sea" , "Western Australia"  etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_CRS">Survey_CRS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: The projected or geographic CRS code of the Coordinate System for this survey
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_CRS_Id">Survey_CRS_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the coordinate system
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_CRS_Name">Survey_CRS_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The spelled-out name for the projected or geographic CRS code of the Coordinate System for this survey
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Name">Survey_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Project_Name">Survey_Project_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Project name given for the seismic survey at the time of acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Prospect_Name">Survey_Prospect_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Prospect name for the survey. This further identifies the survey region.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Unique_Locator">Survey_Unique_Locator</A></TD>
+   <TD><A Name="FILE_NAME_STR">FILE_NAME_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique identifier to locate interpretation application project 3D survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Survey_CRS</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+Unique identifier for the coordinate system
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html#_COLUMNS_">Application_Project</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Application Project.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html#_COLUMNS_">Project_Datastore</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html">Project_Datastore</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Project Datastore.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html#_COLUMNS_">License_Holder</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the License Holder Company.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Seismic_Survey_2D_DOV(ID, SURVEY_NAME, SURVEY_AREA_NAME, SURVEY_CRS_ID, SURVEY_CRS, SURVEY_CRS_NAME, SURVEY_PROJECT_NAME, SURVEY_PROSPECT_NAME, SURVEY_UNIQUE_LOCATOR, LICENSE_HOLDER_NAME, PROJECT_DATASTORE_NAME, APPLICATION_PROJECT_NAME, REMARKS, INSERT_DATE, INSERT_USER, LICENSE_HOLDER_ID, PROJECT_DATASTORE_ID, APPLICATION_PROJECT_ID) AS select  s2.id                         Id,
+        s2.Name                       Survey_Name,
+        s2.Survey_Area_Name           Survey_Area_Name,
+        s2.Survey_CRS_Id              Survey_CRS_Id,
+        cs.CRS                        Survey_CRS,
+        crs.Name                      Survey_CRS_Name,
+        s2.Survey_Project_Name        Survey_Project_Name,
+        s2.Survey_Prospect_Name       Survey_Prospect_Name,
+        s2.Survey_Unique_Locator      Survey_Unique_Locator,
+        co.Name                       License_Holder_Name,
+        pds.Name                      Project_Datastore_Name,
+        ap.Name       
+                Application_Project_Name,
+        s2.Remarks                    Remarks,
+        s2.Insert_Date                Insert_Date,
+        s2.Insert_User                Insert_User,
+        co.Id                         License_Holder_Id,
+        pds.Id                        Project_Datastore_Id,
+        ap.Id                         Application_Project_Id
+from  Survey_2D            s2,
+      Company              co,
+      Application_Project  ap,
+      Project_Datastore    pds,
+      Coordinate_System    cs,
+      R_Coordinate_Ref_System crs
+where s2.License_Holder_Id = co.id (+)
+  and s2.Survey_CRS_Id = cs.Id (+)
+  and cs.CRS = crs.code (+)
+  and s2.Application_Project_Id = ap.Id(+)
+  and ap.Project_Datastore_Id = pds.Id (+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

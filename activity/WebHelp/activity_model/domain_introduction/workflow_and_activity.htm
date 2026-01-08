@@ -1,0 +1,25 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Workflow and Activity</title>
+</head>
+
+<body>
+  <h2>Workflow and Activity</h2>
+
+  <p>As mentioned in the <a href="introduction.htm">Introduction</a>, a fundamental distinction exists between the notions of workflow and activity. Activities result from the application of a workflow to a given situation. In practice this operation probably looks like instantiation�we tailor a generic operation for a specific case, and there is a strong (but not total) similarity among the parts between an activity and its associated workflow. Do not confuse this type of instantiation with the creation of an instance of the classes or data item types, which affects both the workflow and activity classes or object types.</p>
+
+  <p>Epicentre and SDM have something called an Existence_Kind, through which an entity could be flagged as proposed, planned, actual, and so on. Existence_Kind affects and applies to activities only.</p>
+
+  <p><font style="font-weight:bold;">Hierarchy</font> is required for both workflow and activity. That is, we require the general ability to assert that construct_well workflow consists of sub-workflows plan_well, get_approval, and drill_well, or equivalently, and that we can compose these sub workflows into a containing superworkflow. Planning a well may involve workflows at an even finer grain, like identifying drilling targets, proposing and simulating well-bore trajectories to meet a specific objective, designing a casing plan, designing a drilling fluid plan, and so on. Similar hierarchy also holds for activities, such as the drilling of red-cable-27. Whereas the definition at the workflow level may have specified that we repeatedly drill and set casing as needed to control the well and prevent formation damage, it cannot always state how many times it will be required for a specific activity. The experience with red-cable-27 required this sub-activity to be repeated three times, but it could have resulted in a completely different number.</p>
+
+  <p>On a related issue, a workflow cannot anticipate and prescribe corrective action for every kind of event that may arise, some of which arise from external sources unrelated to the activity at hand. For example, a rig-site activity might have to be suspended because of delay of a supply ship, rig floor explosion, weather, and so on. Or in other cases, the occurrence of an event will trigger some remedial or mitigating activity. So the event might be stuck pipe, and the corrective action is to free it. The event might be explosion and the available actions might be to fight fire or evacuate the rig. The event might be a gas kick and the actions might include various well control measures.</p>
+
+  <p>The participation of event in computational activities is less clear. At present, there is no intent to use events to signal data selection and change events. One kind of action that might be appropriate for such a computation is for an operator to suspend the computation, and the action might be for enough state to be saved so it can be resumed at a later time.</p>
+</body>
+</html>

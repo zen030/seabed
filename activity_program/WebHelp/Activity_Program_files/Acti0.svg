@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="287mm" xmlns="http://www.w3.org/2000/svg" height="211mm" version="1.1" viewBox="0 0 1085 801" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="486,436 393,436" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="406,432 393,436 406,440" stroke="#0000ff" stroke-width="1"/>
+   <text x="466" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="429" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="429" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Approver</text>
+   <polyline fill="none" points="574,409 574,318" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="578,331 574,318 570,331" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="590" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="590" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program</text>
+   <polyline fill="none" points="728,399 728,318" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="732,331 728,318 724,331" stroke="#0000ff" stroke-width="1"/>
+   <text x="712" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="767" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="767" y="349" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program</text>
+   <polyline fill="none" points="744,189 934,189" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="921,193 934,189 921,185" stroke="#0000ff" stroke-width="1"/>
+   <text x="758" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="859" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="859" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program_Type</text>
+   <polyline fill="none" points="744,294 936,294" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="923,298 936,294 923,290" stroke="#0000ff" stroke-width="1"/>
+   <text x="767" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="919" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="919" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <polyline fill="none" points="405,155 560,155" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="546,159 560,155 546,151" stroke="#0000ff" stroke-width="1"/>
+   <text x="433" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="513" y="167" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="513" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program</text>
+   <polyline fill="none" points="268,156 140,156" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="154,152 140,156 154,160" stroke="#0000ff" stroke-width="1"/>
+   <text x="233" y="170" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="179" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="179" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="560,273 398,273" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="411,269 398,273 411,277" stroke="#0000ff" stroke-width="1"/>
+   <text x="531" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="450" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="450" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Formation</text>
+   <polyline fill="none" points="140,273 275,273" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="262,277 275,273 262,269" stroke="#0000ff" stroke-width="1"/>
+   <text x="157" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="224" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="224" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <polyline fill="none" points="655,492 655,318" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="655,318 659,327 655,336 650,327" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="635" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="679" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="679" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program</text>
+   <polyline fill="none" points="816,445 934,445" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="921,449 934,445 921,441" stroke="#0000ff" stroke-width="1"/>
+   <text x="844" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="882" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="882" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Responsible_Party</text>
+   <polyline fill="none" points="744,138 937,138" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="923,142 937,138 923,134" stroke="#0000ff" stroke-width="1"/>
+   <text x="771" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="876" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="876" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Currency</text>
+   <polyline fill="none" points="744,131 829,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="821,75 829,63 816,68" stroke="#0000ff" stroke-width="1"/>
+   <text x="763" y="117" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="816" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="816" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Class</text>
+   <rect x="15" y="79" fill="#ffffff" width="125" height="315" stroke="#0000ff" stroke-width="1"/>
+   <text x="77" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="15" x2="140" y1="96" y2="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="20" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="20" y="132" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="20" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="20" y="158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="20" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="20" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="20" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="20" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="20" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="20" y="236" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="20" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="20" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="20" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="20" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="20" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="20" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="20" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="20" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="20" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="20" y="366" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="20" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <image x="15" y="384" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="693" y="399" fill="#ffffff" width="123" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="754" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program_Status</text>
+   <line x1="693" x2="816" y1="416" y2="416" stroke="#0000ff" stroke-width="1"/>
+   <text x="698" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reason</text>
+   <text x="698" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Status</text>
+   <text x="698" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Status_Date</text>
+   <text x="698" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="934" y="161" fill="#ffff80" width="131" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="999" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Activity_Program</text>
+   <line x1="934" x2="1065" y1="178" y2="178" stroke="#0000ff" stroke-width="1"/>
+   <rect x="486" y="409" fill="#ffffff" width="136" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program_Approval</text>
+   <line x1="486" x2="622" y1="426" y2="426" stroke="#0000ff" stroke-width="1"/>
+   <text x="491" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Approval_Date</text>
+   <text x="491" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Approval_Type</text>
+   <text x="491" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Description</text>
+   <a target="_parent" xlink:href="Acti5.htm#1">
+      <rect x="560" y="89" fill="#ffffff" width="184" height="229" stroke="#0000ff" stroke-width="1"/>
+      <text x="652" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Program</text>
+      <line x1="560" x2="744" y1="106" y2="106" stroke="#0000ff" stroke-width="1"/>
+      <text x="564" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Authorized_MD</text>
+      <text x="564" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Authorized_TVD</text>
+      <text x="564" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Budgeted_MD</text>
+      <text x="564" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Budgeted_TVD</text>
+      <text x="564" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Capital_Value</text>
+      <text x="564" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cost_Category</text>
+      <text x="564" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cost_Estimate</text>
+      <text x="564" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cost_Estimate_Date</text>
+      <text x="564" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Job_Summary</text>
+      <text x="564" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">NPV_Percentage</text>
+      <text x="564" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Objective</text>
+      <text x="564" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Target_Formation</text>
+      <text x="564" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Program_Priority</text>
+      <text x="564" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Program_Projected_Payout</text>
+      <text x="564" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Secondary_Objective</text>
+      <text x="564" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Measured_Depth</text>
+   </a>
+   <rect x="280" y="395" fill="#ffffff" width="113" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="336" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate : 1</text>
+   <line x1="280" x2="393" y1="412" y2="412" stroke="#0000ff" stroke-width="1"/>
+   <text x="285" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="285" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="285" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="285" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="280" y="466" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="922" y="640" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="998" y="648" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="926" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="926" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Activity_Program</text>
+   <text x="926" y="693" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Activity Program</text>
+   <text x="926" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1070" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="926" y="723" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="922" x2="1070" y1="715" y2="715" stroke="#0000ff" stroke-width="1"/>
+   <line x1="922" x2="1070" y1="700" y2="700" stroke="#0000ff" stroke-width="1"/>
+   <line x1="922" x2="1070" y1="685" y2="685" stroke="#0000ff" stroke-width="1"/>
+   <line x1="922" x2="1070" y1="670" y2="670" stroke="#0000ff" stroke-width="1"/>
+   <line x1="922" x2="1070" y1="655" y2="655" stroke="#0000ff" stroke-width="1"/>
+   <rect x="936" y="220" fill="#ffffff" width="119" height="146" stroke="#0000ff" stroke-width="1"/>
+   <text x="995" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <line x1="936" x2="1055" y1="237" y2="237" stroke="#0000ff" stroke-width="1"/>
+   <text x="941" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UWI</text>
+   <text x="941" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="941" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="941" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drill_Slot_Name</text>
+   <text x="941" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H2S_Flag</text>
+   <text x="941" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Security_Classification</text>
+   <text x="941" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="941" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Pressure</text>
+   <text x="941" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Temperature</text>
+   <image x="936" y="356" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="268" y="126" fill="#ffffff" width="137" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="336" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity_Program</text>
+   <line x1="268" x2="405" y1="143" y2="143" stroke="#0000ff" stroke-width="1"/>
+   <text x="273" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="273" y="166" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="275" y="231" fill="#ffffff" width="123" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="336" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="394" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="275" x2="398" y1="263" y2="263" stroke="#0000ff" stroke-width="1"/>
+   <text x="280" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="280" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="280" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <image x="275" y="304" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="600" y="492" fill="#ffffff" width="115" height="294" stroke="#0000ff" stroke-width="1"/>
+   <text x="657" y="503" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Program_Evaluation</text>
+   <line x1="600" x2="715" y1="509" y2="509" stroke="#0000ff" stroke-width="1"/>
+   <text x="605" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_Date</text>
+   <text x="605" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_GLR</text>
+   <text x="605" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_GOR</text>
+   <text x="605" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_Gas_Rate</text>
+   <text x="605" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_Oil_Rate</text>
+   <text x="605" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_WOR</text>
+   <text x="605" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Job_Water_Rate</text>
+   <text x="605" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_Date</text>
+   <text x="605" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_GLR</text>
+   <text x="605" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_GOR</text>
+   <text x="605" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_Gas_Rate</text>
+   <text x="605" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_Oil_Rate</text>
+   <text x="605" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_WOR</text>
+   <text x="605" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Post_Job_Water_Rate</text>
+   <text x="605" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_Date</text>
+   <text x="605" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_GLR</text>
+   <text x="605" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_GOR</text>
+   <text x="605" y="740" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_Gas_Rate</text>
+   <text x="605" y="753" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_Oil_Rate</text>
+   <text x="605" y="766" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_WOR</text>
+   <text x="605" y="779" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pre_Job_Water_Rate</text>
+   <rect x="934" y="402" fill="#ffffff" width="128" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="998" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate : 2</text>
+   <line x1="934" x2="1062" y1="419" y2="419" stroke="#0000ff" stroke-width="1"/>
+   <text x="939" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="939" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="939" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="939" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="934" y="473" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="937" y="104" fill="#ffff80" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1000" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Currency</text>
+   <line x1="937" x2="1063" y1="121" y2="121" stroke="#0000ff" stroke-width="1"/>
+   <text x="941" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Numeric_Currency_Code</text>
+   <image x="937" y="142" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+   <rect x="817" y="15" fill="#ffff80" width="85" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="859" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Activity_Class</text>
+   <line x1="817" x2="902" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <image x="817" y="53" width="10" height="10" xlink:href="Acti0_svg_Files/svg_bitmap1.png"/>
+</svg>

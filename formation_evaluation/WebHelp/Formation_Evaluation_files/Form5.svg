@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="186mm" xmlns="http://www.w3.org/2000/svg" height="154mm" version="1.1" viewBox="0 0 704 584" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <rect x="529" y="479" rx="11" ry="11" fill="#ffffff" width="159" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="610" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="533" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="533" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Formation_Evaluation</text>
+   <text x="533" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 06 Zone Model</text>
+   <text x="533" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="688" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="533" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="529" x2="688" y1="554" y2="554" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="688" y1="539" y2="539" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="688" y1="524" y2="524" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="688" y1="509" y2="509" stroke="#0000ff" stroke-width="1"/>
+   <line x1="529" x2="688" y1="494" y2="494" stroke="#0000ff" stroke-width="1"/>
+   <rect x="295" y="67" rx="6" ry="6" fill="#ff8080" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="343" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">A Zone model is a </text>
+   <text x="343" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">domain model of </text>
+   <text x="343" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">class Zone_Model.</text>
+   <rect x="382" y="275" rx="13" ry="13" fill="#ff8080" width="128" height="104" stroke="#0000ff" stroke-width="1"/>
+   <text x="446" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Zone_Sets are collected </text>
+   <text x="446" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">into the Zone Model </text>
+   <text x="446" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Domain Model) via the </text>
+   <text x="446" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">many to many association </text>
+   <text x="446" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">to Entity</text>
+   <polyline fill="none" points="72,233 72,346" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="68,332 72,346 76,332" stroke="#0000ff" stroke-width="1"/>
+   <text x="57" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="117" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="117" y="332" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Type_Of</text>
+   <polyline fill="none" points="399,219 587,219 587,111" stroke="#0000ff" stroke-width="1"/>
+   <text x="442" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="442" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Domain_Model</text>
+   <text x="564" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="564" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Part_Domain_Model</text>
+   <polyline fill="none" points="388,187 564,79" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="564,79 556,92 549,81" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="318,215 110,215" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="123,211 110,215 123,219" stroke="#0000ff" stroke-width="1"/>
+   <text x="299" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="169" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="169" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model_Type</text>
+   <polyline fill="none" points="637,287 635,111" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="635,111 642,124 628,125" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="89" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interpretation_Model</text>
+   <text x="89" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Structural_Framework</text>
+   <text x="89" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Property_Model</text>
+   <rect x="564" y="15" fill="#c0c0c0" width="85" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="606" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <text x="645" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="564" x2="649" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="569" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="569" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="569" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="569" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <image x="564" y="101" width="10" height="10" xlink:href="Form5_svg_Files/svg_bitmap1.png"/>
+   <rect x="318" y="187" fill="#ffffff" width="81" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="358" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Model</text>
+   <line x1="318" x2="399" y1="204" y2="204" stroke="#0000ff" stroke-width="1"/>
+   <image x="318" y="225" width="10" height="10" xlink:href="Form5_svg_Files/svg_bitmap1.png"/>
+   <rect x="16" y="185" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="63" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Domain_Model</text>
+   <line x1="16" x2="110" y1="202" y2="202" stroke="#0000ff" stroke-width="1"/>
+   <image x="16" y="223" width="10" height="10" xlink:href="Form5_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="346" fill="#ffff80" width="124" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="77" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Domain_Model_Class</text>
+   <line x1="15" x2="139" y1="363" y2="363" stroke="#0000ff" stroke-width="1"/>
+   <image x="15" y="384" width="10" height="10" xlink:href="Form5_svg_Files/svg_bitmap1.png"/>
+   <rect x="581" y="287" fill="#ffffff" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="632" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone_Set</text>
+   <line x1="581" x2="684" y1="304" y2="304" stroke="#0000ff" stroke-width="1"/>
+   <image x="581" y="325" width="10" height="10" xlink:href="Form5_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Business Associates - Sample Data</title>
+</head>
+
+<body>
+  <h2>Business Associates - Sample Data</h2>
+
+  <p>The following tables show examples of inputs for companies, individuals, groups, and government agencies.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Addresses and Address Roles</h2>
+
+  <p>The business associate data model draws a distinction between "how" you contact a business associate and "why" you contact them. The "how" is defined in the various address views and the "why" is defined in the address role view. An "address" is simply any means by which you contact a business associate. Telephone numbers, post office boxes, and email addresses are all examples of an "address". The business associate data model provides a separate data structure for each of the different mechanisms so there is a view for physical addresses, i.e., street addresses and post office boxes; there is a view for telephone numbers; and there is a view for various types of electronic addresses such as e-mail, Web sites, and FTP (file transfer protocol) addresses. The Primary Address, City, State, Zip, and Country Code go into the Physical Address view. The Phone Area Code and Phone number go into the Telephonic Address view, and the Web site goes into the Electronic Address view where the Electronic Address Type is set to "URL".</p>
+
+  <p>The Address Role is the "why" or purpose for which the address is used. For example, a single street address may represent both the headquarters of a company for sending legal notices and also the place to which invoices are sent. In that case, these are two separate roles for a single address: "Headquarters" and "Invoicing" and there would be two records in the Address Role table pointing to a single row in the Address table. The Address Role is loaded into the Address_Role view for each of the addresses (Physical, Telephonic, and Electronic).</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Country Codes</h2>
+
+  <p>Note that the 2 character country codes used in the examples come from the International Standards Organization (ISO) Standard 3166 and uniquely identify a national government, i.e., a country. The country codes used in the example are US for the United States, ID for Indonesia, and NO for Norway. The complete list of codes and country names can be found pre-loaded in any Seabed database in the table R_Country.</p>
+</body>
+</html>

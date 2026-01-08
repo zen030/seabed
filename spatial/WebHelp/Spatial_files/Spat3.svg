@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="210mm" xmlns="http://www.w3.org/2000/svg" height="108mm" version="1.1" viewBox="0 0 794 411" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <path d="M608,113 L645,113 A8,8 0 0,0 653,105 L653,51 A8,8 0 0,0 645,43 L586,43 A8,8 0 0,0 578,51 L578,75" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="574,61 578,75 582,61" stroke="#0000ff" stroke-width="1"/>
+   <text x="630" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="560" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="560" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">From_Coord_Sys_Id</text>
+   <polyline fill="none" points="200,137 477,137" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="464,141 477,137 464,133" stroke="#0000ff" stroke-width="1"/>
+   <text x="215" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="400" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="400" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Original_Coord_System</text>
+   <rect x="477" y="75" fill="#ffffff" width="131" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="542" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <line x1="477" x2="608" y1="92" y2="92" stroke="#0000ff" stroke-width="1"/>
+   <text x="482" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CRS_Unique_Locator</text>
+   <text x="482" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coordinate_System_Type</text>
+   <text x="482" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_X</text>
+   <text x="482" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Y</text>
+   <text x="482" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Z</text>
+   <text x="482" y="167" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">X_Offset</text>
+   <text x="482" y="180" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Y_Offset</text>
+   <text x="482" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Z_Offset</text>
+   <rect x="15" y="104" fill="#ffffff" width="185" height="66" stroke="#0000ff" stroke-width="1"/>
+   <text x="107" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Multipoint</text>
+   <line x1="15" x2="200" y1="121" y2="121" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_COORDINATE_SYSTEM_Id</text>
+   <text x="20" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_DATA_Id</text>
+   <text x="20" y="157" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <rect x="631" y="306" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="707" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="635" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="635" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Spatial</text>
+   <text x="635" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 04 Multipoint</text>
+   <text x="635" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="779" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="635" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="631" x2="779" y1="381" y2="381" stroke="#0000ff" stroke-width="1"/>
+   <line x1="631" x2="779" y1="366" y2="366" stroke="#0000ff" stroke-width="1"/>
+   <line x1="631" x2="779" y1="351" y2="351" stroke="#0000ff" stroke-width="1"/>
+   <line x1="631" x2="779" y1="336" y2="336" stroke="#0000ff" stroke-width="1"/>
+   <line x1="631" x2="779" y1="321" y2="321" stroke="#0000ff" stroke-width="1"/>
+</svg>

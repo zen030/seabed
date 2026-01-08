@@ -1,0 +1,269 @@
+<HTML>
+<HEAD><TITLE>Entity EXP_GAE_PVT_LNAME in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">EXP_GAE_PVT_LNAME</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>EXP_GAE_PVT_LNAME</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Custom Exporters - EXP_GAE_PVT_LNAME
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="COMP">COMP</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="FLUID_ANALYSIS_ID">FLUID_ANALYSIS_ID</A></TD>
+   <TD><A Name="NUMBER">NUMBER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MOLECULAR_WEIGHT">MOLECULAR_WEIGHT</A></TD>
+   <TD><A Name="NUMBER">NUMBER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MOLE_FRACTION">MOLE_FRACTION</A></TD>
+   <TD><A Name="NUMBER">NUMBER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="REF_ID">REF_ID</A></TD>
+   <TD><A Name="NUMBER">NUMBER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW EXP_GAE_PVT_LNAME(COMP, ID, MOLE_FRACTION, MOLECULAR_WEIGHT, FLUID_ANALYSIS_ID, REF_ID) AS SELECT "COMP",
+          "ID",
+          "MOLE_FRACTION",
+          "MOLECULAR_WEIGHT",
+          "FLUID_ANALYSIS_ID",
+          "REF_ID"
+     FROM (SELECT NULL COMP,
+                  NULL ID,
+                  NULL MOLE_FRACTION,
+                  NULL MOLECULAR_WEIGHT,
+                  fluid_analysis_id,
+                  NULL REF_ID
+             FROM Material_Composition
+            WHERE MATERIAL_TYPE <> 'RESERVOIR_STREAM_FLUID')
+   UNION
+   (SELECT "COMP",
+           "ID",
+           "MOLE_FRACTION",
+           "MOLECULAR_WEIGHT",
+           "FLUID_ANALYSIS_ID",
+           "REF_ID"
+      FROM (SELECT DISTINCT
+                   DECODE (component_material_type,
+                           'CH4', 'C1',
+                           'C2H6', 'C2',
+                           'C3H8', 'C3',
+                           'C4H10', 'C4',
+                           'i_C4H10', 
+'IC4',
+                           'n_C4H10', 'NC4',
+                           'C5H12', 'C5',
+                           'i_C5H12', 'IC5',
+                           'n_C5H12', 'NC5',
+                           'pseudo C6H14', 'C6',
+                           'pseudo C7H16', 'C7',
+                           'pseudo C8H18', 'C8',
+                           'pseudo C9H20', 'C9',
+                           'pseudo C10H22', 'C10',
+                           'pseudo C11H24', 'C11',
+                           'pseudo C12H26', 'C12',
+                           'pseudo C13H28', 'C13',
+                           'pseudo C14H30', 'C14',
+                           'pseudo C15H32', 'C15',
+                           'pseudo C16H34', 'C16',
+                           'pseudo C17H36', 'C17',
+                           'pseudo C18H38', 'C18',
+                           'pseudo C19H40', 'C19',
+                           component_material_type)
+                      comp,
+                   mc.id,
+    
+               (Mole_Fraction / 100) Mole_Fraction,
+                   Molecular_Weight,
+                   mc.fluid_analysis_id,
+                   r_mc.ref_id
+              FROM Material_Composition mc, R_Material_Category r_mc
+             WHERE     mc.MATERIAL_TYPE = 'RESERVOIR_STREAM_FLUID'
+                   AND MC.COMPONENT_MATERIAL_TYPE = r_mc.PRODUCTION_MATERIAL
+                   AND r_mc.material_category = 'ALL_COMPONENTS')
+     WHERE comp IN
+              ('H2',
+               'N2',
+               'CO',
+               'CO2',
+               'H2S',
+               'H2O',
+               'C1',
+               'C2',
+               'C3',
+               'C4',
+               'IC4',
+               'NC4',
+               'C5',
+               'IC5',
+               'NC5',
+               'C6',
+               'C7',
+               'C8',
+               'C9',
+               'C10',
+               'C11',
+               'C12',
+               'C13',
+               'C14',
+               'C15',
+   
+            'C16',
+               'C17',
+               'C18',
+               'C19',
+               'C20',
+               'C22',
+               'C23',
+               'C24',
+               'C25',
+               'C26',
+               'C27',
+               'C28',
+               'C29',
+               'C30',
+               'C31',
+               'C32',
+               'C33',
+               'C34',
+               'C35',
+               'C36',
+               'C37',
+               'C38',
+               'C39',
+               'C40',
+               'C41',
+               'C42',
+               'C43',
+               'C44',
+               'C45'))
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

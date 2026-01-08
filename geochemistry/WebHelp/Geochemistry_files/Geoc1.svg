@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="239mm" xmlns="http://www.w3.org/2000/svg" height="176mm" version="1.1" viewBox="0 0 904 666" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="409,267 409,192" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="409,192 416,206 403,206" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="337,124 160,124" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="173,120 160,124 173,128" stroke="#0000ff" stroke-width="1"/>
+   <text x="309" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="213" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="213" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Rock_Sample</text>
+   <polyline fill="none" points="409,411 409,492" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="405,479 409,492 413,479" stroke="#0000ff" stroke-width="1"/>
+   <text x="421" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="371" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="371" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Analysis_Type</text>
+   <rect x="741" y="561" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="817" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="745" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="745" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Geochemistry</text>
+   <text x="745" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 02 Vitrinite Analysis</text>
+   <text x="745" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="889" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="745" y="644" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="741" x2="889" y1="636" y2="636" stroke="#0000ff" stroke-width="1"/>
+   <line x1="741" x2="889" y1="621" y2="621" stroke="#0000ff" stroke-width="1"/>
+   <line x1="741" x2="889" y1="606" y2="606" stroke="#0000ff" stroke-width="1"/>
+   <line x1="741" x2="889" y1="591" y2="591" stroke="#0000ff" stroke-width="1"/>
+   <line x1="741" x2="889" y1="576" y2="576" stroke="#0000ff" stroke-width="1"/>
+   <rect x="337" y="56" fill="#ffffff" width="145" height="136" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Analysis</text>
+   <text x="409" y="79" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Rock_Sample_Analysis)</text>
+   <text x="478" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="337" x2="482" y1="101" y2="101" stroke="#0000ff" stroke-width="1"/>
+   <text x="342" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="124" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="150" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="356" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Analysis_Order_Number</text>
+   <text x="356" y="124" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Analyst_List_Txt</text>
+   <text x="356" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Digital_Format_Avail_Flag</text>
+   <text x="356" y="150" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Lab_File_Number</text>
+   <text x="356" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Lab_Name</text>
+   <text x="356" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sample_State_Desc</text>
+   <image x="337" y="182" width="10" height="10" xlink:href="Geoc1_svg_Files/svg_bitmap1.png"/>
+   <rect x="337" y="267" fill="#ffffff" width="145" height="144" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vitrinite_Analysis</text>
+   <line x1="337" x2="482" y1="284" y2="284" stroke="#0000ff" stroke-width="1"/>
+   <text x="342" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="342" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="356" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Avg_Vitrinite_Reflectance</text>
+   <text x="356" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Max_Total_Reflectance</text>
+   <text x="356" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Max_Vitrinite_Reflectance</text>
+   <text x="356" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Med_Vitrinite_Reflectance</text>
+   <text x="356" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Min_Total_Reflectance</text>
+   <text x="356" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Min_Vitrinite_Reflectance</text>
+   <text x="356" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Oxidized_Point_Count</text>
+   <text x="356" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Total_Point_Count</text>
+   <text x="356" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Used_Point_Count</text>
+   <rect x="15" y="16" fill="#ffffff" width="145" height="217" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Rock_Sample</text>
+   <text x="87" y="39" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Rock_Sample)</text>
+   <line x1="15" x2="160" y1="46" y2="46" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Base_Depth</text>
+   <text x="34" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Top_Depth</text>
+   <text x="34" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Box_Number</text>
+   <text x="34" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cabinet_Number</text>
+   <text x="34" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Opr_Sample_Number</text>
+   <text x="34" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Other_Services_Desc</text>
+   <text x="34" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rack_Number</text>
+   <text x="34" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Row_Number</text>
+   <text x="34" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sample_Condition</text>
+   <text x="34" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Storage_Location</text>
+   <image x="15" y="223" width="10" height="10" xlink:href="Geoc1_svg_Files/svg_bitmap1.png"/>
+   <rect x="358" y="492" fill="#ffff80" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="503" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Vitrinite_Analysis</text>
+   <line x1="358" x2="460" y1="509" y2="509" stroke="#0000ff" stroke-width="1"/>
+</svg>

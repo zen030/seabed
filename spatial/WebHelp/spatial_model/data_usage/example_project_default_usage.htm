@@ -1,0 +1,72 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example Project Default Usage</title>
+</head>
+
+<body>
+  <h2>Example Project Default Usage</h2>
+
+  <p>This example permits convenient storage of project defaults for information purposes. These values must be set at project creation and they cannot be changed or updated in a meaningful way. The scenario requires the creation of the "primary" instance of a project level coordinate system. This record is the basis for all subsequent chained, 3D coordinate systems.</p>
+
+  <p>The portion of the database used to load this example is shown in the Figure 2 below.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">7</font> <font style="font-weight:bold;">Project Default Usage</font></p>
+
+  <p style="margin-top:0.00pt;"><img src="../../images/ebx_888538446.gif" border="0" height="408" width="836" alt="images\ebx_888538446.gif"></p>
+
+  <p style="margin-top:0.00pt;">&nbsp;</p>
+
+  <h2>Reference Scope Data, - R_COORDINATE_REF_SYSTEM, R_VERTICAL_REFERENCE, Project Scope Data - COORDINATE_SYSTEM</h2>
+
+  <p>Creation of the "primary� coordinate system follows the pattern described above in the section EXAMPLE COORDINATE SYSTEM USAGE.</p>
+
+  <h2>Project Scope Data � Project_Default</h2>
+
+  <p>Complete, fully defined 3D coordinate systems are an assembly of attributes including; CRS, VERTICAL_REFERENCE, AZMUTH_REFERENCE, COORDINATE_SYSTEM_TYPE, and FROM_COORD_SYS_ID.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">6</font> <font style="font-weight:bold;">Project Default</font></p>
+
+  <table width="482" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="12.42%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ID<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="37.88%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">STORAGE_COORD_SYS_ID</font></p>
+      </td>
+
+      <td width="49.70%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">STORAGE_UNIT_SYSTEM</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100002</p>
+      </td>
+
+      <td width="37.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100001</p>
+      </td>
+
+      <td width="49.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Storage</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Loading Sequence</h2>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The project default instances are automatically loaded during project create. They cannot be changed or altered in any way.</p>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="259mm" xmlns="http://www.w3.org/2000/svg" height="202mm" version="1.1" viewBox="0 0 980 766" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="681,206 681,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="681,115 688,129 674,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="449,262 605,262" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="592,266 605,262 592,258" stroke="#0000ff" stroke-width="1"/>
+   <text x="461" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="566" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="566" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Job</text>
+   <polyline fill="none" points="334,399 334,357" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="334,357 340,371 327,371" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="432,406 432,357" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="432,357 439,371 425,371" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="400,166 400,115" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="400,115 406,129 393,129" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="677,317 677,404" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="673,390 677,404 681,390" stroke="#0000ff" stroke-width="1"/>
+   <text x="690" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="615" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="615" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Activity_Type</text>
+   <polyline fill="none" points="165,260 306,260" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="292,264 306,260 292,256" stroke="#0000ff" stroke-width="1"/>
+   <text x="192" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="264" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="264" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Stage</text>
+   <polyline fill="none" points="761,260 881,260" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="867,264 881,260 867,256" stroke="#0000ff" stroke-width="1"/>
+   <text x="776" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="838" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="838" y="290" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_String</text>
+   <polyline fill="none" points="475,621 475,703" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="471,689 475,703 479,689" stroke="#0000ff" stroke-width="1"/>
+   <text x="487" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="424" y="684" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="424" y="694" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Method</text>
+   <rect x="605" y="206" fill="#ffffff" width="156" height="111" stroke="#0000ff" stroke-width="1"/>
+   <text x="683" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing</text>
+   <line x1="605" x2="761" y1="223" y2="223" stroke="#0000ff" stroke-width="1"/>
+   <text x="610" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="610" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="624" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coiled_Tubing_Used_Flag</text>
+   <text x="624" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Foam_Job_Flag</text>
+   <text x="624" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Return_Description</text>
+   <text x="624" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tag_Method</text>
+   <text x="624" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tagged_Date</text>
+   <text x="624" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tagged_MD</text>
+   <text x="624" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WOC_Time</text>
+   <rect x="333" y="15" fill="#ffffff" width="429" height="100" stroke="#0000ff" stroke-width="1"/>
+   <text x="547" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+   <text x="758" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="333" x2="762" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="338" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="338" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="338" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="352" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_MD</text>
+   <text x="352" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_MD</text>
+   <text x="352" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Successful_Flag</text>
+   <image x="333" y="105" width="10" height="10" xlink:href="Ceme1_svg_Files/svg_bitmap1.png"/>
+   <rect x="777" y="620" rx="11" ry="11" fill="#ffffff" width="188" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="873" y="628" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="781" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="781" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Cementing</text>
+   <text x="781" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Cement Job Composition</text>
+   <text x="781" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="965" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="781" y="703" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="777" x2="965" y1="695" y2="695" stroke="#0000ff" stroke-width="1"/>
+   <line x1="777" x2="965" y1="680" y2="680" stroke="#0000ff" stroke-width="1"/>
+   <line x1="777" x2="965" y1="665" y2="665" stroke="#0000ff" stroke-width="1"/>
+   <line x1="777" x2="965" y1="650" y2="650" stroke="#0000ff" stroke-width="1"/>
+   <line x1="777" x2="965" y1="635" y2="635" stroke="#0000ff" stroke-width="1"/>
+   <rect x="306" y="166" fill="#ffffff" width="143" height="191" stroke="#0000ff" stroke-width="1"/>
+   <text x="377" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <text x="445" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="306" x2="449" y1="198" y2="198" stroke="#0000ff" stroke-width="1"/>
+   <text x="310" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="324" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BH_Circ_Temperature</text>
+   <text x="324" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BH_Static_Temperature</text>
+   <text x="324" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Casing_Pressure</text>
+   <text x="324" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Pressure</text>
+   <text x="324" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Casing_Pressure</text>
+   <text x="324" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Pressure</text>
+   <text x="324" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Flag</text>
+   <text x="324" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Length</text>
+   <text x="324" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Size</text>
+   <text x="324" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Type</text>
+   <text x="324" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth_Method</text>
+   <text x="324" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Cement_Volume</text>
+   <rect x="204" y="399" fill="#ffffff" width="149" height="346" stroke="#0000ff" stroke-width="1"/>
+   <text x="278" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plug_Cement_Stage</text>
+   <line x1="204" x2="353" y1="416" y2="416" stroke="#0000ff" stroke-width="1"/>
+   <text x="209" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="504" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="530" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="582" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="209" y="738" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="223" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">After_Shutdown_Pressure</text>
+   <text x="223" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Annular_Flow_Flag</text>
+   <text x="223" y="452" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Before_Bump_Pressure</text>
+   <text x="223" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Plug_Flag</text>
+   <text x="223" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Plug_MD</text>
+   <text x="223" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bump_Plug_Pressure</text>
+   <text x="223" y="504" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulating_Pressure</text>
+   <text x="223" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulation_Out_MD</text>
+   <text x="223" y="530" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulation_Rate</text>
+   <text x="223" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulation_Time</text>
+   <text x="223" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drilled_Out_Date</text>
+   <text x="223" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drilled_Out_Diameter</text>
+   <text x="223" y="582" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drilled_Out_MD</text>
+   <text x="223" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Pressure</text>
+   <text x="223" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Float_Held_Flag</text>
+   <text x="223" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pill_Below_Plug_Flag</text>
+   <text x="223" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Bumped_Flag</text>
+   <text x="223" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Catcher_Flag</text>
+   <text x="223" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Failed_Flag</text>
+   <text x="223" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Type</text>
+   <text x="223" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Release_Date</text>
+   <text x="223" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tag_Method</text>
+   <text x="223" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tagged_MD</text>
+   <text x="223" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Plug_Flag</text>
+   <text x="223" y="738" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Plug_MD</text>
+   <rect x="393" y="406" fill="#ffffff" width="172" height="215" stroke="#0000ff" stroke-width="1"/>
+   <text x="479" y="417" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Squeeze_Cement_Stage</text>
+   <line x1="393" x2="565" y1="423" y2="423" stroke="#0000ff" stroke-width="1"/>
+   <text x="398" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="459" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="524" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="576" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="589" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="398" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="412" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Breakdown_Pressure</text>
+   <text x="412" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Breakdown_Rate</text>
+   <text x="412" y="459" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bump_Plug_Pressure</text>
+   <text x="412" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cement_Inside_Casing_Vol</text>
+   <text x="412" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cement_Outside_Casing_Vol</text>
+   <text x="412" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulating_Pressure</text>
+   <text x="412" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulation_Rate</text>
+   <text x="412" y="524" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Circulation_Time</text>
+   <text x="412" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Pressure</text>
+   <text x="412" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Annular_Pressure</text>
+   <text x="412" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Squeeze_Pressure</text>
+   <text x="412" y="576" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Annular_Pressure</text>
+   <text x="412" y="589" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Held_Time</text>
+   <text x="412" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Release_Date</text>
+   <text x="412" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Squeeze_Pressure_Held_Flag</text>
+   <rect x="615" y="404" fill="#ffff80" width="113" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="671" y="415" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Cementing_Activity</text>
+   <line x1="615" x2="728" y1="421" y2="421" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="167" fill="#ffffff" width="150" height="189" stroke="#0000ff" stroke-width="1"/>
+   <text x="90" y="178" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Pipemove</text>
+   <line x1="15" x2="165" y1="184" y2="184" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="349" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Average_Torque</text>
+   <text x="34" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drag_Down_Weight</text>
+   <text x="34" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drag_Up_Weight</text>
+   <text x="34" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Torque</text>
+   <text x="34" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Torque</text>
+   <text x="34" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pipemove_Type</text>
+   <text x="34" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reciprocation_End_Date</text>
+   <text x="34" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reciprocation_Length</text>
+   <text x="34" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reciprocation_Rate</text>
+   <text x="34" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Reciprocation_Start_Date</text>
+   <text x="34" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_End_Date</text>
+   <text x="34" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Speed</text>
+   <text x="34" y="349" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Start_Date</text>
+   <rect x="881" y="238" fill="#ffffff" width="74" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="918" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_String</text>
+   <line x1="881" x2="955" y1="254" y2="254" stroke="#0000ff" stroke-width="1"/>
+   <image x="881" y="276" width="10" height="10" xlink:href="Ceme1_svg_Files/svg_bitmap1.png"/>
+   <rect x="436" y="703" fill="#ffff80" width="115" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="493" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Cementing_Method</text>
+   <line x1="436" x2="551" y1="720" y2="720" stroke="#0000ff" stroke-width="1"/>
+</svg>

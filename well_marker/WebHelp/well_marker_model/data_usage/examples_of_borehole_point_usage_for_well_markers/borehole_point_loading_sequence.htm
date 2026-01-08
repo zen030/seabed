@@ -1,0 +1,27 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Borehole point Loading Sequence</title>
+</head>
+
+<body>
+  <h2>Borehole point Loading Sequence</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>1.&nbsp;Check the available reference data provided in R_BOREHOLE_POINT and add extensions if needed.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>2.&nbsp;Check for a loaded instances of BOREHOLE. If it is not found load the well/borehole data as needed and be sure borehole local coordinate system data is included and chained to its parent.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>3.&nbsp;Check for a loaded instances of STRATIGRAPHIC_SURFACE with attributes STANDARD_GEOLOGIC_SURFACE (foreign key references to R_GEOLOGIC_SURFACE) for formal stratigraphic nomenclature. If this is not available it must be loaded.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">4.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>4.&nbsp;Create instances of BOREHOLE_POINT with attributes MD, foreign key references to STRATIGRAPHIC_SURFACE as WELL_MARKER_SURFACE_ID, and, foreign key references to BOREHOLE as BOREHOLE_ID. Include attributes NAME, SOURCE, and BOREHOLE_POINT_TYPE.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">5.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>5.&nbsp;If 3-D locations are needed, confirm or load correct, chained COORDINATE_SYSTEMS relative to the well and borehole working and permanent datums. A deviation survey will be needed for accurate spatial data and most spatial data management processes require the ESRI ArcSDE utility.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">6.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>6.&nbsp;Instantiate a single POSITION for one BOREHOLE_POINT. This position represents the point in the coordinate system from 5, above. Repeat if data is preserved for the original coordinate system.</h2>
+</body>
+</html>

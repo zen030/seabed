@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="279mm" xmlns="http://www.w3.org/2000/svg" height="218mm" version="1.1" viewBox="0 0 1055 827" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="739,652 739,745" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="735,731 739,745 743,731" stroke="#0000ff" stroke-width="1"/>
+   <text x="754" y="667" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="700" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="700" y="732" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acid_Category</text>
+   <polyline fill="none" points="605,652 605,745" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="601,731 605,745 609,731" stroke="#0000ff" stroke-width="1"/>
+   <text x="619" y="667" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="565" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="565" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Additive_Type</text>
+   <polyline fill="none" points="484,606 484,541" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="484,541 491,555 477,555" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="621,604 621,541" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="621,541 628,555 615,555" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="728,604 728,541" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="728,541 735,555 721,555" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="78,317 78,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="78,218 85,232 72,232" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="552,158 552,85" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="552,85 559,98 545,98" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="205,318 205,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="205,218 211,232 198,232" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="435,191 267,191" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="280,187 267,191 280,195" stroke="#0000ff" stroke-width="1"/>
+   <text x="421" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="308" y="164" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="308" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Fluid</text>
+   <polyline fill="none" points="629,387 629,488" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="625,474 629,488 633,474" stroke="#0000ff" stroke-width="1"/>
+   <text x="641" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="586" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="586" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Additive_Type</text>
+   <polyline fill="none" points="423,331 254,331" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="268,327 254,331 268,335" stroke="#0000ff" stroke-width="1"/>
+   <text x="408" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="323" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="323" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Wellsite_Fluid</text>
+   <polyline fill="none" points="628,306 628,222" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="632,235 628,222 624,235" stroke="#0000ff" stroke-width="1"/>
+   <text x="611" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="685" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="685" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">WS_Fluid_Formulation</text>
+   <polyline fill="none" points="478,317 478,222" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="482,235 478,222 474,235" stroke="#0000ff" stroke-width="1"/>
+   <text x="462" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="529" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="529" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Formulation</text>
+   <rect x="383" y="606" fill="#ffffff" width="127" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="446" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Proppant</text>
+   <line x1="383" x2="510" y1="623" y2="623" stroke="#0000ff" stroke-width="1"/>
+   <text x="387" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fine_Impurity_Percent</text>
+   <text x="387" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Grain_Roundness_Factor</text>
+   <text x="387" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Grain_Size</text>
+   <text x="387" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Grain_Size_Distribution</text>
+   <text x="387" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Grain_Strength</text>
+   <rect x="707" y="745" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="739" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Acid</text>
+   <line x1="707" x2="771" y1="762" y2="762" stroke="#0000ff" stroke-width="1"/>
+   <rect x="550" y="745" fill="#ffff80" width="110" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="605" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Acidizing_Additive</text>
+   <line x1="550" x2="660" y1="762" y2="762" stroke="#0000ff" stroke-width="1"/>
+   <rect x="557" y="604" fill="#ffffff" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="605" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acidizing_Additive</text>
+   <line x1="557" x2="654" y1="621" y2="621" stroke="#0000ff" stroke-width="1"/>
+   <a target="_parent" xlink:href="Stim9.htm#1">
+      <rect x="707" y="604" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="739" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acid</text>
+      <line x1="707" x2="771" y1="621" y2="621" stroke="#0000ff" stroke-width="1"/>
+   </a>
+   <rect x="15" y="317" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="61" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Stimulation_Fluid</text>
+   <line x1="15" x2="108" y1="334" y2="334" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Filter_Size</text>
+   <text x="20" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Filter_Type</text>
+   <rect x="504" y="15" fill="#ffffff" width="85" height="70" stroke="#0000ff" stroke-width="1"/>
+   <text x="546" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Activity</text>
+   <text x="585" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="504" x2="589" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="509" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Time_Offset</text>
+   <text x="509" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Cost</text>
+   <image x="504" y="75" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="58" y="165" fill="#ffffff" width="209" height="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="162" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Fluid</text>
+   <text x="263" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="58" x2="267" y1="197" y2="197" stroke="#0000ff" stroke-width="1"/>
+   <image x="58" y="208" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="478" y="488" fill="#ffffff" width="267" height="53" stroke="#0000ff" stroke-width="1"/>
+   <text x="611" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Fluid_Additive</text>
+   <text x="741" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="478" x2="745" y1="520" y2="520" stroke="#0000ff" stroke-width="1"/>
+   <image x="478" y="531" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="136" y="318" fill="#ffffff" width="118" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="195" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Wellsite_Fluid</text>
+   <line x1="136" x2="254" y1="335" y2="335" stroke="#0000ff" stroke-width="1"/>
+   <text x="141" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="141" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Density</text>
+   <text x="141" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <image x="136" y="376" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="581" y="306" fill="#ffffff" width="128" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="645" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">WS_Fluid_Additive_Used</text>
+   <line x1="581" x2="709" y1="323" y2="323" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bulk_Addition_Mode</text>
+   <text x="586" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Concentration</text>
+   <text x="586" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="586" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Quantity</text>
+   <image x="581" y="377" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="435" y="158" fill="#ffffff" width="246" height="64" stroke="#0000ff" stroke-width="1"/>
+   <text x="558" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">WS_Fluid_Formulation</text>
+   <line x1="435" x2="681" y1="175" y2="175" stroke="#0000ff" stroke-width="1"/>
+   <text x="440" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Built_Volume</text>
+   <text x="440" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Density</text>
+   <image x="435" y="212" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="423" y="317" fill="#ffffff" width="90" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="468" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Base_Fluid_Used</text>
+   <line x1="423" x2="513" y1="334" y2="334" stroke="#0000ff" stroke-width="1"/>
+   <text x="427" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume</text>
+   <image x="423" y="355" width="10" height="10" xlink:href="Stim1_svg_Files/svg_bitmap1.png"/>
+   <rect x="828" y="722" rx="11" ry="11" fill="#ffffff" width="211" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="935" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="832" y="745" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="832" y="760" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Stimulation</text>
+   <text x="832" y="775" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Stimulation Fluid Formulation</text>
+   <text x="832" y="790" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1039" y="790" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="832" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="828" x2="1039" y1="797" y2="797" stroke="#0000ff" stroke-width="1"/>
+   <line x1="828" x2="1039" y1="782" y2="782" stroke="#0000ff" stroke-width="1"/>
+   <line x1="828" x2="1039" y1="767" y2="767" stroke="#0000ff" stroke-width="1"/>
+   <line x1="828" x2="1039" y1="752" y2="752" stroke="#0000ff" stroke-width="1"/>
+   <line x1="828" x2="1039" y1="737" y2="737" stroke="#0000ff" stroke-width="1"/>
+</svg>

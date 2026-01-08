@@ -1,0 +1,25 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Usage</title>
+</head>
+
+<body>
+  <h2>Data Usage</h2>
+
+  <p><img src="../../images/ebx_-1321128165.gif" border="0" height="395" width="610" alt="images\ebx_-1321128165.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>From the diagram above, in the Seabed database the concept of a well is represented by 2 related data objects called Well and Borehole. A well is defined as being "A collection of (zero or more) boreholes drilled into the earth for the purpose of either (1) finding or producing underground resources, or (2) providing services related to the production of underground resources." A Borehole is defined as being "A unique, oriented hole from the intended bottom of a drilled interval to the surface of the earth. If more than one path exists from a borehole bottom point to a surface point, more than one borehole exists. The borehole provides a conduit for operations within a well."</p>
+
+  <p>To create a well in the Seabed database you should create a borehole in addition to a well. A well has a permanent coordinate system associated with it to show the permanent datum and permanent datum elevation (these are stored as the vertical reference and Z offset of the coordinate system). A borehole has associated with is a "Working" coordinate system. This coordinate system defines the reference datum to which all data that is loaded regarding a borehole should be normalized. For example, all measured depths are expressed with respect to the vertical reference and Z offset of the working coordinate system for a borehole.</p>
+
+  <p>By convention, the surface location of a well should be expressed in terms of the coordinate system for the project. Therefore, if someone loading data to a Seabed database does not know the coordinate system in which the surface location of the well is expressed, then it should be assumed that it is in terms of the project coordinate system. Also some customers will give data in both a geodetic and projected coordinate system. If this is the case then only one should be stored. The preferred choice is geodetic.</p>
+</body>
+</html>

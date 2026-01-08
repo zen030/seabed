@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="179mm" xmlns="http://www.w3.org/2000/svg" height="173mm" version="1.1" viewBox="0 0 680 657" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="535,226 535,280" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="531,266 535,280 539,266" stroke="#0000ff" stroke-width="1"/>
+   <text x="551" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="507" y="262" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="507" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Point_Set</text>
+   <polyline fill="none" points="326,455 326,537" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="322,524 326,537 330,524" stroke="#0000ff" stroke-width="1"/>
+   <text x="340" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="304" y="504" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="304" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Line</text>
+   <polyline fill="none" points="349,311 349,407" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="345,394 349,407 353,394" stroke="#0000ff" stroke-width="1"/>
+   <text x="364" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="317" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="317" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Intersection</text>
+   <polyline fill="none" points="333,196 333,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="333,72 340,85 326,85" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="301,311 301,363 112,363" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="125,359 112,363 125,367" stroke="#0000ff" stroke-width="1"/>
+   <text x="311" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="157" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="157" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Boundary</text>
+   <polyline fill="none" points="112,253 286,253" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="273,257 286,253 273,249" stroke="#0000ff" stroke-width="1"/>
+   <text x="127" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="222" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="222" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Horizon_Horizon_Intersect</text>
+   <polyline fill="none" points="285,48 112,48" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="125,44 112,48 125,52" stroke="#0000ff" stroke-width="1"/>
+   <text x="271" y="60" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="136" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="136" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study</text>
+   <polyline fill="none" points="492,178 345,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="345,72 360,74 352,85" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="144,144 303,144 303,196" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="299,183 303,196 307,183" stroke="#0000ff" stroke-width="1"/>
+   <text x="165" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="252" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="252" y="170" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fault_Boundary_Set</text>
+   <polyline fill="none" points="144,133 309,72" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="309,72 298,83 294,70" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="74,229 74,210 286,210" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="273,214 286,210 273,206" stroke="#0000ff" stroke-width="1"/>
+   <text x="61" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="229" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="229" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fault_Boundary_Set</text>
+   <polyline fill="none" points="73,277 73,305 286,305" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="273,309 286,305 273,301" stroke="#0000ff" stroke-width="1"/>
+   <text x="52" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="234" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="234" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Surface_Boundary</text>
+   <polyline fill="none" points="366,48 480,48" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="467,52 480,48 467,44" stroke="#0000ff" stroke-width="1"/>
+   <text x="382" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="433" y="64" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="433" y="74" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <polyline fill="none" points="80,388 80,467" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="76,454 80,467 84,454" stroke="#0000ff" stroke-width="1"/>
+   <text x="96" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="52" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="52" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Polygon</text>
+   <polyline fill="none" points="535,416 535,467" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="531,454 535,467 539,454" stroke="#0000ff" stroke-width="1"/>
+   <text x="552" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="506" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="506" y="459" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Multipoint</text>
+   <polyline fill="none" points="535,368 535,328" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="535,328 542,341 528,341" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="404" y="552" rx="11" ry="11" fill="#ffffff" width="261" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="536" y="560" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="408" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="408" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Interpretation_Results</text>
+   <text x="408" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 05 Study Point Set And Polygon High Level</text>
+   <text x="408" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="665" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="408" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="404" x2="665" y1="627" y2="627" stroke="#0000ff" stroke-width="1"/>
+   <line x1="404" x2="665" y1="612" y2="612" stroke="#0000ff" stroke-width="1"/>
+   <line x1="404" x2="665" y1="597" y2="597" stroke="#0000ff" stroke-width="1"/>
+   <line x1="404" x2="665" y1="582" y2="582" stroke="#0000ff" stroke-width="1"/>
+   <line x1="404" x2="665" y1="567" y2="567" stroke="#0000ff" stroke-width="1"/>
+   <rect x="286" y="196" fill="#ffffff" width="79" height="115" stroke="#0000ff" stroke-width="1"/>
+   <text x="325" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_Polygon</text>
+   <rect x="285" y="24" fill="#ffffff" width="81" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="325" y="35" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_Element</text>
+   <text x="362" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="278" y="407" fill="#ffffff" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="326" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plane_Intersection</text>
+   <image x="278" y="445" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="294" y="537" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="326" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Line</text>
+   <image x="294" y="575" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="491" y="178" fill="#ffffff" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="535" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_Point_Set</text>
+   <rect x="503" y="280" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="535" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Point_Set</text>
+   <image x="503" y="318" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="480" y="24" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="526" y="35" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="569" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="480" y="62" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="503" y="467" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="535" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Multipoint</text>
+   <image x="503" y="505" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="48" y="24" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="51" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study</text>
+   <rect x="48" y="340" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Boundary</text>
+   <image x="48" y="378" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="48" y="229" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_Grid</text>
+   <rect x="15" y="120" fill="#ffffff" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_3D_Horizon_Interp</text>
+   <rect x="48" y="467" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <image x="48" y="505" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+   <rect x="481" y="368" fill="#ffffff" width="107" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="534" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Point_Geometry_Set</text>
+   <image x="481" y="406" width="10" height="10" xlink:href="Inte4_svg_Files/svg_bitmap1.png"/>
+</svg>

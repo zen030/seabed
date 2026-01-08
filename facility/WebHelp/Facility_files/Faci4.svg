@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="297mm" xmlns="http://www.w3.org/2000/svg" height="176mm" version="1.1" viewBox="0 0 1126 667" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="148,58 308,58" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="295,62 308,58 295,54" stroke="#0000ff" stroke-width="1"/>
+   <text x="162" y="50" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="264" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="264" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Whole_Facility</text>
+   <polyline fill="none" points="148,114 308,114" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="295,118 308,114 295,110" stroke="#0000ff" stroke-width="1"/>
+   <text x="164" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="268" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="268" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Part_Facility</text>
+   <polyline fill="none" points="418,240 418,122" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="422,136 418,122 414,136" stroke="#0000ff" stroke-width="1"/>
+   <text x="402" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="455" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="455" y="157" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">From_Facility</text>
+   <polyline fill="none" points="333,240 333,122" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="337,136 333,122 329,136" stroke="#0000ff" stroke-width="1"/>
+   <text x="320" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="364" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="364" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">To_Facility</text>
+   <polyline fill="none" points="721,89 442,89" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="455,85 442,89 455,93" stroke="#0000ff" stroke-width="1"/>
+   <text x="707" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="470" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="470" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="375,542 375,418" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="379,431 375,418 371,431" stroke="#0000ff" stroke-width="1"/>
+   <text x="348" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="425" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="425" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Connection</text>
+   <polyline fill="none" points="311,568 125,568" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="138,564 125,568 138,572" stroke="#0000ff" stroke-width="1"/>
+   <text x="294" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="167" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="167" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Network</text>
+   <polyline fill="none" points="453,261 721,261" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="708,265 721,261 708,257" stroke="#0000ff" stroke-width="1"/>
+   <text x="467" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="679" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="679" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">From_Connector</text>
+   <polyline fill="none" points="453,312 721,312" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="708,316 721,312 708,308" stroke="#0000ff" stroke-width="1"/>
+   <text x="468" y="303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="674" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="674" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">To_Connector</text>
+   <polyline fill="none" points="615,408 453,408" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="466,404 453,408 466,412" stroke="#0000ff" stroke-width="1"/>
+   <text x="596" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="506" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="506" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Connection</text>
+   <polyline fill="none" points="745,407 919,407" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="906,411 919,407 906,403" stroke="#0000ff" stroke-width="1"/>
+   <text x="759" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="872" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="872" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Material_Type</text>
+   <polyline fill="none" points="875,185 1020,185" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1007,189 1020,185 1007,181" stroke="#0000ff" stroke-width="1"/>
+   <text x="892" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="986" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="986" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Thread_Type</text>
+   <rect x="311" y="542" fill="#ffffff" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="374" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fac_Network_Connection</text>
+   <line x1="311" x2="438" y1="559" y2="559" stroke="#0000ff" stroke-width="1"/>
+   <rect x="302" y="240" fill="#ffffff" width="151" height="178" stroke="#0000ff" stroke-width="1"/>
+   <text x="377" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Connection</text>
+   <line x1="302" x2="453" y1="257" y2="257" stroke="#0000ff" stroke-width="1"/>
+   <text x="306" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">From_Mounting_Location</text>
+   <text x="306" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">From_Offset</text>
+   <rect x="721" y="15" fill="#ffffff" width="154" height="322" stroke="#0000ff" stroke-width="1"/>
+   <text x="798" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Connector</text>
+   <line x1="721" x2="875" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="726" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Attachment_Pattern</text>
+   <text x="726" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Compatible_Connection</text>
+   <text x="726" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Connector_Type</text>
+   <text x="726" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Critical_Cross_Section</text>
+   <text x="726" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drift_Diameter</text>
+   <text x="726" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gender</text>
+   <text x="726" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrostatic_Test_Pressure</text>
+   <text x="726" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inside_Diameter</text>
+   <text x="726" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="726" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Linear_Weight</text>
+   <text x="726" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Material_Grade</text>
+   <text x="726" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Make_Up_Torque</text>
+   <text x="726" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Make_Up_Torque</text>
+   <text x="726" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outside_Diameter</text>
+   <text x="726" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standardization_Name</text>
+   <text x="726" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Stress_Relief_Flag</text>
+   <text x="726" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tensile_Strength</text>
+   <text x="726" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thread_Category</text>
+   <text x="726" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thread_Inside_Diameter</text>
+   <text x="726" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thread_Outside_Diameter</text>
+   <text x="726" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Torsional_Strength</text>
+   <text x="726" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Upset_Type</text>
+   <text x="726" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="15" y="50" fill="#ffffff" width="133" height="117" stroke="#0000ff" stroke-width="1"/>
+   <text x="81" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Composition</text>
+   <line x1="15" x2="148" y1="67" y2="67" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Linear_Sequence_Number</text>
+   <text x="20" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Measure_Point_Offset</text>
+   <text x="20" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Part_Facility_Base_Offset</text>
+   <text x="20" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Part_Facility_Count</text>
+   <text x="20" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Part_Facility_Spacing</text>
+   <text x="20" y="141" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Part_Facility_Top_Offset</text>
+   <text x="20" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="41" y="541" fill="#ffffff" width="84" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="83" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Network</text>
+   <line x1="41" x2="125" y1="558" y2="558" stroke="#0000ff" stroke-width="1"/>
+   <text x="45" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="45" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="308" y="41" fill="#ffffff" width="134" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="375" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <text x="438" y="67" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="308" x2="442" y1="73" y2="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Facility_Equipment_Flag</text>
+   <rect x="883" y="562" rx="11" ry="11" fill="#ffffff" width="228" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="999" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="887" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="887" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Facility</text>
+   <text x="887" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 05 Facility Networks and Connections</text>
+   <text x="887" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1111" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="887" y="645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="883" x2="1111" y1="637" y2="637" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1111" y1="622" y2="622" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1111" y1="607" y2="607" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1111" y1="592" y2="592" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1111" y1="577" y2="577" stroke="#0000ff" stroke-width="1"/>
+   <rect x="919" y="381" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="977" y="392" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <line x1="919" x2="1036" y1="398" y2="398" stroke="#0000ff" stroke-width="1"/>
+   <image x="919" y="419" width="10" height="10" xlink:href="Faci4_svg_Files/svg_bitmap1.png"/>
+   <rect x="615" y="375" fill="#ffffff" width="130" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="680" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fac_Connection_Material</text>
+   <line x1="615" x2="745" y1="392" y2="392" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1020" y="169" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1052" y="180" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Thread</text>
+   <line x1="1020" x2="1084" y1="186" y2="186" stroke="#0000ff" stroke-width="1"/>
+</svg>

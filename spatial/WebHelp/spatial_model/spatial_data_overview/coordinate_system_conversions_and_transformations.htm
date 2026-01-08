@@ -1,0 +1,29 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Coordinate System Conversions and Transformations</title>
+</head>
+
+<body>
+  <h2>Coordinate System Conversions and Transformations</h2>
+
+  <p>Coordinates may be changed from one coordinate reference system to another through the application of a coordinate operation. There are two types of coordinate operation that relate to coordinate reference systems:</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>coordinate conversion, where no change of datum is involved</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>coordinate transformation, where the target CRS is based on a different datum to the source CRS</p>
+
+  <p>A projected coordinate reference system is the result of the application of a map projection to a geographic coordinate reference system. A map projection is a type of coordinate conversion. It uses an identified method with a formulas and a set of parameters specific to that conversion algorithm. Each map projection is always based on a single geographic coordinate system.</p>
+
+  <h2>Guideline for the Naming of Coordinate Reference Systems and Transformations</h2>
+
+  <p>It is often necessary to convert coordinates derived in one geographic coordinate reference system to values expressed in another. For example, land and marine seismic surveys are most conveniently positioned by GPS satellite in the WGS 84 geographic coordinate reference system. However the national geodetic reference system in use for the country concerned will probably be a much earlier coordinate reference system originally created for a land based system. Therefore it may be necessary to transform the observed WGS 84 data to the national geodetic reference system in order to avoid discrepancies. This form of coordinate transformation must be between source and target geographical coordinate reference systems with the coordinates of both expressed in geographical terms. It is not executed by a transformation between projected coordinate reference systems. Sometimes these transformations are called datum shifts.</p>
+
+  <p>Some geodetic applications provide a combination naming scheme that includes a transformation back to WGS 1984 in the name of the coordinate system thereby binding the coordinate system with a hardwired transformation. This practice is unnecessary and combines two distinct concepts for the convenience of the software.</p>
+</body>
+</html>

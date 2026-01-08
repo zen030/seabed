@@ -1,0 +1,19 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>How Are the Workflows Used?</title>
+</head>
+
+<body>
+  <h2>How Are the Workflows Used?</h2>
+
+  <p>A user (service company engineer, geoscientist, or data management technologist) selects a workflow, whether it be to perforate a well-bore or to run an interpretation program. All such activities are described here as if they were computational activities, since there would typically (but not always) be some involvement with data. Many oilfield activities will have one or more corresponding program executions, for example, to monitor drilling progress, generate daily reports, create invoices for service, acquire and store logs, record production volumes, etc.</p>
+
+  <p>Once a workflow is chosen for activation, typically computational framework elements (like parts of Ocean) create one or more corresponding activity records to correspond to the selected workflow. Framework components then guide the user through the various data binding steps: provide values for activity parameters, and connect input expectations to existing data items. If all inputs can be provided in advance of this step, subsequent execution can be handled in a batch mode, and either run immediately or scheduled to run at a later time. Otherwise, the ensemble will run as an interactive program. At the appropriate time (often immediately after completion of the steps above), the executable programs are then started up and connected to their data. The program then executes, and interacts with the user, the framework, and the specific activity objects that were created to correspond to this specific execution.</p>
+</body>
+</html>

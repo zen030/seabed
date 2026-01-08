@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Interest_Set</title>
+</head>
+
+<body>
+  <h2>Interest_Set</h2>
+
+  <p>Id is generated automatically. Interest_Type is a foreign key to the R_Interest view that contains the allowable types of interest.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="232" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="27.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="72.84%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Interest_Type</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="27.16%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109762</font></p>
+      </td>
+
+      <td width="72.84%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Royalty Interest</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="27.16%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109763</font></p>
+      </td>
+
+      <td width="72.84%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Working Interest</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, associate the interest sets with the Land_Agreement using Interest_Set_Component.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Interest_Set_Component</h2>
+
+  <p>There are two entries loaded into the Interest_Set Component, one to associate the group having royalty interest with the land agreement and one to associate the group having working interest with the land agreement. Id is automatically populated. Land_Agreement_Id is a foreign key reference to the Land_Agreement granting the business associates� royalty or working interest, so both records refer to the same Land_Agreement. Interest_Set_Id is a foreign key reference to the Interest_Set, so in the first record it refers to the Interest_Set for the royalty interest in the Land_Agreement and the second record refers to the Interest_Set for the working interest in the Land_Agreement.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="348" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="17.78%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="37.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Interest_Set_Id</font></p>
+      </td>
+
+      <td width="44.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Land_Agreement_Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="17.78%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109791</font></p>
+      </td>
+
+      <td width="37.39%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109762</font></p>
+      </td>
+
+      <td width="44.83%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107854</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="17.78%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109792</font></p>
+      </td>
+
+      <td width="37.39%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109763</font></p>
+      </td>
+
+      <td width="44.83%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107854</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, you specify the business associates that comprise the interest set by defining Interest_Set_Partner. In this example there is only one partner in each interest set.</p>
+</body>
+</html>

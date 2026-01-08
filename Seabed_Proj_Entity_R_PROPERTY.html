@@ -1,0 +1,516 @@
+<HTML>
+<HEAD><TITLE>Entity R_PROPERTY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">R_Property</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>R_Property</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Reference table for properties. A property is a characteristic, quality, or trait of an object that can be measured or  described.  Examples include length, depth, duration, acoustic velocity, and wellbore shape.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="reference/WebHelp/index.htm">Reference</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Reference
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#CODE.html">Code</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY.html">Reference_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY_PARENT.html">Reference_Entity_Parent</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+1 = use without restriction. 0 = avoid use - the value has been deprecated and may be removed in a later release. 
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Canonical_Unit">Canonical_Unit</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Canonical form of defining unit for this Dimension. This is denormalized from the R_Unit_Dimension table.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cumulative_Hierarchy">Cumulative_Hierarchy</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The cumulative hierarchy of the property
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A textual definition of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The spelled-out name of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Num_High_Limit">Num_High_Limit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+An upper limit for numeric valued parameters.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Num_Low_Limit">Num_Low_Limit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A lower limit for numeric valued parameters.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Parent_Property">Parent_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the parent property that classifies in a more general way this property.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Semantic_Parent">Semantic_Parent</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The semantic parent of the property
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Unit_Dimension_Code">Unit_Dimension_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html">R_Unit_Dimension</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unit Dimension to which the property belongs
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOUNDARY.html">Boundary</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOUNDARY.html#_COLUMNS_">Domain_Property</A></TD>
+   <TD>
+The property of the domain in which the boundary is defined. For example, a  boundary defined in time domain property in time might be One_Way_Time or Two_Way_Time. Similarly, a  boundary  defined in depth might have a domain property of Measured_Depth or True_Vertical_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Depth_Property</A></TD>
+   <TD>
+The depth property used for Velocity_Datum_Depth time-depth pairs, for example, True_Vertical_Depth or Measured_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Time_Property</A></TD>
+   <TD>
+The time property used for time-depth pairs, One_Way_Time or Two_Way_Time.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ENTITY_DOC_INVOLVEMENT.html">Entity_Doc_Involvement</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY_DOC_INVOLVEMENT.html#_COLUMNS_">Index_Type</A></TD>
+   <TD>
+The index type for the involvement. Examples of this would be Length, Depth etc
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLAT_PROPERTY_GRID.html">Flat_Property_Grid</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FLAT_PROPERTY_GRID.html#_COLUMNS_">Property_Type</A></TD>
+   <TD>
+The property describing  the values in the property  grid.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_GEOM.html">Horizon_2D_Interp_Geom</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_GEOM.html#_COLUMNS_">Domain_Property</A></TD>
+   <TD>
+The property of the domain in which the geometry is defined.. For example, the domain property of a geometry defined in time might be One_Way_Time or Two_Way_Time. Similarly, a  geometry defined in depth might have a domain property of Measured_Depth or True_Vertical_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_PTY.html">Horizon_2D_Interp_Pty</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_PTY.html#_COLUMNS_">Property_Type</A></TD>
+   <TD>
+The property that the data represents. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_INDEXED_PARAMETER.html">Indexed_Parameter</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_INDEXED_PARAMETER.html#_COLUMNS_">Index_Type</A></TD>
+   <TD>
+The index type for the paramter. Examples of this would be Length, Depth, Two Way Time.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_REMARK.html">Log_Channel_Remark</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_REMARK.html#_COLUMNS_">Index_Type</A></TD>
+   <TD>
+The index type for the remark. Examples of this would be Length, Depth etc
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Index_Property</A></TD>
+   <TD>
+The property type attribute describes implicit indexes defined by the Index_Min, Index_Max and Spacing. This value will be NULL for Log_Channel_Sets with well defined explicit Log_Channel indexes, such as MD or TVD, 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_IMAGE_PART.html">Log_Image_Part</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_IMAGE_PART.html#_COLUMNS_">Index_Type</A></TD>
+   <TD>
+The index type for the involvement. Examples of this would be Length, Depth etc 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POINT_GEOMETRY_SET.html">Point_Geometry_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POINT_GEOMETRY_SET.html#_COLUMNS_">Domain_Property</A></TD>
+   <TD>
+The property of the domain in which the geometry is defined. For example, the domain property of a geometry defined in time might be One_Way_Time or Two_Way_Time. Similarly, a  geometry defined in depth might have a domain property of Measured_Depth or True_Vertical_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POINT_PROPERTY_SET.html">Point_Property_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POINT_PROPERTY_SET.html#_COLUMNS_">Property_Type</A></TD>
+   <TD>
+The property describing  the values in the property  point set.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POLYLINE_GEOMETRY_SET.html">Polyline_Geometry_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POLYLINE_GEOMETRY_SET.html#_COLUMNS_">Domain_Property</A></TD>
+   <TD>
+The property of the domain in which the geometry is defined. For example, the domain property of a geometry defined in time might be One_Way_Time or Two_Way_Time. Similarly, a  geometry defined in depth might have a domain property of Measured_Depth or True_Vertical_Depth.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POLYLINE_PROPERTY_SET.html">Polyline_Property_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POLYLINE_PROPERTY_SET.html#_COLUMNS_">Property_Type</A></TD>
+   <TD>
+The property describing  the values in the property polyline.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PROPERTY_CUBE.html">Property_Cube</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PROPERTY_CUBE.html#_COLUMNS_">Property_Type</A></TD>
+   <TD>
+The property describing  the values in the property cube.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html">R_Log_Channel</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_LOG_CHANNEL.html#_COLUMNS_">Property_Code</A></TD>
+   <TD>
+The property which a curve type represents. This is the physical quantity measured by the log channel.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_TAG_CAT.html">R_Measurement_Tag_Cat</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_TAG_CAT.html#_COLUMNS_">Property_Code</A></TD>
+   <TD>
+The property represented by this measurement tag (e.g. Pressure, Temperature) 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Parent_Property</A></TD>
+   <TD>
+Reference to the parent property that classifies in a more general way this property.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_ASSIGNMENT.html">R_Unit_Assignment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_R_UNIT_ASSIGNMENT.html#_COLUMNS_">Property</A></TD>
+   <TD>
+This association is the assignment of the Seabed storage unit of measure to a Property.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_REF_PARAMETER_ENTITY.html">Ref_Parameter_Entity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_REF_PARAMETER_ENTITY.html#_COLUMNS_">Property</A></TD>
+   <TD>
+A characteristic of an object that can be measured or described.  Examples include, Acoustic Velocity and Wellbore Shape.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html">Seismic_Line_Correction</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html#_COLUMNS_">Shift_Property_Type</A></TD>
+   <TD>
+Refers to the property of the shift attributes.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_TIME_SERIES.html">Time_Series</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_TIME_SERIES.html#_COLUMNS_">Property</A></TD>
+   <TD>
+The property recorded for the time series data.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Restrict_To_Property</A></TD>
+   <TD>
+The name of a Property controlled by this Uncertainty_System.  For example, if this value is "permeability", then it is implied that every permeability value in the database has this uncertainty associated with it. If missing, no Property restriction is assumed to apply.   Note:  The association with Property also provides information about the units of uncertainty, which if meaningful and not inherent to the uncertainty family, are constrained to match the Property Cannonical_Unit.  For example, if the uncertainty value applies to everything with a certain Property type, then the parameter value must be in the same unit as the Property unit - if that parameter value is expressed in a unit of measure.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_FUNCTION.html">Velocity_Function</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_VELOCITY_FUNCTION.html#_COLUMNS_">Value_Property</A></TD>
+   <TD>
+The property of the function value, such as interval velocity or two way time.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html">Velocity_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html#_COLUMNS_">Index_Property</A></TD>
+   <TD>
+The property of the index for the time depth pairs. Values are Two_Way_Time, One_Way_Time, Measured_Depth, True_Vertical_Depth
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html#_COLUMNS_">Unit_Dimension_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_DIMENSION.html">R_Unit_Dimension</A></TD>
+   <TD> 
+Unit Dimension to which the property belongs
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html#_COLUMNS_">Parent_Property</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROPERTY.html">R_Property</A></TD>
+   <TD> 
+Reference to the parent property that classifies in a more general way this property.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

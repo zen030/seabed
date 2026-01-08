@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Association of Activities and Entities</title>
+</head>
+
+<body>
+  <h2>Association of Activities and Entities</h2>
+
+  <p>The options available for associating activities with their associated entities are summarized in the table below. <font style="font-weight:bold;">Card</font> is an abbreviation for cardinality, or how many objects of the indicated type may participate in the association. This actually applies to any relationship from an entity-playing role A (here activity) of an association to an entity playing a role B (here the supertype Entity itself). The role A, role B aspect is just to indicate that associations have polarity, and this is weakly associated with which side or role the actual link can be found, and which direction the association is <font style="font-style:italic;">navigable</font>.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="660" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="12.48%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Association method</font></p>
+      </td>
+
+      <td width="11.82%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Activity (or role A) Card</font></p>
+      </td>
+
+      <td width="11.82%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Activity (or role A) Subtype</font></p>
+      </td>
+
+      <td width="10.00%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Entity (or role B) Card</font></p>
+      </td>
+
+      <td width="10.91%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Entity (or role B) Subtype</font></p>
+      </td>
+
+      <td width="15.45%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Navigation</font></p>
+      </td>
+
+      <td width="27.52%" height="22" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Advantages and Disadvantages</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.48%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Use of Activity Entity_Id foreign key pointing to entity</p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or many</p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Any</p>
+      </td>
+
+      <td width="10.00%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One</p>
+      </td>
+
+      <td width="10.91%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Fixed</p>
+      </td>
+
+      <td width="15.45%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Activity to Entity only unless the involved Activity types are known</p>
+      </td>
+
+      <td width="27.52%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Direct, fast</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.48%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Use of Entity Activity_Id foreign key pointing to activity</p>
+      </td>
+
+      <td width="11.82%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One</p>
+      </td>
+
+      <td width="11.82%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Fixed</p>
+      </td>
+
+      <td width="10.00%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or many</p>
+      </td>
+
+      <td width="10.91%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Any</p>
+      </td>
+
+      <td width="15.45%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Entity to activity only unless the subtype of involved entities is fixed and known</p>
+      </td>
+
+      <td width="27.52%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p class="header">Direct, fast</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.48%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Dedicated intersection table containing Ids of involved objects</p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or Many</p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Fixed</p>
+      </td>
+
+      <td width="10.00%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or many</p>
+      </td>
+
+      <td width="10.91%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Fixed</p>
+      </td>
+
+      <td width="15.45%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Bidirectional</p>
+      </td>
+
+      <td width="27.52%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Standard implementation of many-to-many relational associations but use of intermediate table imposes a <font style="font-style:italic;">join tax</font>, and a distinct table is needed for every required combination of activity type and entity type to be associated.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.48%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Dedicated intersection table containing both the Ids and object types of involved objects (<font style="font-weight:bold; font-style:italic;">Assoc)</font></p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or many</p>
+      </td>
+
+      <td width="11.82%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Any</p>
+      </td>
+
+      <td width="10.00%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>One or many</p>
+      </td>
+
+      <td width="10.91%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Any</p>
+      </td>
+
+      <td width="15.45%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Bidirectional</p>
+      </td>
+
+      <td width="27.52%" height="24" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-style:italic;">Advantage:</font> single table services the need for <font style="font-style:italic;">all</font> activity-entity involvements; conveniently gives us a single place to carry the dependency graph info. <font style="font-style:italic;">Disadvantage:</font> no delete semantics yet; imposes <font style="font-style:italic;">join tax</font>; subject to abuse</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The last of these methods deserves special mention. Physically, Assoc associations are carried in a distinguished Seabed internal table named <font style="font-weight:bold; font-style:italic;">Assoc_</font>. This single table is used to implement all associations requiring flexibility in the data type of either or both participating objects. In database terms, it is an intersection table (supports many to many relationships) and has the property that it identifies the data type of the involved objects and identifies the objects (containing their respective primary keys � in Seabed E&amp;P data, this is always a surrogate key called <font style="font-weight:bold; font-style:italic;">Id</font>). This makes it useful for representing an association to an object in the subtype hierarchy rooted at a given object type <font style="font-weight:bold; font-style:italic;">X</font>, and thereafter use the table to make an association with any subtype of <font style="font-weight:bold; font-style:italic;">X</font>. For example, the Workflow for a gridding algorithm might define an input association with instances of a general Well_Marker data type, whereas the actual associations could be with subtypes (specializations) of Well_Marker like Well_Fluid_Feature_Marker, Well_Unconformity_Marker, and Well_Structural_Marker (this is an example</p>
+
+  <p>only, do not look for all these subtypes in Seabed). Applications conveniently access Assoc relationships through views specific to the object types they deal with. For example, the object type Generic_Activity makes use of several Assoc relationships, so the view Generic_Activity_Ref is provided to create and navigate the required Assoc relationships.</p>
+
+  <p>Seabed uses this Assoc association method to implement the associations between activity objects and their tracked input and tracked output data. Because of the unrestricted nature of Assoc associations, even many untracked associations between activities and entities are expected to be implemented using this method.</p>
+</body>
+</html>

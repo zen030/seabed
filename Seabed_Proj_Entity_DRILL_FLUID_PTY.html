@@ -1,0 +1,1479 @@
+<HTML>
+<HEAD><TITLE>Entity DRILL_FLUID_PTY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Drill_Fluid_Pty</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Drill_Fluid_Pty</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Class describing the properties of a drilling fluid.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="ws_activity/WebHelp/index.htm">WS_Activity</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Aniline_Point">Aniline_Point</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The aniline point is called the "aniline point temperature," which is the lowest temperature (Degrees F or Degrees C) at  which equal volumes of aniline (C6H5NH2) and the oil form a single phase. The aniline point (AP) correlates roughly with  the amount and type of aromatic hydrocarbons in an oil sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Avg_Solid_Specific_Gravity">Avg_Solid_Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Average  Specific Gravity of Solids
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BSW">BSW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The percentage of Basic Sediment and Water in the mud. BSW is material coexisting with, yet foreign to, petroleum  liquid. This foreign material includes free water and sediment and/or emulsified water and sediment. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Background_Gas_Volume">Background_Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The background gas content measured in the mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Barite_Conc">Barite_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Amount of barite present in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bicarbonate_Conc">Bicarbonate_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Bicarbonate concentration
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bottom_Hole_Circ_Temp">Bottom_Hole_Circ_Temp</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Bottom Hole Circulating Temperature. It is the temperature of the Drill Fluid in circulation at the MD where the sample  is collected. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bottom_Hole_Static_Temp">Bottom_Hole_Static_Temp</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Bottom Hole Static Temperature. It is the temperature of the Drill Fluid when the fluid is static  (not circulated) at  the MD where the sample is collected. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Brine_Conc">Brine_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Proportion of the liquid fraction of an oil based mud which is composed of brine, calculated from the  corrected  oil/water ratio.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Brine_Salt_Type">Brine_Salt_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Salt type such as sodium, calcium, zinc salts with chloride, bromide and potassium, used to create a brine solution  as a drilling fluid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Calcium_Chloride_Conc">Calcium_Chloride_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Calcium chloride in the water phase of an oil based mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Calcium_Conc">Calcium_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Calcium concentration (Water Based Mud and water phase for Oil Based Mud)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Carbide_Lag_Test_Gas">Carbide_Lag_Test_Gas</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The Carbide Lag Test value
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Carbonate_Conc">Carbonate_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Carbonate concentration
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Chloride_Conc">Chloride_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Concentration of chloride ions in water-based mud or in the water phase of oil-based mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Connection_Gas_Volume">Connection_Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+gas content measured in the mud while making up the connection between two stands of drill pipe about to be placed in  the hole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Consistency_Index">Consistency_Index</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The k parameter in the Power-Law and Herschel-Bulkley rheological models. The Power Law model is  "Shear Stress=k times  (Shear Rate at the power of n)". The unit of k is traditionally lbf.sec^n/ft^2 or Pa.s^n.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cutting_Cation_Exchange_Cap">Cutting_Cation_Exchange_Cap</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cation_Exchange_Capacity<BR>0.01 meq/g</TD>
+   <TD>
+Cation Exchange Capacity of cuttings
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cutting_Density">Cutting_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the cuttings being returned to the surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cutting_Size">Cutting_Size</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The size of the cuttings being returned to the surface.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cutting_Type">Cutting_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of cutting being returned to the surface.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Density">Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mud_Density<BR>kg/m3</TD>
+   <TD>
+The density (mass per unit volume) of the drilling fluid at the source of mud check.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Density_Measured_At_Pres">Density_Measured_At_Pres</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+Pressure under which slurry density was measured
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Drill_Fluid_Id">Drill_Fluid_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID.html">Drill_Fluid</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the drill fluid whose properties are defined.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Drill_Fluid_Test_Id">Drill_Fluid_Test_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID_TEST.html">Drill_Fluid_Test</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the test that produced the set of measured drill fluid properties.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Electrical_Stability">Electrical_Stability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Electric_Potential<BR>V</TD>
+   <TD>
+Measure of the emulsion stability and oil-wetting capability in oil based drilling fluid mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+End date and time of the validity of these properties
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Equivalent_Circ_Density">Equivalent_Circ_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mud_Density<BR>kg/m3</TD>
+   <TD>
+The effective density exerted by a circulating fluid against the formation that takes into account the  pressure drop in  the annulus above the point being considered. The ECD is calculated as: d + P/0.052*D, where d is the mud  weight (ppg), P  is the pressure drop in the annulus between depth D and surface (psi), and D is the true vertical depth  (feet). The ECD  is an important parameter in avoiding kicks and losses, particularly in wells that have a narrow window  between the  fracture gradient and pore-pressure gradient.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Excess_Lime">Excess_Lime</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+Excess lime content
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_Comp_Strength">First_Comp_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Strength<BR>kPa</TD>
+   <TD>
+Compressive Strength as in First Test 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="First_Comp_Strength_Temp">First_Comp_Strength_Temp</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Temperature for First Test for Compressive Strength 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_Comp_Strength_Time">First_Comp_Strength_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Time Duration of First Test for Compressive Strength
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flow_Behavior_Index">Flow_Behavior_Index</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The n parameter in the Power-Law and Herschel-Bulkley rheological models. The Power Law model is  "Shear Stress=k times  (Shear Rate at the power of n)". n is dimensionless.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Flow_Line_Temperature">Flow_Line_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Flow Line Temperature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Yield">Fluid_Yield</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+Yield expressed as volume of slurry formed per sack of cement / clay
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Funnel_Viscosity">Funnel_Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Time needed for a given quantity of fluid (generally a quart of mud) to flow into a specified size funnel  (3/16 inch id  tube of a 12 inch long funnel). Used for drilling fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Source">Gas_Source</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The source of the gas
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gel_10_Min_Strength">Gel_10_Min_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Shear Stress required breaking a gel fluid previously allowed to remain at rest for 10 minutes
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gel_10_Second_Strength">Gel_10_Second_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Shear Stress required breaking a gel fluid previously allowed to remain at rest for 10 seconds
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gel_30_Min_Strength">Gel_30_Min_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Shear Stress required breaking a gel fluid previously allowed to remain at rest for 30 minutes
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gel_30_Second_Strength">Gel_30_Second_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Shear Stress required breaking a gel fluid previously allowed to remain at rest for 30 second
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="HGS_Conc">HGS_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+The concentration of dense solids, such as barite or hematite, which are added to a mud to increase its  density, also  known as weighting material. The concentration of high-gravity solids in a weighted mud is measured by the  mud engineer  daily using mud density, retort data, chloride titration data and other information. Solids are reported as  lbm/bbl or  vol.%. The specific gravity of water is 1.00, barite is 4.20, and hematite 5.505 g/cm3. Drill solids and other  low-gravity solids are normally assumed to be 2.60 g/cm3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="HGS_Conc_Pct">HGS_Conc_Pct</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Percentage of high gravity solids in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="HTHP_Filter_Cake_Thickness">HTHP_Filter_Cake_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Thickness of residual solid film deposited on the filter paper by the loss of fluid from the HTHP filter  press.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="HTHP_Filtrate_Volume">HTHP_Filtrate_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Volume of the filtrate in a filtration process under HTHP conditions, based on API recommendation after  30 minutes
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="HTHP_Pressure">HTHP_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Operating pressure of the high temperature-high pressure filter press. API specification is 500 psi.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="HTHP_Temperature">HTHP_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Operating temperature of the high temperature-high pressure filter press. API specification is 300 deg F.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Hydrogen_Sulfide_Conc">Hydrogen_Sulfide_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Hydrogen sulfide concentration in mud.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="K_Prime">K_Prime</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Consistency index of the fluid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="LCM_Conc">LCM_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The amount of solid material intentionally introduced into a mud system to reduce and eventually prevent  the flow of  drilling fluid into a weak, fractured or vugular formation. This material is generally fibrous or plate-like  in nature,  as suppliers attempt to design slurries that will efficiently bridge over and seal loss zones. In addition,  popular lost  circulation materials are low-cost waste products from the food processing or chemical manufacturing  industries. Examples  of lost circulation material include ground peanut shells, mica, cellophane, walnut shells, calcium  carbonate, plant  fibers, cottonseed hulls, ground rubber, and polymeric materials.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="LCM_Type">LCM_Type</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of solid material intentionally introduced into a mud system to reduce and eventually prevent  the flow of  drilling fluid into a weak, fractured or vugular formation. This material is generally fibrous or plate-like  in nature,  as suppliers attempt to design slurries that will efficiently bridge over and seal loss zones. In addition,  popular lost  circulation materials are low-cost waste products from the food processing or chemical manufacturing  industries. Examples  of lost circulation material include ground peanut shells, mica, cellophane, walnut shells, calcium  carbonate, plant  fibers, cottonseed hulls, ground rubber, and polymeric materials.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="LGS_Conc_Pct">LGS_Conc_Pct</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Percentage of low gravity solids in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="LGS_Concentration">LGS_Concentration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Low gravity solids Concentration
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="LGS_Concentration_Cor">LGS_Concentration_Cor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Corrected Concentration of Low gravity solids
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="LTLP_Filter_Cake_Thickness">LTLP_Filter_Cake_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Oilfield_Gauge_Length<BR>mm</TD>
+   <TD>
+Filter cake thickness determined in a filtration process under LTLP conditions
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="LTLP_Filtrate_Volume">LTLP_Filtrate_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Volume of the filtrate in a filtration process under LTLP conditions based on API recommendation after 30  minutes
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Logging_Activity_Id">Logging_Activity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html">Logging_Activity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the logging activity for which the property set is effective.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MBT">MBT</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The amount of clay-like materials in a water-base drilling mud based on the amount of methylene blue dye  absorbed by  the sample. Results are reported as "MBT" and also as "lbm/bbl, bentonite equivalent" when performed to API  specifications.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Magnesium_Conc">Magnesium_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Measured magnesium ion concentration in the mud filtrate.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mf_Alkalinity">Mf_Alkalinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The volume ratio of 0.02 normal (N/50) standard sulfuric acid (Mf_Titration_Volume) including that amount  required for  the Pf endpoint (Pf_Titration_Volume) to mud filtrate volume, API RP13 Section 8, Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mf_Titration_Volume">Mf_Titration_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Amount of 0.02 normal (N/50) standard sulfuric acid required to turn the color of methyl orange indicator  solution from  yellow to pink when determining methyl orange alkalinity of the mud filtrate, Mf, API RP13 Section 8,  Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_Check_Location">Mud_Check_Location</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Source of the mud sample. e.g. flow line, suction, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mud_In_Density">Mud_In_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the mud before it enters the well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_In_Temperature">Mud_In_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature of the mud before it enters the well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mud_Oil_Ratio">Mud_Oil_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Oil Component of Oil to Water Ratio
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_Oil_Volume">Mud_Oil_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_Production_Volume<BR>m3</TD>
+   <TD>
+Volume of Base Oil Used to Build Mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mud_Out_Density">Mud_Out_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the mud as it leaves the well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_Out_Temperature">Mud_Out_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature of the mud as it leaves the well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mud_Pit_Gas_Volume">Mud_Pit_Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+gas content measured in a mud sample in the mud pit
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_Water_Content">Mud_Water_Content</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_Production_Volume<BR>m3</TD>
+   <TD>
+Amount of water used to build the mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mud_Water_Ratio">Mud_Water_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Water Component of Oil to Water Ratio
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="N_Prime">N_Prime</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Behavior index of the drill fluid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_Conc">Oil_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Oil Concentration per fluid Volume
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_In_Cutting">Oil_In_Cutting</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+The oil content of cuttings, normally expressed as grams of oil adsorbed per kilogram of dry cuttings.  The value has  been used as the basis for discharge regulations for oil-base mud in several operating areas.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_In_Cutting_Date">Oil_In_Cutting_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Time at which the cutting was analyzed
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_In_Cutting_Discharged">Oil_In_Cutting_Discharged</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Oil on Cuttings Daily Discharge
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_In_Cutting_MD">Oil_In_Cutting_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The measured depth at which the cutting was analyzed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_Water_Ratio">Oil_Water_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+Ratio of oil volume to water volume for a fluid, such as an oil based mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="P1_Alkalinity">P1_Alkalinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Trace_Concentration<BR>ppm</TD>
+   <TD>
+Phenolphthalein alkalinity of the filtrate to which sodium hydroxide and barium chloride have been added.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pf_Alkalinity">Pf_Alkalinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The volume ratio of 0.02 normal (N/50) standard sulfuric acid (Pf_Titration_Volume) to mud filtrate  volume, API RP13  Section 8, Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pf_Titration_Volume">Pf_Titration_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Amount of 0.02 normal (N/50) standard sulfuric acid required to turn the color of phenolphthalein  indicator solution  from pink to colorless when determining phenolphthalein alkalinity of mud filtrate, Pf, API RP13  Section8, Chemical  Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Plastic_Viscosity">Plastic_Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+Apparent viscosity of the Bingham Plastic model : Slope of the curve shear stress vs. shear rate  (rheogram). Model  equation is Shear Stress = Yield Stress + Plastic Viscosity times Shear Rate.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pm_Alkalinity">Pm_Alkalinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The volume ratio of 0.02 normal (N/50) standard sulfuric acid (Pm_Titration_Volume) to mud volume, API  RP13 Section 8 ,  Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pm_Titration_Volume">Pm_Titration_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Amount of 0.02 normal (N/50) standard sulfuric acid required to turn the color of phenolphthalein  indicator solution  from pink to colorless when determining phenolphthalein alkalinity of the mud, Pm, API RP13 Section 8,  Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Polymer_Type">Polymer_Type</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Polymer type used in mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Polymer_Volume">Polymer_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+The volume of polymer used in the mud.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pore_Pressure">Pore_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Formation pore pressure at time of the test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Potassium_Conc">Potassium_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+Measured potassium ion concentration in the mud filtrate, measured by the STPB, sodium per chlorate or  potassium select  electrode method.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Relative_Humidity">Relative_Humidity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+The water content of air compared to the water content that the air could hold if it were saturated,  expressed as a  percentage. Air in equilibrium with fresh water is saturated with water vapor, so its RH = 100%. Air above  a saturated  NaCl solution has RH = 75%. Air above a saturated CaCl2 solution has RH = 31%. RH can, therefore, be used as  an indicator  of the water activity of a solution with which air is in equilibrium. RH can also reflect the aqueous-phase  activity of  an oil mud emulsion, the basis for the Chenevert Method for testing oil mud.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rheometer_Ref_Pressure">Rheometer_Ref_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+A reference pressure, normally 14.7 psi (atmospheric), is a measured drill fluid pressure used for  compressibility/expansivity computations in a Pressure and Temperature-Dependent Rheology model
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rheometer_Temperature">Rheometer_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Temperature of the mud when the viscometer readings were made.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Salinity">Salinity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Trace_Concentration<BR>ppm</TD>
+   <TD>
+A measurement to determine the amount of salts present in the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_MD">Sample_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured depth of well at the time of activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sand_Conc">Sand_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Sand content per Mud Volume, API RP13B, Section 5, Sand
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Second_Comp_Strength">Second_Comp_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Strength<BR>kPa</TD>
+   <TD>
+Compressive Strength as in Second Test 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Second_Comp_Strength_Temp">Second_Comp_Strength_Temp</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Temperature for Second Test for Compressive Strength 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Second_Comp_Strength_Time">Second_Comp_Strength_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Time Duration of Second Test for Compressive Strength
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Show_Duration">Show_Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the gas show
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sodium_Chloride_Conc">Sodium_Chloride_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Sodium Chloride Concentration
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Solid_Conc">Solid_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Solids Concentration (Cutting, clays, polymer) per fluid Volume
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Solid_Conc_Corrected">Solid_Conc_Corrected</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Percent Solids Corrected for Chloride Content
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Specific_Gravity">Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of a substance at a given temperature to the weight of an equal volume of a  standard substance at the same temperature.  In determining the specific gravity of gases, the comparison is made with the  standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Spurt_Loss">Spurt_Loss</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+The instantaneous volume (spurt) of liquid that passes through a filter medium prior to deposition of a competent and  controlling filter cake. In static filtration, the spurt volume can be a disproportionately large percentage of the total  30-minute filtrate in an API-type test. This indicates that filter cake is slow in being deposited compared to a similar  mud with lower spurt loss. To avoid uncertainties of spurt-loss volume, relative filtrate volume is used in static tests.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Start date and time of the validity of these properties
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Thickening_Estimated_Time">Thickening_Estimated_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Estimated Time duration for Thickening
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Thickening_Test_Pressure">Thickening_Test_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Thickening Test Pressure
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Thickening_Test_Temperature">Thickening_Test_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Thickening Test Temperature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Thickening_Time">Thickening_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Thickening Time
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Dissolved_Solid">Total_Dissolved_Solid</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Total dissolved solid in the mud.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Hardness">Total_Hardness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+Hardness is quantitatively determined by titration using standardized EDTA (versenate) reagent and  ammonium hydroxide  (weak) buffer, typically according to procedures of API. The hardness ion Ca+2 can be analyzed alone by another EDTA  titration method described by the API.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Trip_Gas_Volume">Trip_Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+gas content measured in the mud while tripping in or out of the hole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vsa">Vsa</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+Whole mud alkalinity for oil based mud and based on the volume of sulfuric acid (H2SO4) to the volume of mud
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Vsa_Titration_Volume">Vsa_Titration_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Small_Volume<BR>cm3</TD>
+   <TD>
+Amount of N/10 Sulfuric Acid required to turn the color of phenolphthalein indicator solution from pink  to colorless  when determining whole mud  alkalinity of the mud, Vsa, API RP13 Section 8, Chemical Analysis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Water_Activity">Water_Activity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Water Activity, a measure of the water concentration in aqueous solutions expressed as a decimal fraction  between 0 and  1 ( =1 for pure water)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Water_Conc">Water_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+Water Concentration per fluid Volume
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Weighting_Agent">Weighting_Agent</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A high-specific gravity and finely divided solid material such as barite or hematite used to increase the density of a  drilling mud used to control mud viscosity. For example Barite. This is a denormalization of information that can be found  in the classes that represent the fluid formulation of the Drill Fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Whole_Mud_Calcium_Conc">Whole_Mud_Calcium_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+The Volume of a standard calcium-chelating agent released from the oil mud into the aqueous phase when a  mixture of  solvents is used to extract the oil mud.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Whole_Mud_Chloride_Conc">Whole_Mud_Chloride_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Concentration<BR> </TD>
+   <TD>
+The volume of the standard silver nitrate required to react with the chloride ions to form insoluble  silver chloride  salts.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Yield_Stress">Yield_Stress</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Resistance to initial flow; the stress required to start fluid movement. Specifically, shear stress at 0 shear rate for  Bingham Plastic (BP) rheological model, otherwise named Bingham yield value or yield point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="pH">pH</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+An indicator of the degree of acidity of an aqueous solution. A value of 7 denotes a neutral  fluid, lower values  correspond to acidic fluids and higher values to basic fluids
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_MUD_PTY.html">Logging_Mud_Pty</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html#_COLUMNS_">Logging_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LOGGING_ACTIVITY.html">Logging_Activity</A></TD>
+   <TD> 
+Reference to the logging activity for which the property set is effective.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID_TEST.html#_COLUMNS_">Drill_Fluid_Test</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID_TEST.html">Drill_Fluid_Test</A></TD>
+   <TD> 
+Reference to the test that produced the set of measured drill fluid properties.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID.html#_COLUMNS_">Drill_Fluid</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_FLUID.html">Drill_Fluid</A></TD>
+   <TD> 
+Reference to the drill fluid whose properties are defined.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

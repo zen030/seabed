@@ -1,0 +1,945 @@
+<HTML>
+<HEAD><TITLE>Entity FLUID_STATE_PTY_SET in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Fluid_State_Pty_Set</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Fluid_State_Pty_Set</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The fluid properties recorded during a particular fluid analysis that are dependent on the pressure and the temperature  state of the fluid.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="fluid_analysis/WebHelp/index.htm">Fluid_Analysis</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_SAMPLE_ID.html">Fluid_Sample_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_TYPE.html">Material_Type</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#PRESSURE.html">Pressure</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#TEMPERATURE.html">Temperature</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_STATE_CODE.html">Fluid_State_Code</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_ANALYSIS_ID.html">Fluid_Analysis_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLUID_ANALYSIS_STAGE_ID.html">Fluid_Analysis_Stage_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="API_Oil_Gravity">API_Oil_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+API gravity of Oil. The measure of the density of liquid petroleum products; derived from relative density in  accordance with the following equation: API Gravity at 60 degrees F = [141.5 /relative density at 60 degrees F] - 131.5.  API Gravity is expressed in degrees API, 10 degrees API being equivalent to 1.0, the relative density of water."
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Boiling_Point_Pressure">Boiling_Point_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure at which the material starts to boil.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Boiling_Point_Temperature">Boiling_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at which the material starts to boil.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bubble_Point_Pressure">Bubble_Point_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The observed pressure when the material starts to bubble.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bubble_Point_Temperature">Bubble_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at which the material starts to bubble.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="CTE_Final_Temperature">CTE_Final_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The final  temperature of the sample when calculating the coefficient of thermal expansion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="CTE_Initial_Temperature">CTE_Initial_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The initial  temperature of the sample when calculating the coefficient of thermal expansion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Compressibility">Compressibility</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Compressibility<BR>1E-6 1/Pa</TD>
+   <TD>
+Indicates the change in bulk volume as a function of change in confinement pressure for the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Corrected_GCR">Corrected_GCR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The corrected gas condensate ratio for the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cricondentherm">Cricondentherm</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The maximum temperature at which a liquid phase can exist in a multi-phase fluid system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cumulative_Specific_Gravity">Cumulative_Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The specific gravity of the gas that has been liberated since the start of the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Dead_Oil_Gravity">Dead_Oil_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+The API gravity of the oil at sufficiently low pressure that it contains no dissolved gas or a relatively thick oil or  residue that has lost its volatile components. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Density">Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Dew_Point_Pressure">Dew_Point_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure of the sample when the dew point was measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Dew_Point_Temperature">Dew_Point_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature of the sample when the dew point was measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Dissolved_Gas_Volume">Dissolved_Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The amount of gas that is dissolved in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Dissolved_Solid_Volume">Dissolved_Solid_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The amount of solid material that is dissolved in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Electric_Conductivity">Electric_Conductivity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Conductivity<BR>mS/m</TD>
+   <TD>
+A measure of the electric conductivity of the sample (1/resistivity).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Electric_Resistivity">Electric_Resistivity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Resistivity<BR>ohm.m</TD>
+   <TD>
+A measure of the electric resistivity of the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Equilibrium_Ratio">Equilibrium_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The equilibrium vaporization ratio: ratio of the mole fraction of a fluid system component in the vapor phase divided by  the mole fraction of the same component in the liquid phase. [Finder]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Analysis_Id">Fluid_Analysis_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html">Fluid_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid analysis activity that resulted in these fluid "state" properties being recorded.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Analysis_Stage_Id">Fluid_Analysis_Stage_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html">Fluid_Analysis_Stage</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid analysis stage that resulted in these fluid "state" properties being recorded.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Color">Fluid_Color</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The color of the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Sample_Id">Fluid_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the fluid sample described by this set of fluid properties.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_State_Code">Fluid_State_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUID_STATE.html">R_Fluid_State</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes the temperature and pressure conditions associated with the fluid analysis measurements. (i.e.  Standard, Dew point, Reservoir).
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Formation_Volume_Factor">Formation_Volume_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Liquid_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The ratio of the volume of fluid under reservoir conditions compared with the volume under standard temperature and  pressure conditions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GCR">GCR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The ratio of gas volume to condensate volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GOR">GOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The Gas to Oil Ratio.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Expansion_Factor">Gas_Expansion_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Y Factor. The factor that accounts for the change in gas density due to pressure changes, as across an orifice. This  factor is the ratio of the upstream density divided by the downstream density.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gravity_Temperature">Gravity_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at which the specific gravity of the sample was measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Heat_Capacity">Heat_Capacity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Specific_Heat_Capacity<BR>J/(kg.K)</TD>
+   <TD>
+The amount of heat required to change the temperature by one degree.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Kinematic_Viscosity">Kinematic_Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate_Per_Length<BR>m3/(h.m)</TD>
+   <TD>
+The dynamic viscosity of the fluid divided by the density of the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Material_Type">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes the material whose state properties are being measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="PVT_Correlation_Name">PVT_Correlation_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the PVT correlation used. Examples are Peng Robinson or SRK or Standing and Lasseter. This is only valid if  the properties in this table are calculated rather than measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Plastic_Viscosity">Plastic_Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+The tangential shearing force (in excess of the yield point value) required to induce a unit rate of shear in the  material.  It assumes that the material obeys the Bingham law of plastic flow.  A newtonian fluid has a yield point value  of zero.  if a Fann viscometer is used then this could be quoted, in units of centipoise (cP), as the 600 rpm reading -  300 rpm reading.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pressure">Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure of the fluid sample whose properties are being analyzed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Relative_Density">Relative_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The ratio of the density of the fluid sample to the density of the standard fluid. For liquids water is considered the  standard fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A general description or remark of the state dependent properties of a fluid analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Residue_Density">Residue_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the residue sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Resistivity_Temperature">Resistivity_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at which the resistivity of the sample was measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Retrograde_Volume">Retrograde_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the condensed fluid that remains in the reservoir.  Used for Retrograde Condensation.  It is expressed as  a percentage of the hydrocarbon pore space.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Retrograde_Volume_Factor">Retrograde_Volume_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the volume of the retrograde fluid under reservoir conditions compared with the volume under standard  temperature and pressure conditions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Saturation_Pressure">Saturation_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure for a corresponding saturation temperature at which the sample boils into its vapor phase
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shrinkage_Factor">Shrinkage_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the volume of fluid under standard temperature and pressure conditions compared with the volume under  reservoir conditions.  The reciprocal of formation volume factor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Solubility">Solubility</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The relative amount of a solid substance which will dissolve into aqueous ions at their standard states of unit  molality. This is based on the Gibbs free energy of formation of the solid and aqueous ionic forms of the chemical  compound. [Finder]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Solubility_GOR">Solubility_GOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The solubility of gas in oil.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Specific_Gravity">Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of the material at a given temperature to the weight of an equal volume of a  standard substance at the same temperature.  In determining the specific gravity of gases, the comparison is made with the  standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Specific_Heat_Mass">Specific_Heat_Mass</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Specific_Heat_Capacity<BR>J/(kg.K)</TD>
+   <TD>
+The quantity of heat needed to raise the temperature of a unit mass of the substance by one degree Celsius.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Specific_Heat_Mole">Specific_Heat_Mole</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Molar_Heat_Capacity<BR>J/(mol.K)</TD>
+   <TD>
+The quantity of heat needed to raise the temperature of one mole of the substance by one degree Celsius.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Specific_Heat_Volume">Specific_Heat_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volumetric_Heat_Capacity<BR>kg/(K.m.s2)</TD>
+   <TD>
+The quantity of heat needed to raise the temperature of unit of volume of the substance by one degree Celsius.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Steam_Quality">Steam_Quality</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The mass fraction of water in the vapor phase with respect to the total mass of water in both the vapor and liquid  phases.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Surface_Tension">Surface_Tension</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force_Per_Length<BR>N/m</TD>
+   <TD>
+The amount of energy that is stored at the surface of the sample
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Suspended_Solid_Conc">Suspended_Solid_Conc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Volume<BR>kg/m3</TD>
+   <TD>
+The amount of solid suspended in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Temperature">Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature of the fluid sample whose properties are being analyzed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Thermal_Conductivity">Thermal_Conductivity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Thermal_Conductivity<BR>W/(m.K)</TD>
+   <TD>
+The heat flux or thermal energy per unit length and temperature.  The capacity of the material to conduct or pass  thermal energy.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Thermal_Diffusivity">Thermal_Diffusivity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Thermal_Diffusivity<BR>cm2/s</TD>
+   <TD>
+The rate at which heat is conducted through a material. It is a measure of transient heat flow and is defined as the  thermal conductivity divided by the product of specific heat times density.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vapor_Pressure">Vapor_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure of the vapor over a liquid at equilibrium.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Viscosity">Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+A measure of the resistance of the sample to flow.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Viscosity_100F">Viscosity_100F</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+The viscosity of the sample when the temperature is 100 degrees Fahrenheit.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Viscosity_120F">Viscosity_120F</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+The viscosity of the sample when the temperature is 120 degrees Fahrenheit.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Volumetric_Therm_Expansion">Volumetric_Therm_Expansion</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The relative change in volume of the material due to a change in the temperature under isobaric conditions.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Yield_Stress">Yield_Stress</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Shear_Stress<BR>Pa</TD>
+   <TD>
+Resistance to initial flow; the stress required to start fluid movement. Specifically, shear stress at 0 shear rate for  Bingham Plastic (BP) theological model, otherwise named Bingham yield value or yield point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Z_Factor">Z_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Gas deviation factor.  The ratio of the actual volume of a gas from at specific temperature/pressure to the volume of  the gas calculated by the ideal gas law.  It is defined by the real (non-ideal) gas equation of state, pV = znRT.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="pH">pH</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Indicates the degree of acidity of the material. A value of 7 denotes a neutral  fluid, lower values correspond to  acidic fluids and higher values to basic fluids
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="pH_Temperature">pH_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at which the pH of the sample was measured.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html">Gas_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html">Oil_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the fluid property set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html#_COLUMNS_">Fluid_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD> 
+The identifier of the fluid sample described by this set of fluid properties.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUID_STATE.html#_COLUMNS_">Fluid_State_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLUID_STATE.html">R_Fluid_State</A></TD>
+   <TD> 
+A value that describes the temperature and pressure conditions associated with the fluid analysis measurements. (i.e. Standard, Dew point, Reservoir).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html#_COLUMNS_">Fluid_Analysis_Stage</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS_STAGE.html">Fluid_Analysis_Stage</A></TD>
+   <TD> 
+The identifier of the fluid analysis stage that resulted in these fluid "state" properties being recorded.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html#_COLUMNS_">Fluid_Analysis</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_ANALYSIS.html">Fluid_Analysis</A></TD>
+   <TD> 
+The identifier of the fluid analysis activity that resulted in these fluid "state" properties being recorded.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+A value that describes the material whose state properties are being measured.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

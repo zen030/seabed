@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="205mm" xmlns="http://www.w3.org/2000/svg" height="132mm" version="1.1" viewBox="0 0 777 502" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="357,213 357,114" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="357,114 362,124 357,133 353,124" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="340" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="374" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="374" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <polyline fill="none" points="284,276 129,276" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="142,272 129,276 142,280" stroke="#0000ff" stroke-width="1"/>
+   <text x="255" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="167" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="167" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <polyline fill="none" points="414,87 604,87" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="591,91 604,87 591,83" stroke="#0000ff" stroke-width="1"/>
+   <text x="428" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="528" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="528" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Original_Coord_System</text>
+   <rect x="284" y="213" fill="#ffffff" width="146" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="357" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area_Vertex</text>
+   <line x1="284" x2="430" y1="230" y2="230" stroke="#0000ff" stroke-width="1"/>
+   <text x="289" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Line_Sequence_Number</text>
+   <text x="289" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Polygon_Sequence_Number</text>
+   <text x="289" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertex_Sequence_Number</text>
+   <text x="289" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">I_Coordinate</text>
+   <text x="289" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">J_Coordinate</text>
+   <text x="289" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Line_Name</text>
+   <text x="289" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Line_Topology</text>
+   <rect x="301" y="18" fill="#ffffff" width="113" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="357" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <line x1="301" x2="414" y1="35" y2="35" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_COORDINATE_SYSTEM_Id</text>
+   <text x="305" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_DATA_Id</text>
+   <text x="305" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <rect x="613" y="397" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="689" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="617" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="617" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Spatial</text>
+   <text x="617" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Area</text>
+   <text x="617" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="761" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="617" y="480" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="613" x2="761" y1="472" y2="472" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="457" y2="457" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="442" y2="442" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="427" y2="427" stroke="#0000ff" stroke-width="1"/>
+   <line x1="613" x2="761" y1="412" y2="412" stroke="#0000ff" stroke-width="1"/>
+   <rect x="604" y="16" fill="#ffffff" width="131" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="669" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <line x1="604" x2="735" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="609" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CRS_Unique_Locator</text>
+   <text x="609" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coordinate_System_Type</text>
+   <text x="609" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_X</text>
+   <text x="609" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Y</text>
+   <text x="609" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Z</text>
+   <text x="609" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">X_Offset</text>
+   <text x="609" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Y_Offset</text>
+   <text x="609" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Z_Offset</text>
+   <rect x="15" y="226" fill="#ffffff" width="114" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="72" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <line x1="15" x2="129" y1="243" y2="243" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elevation</text>
+   <text x="20" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Latitude</text>
+   <text x="20" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Longitude</text>
+   <text x="20" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Elevation</text>
+   <text x="20" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_X_Longitude</text>
+   <text x="20" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Y_Latitude</text>
+   <text x="20" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+</svg>

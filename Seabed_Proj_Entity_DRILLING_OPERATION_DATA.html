@@ -1,0 +1,1384 @@
+<HTML>
+<HEAD><TITLE>Entity DRILLING_OPERATION_DATA in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Drilling_Operation_Data</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Drilling_Operation_Data</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Entity describing the data captured by the driller during drilling.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="ws_activity/WebHelp/index.htm">WS_Activity</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY.html">Borehole_Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_WELLSITE_ACTIVITY.html">Wellsite_Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Program_Id">Activity_Program_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PROGRAM.html">Activity_Program</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to the program during which the activity was performed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Activity_State">Activity_State</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The current state, or status, of the activity.  Activity state is a refinement of the lifecycle indicator  Existence_Kind.  For example, a drilling job whose Existence_Kind is "Actual" could have an activity state of "turning to  the right", "suspended due to weather", or "tool makeup or breakdown".  An activity whose Existence_Kind is "Required"  could have State values like "under investigation", "proposed" and "AFE approved".  Note:  The valid list of activity  states will vary from one kind of activity to another, so the values entered into this column are not validated via a  lookup table. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Template_Id">Activity_Template_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the activity template which activates or characterizes the Activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Actual_Build_Rate">Actual_Build_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+The actual build rate achieved during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Actual_Static_Hook_Load">Actual_Static_Hook_Load</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+The hook load measured while not rotating.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Actual_Turn_Rate">Actual_Turn_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+The actual turn rate achieved during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Adjustable_Stabilizer_OD">Adjustable_Stabilizer_OD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+Outer Diameter of the Adjustable Stabilizer, can be changed from surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Allowable_Hook_Load">Allowable_Hook_Load</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+The maximum allowable hook load (overpull) before yield.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Rate_Of_Penetration">Average_Rate_Of_Penetration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Drillbit_Penetration_Rate<BR>m/h</TD>
+   <TD>
+The average rate of penetration observed during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Average_Rotary_Speed">Average_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+The average rotary speed during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Average_Weight_On_Bit">Average_Weight_On_Bit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+The average weight on the bit during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="BHA_Drag">BHA_Drag</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+BHA drag
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BH_Annular_Pressure">BH_Annular_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Annular pressure at the bottom of the hole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bent_Sub_Bend_Angle">Bent_Sub_Bend_Angle</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Offset angle to the axis of the body of the sub (high-side). This angle is usually from 1 to 3 degrees in increments of  half a degree.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bias_Force">Bias_Force</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+Force exerted by a Rotary Steerable System when biasing
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bit_Operating_Time">Bit_Operating_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The operating time of the bit measured at the end of each drilled interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bit_Pressure_Drop">Bit_Pressure_Drop</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Bit pressure drop is that part of the total system pressure loss which is attributed to forcing the fluid to flow across  the bit face
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bit_Rotary_Speed">Bit_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+This is the speed of rotation of the drill bit. This is the sum of the Surface_Rotary_Speed and the Motor_Speed 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bit_Rotation_Count">Bit_Rotation_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of revolutions performed by the bit during the bit run
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bit_Run_Number">Bit_Run_Number</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A code to indicate the Bit Run Number
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Boost_Line_Flowrate">Boost_Line_Flowrate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The flow rate through the boost line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the borehole in which the activity occurred.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bottom_Hole_Temperature">Bottom_Hole_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Bottom hole temperature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Circulation_Pressure">Circulation_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The circulation pressure utilized during this reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Circulation_Time">Circulation_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Circulating time in this time interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Collar_Rotary_Speed">Collar_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+Speed at which the drill collar is rotated as measured by a sensor. This could be different to the Surface_Rotary_Speed  at an instant in time in the situation of Stick_N_Slip drilling. On average the Collar_Rotary_Speed and the  Surface_Rotary_Speed should be the same.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Connection_Time">Connection_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time taken to complete a connection.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="DESCRIPTION_STR">DESCRIPTION_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A general description of or remark on the information stored in the database record
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Desired_Dogleg_Severity">Desired_Dogleg_Severity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+Desired Dogleg Severity Setting for Rotary Steerable System, down linkable from surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Desired_Toolface_Angle">Desired_Toolface_Angle</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Desired Toolface angle setting for Rotary Steerable System, requires desired tool face mode to be a complete measurement
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Desired_Toolface_Mode">Desired_Toolface_Mode</A></TD>
+   <TD><A Name="STRING8">STRING8</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Desired mode of measurement for the desired toolface angle, currently Magnetic or Gravity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(8)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Downhole_Torque">Downhole_Torque</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+Downhole Torque on Bit measured by MWD tool sensor and transmitted to surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Downhole_Weight_On_Bit">Downhole_Weight_On_Bit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Downhole Weight on bit measured by MWD tool sensor and transmitted to surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Drive_Current_On_Bottom">Drive_Current_On_Bottom</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Electric_Current<BR>mA</TD>
+   <TD>
+Rotary table or top drive motor current, measured while on bottom, drilling
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Drive_Type">Drive_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The drive method used for drilling.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Duration">Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the activity. For planned activities, this would be expected duration.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="End_MD">End_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured depth at the end of the activity or proposed depth end of the activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="External_Reference">External_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used by an external organization to reference this activity.  For example, if an external organization  is hired to perform this activity, this column could be used to store the work order or purchase order number that  organization uses to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Injection_Rate">Gas_Injection_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_Flowrate<BR>m3/h</TD>
+   <TD>
+Rate of gas injection
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="HSI">HSI</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Power_Per_Area<BR>W/m2</TD>
+   <TD>
+Calculated hydraulic horsepower generated by the flow of fluid through the bit nozzles
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Hole_Measured_Bottom_Depth">Hole_Measured_Bottom_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The bottom measured depth of interval to drill
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Hole_Measured_Top_Depth">Hole_Measured_Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The top measured depth of interval to drill
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Injection_Temperature">Injection_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Temperature of the flowing fluid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Internal_Reference">Internal_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used internally within the organization to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Jet_Impact_Force">Jet_Impact_Force</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+Force exerted on the bottom of the hole by the flow of fluid through the bit
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lateral_Position_Desc">Lateral_Position_Desc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Lateral Position of string in wellbore e.g. left, right, center - lateral position 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Liquid_Return_Rate">Liquid_Return_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+Total liquid rate return at the surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lithology_Description">Lithology_Description</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Brief textual description of Lithology being drilled, usually the predominant lithology being drilled
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Max_Over_Pull">Max_Over_Pull</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+Maximum over pull. The value domain(Mesaurement) of this attribute is High_Torque
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Max_Rate_Of_Penetration">Max_Rate_Of_Penetration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Drillbit_Penetration_Rate<BR>m/h</TD>
+   <TD>
+The maximum rate of penetration observed during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Max_Rotary_Speed">Max_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+Maximum Rotary Speed applied to drill string over the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Max_Surface_WOB">Max_Surface_WOB</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Maximum Weight on Bit measured on the rig floor over the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Rate_Of_Penetration">Min_Rate_Of_Penetration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Drillbit_Penetration_Rate<BR>m/h</TD>
+   <TD>
+The minimum rate of penetration observed during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Min_Rotary_Speed">Min_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+Minimum Rotary Speed applied to drill string over the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Surface_WOB">Min_Surface_WOB</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Minimum Weight on Bit measured on the rig floor over the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Motor_Speed">Motor_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+Speed at which the downhole motor is rotated.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mud_Flowrate_In">Mud_Flowrate_In</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+Drilling fluid flow rate
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nozzle_Velocity">Nozzle_Velocity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Velocity<BR>m/s</TD>
+   <TD>
+The calculated velocity of the fluid passing through the nozzle. The nozzle velocity is calculated according to the  following equation-- Vn = (volume/area*time)/30.48 where Vn is nozzle velocity in ft/s; volume is the sample volume in  mL; area is the area of the nozzle in sq cm; and time is the sampling time in seconds
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Orienting_Mode">Orienting_Mode</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Driving mode for the directional tool, can be rotating/sliding for a mud motor, in/out for adjustable stabilizer or  steering/straight for a rotary steerable system
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pick_Up_Hook_Load">Pick_Up_Hook_Load</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Hook load corresponding to sliding friction when pulling out string from wellbore
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Power_Setting">Power_Setting</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+Percent Power Setting for Rotary Steerable System, down linkable from surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Predicted_Build_Rate">Predicted_Build_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+The predicted build rate expected during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Predicted_Turn_Rate">Predicted_Turn_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+The predicted turn rate expected during the reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Processing_Option">Processing_Option</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Used to identify the computation / display mode of the slide sheet to accommodate either mud motor, adjustable  stabilizer or rotary steerable orienting tools
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Purpose">Purpose</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of purpose of the activity or its stage
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="RSS_Drop">RSS_Drop</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+Rotary Steerable System build/drop response from the predicted response over the depth interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="RSS_Gain">RSS_Gain</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+Rotary Steerable System steering response gain from the predicted steering response over the depth interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="RSS_Offset">RSS_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Rotary Steerable System steering response offset from the predicted steering response over the depth interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="RSS_Walk">RSS_Walk</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Well_Curvature<BR>deg/30m</TD>
+   <TD>
+Rotary Steerable System walk response from the predicted walk response over the depth interval
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rate_Of_Penetration_Input">Rate_Of_Penetration_Input</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Drillbit_Penetration_Rate<BR>m/h</TD>
+   <TD>
+Rate of Penetration manually input by operator, necessary for areas where the computation is erratic
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Reaming_Drill_Time">Reaming_Drill_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Amount of time when penetration is accomplished by reaming.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rotating_Drill_Time">Rotating_Drill_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Amount of time when penetration is accomplished by rotating the drill string.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rotating_Hook_Load">Rotating_Hook_Load</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+The hook load measured while on Bottom with prescribed Weight on Bit, Surface RPM and Flow Rate
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Run_Number_Id">Run_Number_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_DETAIL.html">Borehole_Activity_Detail</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The run numbers associated with a Drilling Operation record
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Slack_Off_Hook_Load">Slack_Off_Hook_Load</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Hook load corresponding to sliding friction when lowering string into wellbore
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sliding_Drill_Time">Sliding_Drill_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Amount of time when penetration is accomplished by sliding the drill string.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Standpipe_Differential_Pres">Standpipe_Differential_Pres</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Standpipe Differential pressure, STANDPIPE_PRESSURE_ON_BOTTOM-STANDPIPE_PRESSURE_ON_BOTTOM
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Standpipe_Pres_Off_Bottom">Standpipe_Pres_Off_Bottom</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Standpipe Pressure measured while off bottom, measures the pressure losses in the circulating system while off bottom
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Standpipe_Pres_On_Bottom">Standpipe_Pres_On_Bottom</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Standpipe Pressure measured while on bottom, measures the pressure losses in the circulating system while drilling
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be expected start  date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_MD">Start_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured depth at the start of the activity or proposed start depth of the activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Steering_Direction">Steering_Direction</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Direction setting for Rotary Steerable System, down linkable from surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Successful_Flag">Successful_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag to indicate whether or not the activity was successful (Yes/No)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Surface_Annular_Pressure">Surface_Annular_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Surface annular pressure
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Surface_Annular_Temperature">Surface_Annular_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+Surface annular temperature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Surface_Gas_Return_Rate">Surface_Gas_Return_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_Flowrate<BR>m3/h</TD>
+   <TD>
+Flow rate of gas at the surface
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Surface_Rotary_Speed">Surface_Rotary_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Rotary_Speed<BR>c/min</TD>
+   <TD>
+Speed at which the drill string is rotated on the rig floor, usually by a rotary table or top drive motor
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Surface_Torque_Off_Bottom">Surface_Torque_Off_Bottom</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+Torque when string is off bottom as measured on the rig floor
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Surface_Torque_On_Bottom">Surface_Torque_On_Bottom</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+Torque on Bottom measured on the rig floor
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Surface_Weight_On_Bit">Surface_Weight_On_Bit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Weight on Bit measured on the rig floor
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Time_Offset">Time_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The time offset from the start of the program that this activity is scheduled to start at. This is normally used while  planning a job.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Toolface_Angle">Toolface_Angle</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Actual Tool face angle of downhole orienting equipment.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Toolface_Mode">Toolface_Mode</A></TD>
+   <TD><A Name="STRING8">STRING8</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Mode of measurement for the toolface angle, currently Magnetic or Gravity
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(8)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Cost">Total_Cost</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The total cost of the activity expressed in the local currency.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Drill_Time">Total_Drill_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+Total time spent drilling during this reporting period
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Transient_Period">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code or name that indicates whether the activity is executed daily, monthly, on demand, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Triggering_Event_Id">Triggering_Event_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the event that triggered the start of this activity.  Events can trigger activities.  For example, an  explosion event could trigger a firefighting activity.  Note that this value should not conflict with, or be confused  with, the value in Activity_Status.Triggering_Event.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tripping_Speed">Tripping_Speed</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Velocity<BR>m/s</TD>
+   <TD>
+The speed at which the drill string is either run into the hole or pulled from it.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Weight_Above_Jar">Weight_Above_Jar</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Weight of the string above the jar. The Neutral Point is the location where the drill string has no stress.  All drill  string above the Neutral Point is in tension while all string below is in compression, so the weight above the jar is the  string weight between the jar and the Neutral Point.  Based on this, assuming the jar is running in compression, the  weight above the jar must not exceed the jar's down lock load.  This could cause firing down while drilling.  Weight  below the drilling jar.  The weight below must be below the jar's Up Lock Load.  This could cause firing when tripping or  making up connections. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Weight_Below_Jar">Weight_Below_Jar</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Force<BR>1000 kgf</TD>
+   <TD>
+Weight of the string below the jar. The drill string weight is different in fluid than in air; therefore, the  difference in weight must be taken into account. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Work_String_Id">Work_String_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WORK_STRING.html">Work_String</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The work string used during a borehole activity. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELLSITE_PERIODIC_RPT.html">Wellsite_Periodic_Rpt</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELLSITE_PERIODIC_RPT.html#_COLUMNS_">Drilling_Operation_Data</A></TD>
+   <TD>
+Reference to Drilling Operation Data
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_DETAIL.html#_COLUMNS_">Run_Number</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_DETAIL.html">Borehole_Activity_Detail</A></TD>
+   <TD> 
+The run numbers associated with a Drilling Operation record
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html#_COLUMNS_">Activity_Template</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Fulfilled_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html#_COLUMNS_">Triggering_Event</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html#_COLUMNS_">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PROGRAM.html#_COLUMNS_">Activity_Program</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_PROGRAM.html">Activity_Program</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WORK_STRING.html#_COLUMNS_">Work_String</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WORK_STRING.html">Work_String</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html#_COLUMNS_">Borehole_Zone</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SECTION.html#_COLUMNS_">Borehole_Section</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SECTION.html">Borehole_Section</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Super_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

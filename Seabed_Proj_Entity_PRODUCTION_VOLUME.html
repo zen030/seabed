@@ -1,0 +1,597 @@
+<HTML>
+<HEAD><TITLE>Entity PRODUCTION_VOLUME in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Production_Volume</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Production_Volume</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A collection of production-related volume and property values.   Instances are distinguished by the type of material,  and whether the material is being injected or produced.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="production/WebHelp/index.htm">Production</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#PRODUCTION_HEADER_ID.html">Production_Header_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#FLOW_DIRECTION_CODE.html">Flow_Direction_Code</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_TYPE.html">Material_Type</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_DISPOSITION_CODE.html">Material_Disposition_Code</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#MATERIAL_PHASE_CODE.html">Material_Phase_Code</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="API_Oil_Gravity">API_Oil_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+If this production volume is an oil volume, this measures the API gravity of the oil. The measure of the density of  liquid petroleum products; derived from relative density in accordance with the following equation: API Gravity at 60  degrees F = [141.5 /relative density at 60 degrees F] - 131.5. API Gravity is expressed in degrees API, 10 degrees API  being equivalent to 1.0, the relative density of water."
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Density">Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the material that should be used to determine mass from the actual volume value.  This value is derived  from fluid analysis results.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Energy">Energy</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Energy<BR>keV</TD>
+   <TD>
+The energy of the material produced or injected.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Field_Factor">Field_Factor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Ratio of the Total Measured Volume (Total output fluid) from a facility to the total Theoretical volume (Total Input  Fluid) into a facility . This value can be greater than one. It is stored only for a measurement node. It is a part of  back allocation results and is stored with allocated data.  FF = Total Measured Volume (Output) /Total Theoretical Volume  (Input).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flow_Direction_Code">Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes whether the fluid volume represents volume flowing in or out of this production entity. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Flow_Rate">Flow_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The volume quantity of the material that is flowing during the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Mass">Mass</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The mass of the material produced or injected.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Material_Disposition_Code">Material_Disposition_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes how this volume of material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Material_Phase_Code">Material_Phase_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_PHASE.html">R_Material_Phase</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes the state of the material that is being reported.  Example values are: Solid, Liquid, or Gas.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Material_Type">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that describes the type of material whose volume is being reported.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Max_Flow_Rate">Max_Flow_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The maximun flow rate of the material during the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Flow_Rate">Min_Flow_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The minimun flow rate of the material during the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Moles">Moles</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of moles injected or produced.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Preferred_Flag">Preferred_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Indicates whether or not the volumes and properties that are stored in this record are the preferred values.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pressure_Base">Pressure_Base</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure that represents the pressure basis in which the volume is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Production_Header_Id">Production_Header_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html">Production_Header</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the production data set to which the production material data set record belongs.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Productive_Duration">Productive_Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The amount of time the specified material was being produced during the specified reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Specific_Gravity">Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of the material at a given temperature to the weight of an equal volume of a  standard substance at the same temperature.  In determining the specific gravity of gases, the comparison is made with the  standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Target_Flow_Rate">Target_Flow_Rate</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Flowrate<BR>m3/h</TD>
+   <TD>
+The planned flow rate of the material for the reporting period.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Temperature_Base">Temperature_Base</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature that represents the temperature basis in which the volume is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Volume">Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html">Corrected_Prod_Volume</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRECTED_PROD_VOLUME.html#_COLUMNS_">Production_Volume</A></TD>
+   <TD>
+The identifier of the production volume record from which this corrected volume was calculated.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html">Daily_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html#_COLUMNS_">Water_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Water Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html">Daily_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html#_COLUMNS_">Gas_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html">Daily_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html#_COLUMNS_">Oil_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Oil Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html">Daily_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html#_COLUMNS_">Condensate_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Condensate Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html">Monthly_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html#_COLUMNS_">Oil_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Oil Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html">Monthly_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html#_COLUMNS_">Water_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Water Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html">Monthly_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html#_COLUMNS_">Gas_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html">Monthly_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html#_COLUMNS_">Condensate_Volume</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Condensate Volume record.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Material_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+A value that describes the type of material whose volume is being reported.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_PHASE.html#_COLUMNS_">Material_Phase_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_PHASE.html">R_Material_Phase</A></TD>
+   <TD> 
+A value that describes the state of the material that is being reported.  Example values are: Solid, Liquid, or Gas.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html#_COLUMNS_">Production_Header</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_HEADER.html">Production_Header</A></TD>
+   <TD> 
+The identifier of the production data set to which the production material data set record belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html#_COLUMNS_">Flow_Direction_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FLOW_DIRECTION.html">R_Flow_Direction</A></TD>
+   <TD> 
+A value that describes whether the fluid volume represents volume flowing in or out of this production entity. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html#_COLUMNS_">Material_Disposition_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MATERIAL_DISPOSITION.html">R_Material_Disposition</A></TD>
+   <TD> 
+A value that describes how this volume of material is used/consumed.  For example, Sales, Flared, Irrigation, etc.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

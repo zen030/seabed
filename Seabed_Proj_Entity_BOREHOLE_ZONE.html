@@ -1,0 +1,596 @@
+<HTML>
+<HEAD><TITLE>Entity BOREHOLE_ZONE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Borehole_Zone</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Borehole_Zone</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>An interval in a borehole.  Note, the top point and the base point that define the zone MUST exist in the same borehole.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="well_marker/WebHelp/index.htm">Well_Marker</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ZONE_TOP_ID.html">Zone_Top_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ZONE_BASE_ID.html">Zone_Base_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#GEOLOGIC_LAYER_ID.html">Geologic_Layer_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#BOREHOLE_DIAMETER.html">Borehole_Diameter</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#NAME.html">Name</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SOURCE.html">Source</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Adjusted_Thickness">Adjusted_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Adjusted thickness
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Diameter">Borehole_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The diameter of the borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Zone_Set_Id">Borehole_Zone_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE_SET.html">Borehole_Zone_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A borehole zone set to which the borehole zone belongs. A borehole zone set is collection of zones that subscribe to a  common definition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Zone_Type">Borehole_Zone_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_ZONE.html">R_Borehole_Zone</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of borehole zone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cored_Flag">Cored_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>Flag<BR></TD>
+   <TD>
+Has this interval been cored?
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Color">Default_Color</A></TD>
+   <TD><A Name="COLOR_RGB">COLOR_RGB</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Default color to be used when rendering this borehole zone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Geologic_Layer_Id">Geologic_Layer_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Geologic layer which is intersected by the borehole across this borehole zone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Parent_Zone_Id">Parent_Zone_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Defines the parent interval the current zone is contained in.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Primary_Lithology">Primary_Lithology</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the predominant lithology of the borehole zone.  Examples include  Sandstone, Shale, Limestone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tested_Flag">Tested_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>Flag<BR></TD>
+   <TD>
+Has this interval been tested
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Zone_Base_Id">Zone_Base_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The point, measured along the borehole, that intersects the base of a zone.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Zone_Exception">Zone_Exception</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRATIGRAPHIC_EXCEPTION.html">R_Stratigraphic_Exception</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+This may indicate that part of the layer intersecting the borehole has been eroded, so an extra, projected marker may be  set where the projected feature would have intersected the borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Zone_Penetration">Zone_Penetration</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ZONE_PENETRATION.html">R_Zone_Penetration</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The manner in which the zone was penetrated, Inverted means the layer is penetrated from bottom to top, either due to  the wellbore or layer geometry, or both. Bottom means both entry points are the base of the layer; Top means both entry  points are the top.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Zone_Top_Id">Zone_Top_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The point, measured along the borehole, that intersects the top of a zone.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AQUIFER_PTY_SET.html">Aquifer_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_AQUIFER_PTY_SET.html#_COLUMNS_">Aquifer_Zone</A></TD>
+   <TD>
+The zone, from top to bottom, that defines the limits of the aquifer in this borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY.html">Borehole_Activity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY.html#_COLUMNS_">Borehole_Zone</A></TD>
+   <TD>
+The borehole zone associated with the borehole activity.
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html#_COLUMNS_">Parent_Zone</A></TD>
+   <TD>
+Defines the parent interval the current zone is contained in.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CORRELATE_MISSING_SECTION.html">Correlate_Missing_Section</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRELATE_MISSING_SECTION.html#_COLUMNS_">Missing_Section</A></TD>
+   <TD>
+A borehole zone is correlated to a borehole point where the expected interval is missing.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CORRELATE_ZONE.html">Correlate_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRELATE_ZONE.html#_COLUMNS_">Initial_Zone</A></TD>
+   <TD>
+Two separate borehole zones can be correlated by entering both an initial and a correlated borehole zone. The association is commutative so ordering is irrelevant(if Borehole Zone A is correlated to Borehole Zone B, then Borehole Zone B is correlated to Borehole Zone A).
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CORRELATE_ZONE.html">Correlate_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORRELATE_ZONE.html#_COLUMNS_">Correlated_Zone</A></TD>
+   <TD>
+Two separate borehole zones can be correlated by entering both an initial and a correlated borehole zone. The association is commutative so ordering is irrelevant(if Borehole Zone A is correlated to Borehole Zone B, then Borehole Zone B is correlated to Borehole Zone A).
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LEAK_OFF_TEST.html">Leak_Off_Test</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LEAK_OFF_TEST.html#_COLUMNS_">Formation</A></TD>
+   <TD>
+The formation that is being tested by the LOT
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html">Reservoir_Zone_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ZONE_PTY_SET.html#_COLUMNS_">Reservoir_Zone</A></TD>
+   <TD>
+The zone, from top to bottom, that defines the limits of the reservoir properties in this borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_MECHANICAL_PTY_SET.html">Rock_Mechanical_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ROCK_MECHANICAL_PTY_SET.html#_COLUMNS_">Mechanical_Zone</A></TD>
+   <TD>
+The zone, from top to bottom, that defines the limits of the mechanical properties in this borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html">Rock_Pty_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ROCK_PTY_SET.html#_COLUMNS_">Rock_Pty_Zone</A></TD>
+   <TD>
+The zone, from top to bottom, that defines the limits of the general properties in this borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_STUDY_BOREHOLE_ZONE.html">Study_Borehole_Zone</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_STUDY_BOREHOLE_ZONE.html#_COLUMNS_">Borehole_Zone</A></TD>
+   <TD>
+The identifier of a borehole zone  that is an element of the study.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ZONE_PARAMETER.html">Zone_Parameter</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ZONE_PARAMETER.html#_COLUMNS_">Borehole_Zone</A></TD>
+   <TD>
+The borehole zone for which the parameter is defined.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Zone_Top</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD> 
+The point, measured along the borehole, that intersects the top of a zone.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_ZONE_PENETRATION.html#_COLUMNS_">Zone_Penetration</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ZONE_PENETRATION.html">R_Zone_Penetration</A></TD>
+   <TD> 
+The manner in which the zone was penetrated, Inverted means the layer is penetrated from bottom to top, either due to the wellbore or layer geometry, or both. Bottom means both entry points are the base of the layer; Top means both entry points are the top.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_STRATIGRAPHIC_EXCEPTION.html#_COLUMNS_">Zone_Exception</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRATIGRAPHIC_EXCEPTION.html">R_Stratigraphic_Exception</A></TD>
+   <TD> 
+This may indicate that part of the layer intersecting the borehole has been eroded, so an extra, projected marker may be set where the projected feature would have intersected the borehole.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Zone_Base</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+   <TD> 
+The point, measured along the borehole, that intersects the base of a zone.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE_SET.html#_COLUMNS_">Borehole_Zone_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE_SET.html">Borehole_Zone_Set</A></TD>
+   <TD> 
+A borehole zone set to which the borehole zone belongs. A borehole zone set is collection of zones that subscribe to a common definition.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html#_COLUMNS_">Parent_Zone</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ZONE.html">Borehole_Zone</A></TD>
+   <TD> 
+Defines the parent interval the current zone is contained in.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html#_COLUMNS_">Primary_Lithology</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LITHOLOGY.html">R_Lithology</A></TD>
+   <TD> 
+A value that represents the predominant lithology of the borehole zone.  Examples include  Sandstone, Shale, Limestone.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html#_COLUMNS_">Geologic_Layer</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+   <TD> 
+Geologic layer which is intersected by the borehole across this borehole zone.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_ZONE.html#_COLUMNS_">Borehole_Zone_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_ZONE.html">R_Borehole_Zone</A></TD>
+   <TD> 
+The type of borehole zone.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

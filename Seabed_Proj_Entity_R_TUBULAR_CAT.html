@@ -1,0 +1,616 @@
+<HTML>
+<HEAD><TITLE>Entity R_TUBULAR_CAT in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">R_Tubular_Cat</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>R_Tubular_Cat</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Abstract</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The catalog properties of commonly used tubulars
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="tubular/WebHelp/index.htm">Tubular</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Reference
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#REF_ID">Ref_Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_R_FACILITY_CAT.html">R_Facility_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REF_ENTITY_SURROGATE_KEY.html">Ref_Entity_Surrogate_Key</A> 
+, 
+<A HREF="Seabed_Proj_Entity_REFERENCE_ENTITY_PARENT.html">Reference_Entity_Parent</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><A HREF="Seabed_Proj_Entity_R_CASING_ACCESSORY_CAT.html">R_Casing_Accessory_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_CASING_CAT.html">R_Casing_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_DRILL_PIPE_CAT.html">R_Drill_Pipe_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_GENERIC_TUBULAR_CAT.html">R_Generic_Tubular_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_PRODUCTION_PACKER_CAT.html">R_Production_Packer_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_SLOTTED_LINER_CAT.html">R_Slotted_Liner_Cat</A> 
+, 
+<A HREF="Seabed_Proj_Entity_R_TUBING_CAT.html">R_Tubing_Cat</A> 
+</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Active_Flag">Active_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+1 = use without restriction. 0 = avoid use - the value has been deprecated and may be removed in a later release. 
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Burst_Pressure">Burst_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The internal pressure that will cause piece of drill pipe to fail.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cat_Inside_Diameter">Cat_Inside_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The typical inside diameter of a tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cat_Length">Cat_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The catalog length of the tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cat_Linear_Weight">Cat_Linear_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass_Per_Length<BR>kg/m</TD>
+   <TD>
+The typical linear weight of a tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cat_Outside_Diameter">Cat_Outside_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The typical outside diameter of a tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cat_Wall_Thickness">Cat_Wall_Thickness</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+Wall thickness
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Catalog_Number">Catalog_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A catalog or part number for a facility.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Code">Code</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A standard abbreviation, mnemonic, or short code that represents the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Collapse_Pressure">Collapse_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The minimum differential pressure which a tubular will withstand without permanent deformation
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Compression">Compression</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+Compression
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Coupling_Outside_Diameter">Coupling_Outside_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The outside diameter of the coupling on the tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coupling_Type">Coupling_Type</A></TD>
+   <TD><A Name="String">String</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of coupling on the tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A textual definition of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Displacement_Volume">Displacement_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume_Per_Length<BR>m3/m</TD>
+   <TD>
+The cross-sectional area of steel (or other material if the tubular is not made of steel) in the tubular expressed in  units of volume per unit length.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Drift_Diameter">Drift_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+Largest diameter of a perfect cylinder that can fit into the pipe. Because a pipe is slightly oval the drift diameter is  always smaller than the quoted inner diameter. The drift diameter is used to know if a given pipe will run into a pipe.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Equipment_Symbol">Equipment_Symbol</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_EQUIPMENT_SYMBOL.html">R_Equipment_Symbol</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The display symbol associated with the equipment catalog entry.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fatigue_Endurance_Limit">Fatigue_Endurance_Limit</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Stress<BR>kPa</TD>
+   <TD>
+The maximum stress below which the tubular could presumably endure an infinite number of cycles.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Hydrostatic_Test_Pressure">Hydrostatic_Test_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Hydrostatic Test Pressure
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Manufacturer">Manufacturer</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the business associate who manufactured the item.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Make_Up_Torque">Min_Make_Up_Torque</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Torque<BR>kN.m</TD>
+   <TD>
+The minimum torque required to make up the joint to meet the leak resistance spec.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Model_Name">Model_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of a model or version of some entity; for equipment, it may coincide with the trade name.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The spelled-out name of the reference value.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nom_Inside_Diameter">Nom_Inside_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Nominal inside diameter of the tubular body
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nom_Inside_Diameter_UOM">Nom_Inside_Diameter_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit of measure associated with the Nominal Inside Diameter
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nom_Linear_Weight">Nom_Linear_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The nominal linear weight of the tubular
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nom_Linear_Weight_Str">Nom_Linear_Weight_Str</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The string representation of the Nominal Linear Weight of the tubular. For example ""11 lb/ft""
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nom_Linear_Weight_UOM">Nom_Linear_Weight_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit of measure associated with the Nominal Linear Weight
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nom_Outside_Diameter">Nom_Outside_Diameter</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Nominal Outside diameter of the tubular body
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nom_Outside_Diameter_Str">Nom_Outside_Diameter_Str</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The string representation of the Nominal Outside Diameter of the tubular. For example ""8 1/2 inch""
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nom_Outside_Diameter_UOM">Nom_Outside_Diameter_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit of measure associated with the Nominal Outside Diameter
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Non_Magnetic_Flag">Non_Magnetic_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag indicating whether the tubular is made with non magnetic material
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Ref_Id">Ref_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The surrogate identifier of an instance of reference data.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The person, company or application that defined or specified the data (content) for this instance and is considered to  be responsible for it. For example, POSC, EPSG, API, ISO, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Standardization_Name">Standardization_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the body in charge of standardization of the data such as API, ISO
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Storage_Unit_System">Storage_Unit_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_SYSTEM.html">R_Unit_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit system in which the numeric values are stored. It is expected that every numeric value in this table will be of  the same unit system e.g Metric, English etc
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tensile_Yield_Strength">Tensile_Yield_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+The tensile yield strength of the tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tension">Tension</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+Tension
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Torsional_Yield_Strength">Torsional_Yield_Strength</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Force<BR>N</TD>
+   <TD>
+The torsional yield strength of the tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tubular_Grade">Tubular_Grade</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_GRADE.html">R_Tubular_Grade</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The grade of the Tubular
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Upset_Type">Upset_Type</A></TD>
+   <TD><A Name="String">String</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The upset type of the tubular. Examples are IU, EU and IEU
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Nom_Outside_Diameter_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit of measure associated with the Nominal Outside Diameter
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_GRADE.html#_COLUMNS_">Tubular_Grade</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TUBULAR_GRADE.html">R_Tubular_Grade</A></TD>
+   <TD> 
+The grade of the Tubular
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_SYSTEM.html#_COLUMNS_">Storage_Unit_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT_SYSTEM.html">R_Unit_System</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Nom_Linear_Weight_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit of measure associated with the Nominal Linear Weight
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_EQUIPMENT_SYMBOL.html#_COLUMNS_">Equipment_Symbol</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_EQUIPMENT_SYMBOL.html">R_Equipment_Symbol</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Nom_Inside_Diameter_UOM</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit of measure associated with the Nominal Inside Diameter
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

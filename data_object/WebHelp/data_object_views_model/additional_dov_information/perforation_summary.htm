@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Perforation Summary</title>
+</head>
+
+<body>
+  <h2>Perforation Summary</h2>
+
+  <p>This DOV provides information of the perforated intervals on a particular borehole, such as top and base measured depths, status, characteristics of the equipment used, and date of the perforation job. Please be aware of the following information for this DOV:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>As a prerequisite, the referenced records in the following entities must be pre-populated or the DOV will not load:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Borehole and Person.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Perforated_Interval<font style="font-variant:small-caps;">.</font> Current_Status is a denormalization of the Perf_Interval_Status. It is assumed that this attribute has been populated.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>One Perforation_Activity can be associated with multiple Perforated_Intervals; therefore when performing INSERT\UPDATE through this DOV, the following holds true:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>If a Perforation_Activity exists in the database for the specified Borehole and Start_Date, then the existing Perforation_Activity value is re-used and a new activity is not created.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>If attribute data exists in the Perforation_Activity entity, the data in those attributes will be UPDATED; therefore, you might see changes in the data of the attributes.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>While deleting a Perforation_Summary record, the associated Perforation_Activity will be deleted if there is no other perforated interval associated with it; otherwise the Perforation_Activity will remain in the database.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-9.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span> The following attributes are optional and are related to a Perforation_Activity:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>End_Date, Purpose, Fluid_Type, Fluid_Weight, Overbalance_Pressure, Underbalance_Pressure, Remarks, and Completion_Engineer.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:30.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>However, if any of these attributes are specified (inserted or updated), it is mandatory to specify the start_date because start_date is mandatory for a Perforation_Activity.</p>
+
+</body>
+</html>

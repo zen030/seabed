@@ -1,0 +1,1361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Instance Diagrams and Examples</title>
+</head>
+
+<body>
+  <h2>Instance Diagrams and Examples</h2>
+
+  <p>The principal features of the model will be explained through a graduated set of examples, as well as the instances of data that would be required to implement them. The examples do not follow exactly the attribute names on the class diagram for compactness of representation; the mapping should be clear.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h3>Conventions Used</h3>
+
+  <p>This topic presents diagrams of a number of concepts involving workflows and activities, and the associated table content giving corresponding instance diagrams. When possible, diagram elements are color coded to the table used to represent them. The descriptions for the tables and attributes can be found in later topics.</p>
+
+  <p>In the tables representing database table contents, many columns not germane to the point being described are omitted. In particular, all of these tables include an Id column for a surrogate key allowing unique row identification. When a link is made from table <font style="font-weight:bold; font-style:italic;">A</font> to another table, <font style="font-weight:bold; font-style:italic;">B</font>, table <font style="font-weight:bold; font-style:italic;">A</font> is shown with a column named <font style="font-style:italic;">B_Id</font>, and values for this column appear like <font style="font-style:italic;">Id(name),</font> where name identifies a row in the <font style="font-weight:bold; font-style:italic;">B</font></p>
+
+  <p>table. For convenience, Id references in the table entries as they appear below are annotated for clarity in curly brackets {like this}.</p>
+
+  <h3>Seabed Representation of Workflow Simple_Gridder</h3>
+
+  <p>The simple_gridder program was purchased to implement part of the earth model interpretation workflow. Simple gridder produced an output time or depth grid based on a nonempty set of well picks, an optional time to depth velocity model, and a mandatory polyline defining an area of interest.</p>
+
+  <p>Part of the installation process is to register simple_gridder as a workflow so that it can be activated by normal framework procedures, and composed into higher-level workflows in a <font style="font-style:italic;">workflow editor</font>. Here is a schematic representation of simple_gridder showing its inputs and outputs:</p>
+
+  <p><img src="../../images/ebx_-22412650.gif" border="0" height="145" width="701" alt="images\ebx_-22412650.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The example is color-coded to the entries in the <font style="font-weight:bold;">Workflow</font> (blue - basic workflow definition) and <font style="font-weight:bold;">Act_Tmpl_Data_Role</font> (red - workflow inputs and outputs) tables:</p>
+
+  <h2>Activity_Template Table</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="672" cellspacing="0" cellpadding="1" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.03%" height="3" colspan="8" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="16.31%" height="3" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Name</font></p>
+      </td>
+
+      <td width="16.37%" height="3" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Primary_Goal</font></p>
+      </td>
+
+      <td width="25.38%" height="3" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Filename_of_Executable</font></p>
+      </td>
+
+      <td width="17.10%" height="3" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Super_Workflow</font></p>
+      </td>
+
+      <td width="17.81%" height="3" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue; font-weight:bold;">Activity_Subtype</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.03%" height="7" colspan="8" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">0021</font></p>
+      </td>
+
+      <td width="16.31%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Simple_Gridder</font></p>
+      </td>
+
+      <td width="16.37%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Point_Gridder</font></p>
+      </td>
+
+      <td width="25.38%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">C:\progs\gridder</font></p>
+      </td>
+
+      <td width="17.10%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">NULL</font></p>
+      </td>
+
+      <td width="17.81%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Generic_Activity</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.03%" height="7" colspan="8" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">0024</font></p>
+      </td>
+
+      <td width="16.31%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Another_Gridder</font></p>
+      </td>
+
+      <td width="16.37%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Point_Gridder</font></p>
+      </td>
+
+      <td width="25.38%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">C:\progs\wazoo_grids</font></p>
+      </td>
+
+      <td width="17.10%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">NULL</font></p>
+      </td>
+
+      <td width="17.81%" height="7" style="border-top:2.25pt solid navy; border-bottom:2.25pt solid navy; border-left:2.25pt solid navy; border-right:2.25pt solid navy;">
+        <p><font style="color:blue;">Generic_Activity</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <table width="696" cellspacing="0" cellpadding="1" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <h2>Act_Tmpl_Data_Role Table</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="660" cellspacing="0" cellpadding="1" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;" border="1">
+    <tr valign="top">
+      <td width="16.70%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Role_Name</font></p>
+      </td>
+
+      <td width="13.45%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Role_Type</font></p>
+      </td>
+
+      <td width="16.36%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Entity_Type</font></p>
+      </td>
+
+      <td width="12.60%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Min_Card</font></p>
+      </td>
+
+      <td width="12.98%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Max_Card</font></p>
+      </td>
+
+      <td width="27.91%" height="15" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-weight:bold;">Activity_Template_Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.70%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Well_Picks</font></p>
+      </td>
+
+      <td width="13.45%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Input</font></p>
+      </td>
+
+      <td width="16.36%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Well_Marker</font></p>
+      </td>
+
+      <td width="12.60%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="12.98%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red; font-style:italic;">maxint</font></p>
+      </td>
+
+      <td width="27.91%" height="6" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">0021 {Simple_Gridder}</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.70%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Time_To_Depth</font></p>
+      </td>
+
+      <td width="13.45%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Input</font></p>
+      </td>
+
+      <td width="16.36%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Velocity_Model</font></p>
+      </td>
+
+      <td width="12.60%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">0</font></p>
+      </td>
+
+      <td width="12.98%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="27.91%" height="12" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">0021 {Simple_Gridder}</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.70%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Area_Of_Interest</font></p>
+      </td>
+
+      <td width="13.45%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Input</font></p>
+      </td>
+
+      <td width="16.36%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Polyline</font></p>
+      </td>
+
+      <td width="12.60%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="12.98%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="27.91%" height="2" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">0021 {Simple_Gridder}</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.70%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Gridded_Surface</font></p>
+      </td>
+
+      <td width="13.45%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Output</font></p>
+      </td>
+
+      <td width="16.36%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">Grid</font></p>
+      </td>
+
+      <td width="12.60%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="12.98%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">1</font></p>
+      </td>
+
+      <td width="27.91%" height="7" style="border-top:2.25pt solid red; border-bottom:2.25pt solid red; border-left:2.25pt solid red; border-right:2.25pt solid red;">
+        <p><font style="color:red;">0021 {Simple_Gridder}</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Note that the role names can be decided by the application, and need not match the candidate Entity_Type of objects that can satisfy a required role. A second point is that the data roles shown here are all strictly input or strictly output. The case of a program defining input/output roles is handled by having tow rows in this table for the named role, where one would have a Role_Type indicating input, and the other would have a Role_Type indicating output.</p>
+
+  <p>The marketing appeal of simple_gridder is that it provides good performance and implements local grid refinement and coarsening when justified by the input data. A drawback of the program is that does not handle faulted models well, and the simple structure of the grids used does not support multivalued grids, such as might result from reverse or over thrust faulting. Here is part of the resulting <font style="font-weight:bold;">Best_Practice</font><font style="font-weight:bold;">_Act_Tmpl</font> (workflow fitness for purpose) table capturing these aspects of Simple_Gridder, and a couple for Another_Gridder for comparison.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="728" cellspacing="0" cellpadding="1" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <h2>Best_Practice_Act_Tmpl Table</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="720" cellspacing="0" cellpadding="1" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <h6 class="Heading7"><font style="color:#ff9900;">Id</font></h6>
+      </td>
+
+      <td width="20.00%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <h6 class="Heading7"><font style="color:#ff9900;">Activity_Template_Id</font></h6>
+      </td>
+
+      <td width="13.52%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Goal</font></p>
+      </td>
+
+      <td width="9.03%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Rule_</font><font style="color:#ff9900; font-weight:bold;"><br></font><font style="color:#ff9900; font-weight:bold;">Number</font></p>
+      </td>
+
+      <td width="16.67%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Condition</font></p>
+      </td>
+
+      <td width="8.42%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Fitness</font></p>
+      </td>
+
+      <td width="10.36%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Supplier</font></p>
+      </td>
+
+      <td width="16.22%" height="9" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900; font-weight:bold;">Supplier_Product_Name</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0061</font></p>
+      </td>
+
+      <td width="20.00%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Id(Simple_Gridder)</font></p>
+      </td>
+
+      <td width="13.52%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Point_Gridder</font></p>
+      </td>
+
+      <td width="9.03%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">1</font></p>
+      </td>
+
+      <td width="16.67%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Unfaulted surfaces</font></p>
+      </td>
+
+      <td width="8.42%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0.7</font></p>
+      </td>
+
+      <td width="10.36%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">AcmeSoft</font></p>
+      </td>
+
+      <td width="16.22%" height="6" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">E-Z Grids</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0063</font></p>
+      </td>
+
+      <td width="20.00%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Id(Simple_Gridder)</font></p>
+      </td>
+
+      <td width="13.52%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Point_Gridder</font></p>
+      </td>
+
+      <td width="9.03%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">3</font></p>
+      </td>
+
+      <td width="16.67%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Local grid refinement or coarsening required</font></p>
+      </td>
+
+      <td width="8.42%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">1.0</font></p>
+      </td>
+
+      <td width="10.36%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">AcmeSoft</font></p>
+      </td>
+
+      <td width="16.22%" height="30" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">E-Z Grids</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0064</font></p>
+      </td>
+
+      <td width="20.00%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Id(Another_Gridder)</font></p>
+      </td>
+
+      <td width="13.52%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Point_Gridder</font></p>
+      </td>
+
+      <td width="9.03%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">4</font></p>
+      </td>
+
+      <td width="16.67%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Faulted surfaces</font></p>
+      </td>
+
+      <td width="8.42%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0.9</font></p>
+      </td>
+
+      <td width="10.36%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Otherware</font></p>
+      </td>
+
+      <td width="16.22%" height="3" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">A-Z Gridder</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td></td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0065</font></p>
+      </td>
+
+      <td width="20.00%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Id(Another_Gridder)</font></p>
+      </td>
+
+      <td width="13.52%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Point_Gridder</font></p>
+      </td>
+
+      <td width="9.03%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">2</font></p>
+      </td>
+
+      <td width="16.67%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Multivalued surfaces: overthrust formation or reverse faulting</font></p>
+      </td>
+
+      <td width="8.42%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">0.9</font></p>
+      </td>
+
+      <td width="10.36%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">Otherware</font></p>
+      </td>
+
+      <td width="16.22%" height="35" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">A-Z Gridder</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="5.79%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="20.00%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="13.52%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="9.03%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="16.67%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="8.42%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="10.36%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="16.22%" height="10" style="border-top:2.25pt solid #ff6600; border-bottom:2.25pt solid #ff6600; border-left:2.25pt solid #ff6600; border-right:2.25pt solid #ff6600;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The Best_Practice_Act_Tmpl entries stand on their own. They can exist whether or not there is an installed and registered component. This allows a system to identify a desired workflow so it can then go out and purchase it, or find and use it as a Web service, and so on. In addition to registering marketing claims for products, Best_Practice_Act_Tmpl is intended as a repository for information about what is determined through experience to work in a given situation. In this sense, it is a bridge to knowledge management.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h3>Activity Corresponding to Workflow Simple_Gridder</h3>
+
+  <p>Assume now that earth model expert, Sarah Henley (account name <font style="font-style:italic;">Sarah</font>), has decided to activate the Simple_Gridder workflow, either because she browsed available workflows (which might appear in a list of installed components) and picked it from a list, or because she determined through analysis of the Best_Practice_Act_Tmpl table that it was preferred in her situation. The process of activating the workflow creates an object structure that is very similar to the workflow structure:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_-134684983.gif" border="0" height="254" width="722" alt="images\ebx_-134684983.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>In this case, the program is started with inputs (shown in orange): four instances of Well_Marker, and one instance of a Polyline. The program does not receive a Velocity_Model as input (note that it was optional in the workflow definition). It creates one output (cyan), which is instance of a Grid. Before the program runs, the markers and polyline exist:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Well_Marker Table</h2>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="9.72%" height="22" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="15.84%" height="22" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Borehole_Id</font></p>
+      </td>
+
+      <td width="24.07%" height="22" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Feature_Boundary_Id</font></p>
+      </td>
+
+      <td width="16.79%" height="22" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Total_Depth</font></p>
+      </td>
+
+      <td width="33.57%" height="22" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0014</font></p>
+      </td>
+
+      <td width="15.84%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0122</font></p>
+      </td>
+
+      <td width="24.07%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0233</font></p>
+      </td>
+
+      <td width="16.79%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">1963.4</font></p>
+      </td>
+
+      <td width="33.57%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0037</font></p>
+      </td>
+
+      <td width="15.84%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0123</font></p>
+      </td>
+
+      <td width="24.07%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0233</font></p>
+      </td>
+
+      <td width="16.79%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">2004.2</font></p>
+      </td>
+
+      <td width="33.57%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="7" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0042</font></p>
+      </td>
+
+      <td width="15.84%" height="7" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0124</font></p>
+      </td>
+
+      <td width="24.07%" height="7" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0233</font></p>
+      </td>
+
+      <td width="16.79%" height="7" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">1989.7</font></p>
+      </td>
+
+      <td width="33.57%" height="7" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0029</font></p>
+      </td>
+
+      <td width="15.84%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0125</font></p>
+      </td>
+
+      <td width="24.07%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0233</font></p>
+      </td>
+
+      <td width="16.79%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">1982.0</font></p>
+      </td>
+
+      <td width="33.57%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0084</font></p>
+      </td>
+
+      <td width="15.84%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0122</font></p>
+      </td>
+
+      <td width="24.07%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0235</font></p>
+      </td>
+
+      <td width="16.79%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">2231.6</font></p>
+      </td>
+
+      <td width="33.57%" height="15" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.72%" height="4" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="15.84%" height="4" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="24.07%" height="4" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="16.79%" height="4" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="33.57%" height="4" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Polyline Table</h2>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.67%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="19.07%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">Name</font></p>
+      </td>
+
+      <td width="69.26%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900; font-weight:bold;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.67%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0078</font></p>
+      </td>
+
+      <td width="19.07%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">Crystal_River</font></p>
+      </td>
+
+      <td width="69.26%" height="11" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.67%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">0084</font></p>
+      </td>
+
+      <td width="19.07%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">Found_Canyon</font></p>
+      </td>
+
+      <td width="69.26%" height="9" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.67%" height="6" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="19.07%" height="6" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+
+      <td width="69.26%" height="6" style="border-top:2.25pt solid #ff9900; border-bottom:2.25pt solid #ff9900; border-left:2.25pt solid #ff9900; border-right:2.25pt solid #ff9900;">
+        <p><font style="color:#ff9900;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="header">After the workflow is activated and run, new entries appear in the Grid, Generic_Activity and Assoc tables:</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Grid Table</h2>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="9.43%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="22.63%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Feature_Boundary_Id</font></p>
+      </td>
+
+      <td width="13.34%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Z_Domain</font></p>
+      </td>
+
+      <td width="16.66%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Bulk_Array_Id</font></p>
+      </td>
+
+      <td width="15.63%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Update_User</font></p>
+      </td>
+
+      <td width="15.52%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">Update_Date</font></p>
+      </td>
+
+      <td width="6.79%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc; font-weight:bold;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.43%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0062</font></p>
+      </td>
+
+      <td width="22.63%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0230</font></p>
+      </td>
+
+      <td width="13.34%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">Depth</font></p>
+      </td>
+
+      <td width="16.66%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0314</font></p>
+      </td>
+
+      <td width="15.63%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">Barney</font></p>
+      </td>
+
+      <td width="15.52%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="6.79%" height="11" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.43%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0040</font></p>
+      </td>
+
+      <td width="22.63%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0233</font></p>
+      </td>
+
+      <td width="13.34%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">Depth</font></p>
+      </td>
+
+      <td width="16.66%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">0348</font></p>
+      </td>
+
+      <td width="15.63%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">Sarah</font></p>
+      </td>
+
+      <td width="15.52%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">040322</font> <font style="color:#33cccc;">16:37</font></p>
+      </td>
+
+      <td width="6.79%" height="9" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.43%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="22.63%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="13.34%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="16.66%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="15.63%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="15.52%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+
+      <td width="6.79%" height="6" style="border-top:2.25pt solid aqua; border-bottom:2.25pt solid aqua; border-left:2.25pt solid aqua; border-right:2.25pt solid aqua;">
+        <p><font style="color:#33cccc;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Generic_Activity Table</h2>
+
+  <table width="752" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.31%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="18.72%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Activity_Template_Id</font></p>
+      </td>
+
+      <td width="11.68%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Start_Date</font></p>
+      </td>
+
+      <td width="11.12%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">End_Date</font></p>
+      </td>
+
+      <td width="15.12%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Existence_Kind</font></p>
+      </td>
+
+      <td width="13.96%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Activity_State</font></p>
+      </td>
+
+      <td width="15.04%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">Category</font></p>
+      </td>
+
+      <td width="6.04%" height="9" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966; font-weight:bold;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <table width="752" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.31%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">0089</font></p>
+      </td>
+
+      <td width="18.72%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">0024</font></p>
+      </td>
+
+      <td width="11.68%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">040216</font> <font style="color:#339966;">16:23</font></p>
+      </td>
+
+      <td width="11.12%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">040216</font> <font style="color:#339966;">16:39</font></p>
+      </td>
+
+      <td width="15.12%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Actual</font></p>
+      </td>
+
+      <td width="13.96%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Complete</font></p>
+      </td>
+
+      <td width="15.04%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Another_Gridder</font></p>
+      </td>
+
+      <td width="6.04%" height="11" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <table width="752" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.31%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">0092</font></p>
+      </td>
+
+      <td width="18.72%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">0021</font></p>
+      </td>
+
+      <td width="11.68%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">040322</font> <font style="color:#339966;">16:23</font></p>
+      </td>
+
+      <td width="11.12%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">040322</font> <font style="color:#339966;">16:39</font></p>
+      </td>
+
+      <td width="15.12%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Actual</font></p>
+      </td>
+
+      <td width="13.96%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Complete</font></p>
+      </td>
+
+      <td width="15.04%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">Simple_Gridder</font></p>
+      </td>
+
+      <td width="6.04%" height="15" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <table width="752" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.31%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="18.72%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="11.68%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="11.12%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="15.12%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="13.96%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+
+      <td width="15.04%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="6.04%" height="6" style="border-top:2.25pt solid lime; border-bottom:2.25pt solid lime; border-left:2.25pt solid lime; border-right:2.25pt solid lime;">
+        <p><font style="color:#339966;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Generic_Activity_Ref (View on <font style="font-weight:normal; text-decoration:underline;">Assoc</font> Table Specific to Entity_Type=Generic_Activity)</h2>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Entity_Id</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Property_Id</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Property_Type</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Property_Code</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Rank</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Update_Date</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Update_User</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366; font-weight:bold;">Assoc_Type</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0014</font></p>
+      </td>
+
+      <td width="14.35%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Marker</font></p>
+      </td>
+
+      <td width="15.19%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Picks</font></p>
+      </td>
+
+      <td width="8.00%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">1</font></p>
+      </td>
+
+      <td width="13.11%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:24</font></p>
+      </td>
+
+      <td width="13.19%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="11" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Input</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0037</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Marker</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Picks</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">2</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:24</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Input</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0042</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Marker</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Picks</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">3</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:24</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Input</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0029</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Marker</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Well_Picks</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">4</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:24</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Input</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0078</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Polyline</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Area_Of_Interest</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">1</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:29</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Input</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <table width="760" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td></td>
+    </tr>
+  </table>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="margin-left:2.35pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.02%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0092</font></p>
+      </td>
+
+      <td width="12.33%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">0040</font></p>
+      </td>
+
+      <td width="14.35%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Grid</font></p>
+      </td>
+
+      <td width="15.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Gridded_Surface</font></p>
+      </td>
+
+      <td width="8.00%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">1</font></p>
+      </td>
+
+      <td width="13.11%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">040322</font> <font style="color:#993366;">16:37</font></p>
+      </td>
+
+      <td width="13.19%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Sarah</font></p>
+      </td>
+
+      <td width="12.80%" height="9" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">Output</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.02%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="12.33%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="14.35%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="15.19%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="8.00%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="13.11%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="13.19%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+
+      <td width="12.80%" height="6" style="border-top:2.25pt solid #993366; border-bottom:2.25pt solid #993366; border-left:2.25pt solid #993366; border-right:2.25pt solid #993366;">
+        <p><font style="color:#993366;">�</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="header">The internal Assoc table has a number of interesting properties: it can represent many-to-many relations, it can make relations to instances in multiple tables (which is why the Property_Types vary above), and its update views maintain the Update_Date attribute transparently. Notice that the Update_Date for the Grid is later than that for the input associations. Presumably, these inputs were written at an even earlier time, and these too will be recorded in the Assoc table for the activity that created or modified them before this execution of Simple_Gridder. If those same objects are again updated later, then Assoc contains all the information needed to determine that the Simple_Gridder output Grid 0040 becomes stale, and probably needs to be recomputed.</p>
+
+  <p class="header">Although this example shows the result of activating the Simple_Gridder workflow, there is still an issue with the exact order that things happen, and which agent is responsible for each action. For example, in some cases, the application framework could bind and associate all application inputs, and create the empty output grid object along with the association of the grid to the activity record for the application. Alternatively, the framework might create only the associations for input data, and leave the creation of the outputs, and the necessary activity associations to the responsibility of the application itself.</p>
+</body>
+</html>

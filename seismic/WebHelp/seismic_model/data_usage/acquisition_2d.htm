@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>ACQUISITION_2D</title>
+</head>
+
+<body>
+  <h2>ACQUISITION_2D</h2>
+
+  <p>Parameters related to the acquisition of the data are stored in <font style="font-variant:small-caps;">Acquisition_2D. Survey_2D_ID</font> is the foreign key to the 2D Survey<font style="font-variant:small-caps;">, GP94. Acquisition_Contractor_id</font> is the foreign key to the <font style="font-variant:small-caps;">Business_Associate</font> instance containing the name of the Geophysical Contractor from header record H0400.</p>
+
+  <p><font style="font-variant:small-caps;">Acquisition_Data_Type</font> is Navigation from the <font style="font-variant:small-caps;">R_Acquisition_Data</font> table since only navigation data and not trace data is stored in this example. <font style="font-variant:small-caps;">Acquitision_Format</font> is UKOOA P1/90 which is from <font style="font-variant:small-caps;">R_Acquisition_Format.</font> A<font style="font-variant:small-caps;">cquisition_Start_Date</font> and <font style="font-variant:small-caps;">Acqusition_end_Date</font> contain the information from header record H0200. <font style="font-variant:small-caps;">Energy_Source_System</font> is Airgun as specified in H0103 and is from the reference table <font style="font-variant:small-caps;">R_Energy_Source_System.</font></p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="625" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="9.32%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.50pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="9.48%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Survey_2d_Id</font></p>
+      </td>
+
+      <td width="9.48%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Acquisition_Contractor_Id</font></p>
+      </td>
+
+      <td width="12.08%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Acquisition_Data_Type</font></p>
+      </td>
+
+      <td width="15.40%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Acquisition_Format</font></p>
+      </td>
+
+      <td width="10.51%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Acquistion_Start_Date</font></p>
+      </td>
+
+      <td width="10.51%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Acquistion_End_Date</font></p>
+      </td>
+
+      <td width="8.65%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p><font style="font-weight:bold;">Energy_Source_System</font></p>
+      </td>
+
+      <td width="14.57%" height="12" style="border-top:0.50pt solid black; border-bottom:0.75pt solid black; border-left:0.75pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Navigation_System</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.32%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.75pt solid black;">
+        <p style="text-align:right;">100315</p>
+      </td>
+
+      <td width="9.48%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p style="text-align:right;">100310</p>
+      </td>
+
+      <td width="9.48%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p style="text-align:right;">100113</p>
+      </td>
+
+      <td width="12.08%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p>Navigation</p>
+      </td>
+
+      <td width="15.40%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p>UKOOA P1/90</p>
+      </td>
+
+      <td width="10.51%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p style="text-align:right;">8/1/1994</p>
+      </td>
+
+      <td width="10.51%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p style="text-align:right;">1/1/1995</p>
+      </td>
+
+      <td width="8.65%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.75pt solid black;">
+        <p>Airgun</p>
+      </td>
+
+      <td width="14.57%" height="20" style="border-top:0.75pt solid black; border-bottom:0.50pt solid black; border-left:0.75pt solid black; border-right:0.50pt solid black;">
+        <p>TRINAV GPS</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

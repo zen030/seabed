@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="199mm" xmlns="http://www.w3.org/2000/svg" height="160mm" version="1.1" viewBox="0 0 752 607" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="294,204 294,90" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="294,90 301,104 287,104" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="443,144 360,144 360,204" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="356,191 360,204 364,191" stroke="#0000ff" stroke-width="1"/>
+   <text x="414" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="346" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="346" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sub_Surface</text>
+   <polyline fill="none" points="483,168 483,244 374,244" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="388,240 374,244 388,248" stroke="#0000ff" stroke-width="1"/>
+   <text x="494" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="430" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="430" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Surface</text>
+   <polyline fill="none" points="153,440 153,529" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="149,516 153,529 157,516" stroke="#0000ff" stroke-width="1"/>
+   <text x="164" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="120" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="120" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lower_Fluid</text>
+   <polyline fill="none" points="82,440 82,529" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="78,516 82,529 86,516" stroke="#0000ff" stroke-width="1"/>
+   <text x="95" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="48" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="48" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Upper_Fluid</text>
+   <polyline fill="none" points="106,168 106,250 213,250" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="200,254 213,250 200,246" stroke="#0000ff" stroke-width="1"/>
+   <text x="122" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="155" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="155" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <polyline fill="none" points="153,147 259,147 259,204" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="255,191 259,204 263,191" stroke="#0000ff" stroke-width="1"/>
+   <text x="181" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="232" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="232" y="182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface_Synonym</text>
+   <polyline fill="none" points="294,452 294,529" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="290,516 294,529 298,516" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="242" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="242" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Strat_Surface_Type</text>
+   <polyline fill="none" points="374,274 575,274" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="562,278 575,274 562,270" stroke="#0000ff" stroke-width="1"/>
+   <text x="400" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="496" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="496" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Standard_Geologic_Surface</text>
+   <polyline fill="none" points="477,478 477,529" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="473,516 477,529 481,516" stroke="#0000ff" stroke-width="1"/>
+   <text x="488" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="445" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="445" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fault_Type</text>
+   <polyline fill="none" points="402,372 331,306" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="331,306 345,311 336,320" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="294,380 294,306" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="294,306 301,320 287,320" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="153,392 256,306" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="256,306 250,320 242,310" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="232" y="15" fill="#ffffff" width="123" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="351" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="232" x2="355" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="237" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="237" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="237" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <rect x="213" y="204" fill="#ffffff" width="161" height="102" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <line x1="213" x2="374" y1="221" y2="221" stroke="#0000ff" stroke-width="1"/>
+   <text x="218" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observation_Basis</text>
+   <rect x="54" y="392" fill="#ffffff" width="116" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="112" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fluid_Feature_Contact</text>
+   <line x1="54" x2="170" y1="409" y2="409" stroke="#0000ff" stroke-width="1"/>
+   <text x="58" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Observation_Date</text>
+   <rect x="231" y="380" fill="#ffffff" width="125" height="72" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Stratigraphic_Surface</text>
+   <line x1="231" x2="356" y1="397" y2="397" stroke="#0000ff" stroke-width="1"/>
+   <text x="236" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Contact_Distinctness</text>
+   <text x="236" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lower_Surface_Relation</text>
+   <text x="236" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unconformity_Flag</text>
+   <text x="236" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Upper_Surface_Relation</text>
+   <rect x="402" y="354" fill="#ffffff" width="150" height="124" stroke="#0000ff" stroke-width="1"/>
+   <text x="477" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fault</text>
+   <line x1="402" x2="552" y1="371" y2="371" stroke="#0000ff" stroke-width="1"/>
+   <text x="407" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Azimuth</text>
+   <text x="407" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip</text>
+   <text x="407" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fault_Character</text>
+   <text x="407" y="420" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fault_Detection_Basis</text>
+   <text x="407" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fault_Sedimentation_Timing</text>
+   <text x="407" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fault_Structure_Timing</text>
+   <text x="407" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Displacement</text>
+   <text x="407" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Strike_Azimuth</text>
+   <rect x="575" y="247" fill="#ffff80" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="628" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Geologic_Surface</text>
+   <line x1="575" x2="681" y1="264" y2="264" stroke="#0000ff" stroke-width="1"/>
+   <text x="580" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GUI_Visibility_Flag</text>
+   <rect x="246" y="529" fill="#ffff80" width="95" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="293" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Strat_Surface</text>
+   <line x1="246" x2="341" y1="546" y2="546" stroke="#0000ff" stroke-width="1"/>
+   <text x="251" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Surface_Character</text>
+   <rect x="445" y="529" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="477" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fault</text>
+   <line x1="445" x2="509" y1="546" y2="546" stroke="#0000ff" stroke-width="1"/>
+   <rect x="59" y="120" fill="#ffffff" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="106" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Surface_Synonym</text>
+   <line x1="59" x2="153" y1="137" y2="137" stroke="#0000ff" stroke-width="1"/>
+   <rect x="55" y="529" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="113" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <text x="113" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="55" x2="172" y1="559" y2="559" stroke="#0000ff" stroke-width="1"/>
+   <image x="55" y="567" width="10" height="10" xlink:href="Geol1_svg_Files/svg_bitmap1.png"/>
+   <rect x="443" y="120" fill="#ffffff" width="100" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="493" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Surface_Composite</text>
+   <line x1="443" x2="543" y1="137" y2="137" stroke="#0000ff" stroke-width="1"/>
+   <rect x="565" y="502" rx="11" ry="11" fill="#ffffff" width="172" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="653" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="569" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="569" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Geology</text>
+   <text x="569" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 02 Stratigraphic Surfaces</text>
+   <text x="569" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="737" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="569" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="565" x2="737" y1="577" y2="577" stroke="#0000ff" stroke-width="1"/>
+   <line x1="565" x2="737" y1="562" y2="562" stroke="#0000ff" stroke-width="1"/>
+   <line x1="565" x2="737" y1="547" y2="547" stroke="#0000ff" stroke-width="1"/>
+   <line x1="565" x2="737" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <line x1="565" x2="737" y1="517" y2="517" stroke="#0000ff" stroke-width="1"/>
+</svg>

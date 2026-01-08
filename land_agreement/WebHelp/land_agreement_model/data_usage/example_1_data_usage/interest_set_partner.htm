@@ -1,0 +1,87 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Interest_Set_Partner</title>
+</head>
+
+<body>
+  <h2>Interest_Set_Partner</h2>
+
+  <p>Id is automatically generated. Interest_Set_Percent is the percentage of the total interest held in the item of interest. Interest_Set_Id is a foreign key reference to an interest set in which the partner is a member and Partner_BA_Id is a foreign key to the record in Business_Associate for the partner. In this example the Interest_Set_Id refers to the record in Interest_Set for royalty interest, so the Partner_BA_Id refers to the record in Business_Associate for Joe Land Owner (101222). Similarly, the second record refers to the record in Interest_Set for Working Interest, so the Partner_BA_Id refers to the record in Business_Associate for ABC Petroleum (101333). Optionally, an Interest_Set_Role may be defined for any given partner, such as "Lessor" - the business associate granting the lease, and "Lessee" - the business associate to whom the lease is granted. Interest_Set_Role is a foreign key to the view R_Interest_Set_Role which contains the valid roles.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="547" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.51%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="27.59%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Interest_Set_Percent</font></p>
+      </td>
+
+      <td width="23.39%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Interest_Set_Id</font></p>
+      </td>
+
+      <td width="17.47%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Partner_BA_Id</font></p>
+      </td>
+
+      <td width="20.04%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Interest_Set_Role</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.51%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109854</font></p>
+      </td>
+
+      <td width="27.59%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">.20</font></p>
+      </td>
+
+      <td width="23.39%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109762</font></p>
+      </td>
+
+      <td width="17.47%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">101222</font></p>
+      </td>
+
+      <td width="20.04%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Lessor</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.51%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109855</font></p>
+      </td>
+
+      <td width="27.59%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">.80</font></p>
+      </td>
+
+      <td width="23.39%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">109763</font></p>
+      </td>
+
+      <td width="17.47%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">101333</font></p>
+      </td>
+
+      <td width="20.04%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Lessee</font></p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,787 @@
+<HTML>
+<HEAD><TITLE>Entity COORDINATE_SYSTEM in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Coordinate_System</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Coordinate_System</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Class for all coordinate systems, per the Spatial Strategy Document. This class defines the lateral and vertical datum  to which all Seabed positions are relative. Coordinate_System is needed in project to support local coordinate systems,  elevation references, azimuth references, and unknowns.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="spatial/WebHelp/index.htm">Spatial</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Azimuth_Reference_Id">Azimuth_Reference_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html">Azimuth_Reference</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Azimuth reference for the Position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="CRS">CRS</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_COORDINATE_REF_SYSTEM.html">R_Coordinate_Ref_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The projected or geographic coordinate system code.  Many coordinate systems are "local". They combine 2-D map  coordinates referenced from this CRS attribute with a depth reference provided by R_Vertical_Reference.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="CRS_Unique_Locator">CRS_Unique_Locator</A></TD>
+   <TD><A Name="STRING4000">STRING4000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique identifier to locate external system references for this coordinate reference system. For example, this may be  the OpenSpirit internal default coordinate system Identifier string. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(4000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Carto_Transform">Carto_Transform</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CARTO_TRANSFORM.html">R_Carto_Transform</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The coordinate transform method used to convert the FROM_COORD_SYS_ID coordinate system to this coordinate system.  This  is a transformation from one geographic coordinate system to another.  Coordinate transforms do not refer to  re-projections from one map projection to another when they are both based on the same geographic coordinate system but  use different projection parameters.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coordinate_System_Type">Coordinate_System_Type</A></TD>
+   <TD><A Name="COORD_SYS_TYPE">COORD_SYS_TYPE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The high level or general type of Coordinate System: Local, Projection, Geodetic.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Elevation_Unit">Elevation_Unit</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the unit of measure in which the original elevation is expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="From_Coord_Sys_Id">From_Coord_Sys_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+This coordinate system is defined with respect to another Local, Projection, or Geodetic System
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Linear_Unit">Linear_Unit</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit of measurement on a plane or a projected coordinate system, often meters or feet. (ESRI GIS Dictionary)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rotation_X">Rotation_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Rotation about the X or "transverse" axis of the current system relative to the From_Coordinate_System. Clockwise is  positive. Rotation_X is one of the "six degrees of freedom" for motion, or change in position, and is often referred to as  "pitch". This attribute is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rotation_Y">Rotation_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Rotation about the Y or "longitudinal" axis of the current system relative to the From_Coordinate_System. Clockwise is  positive. Rotation_Y is one of the "six degrees of freedom" for motion, or change in position, and is often referred to as  "roll". This attribute is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rotation_Z">Rotation_Z</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Rotation about the Z or "vertical" axis of the current system relative to the From_Coordinate_System. Clockwise is  positive. Rotation_Z is one of the "six degrees of freedom" for motion, or change in position, and is often referred to as  "yaw". This attribute is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vertical_Reference">Vertical_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VERTICAL_REFERENCE.html">R_Vertical_Reference</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The code or mnemonic that identifies the elevation reference types, e.g., KB, DF, etc.  The vertical reference provides  the zero measurement point for the vertical axis of the coordinate system.  For instance a measured depth coordinate  system will have a depth equal to zero at it"s KB, the vertical reference. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="X_Offset">X_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Lateral offset of the Coordinate System in the Easterly or decreasing Longitude direction from the  From_Coordinate_System.  If the current coordinate system is East of the original coordinate system, the offset is  positive. If the current coordinate system is West of the original coordinate system, the offset is negative. X_Offset is  one of the "six degrees of freedom" for motion, or change in position, and is often referred to as "sway". This attribute  is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Y_Offset">Y_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Lateral offset of the Coordinate System in the Northern or positive Latitude direction from the From_Coordinate_System.  If the current coordinate system is North of the original coordinate system, the offset is positive. If the current  coordinate system is South of the original coordinate system, the offset is negative. Y_Offset is one of the "six degrees  of freedom" for motion, or change in position, and is often referred to as "surge". This attribute is only used with  "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Z_Offset">Z_Offset</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Vertical offset of the current Coordinate System and the From_Coordinate_System.  Z offsets are measured as a depth  system with values increasing in a downward direction. If the current coordinate system is below the original coordinate  system, the offset is positive. If the current coordinate system is above the original coordinate system, the offset is  negative. Z_Offset is one of the "six degrees of freedom" for motion, or change in position, and is often referred to as  "heave". This attribute is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ALTERNATE_ELEVATION.html">Alternate_Elevation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ALTERNATE_ELEVATION.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+The coordinate system that represents the elevation reference to which these refer.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html#_COLUMNS_">Project_CRS</A></TD>
+   <TD>
+The identifier of the coordinate reference system which provides the spheroid, datum and projection for the interpretation project.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_AREA.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Coordinate system of the incoming Area data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Working_Coord_System</A></TD>
+   <TD>
+The working coordinate system defined for the borehole
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html">Borehole_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html#_COLUMNS_">Working_Coord_System</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the working coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html">Borehole_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Depth_Vertical_Reference</A></TD>
+   <TD>
+The coordinate system in which the checkshot depth datum is defined as the vertical reference. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Time_Vertical_Reference</A></TD>
+   <TD>
+The coordinate system in which the time datum is defined as the vertical reference. This is an elevation not a time value.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">From_Coord_Sys</A></TD>
+   <TD>
+This coordinate system is defined with respect to another Local, Projection, or Geodetic System
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+An Association to define the Coordinate System for a Deviation Survey
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html">Deviation_Survey_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+An association to define the Coordinate System for a Deviation Survey Point
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html">Deviation_Survey_Proc_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html">Deviation_Survey_Raw_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+Unique identifier for the coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_TARGET.html">Drill_Target</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DRILL_TARGET.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+The identifier of the coordinate reference system in which this drill target is expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_EXPORT_JOB.html">Export_Job</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_EXPORT_JOB.html#_COLUMNS_">Output_CRS</A></TD>
+   <TD>
+The coordinate system in which the data is to be exported. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FEATURE_REPRESENTATION.html">Feature_Representation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FEATURE_REPRESENTATION.html#_COLUMNS_">Time_Vertical_Reference</A></TD>
+   <TD>
+The identifier of the coordinate reference system which provides Time Vertical Reference to Interpretation Objects.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LINE.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Coordinate system of the incoming line data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Time_Vertical_Reference</A></TD>
+   <TD>
+The coordinate system in which the time datum is defined as the vertical reference. This is an elevation not a time value.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Reference_Datum</A></TD>
+   <TD>
+The vertical coordinate system that specifies the reference, or working, datum providing the zero reference point from which vertical distances are measured.  A common example is Kelly Bushing.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html">Marker_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MULTIPOINT.html">Multipoint</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MULTIPOINT.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Coordinate system of the incoming point set data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Coordinate system of the incoming Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+The coordinate system appropriate to the Position, including normalized cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DEFAULT.html">Project_Default</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PROJECT_DEFAULT.html#_COLUMNS_">Storage_Coord_Sys</A></TD>
+   <TD>
+Coordinate system for storing project data.  This value is set at project creation time and cannot be changed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ANALYSIS.html">Reservoir_Analysis</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ANALYSIS.html#_COLUMNS_">Depth_Datum</A></TD>
+   <TD>
+Reference depth of the reservoir so that zone information can be compared across wells.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html">Seismic_Dataset</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html#_COLUMNS_">Time_Vertical_Reference</A></TD>
+   <TD>
+The identifier of the coordinate reference system which provides Time Vertical Reference to Seismic Dataset
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY.html">Seismic_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY.html#_COLUMNS_">Survey_CRS</A></TD>
+   <TD>
+The identifier of the coordinate reference system which provides the spheroid, datum and projection for the survey 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY_2D_DOV.html">Seismic_Survey_2D_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY_2D_DOV.html#_COLUMNS_">Survey_CRS</A></TD>
+   <TD>
+Unique identifier for the coordinate system
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY_3D_DOV.html">Seismic_Survey_3D_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY_3D_DOV.html#_COLUMNS_">Survey_CRS</A></TD>
+   <TD>
+Unique identifier for the coordinate system
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html">Spatial_Correlation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD>
+The coordinate system that the Spatial_Correlation is defined in.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html">Velocity_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_VELOCITY_SET.html#_COLUMNS_">Vertical_Reference</A></TD>
+   <TD>
+The coordinate system in which the velocity set is defined. This coordinate system or one of the coordinate systems in the coordinate system hierarchy contains the vertical references for the velocity set.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL.html#_COLUMNS_">Permanent_Coord_System</A></TD>
+   <TD>
+The permanent coordinate system defined for the well
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html">Well_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html#_COLUMNS_">Storage_Coordinate_System</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the storage coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html">Well_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html#_COLUMNS_">Permanent_Coord_System</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the permanent coordinate system.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html">Well_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD>
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WORK_ORDER_OUTPUT.html">Work_Order_Output</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WORK_ORDER_OUTPUT.html#_COLUMNS_">Output_CRS</A></TD>
+   <TD>
+The coordinate system in which the data is to be output. 
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_VERTICAL_REFERENCE.html#_COLUMNS_">Vertical_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_VERTICAL_REFERENCE.html">R_Vertical_Reference</A></TD>
+   <TD> 
+The code or mnemonic that identifies the elevation reference types, e.g., KB, DF, etc.  The vertical reference provides the zero measurement point for the vertical axis of the coordinate system.  For instance a measured depth coordinate system will have a depth equal to zero at it"s KB, the vertical reference. 
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html#_COLUMNS_">Azimuth_Reference</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AZIMUTH_REFERENCE.html">Azimuth_Reference</A></TD>
+   <TD> 
+Azimuth reference for the Position.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_COORDINATE_REF_SYSTEM.html#_COLUMNS_">CRS</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_COORDINATE_REF_SYSTEM.html">R_Coordinate_Ref_System</A></TD>
+   <TD> 
+The projected or geographic coordinate system code.  Many coordinate systems are "local". They combine 2-D map coordinates referenced from this CRS attribute with a depth reference provided by R_Vertical_Reference.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Linear_Unit</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The unit of measurement on a plane or a projected coordinate system, often meters or feet. (ESRI GIS Dictionary)
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html#_COLUMNS_">Elevation_Unit</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_UNIT.html">R_Unit</A></TD>
+   <TD> 
+The identifier of the unit of measure in which the original elevation is expressed.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">From_Coord_Sys</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+This coordinate system is defined with respect to another Local, Projection, or Geodetic System
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_CARTO_TRANSFORM.html#_COLUMNS_">Carto_Transform</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CARTO_TRANSFORM.html">R_Carto_Transform</A></TD>
+   <TD> 
+The coordinate transform method used to convert the FROM_COORD_SYS_ID coordinate system to this coordinate system.  This is a transformation from one geographic coordinate system to another.  Coordinate transforms do not refer to re-projections from one map projection to another when they are both based on the same geographic coordinate system but use different projection parameters.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

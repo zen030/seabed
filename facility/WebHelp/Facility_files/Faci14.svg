@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="326mm" xmlns="http://www.w3.org/2000/svg" height="267mm" version="1.1" viewBox="0 0 1235 1013" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="551,523 599,523 599,378" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="603,392 599,378 595,392" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="649" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="649" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acquisition_Device</text>
+   <polyline fill="none" points="411,318 411,400" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="407,387 411,400 415,387" stroke="#0000ff" stroke-width="1"/>
+   <text x="423" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="352" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="352" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Comm_Interface_Type</text>
+   <polyline fill="none" points="649,272 859,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="845,276 859,272 845,268" stroke="#0000ff" stroke-width="1"/>
+   <text x="670" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="786" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="786" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acquisition_Device_Cat</text>
+   <polyline fill="none" points="929,456 929,515" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="925,501 929,515 933,501" stroke="#0000ff" stroke-width="1"/>
+   <text x="941" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="889" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="889" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Property_Code</text>
+   <polyline fill="none" points="915,368 915,332 915,332 915,296" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="919,310 915,296 911,310" stroke="#0000ff" stroke-width="1"/>
+   <text x="885" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="937" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="937" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acquistion_Device_Cat</text>
+   <polyline fill="none" points="507,822 507,739" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="507,739 514,752 500,752" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="356,823 356,739" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="356,739 362,752 349,752" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="295,680 132,680" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="145,676 132,680 145,684" stroke="#0000ff" stroke-width="1"/>
+   <text x="274" y="697" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="187" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="187" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Point</text>
+   <polyline fill="none" points="551,640 1044,640" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1030,644 1044,640 1030,636" stroke="#0000ff" stroke-width="1"/>
+   <text x="581" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1010" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1010" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor</text>
+   <polyline fill="none" points="913,223 913,121" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="913,121 919,135 906,135" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="585,241 585,167" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="585,167 591,180 578,180" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="415,245 415,167" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="415,167 422,180 408,180" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="141,289 350,289" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="337,293 350,289 337,285" stroke="#0000ff" stroke-width="1"/>
+   <text x="162" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="268" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="268" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Communication_Interface</text>
+   <polyline fill="none" points="78,322 78,419" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="74,406 78,419 82,406" stroke="#0000ff" stroke-width="1"/>
+   <text x="60" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="93" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="93" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <polyline fill="none" points="772,721 551,721" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="565,717 551,721 565,725" stroke="#0000ff" stroke-width="1"/>
+   <text x="737" y="738" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="614" y="702" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="614" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag_Id</text>
+   <polyline fill="none" points="922,732 1080,732" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1067,736 1080,732 1067,728" stroke="#0000ff" stroke-width="1"/>
+   <text x="941" y="726" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1021" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1021" y="761" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Threshold_Type</text>
+   <polyline fill="none" points="551,585 732,585" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="718,589 732,585 718,581" stroke="#0000ff" stroke-width="1"/>
+   <text x="582" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="662" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="662" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag_UOM</text>
+   <polyline fill="none" points="922,798 1080,798" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1067,802 1080,798 1067,794" stroke="#0000ff" stroke-width="1"/>
+   <text x="939" y="792" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1030" y="814" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1030" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Expected_Curve</text>
+   <polyline fill="none" points="1086,563 1086,325" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1090,339 1086,325 1082,339" stroke="#0000ff" stroke-width="1"/>
+   <text x="1065" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1120" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1120" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor_Cat</text>
+   <polyline fill="none" points="1082,226 1082,121" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1082,121 1089,135 1076,135" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <a target="_parent" xlink:href="Faci23.htm#1">
+      <rect x="518" y="241" fill="#ffffff" width="131" height="137" stroke="#0000ff" stroke-width="1"/>
+      <text x="583" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acquisition_Device</text>
+      <line x1="518" x2="649" y1="258" y2="258" stroke="#0000ff" stroke-width="1"/>
+      <text x="523" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Configuration_File_Name</text>
+      <text x="523" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Description</text>
+      <text x="523" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Device_Position</text>
+      <text x="523" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Device_RTU_Address</text>
+      <text x="523" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+      <text x="523" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Loaded_Date</text>
+      <text x="523" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Operating_Mode</text>
+      <text x="523" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Software_Version</text>
+      <text x="523" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   </a>
+   <rect x="350" y="245" fill="#ffffff" width="130" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="415" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Communication_Interface</text>
+   <line x1="350" x2="480" y1="262" y2="262" stroke="#0000ff" stroke-width="1"/>
+   <text x="355" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Comm_Interface_Address</text>
+   <text x="355" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="355" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="355" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Transmission_Type</text>
+   <rect x="295" y="473" fill="#ffffff" width="256" height="266" stroke="#0000ff" stroke-width="1"/>
+   <text x="423" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag</text>
+   <text x="547" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="295" x2="551" y1="505" y2="505" stroke="#0000ff" stroke-width="1"/>
+   <text x="300" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Acquisition_Frequency</text>
+   <text x="300" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Channel_Address</text>
+   <text x="300" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="300" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Read_Write_Indicator</text>
+   <text x="300" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="448" y="822" fill="#ffffff" width="152" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="524" y="833" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag_Scal_Conf</text>
+   <line x1="448" x2="600" y1="839" y2="839" stroke="#0000ff" stroke-width="1"/>
+   <text x="453" y="849" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Raw_High_Value</text>
+   <text x="453" y="862" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Raw_Low_Value</text>
+   <text x="453" y="875" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Register_Address</text>
+   <text x="453" y="888" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale_High_Value</text>
+   <text x="453" y="901" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale_Low_Value</text>
+   <text x="453" y="914" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Transmission_Frequency</text>
+   <rect x="270" y="823" fill="#ffffff" width="152" height="72" stroke="#0000ff" stroke-width="1"/>
+   <text x="346" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag_Vect_Conf</text>
+   <line x1="270" x2="422" y1="839" y2="839" stroke="#0000ff" stroke-width="1"/>
+   <text x="275" y="849" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Scaling_Factor</text>
+   <text x="275" y="862" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Distance</text>
+   <text x="275" y="875" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Point_Count</text>
+   <text x="275" y="888" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Depth</text>
+   <rect x="859" y="223" fill="#ffff80" width="135" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Acquisition_Device_Cat</text>
+   <line x1="859" x2="994" y1="240" y2="240" stroke="#0000ff" stroke-width="1"/>
+   <text x="863" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Device_Version</text>
+   <text x="863" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">RW_Channel_Count</text>
+   <text x="863" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">R_Channel_Count</text>
+   <text x="863" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">W_Channel_Count</text>
+   <rect x="335" y="400" fill="#ffff80" width="143" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="406" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Communication_Interface</text>
+   <line x1="335" x2="478" y1="417" y2="417" stroke="#0000ff" stroke-width="1"/>
+   <rect x="860" y="368" fill="#ffff80" width="132" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Measurement_Tag_Cat</text>
+   <text x="988" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="860" x2="992" y1="399" y2="399" stroke="#0000ff" stroke-width="1"/>
+   <text x="865" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Read_Write_Indicator</text>
+   <text x="865" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Typical_Source</text>
+   <text x="865" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version</text>
+   <rect x="25" y="652" fill="#ffffff" width="107" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="78" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Point</text>
+   <line x1="25" x2="132" y1="668" y2="668" stroke="#0000ff" stroke-width="1"/>
+   <text x="29" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Location_Description</text>
+   <image x="25" y="690" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+   <rect x="732" y="545" fill="#ffff80" width="80" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="772" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <line x1="732" x2="812" y1="562" y2="562" stroke="#0000ff" stroke-width="1"/>
+   <text x="736" y="572" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="736" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="736" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="732" y="603" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+   <rect x="27" y="419" fill="#ffffff" width="102" height="178" stroke="#0000ff" stroke-width="1"/>
+   <text x="78" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <line x1="27" x2="129" y1="436" y2="436" stroke="#0000ff" stroke-width="1"/>
+   <text x="32" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UWI</text>
+   <text x="32" y="459" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="32" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="32" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drill_Slot_Name</text>
+   <text x="32" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H2S_Flag</text>
+   <text x="32" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Security_Classification</text>
+   <text x="32" y="524" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="32" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Pressure</text>
+   <text x="32" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Temperature</text>
+   <image x="27" y="587" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+   <rect x="1044" y="563" fill="#ffffff" width="84" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="1086" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor</text>
+   <line x1="1044" x2="1128" y1="580" y2="580" stroke="#0000ff" stroke-width="1"/>
+   <text x="1048" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sensor_Type</text>
+   <text x="1048" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Accuracy</text>
+   <text x="1048" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="1048" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Metallurgy</text>
+   <text x="1048" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Range</text>
+   <text x="1048" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <rect x="867" y="36" fill="#ffff80" width="249" height="85" stroke="#0000ff" stroke-width="1"/>
+   <text x="991" y="47" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Cat</text>
+   <text x="1112" y="62" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="867" x2="1116" y1="68" y2="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="871" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="871" y="91" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="871" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <image x="867" y="111" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+   <rect x="1056" y="908" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1132" y="916" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1060" y="931" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1060" y="946" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Facility</text>
+   <text x="1060" y="961" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 15 Tag Main</text>
+   <text x="1060" y="976" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1204" y="976" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1060" y="991" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1056" x2="1204" y1="983" y2="983" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1056" x2="1204" y1="968" y2="968" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1056" x2="1204" y1="953" y2="953" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1056" x2="1204" y1="938" y2="938" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1056" x2="1204" y1="923" y2="923" stroke="#0000ff" stroke-width="1"/>
+   <rect x="342" y="16" fill="#ffffff" width="297" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="490" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="635" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="342" x2="639" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="346" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="346" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="346" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="346" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="346" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="346" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Material_Type</text>
+   <text x="346" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <text x="346" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Serial_Number</text>
+   <text x="346" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Size_Description</text>
+   <rect x="15" y="274" fill="#ffffff" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="78" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Comm_Interface_X</text>
+   <line x1="15" x2="141" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <rect x="772" y="681" fill="#ffffff" width="150" height="141" stroke="#0000ff" stroke-width="1"/>
+   <text x="847" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Tag_Threshold</text>
+   <line x1="772" x2="922" y1="698" y2="698" stroke="#0000ff" stroke-width="1"/>
+   <text x="776" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="776" y="721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="776" y="734" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Threshold_Value</text>
+   <rect x="1080" y="710" fill="#ffff80" width="140" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1150" y="721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Measurement_Tag_Limit</text>
+   <line x1="1080" x2="1220" y1="727" y2="727" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1080" y="791" fill="#ffffff" width="105" height="19" stroke="#0000ff" stroke-width="1"/>
+   <text x="1132" y="802" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <line x1="1080" x2="1185" y1="808" y2="808" stroke="#0000ff" stroke-width="1"/>
+   <image x="1080" y="800" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+   <rect x="1044" y="226" fill="#ffff80" width="84" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="1086" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sensor_Cat</text>
+   <line x1="1044" x2="1128" y1="243" y2="243" stroke="#0000ff" stroke-width="1"/>
+   <text x="1048" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sensor_Type</text>
+   <text x="1048" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Accuracy</text>
+   <text x="1048" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="1048" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Metallurgy</text>
+   <text x="1048" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pressure_Range</text>
+   <text x="1048" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Series_Name</text>
+   <rect x="870" y="515" fill="#ffff80" width="112" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Property</text>
+   <line x1="870" x2="982" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="874" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <text x="874" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Hierarchy</text>
+   <text x="874" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit</text>
+   <text x="874" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit</text>
+   <text x="874" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Semantic_Parent</text>
+   <image x="870" y="599" width="10" height="10" xlink:href="Faci14_svg_Files/svg_bitmap1.png"/>
+</svg>

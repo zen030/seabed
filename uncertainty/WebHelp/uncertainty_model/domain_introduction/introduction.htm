@@ -1,0 +1,45 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Introduction</title>
+</head>
+
+<body>
+  <h2>Domain Introduction</h2>
+
+  <p>The number of dry holes drilled gives evidence of the high degree of uncertainty in earth modeling. Most of the activity associated with the upstream E&amp;P business can be cast in terms of reducing uncertainty in earth models, and uncertainty remains a critical issue throughout the life of a petroleum-producing asset. If the general business model is one of going from early crude models with high uncertainty to later more-refined models with lower uncertainty, is it not natural to quantify, record, track and <font style="font-style:italic;">manage</font> this uncertainty as best we can?</p>
+
+  <p>In this document, <font style="font-weight:bold; font-style:italic;">Uncertainty</font> is used to mean a characterization of the likely error of a stored measurement or estimate from its true value. The exact error is seldom known, since if it were known it could just be applied to the stored values, making them exact. So characterizing uncertainty is often a matter of characterizing the underlying probability distribution for which individual measurements are drawn. In this light, any given data value can be profitably be viewed as a value taken on by a random variable drawn from the associated probability distribution.</p>
+
+  <p>For purpose of this document, specific uncertainty information is assumed to be stored in something called an <font style="font-weight:bold; font-style:italic;">uncertainty_system,</font> and this is associated with more or less data. This terminology reinforces an analogy with the role of <font style="font-style:italic;">coordinate_system</font> for position data. In general, you can�t do arithmetic on position data without understanding its associated coordinate_system, and similarly, you can�t do arithmetic on uncertainty data without understanding its associated uncertainty_system.</p>
+
+  <p>Any estimate on the range of accuracy in E&amp;P data would be speculative, but it was determined at one point that errors in the position data our systems store and access exhibit a range of roughly four orders of magnitude (cm - 100m). It could be argued that much of our data in general exhibits a comparable range of accuracy. Clearly the quality and accuracy of our computed results can be no better than the data we have to process with, so we want the highest quality, most-accurate data available. Given that we often know something about the uncertainty of our data, the next best thing to always using perfect data is simply to be able to quantify and record the quality of the data we have, and use this to quantify the quality of the results we compute.</p>
+
+  <p>Uncertainty could be considered to be an example of <font style="font-weight:bold; font-style:italic;">metadata</font> � data about data � used along with the original source of the data, its processing history, and the strength of involved business associates who have handled the data to collectively establish its fitness for a given purpose. In the past many of these aspects have been lumped together and e.g. characterized using string-valued attributes giving <font style="font-style:italic;">qualitative</font> estimates of quality or fitness like "good", "fair" or "poor", and often aggregated at a coarse level of granularity.</p>
+
+  <p>We would like to elevate the current level of the <font style="font-style:italic;">shared</font> handling of uncertainty from the level of recording, reporting and selection of data based on qualitative accuracy indicators. The Seabed Uncertainty model provides a systematic and uniform representation for <font style="font-style:italic;">quantitative</font> estimates of data uncertainty so it can be associated with that data, and pass seamlessly from one application to another.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Outline of the Rest of This Document</h2>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="history_and_related_work.htm"><font style="font-weight:bold;">History and Related Work</font></a><font style="font-weight:bold;">:</font> History of the project and related work</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="requirements.htm"><font style="font-weight:bold;">Requirements</font></a><font style="font-weight:bold;">:</font> A starter set to be augmented</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="usage_and_lifecycle.htm"><font style="font-weight:bold;">Usage and Lifecycle</font></a><font style="font-weight:bold;">:</font> Accommodating sparseness, navigation and lifecycle</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="application_interface_issues.htm"><font style="font-weight:bold;">Application Interface Issues</font></a><font style="font-weight:bold;">:</font> Includes a sample API</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="limitations_of_the_current_model.htm"><font style="font-weight:bold;">Limitations of the Current Model</font></a></p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="reference_data.htm"><font style="font-weight:bold;">Uncertainty Model Reference Data</font></a><font style="font-weight:bold;">:</font> Defines the types of uncertainty systems that are representable, and their characteristic parameters</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="../../classes.htm"><font style="font-weight:bold;">Uncertainty Model Snapshot</font></a><font style="font-weight:bold;">:</font> Class diagrams and descriptions, examples of use and usage rules of the current model</p>
+</body>
+</html>

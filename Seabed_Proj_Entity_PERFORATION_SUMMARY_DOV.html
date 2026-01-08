@@ -1,0 +1,449 @@
+<HTML>
+<HEAD><TITLE>Entity PERFORATION_SUMMARY_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Perforation_Summary_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Perforation_Summary_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. Perforation is the act by which tunnels are created from the casing or liner of the wellbore into the reservoir formation, through which oil or gas can be produced. The Perforation Summary DOV provides basic information about a perforation such as gun size and type, and shot density.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_BA_Invl_Id">Activity_BA_Invl_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_BA_INVL.html">Activity_BA_Invl</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the activity BA involvement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bottom_Depth">Bottom_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+the measured depth of the base of the interval to be perforated
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Charge_Size">Charge_Size</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The size of the charge used for this perforation expressed in terms of explosive weight.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Completion_Engineer">Completion_Engineer</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+An identifier, constructed and assigned by the users of the database, that allows business associates to be uniquely identified for the purpose of matching and loading data.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Current_Status">Current_Status</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The status of the perforated interval that is currently in effect.  This column represents a  denormalization; and its value should be equal to the Perf_Interval_Status.Status value in the Perf_Interval_Status record  where End_Date is NULL.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Type">Fluid_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Fluid Type
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Weight">Fluid_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+Density of Fluid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gun_Size">Gun_Size</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The size of the gun used for this perforation job
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gun_Type">Gun_Type</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of perforation gun used in the perforation activity
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Overbalance_Pressure">Overbalance_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The absolute pressure difference when the perforation method is under/over balanced
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perforation_Activity_Id">Perforation_Activity_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PERFORATION_ACTIVITY.html">Perforation_Activity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the perforated interval.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Person_Id">Person_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PERSON.html">Person</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the person.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Purpose">Purpose</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of purpose for the activity or its stage
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shot_Density">Shot_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Inverse_Length<BR>1/m</TD>
+   <TD>
+Average Shot Density
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shot_Phase">Shot_Phase</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+The phase of the shot
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be  expected start date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Top_Depth">Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The measured depth of the top of the interval
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Underbalance_Pressure">Underbalance_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The absolute pressure difference when the perforation method is under/over balanced
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PERSON.html#_COLUMNS_">Person</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PERSON.html">Person</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the person.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_BA_INVL.html#_COLUMNS_">Activity_BA_Invl</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_BA_INVL.html">Activity_BA_Invl</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the activity BA involvement.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PERFORATION_ACTIVITY.html#_COLUMNS_">Perforation_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PERFORATION_ACTIVITY.html">Perforation_Activity</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the perforated interval.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Perforation_Summary_DOV(ID, UBHI, BOREHOLE_NAME, TOP_DEPTH, BOTTOM_DEPTH, CURRENT_STATUS, COMPLETION_ENGINEER, START_DATE, END_DATE, PURPOSE, FLUID_TYPE, FLUID_WEIGHT, OVERBALANCE_PRESSURE, UNDERBALANCE_PRESSURE, GUN_TYPE, GUN_SIZE, SHOT_PHASE, SHOT_DENSITY, CHARGE_SIZE, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, PERFORATION_ACTIVITY_ID, ACTIVITY_BA_INVL_ID, PERSON_ID) AS SELECT
+  pfi.Id                                                                                     Id,
+  bh.UBHI                                                                                    UBHI,
+  bh.Name                                                                                    Borehole_Name,
+  pfi.Top_Interval_MD                                                                        Top_Depth,
+  pfi.Base_Interval_MD                                                                       Bottom_Depth,
+  pfi.Current_Status                                                 
+                        Current_Status,
+  per.Unique_Identifier                                                                      Completion_Engineer,
+  pfa.Start_Date                                                                             Start_Date,
+  pfa.End_Date                                                                               End_Date,
+  pfa.Purpose                                                                                Purpose,
+  pfa.Fluid_Type                                                                             Fluid_Type,
+  pfa.Fluid_Density                                                                          Fluid_Weight,
+  DECODE(pfa.Pressure_Difference - abs(pfa.Pressure_Difference),0,abs(pfa.Pressure_Difference),null) Overbalance_Pressure,
+  DECODE(pfa.Pressure_Difference + abs(pfa.Pressure_Difference),0,abs(pfa.Pressure_Difference),null) Underbalance_Pressure,
+  pfi.Perforating_Gun_Type                                                   
+                Gun_Type,
+  pfi.Gun_Size                                                                               Gun_Size,
+  pfi.Shot_Phase                                                                             Shot_Phase,
+  pfi.Shot_Density                                                                           Shot_Density,
+  pfi.Charge_Size                                                                            Charge_Size,
+  pfa.Remarks                                                                                Remarks,
+  pfi.Insert_Date                                                                            Insert_Date,
+  pfi.Insert_User                                                                            Insert_User,
+  bh.Id                                                                                      Borehole_Id,
+  pfa.Id                                                                                     Perforation_Activity_Id,
+  abi.Id       
+                                                                              Activity_Ba_Invl_Id,
+  per.Id                                                                                     Person_Id
+from
+  borehole             bh,
+  perforated_interval  pfi,
+  perforation_activity pfa,
+  activity_ba_invl     abi,
+  Person               per
+where
+  bh.id = pfi.borehole_id and
+  pfi.perforation_activity_id = pfa.id (+) and
+  pfa.id = abi.activity_id (+) and
+  abi.activity_role (+) = 'Completion Engineer' and
+  abi.business_associate_id = per.id (+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

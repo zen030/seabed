@@ -1,0 +1,19 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Usage and Lifecycle</title>
+</head>
+
+<body>
+  <h2>Usage and Lifecycle</h2>
+
+  <p>As mentioned in one of the requirements, all uncertainty data must be optional, and in fact the mechanism for supporting uncertainty is not allowed to interfere with storage or access to data. Defaults (whatever the level and nature of support) may be specified in reference tables, but most of the meaningful uncertainty data will come from the user (using data management or QC tools) or applications. As mentioned elsewhere, such uncertainty data will accrete either around individual attribute values, or aggregate by datatype, measurement class, collection, etc. Deletion or pruning of uncertainty data will probably happen again by action of data/project management tools at the direction of the user.</p>
+
+  <p>Typical navigation for access is given a set of entity/attribute/rank values, find the associated uncertainty_system and do something interesting with it. Compare two or more, return one to a user, or generate values based on the ruling uncertainty_system(s) for use in Monte Carlo simulation.</p>
+</body>
+</html>

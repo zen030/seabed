@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="273mm" xmlns="http://www.w3.org/2000/svg" height="231mm" version="1.1" viewBox="0 0 1032 876" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="520,295 520,136" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="524,149 520,136 516,149" stroke="#0000ff" stroke-width="1"/>
+   <text x="501" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="578" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="578" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_Device_Cat</text>
+   <polyline fill="none" points="520,381 520,577" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="516,563 520,577 524,563" stroke="#0000ff" stroke-width="1"/>
+   <text x="548" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="454" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="454" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Measurement_Tag_Cat</text>
+   <polyline fill="none" points="588,639 748,639" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="748,639 734,646 734,632" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="167,93 454,93" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="440,97 454,93 440,89" stroke="#0000ff" stroke-width="1"/>
+   <text x="194" y="86" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="386" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="386" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_Device_Cat</text>
+   <polyline fill="none" points="92,583 92,444" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="92,444 99,457 85,457" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="167,637 453,637" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="439,641 453,637 439,633" stroke="#0000ff" stroke-width="1"/>
+   <text x="190" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="418" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="418" y="670" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Config_Cat</text>
+   <polyline fill="none" points="94,330 94,166" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="98,179 94,166 90,179" stroke="#0000ff" stroke-width="1"/>
+   <text x="81" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="152" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="152" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_Device</text>
+   <rect x="869" y="771" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="945" y="779" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="873" y="794" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="873" y="809" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: PRT</text>
+   <text x="873" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: Configurations</text>
+   <text x="873" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1017" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="873" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="869" x2="1017" y1="846" y2="846" stroke="#0000ff" stroke-width="1"/>
+   <line x1="869" x2="1017" y1="831" y2="831" stroke="#0000ff" stroke-width="1"/>
+   <line x1="869" x2="1017" y1="816" y2="816" stroke="#0000ff" stroke-width="1"/>
+   <line x1="869" x2="1017" y1="801" y2="801" stroke="#0000ff" stroke-width="1"/>
+   <line x1="869" x2="1017" y1="786" y2="786" stroke="#0000ff" stroke-width="1"/>
+   <rect x="454" y="50" fill="#ffff80" width="133" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="520" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Acquisition_Device_Cat</text>
+   <text x="520" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <line x1="454" x2="587" y1="80" y2="80" stroke="#0000ff" stroke-width="1"/>
+   <text x="458" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="472" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Device_Version</text>
+   <text x="472" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">RW_Channel_Count</text>
+   <text x="472" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">R_Channel_Count</text>
+   <text x="472" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">W_Channel_Count</text>
+   <image x="454" y="126" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+   <rect x="453" y="295" fill="#ffff80" width="134" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="520" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Acquisition_Dev_Config</text>
+   <line x1="453" x2="587" y1="312" y2="312" stroke="#0000ff" stroke-width="1"/>
+   <text x="458" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="458" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="472" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Channel_Address</text>
+   <text x="472" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Insert_Date</text>
+   <text x="472" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Insert_User</text>
+   <text x="472" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Update_Date</text>
+   <text x="472" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Update_User</text>
+   <rect x="748" y="595" fill="#ffff80" width="132" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="814" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Measurement_Tag_Cat</text>
+   <text x="814" y="618" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <text x="876" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="748" x2="880" y1="640" y2="640" stroke="#0000ff" stroke-width="1"/>
+   <text x="752" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="752" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="752" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="766" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Read_Write_Indicator</text>
+   <text x="766" y="663" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Typical_Source</text>
+   <text x="766" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version</text>
+   <image x="748" y="673" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+   <rect x="453" y="577" fill="#ffff80" width="135" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="520" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Measurement_Scal_Cat</text>
+   <text x="520" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <line x1="453" x2="588" y1="607" y2="607" stroke="#0000ff" stroke-width="1"/>
+   <text x="457" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="457" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="471" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_High_Limit_Value</text>
+   <text x="471" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_High_Value</text>
+   <text x="471" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_Low_Limit_Value</text>
+   <text x="471" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_Low_Value</text>
+   <text x="471" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Register_Address</text>
+   <text x="471" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scale_High_Value</text>
+   <text x="471" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scale_Low_Value</text>
+   <image x="453" y="692" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+   <rect x="21" y="15" fill="#ffffff" width="146" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Acquisition_Device</text>
+   <text x="94" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <line x1="21" x2="167" y1="45" y2="45" stroke="#0000ff" stroke-width="1"/>
+   <text x="26" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="26" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="40" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Configuration_File_Name</text>
+   <text x="40" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Depth_Description</text>
+   <text x="40" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Device_Position</text>
+   <text x="40" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Device_RTU_Address</text>
+   <text x="40" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="40" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Loaded_Date</text>
+   <text x="40" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Operating_Mode</text>
+   <text x="40" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Software_Version</text>
+   <text x="40" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <image x="21" y="156" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+   <rect x="27" y="330" fill="#ffffff" width="131" height="114" stroke="#0000ff" stroke-width="1"/>
+   <text x="92" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Measurement_Tag</text>
+   <text x="92" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <text x="154" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="27" x2="158" y1="375" y2="375" stroke="#0000ff" stroke-width="1"/>
+   <text x="32" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="32" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="32" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="32" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="32" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="46" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Acquisition_Frequency</text>
+   <text x="46" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Channel_Address</text>
+   <text x="46" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="46" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Read_Write_Indicator</text>
+   <text x="46" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <image x="27" y="434" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="583" fill="#ffffff" width="152" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="91" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Measurement_Tag_Scal_Conf</text>
+   <text x="91" y="606" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Facility)</text>
+   <line x1="15" x2="167" y1="613" y2="613" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_High_Value</text>
+   <text x="34" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Raw_Low_Value</text>
+   <text x="34" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Register_Address</text>
+   <text x="34" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scale_High_Value</text>
+   <text x="34" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scale_Low_Value</text>
+   <text x="34" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Transmission_Frequency</text>
+   <image x="15" y="685" width="10" height="10" xlink:href="PRT1_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="179mm" xmlns="http://www.w3.org/2000/svg" height="171mm" version="1.1" viewBox="0 0 679 646" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="107,479 107,559" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="103,546 107,559 111,546" stroke="#0000ff" stroke-width="1"/>
+   <text x="126" y="502" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="61" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="61" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Line_2D</text>
+   <polyline fill="none" points="315,161 315,221" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="311,208 315,221 319,208" stroke="#0000ff" stroke-width="1"/>
+   <text x="327" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="269" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="269" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <polyline fill="none" points="315,113 315,73" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="315,73 322,86 309,86" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="318,276 318,316" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="314,303 318,316 322,303" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,245 475,245" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="475,245 462,252 462,238" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="363,343 475,343" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="475,343 462,349 462,336" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="275,49 142,49" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="155,45 142,49 155,53" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="175" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="175" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study</text>
+   <polyline fill="none" points="475,463 169,463" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,459 169,463 183,467" stroke="#0000ff" stroke-width="1"/>
+   <text x="457" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="251" y="439" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="251" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Horizon_2D_Interp_Geom</text>
+   <polyline fill="none" points="135,431 267,366" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="267,366 258,377 252,365" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="503,433 363,363" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="363,363 378,363 372,375" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="267,343 160,343" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="174,339 160,343 174,347" stroke="#0000ff" stroke-width="1"/>
+   <text x="248" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="202" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="202" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <rect x="390" y="541" rx="11" ry="11" fill="#ffffff" width="274" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="529" y="549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="394" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="394" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Interpretation_Results</text>
+   <text x="394" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 02 Study  2D Horizon Interpretation High Level</text>
+   <text x="394" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="664" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="394" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="390" x2="664" y1="616" y2="616" stroke="#0000ff" stroke-width="1"/>
+   <line x1="390" x2="664" y1="601" y2="601" stroke="#0000ff" stroke-width="1"/>
+   <line x1="390" x2="664" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <line x1="390" x2="664" y1="571" y2="571" stroke="#0000ff" stroke-width="1"/>
+   <line x1="390" x2="664" y1="556" y2="556" stroke="#0000ff" stroke-width="1"/>
+   <rect x="78" y="25" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="110" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study</text>
+   <rect x="38" y="431" fill="#ffffff" width="131" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="103" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Horizon_2D_Interp_Geom</text>
+   <image x="38" y="469" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="74" y="559" fill="#ffffff" width="72" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="110" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Line</text>
+   <image x="74" y="597" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="38" y="315" fill="#ffffff" width="122" height="56" stroke="#0000ff" stroke-width="1"/>
+   <text x="99" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <image x="38" y="361" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="251" y="113" fill="#ffffff" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="315" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_2D_Horizon_Interp</text>
+   <rect x="275" y="25" fill="#ffffff" width="81" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="315" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Study_Element</text>
+   <text x="352" y="51" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="267" y="319" fill="#ffffff" width="96" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="315" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Horizon_2D_Interp</text>
+   <image x="267" y="357" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="269" y="221" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="315" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Surface</text>
+   <image x="269" y="259" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="475" y="221" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="521" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="564" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="475" y="259" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="475" y="433" fill="#ffffff" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="533" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Horizon_2D_Interp_Pty</text>
+   <image x="475" y="471" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+   <rect x="475" y="319" fill="#ffffff" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="535" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Feature_Representation</text>
+   <text x="592" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="475" y="357" width="10" height="10" xlink:href="Inte1_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="468mm" xmlns="http://www.w3.org/2000/svg" height="415mm" version="1.1" viewBox="0 0 1771 1571" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="462,1081 462,969" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="466,982 462,969 458,982" stroke="#0000ff" stroke-width="1"/>
+   <text x="449" y="1061" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="490" y="982" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="490" y="992" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid</text>
+   <polyline fill="none" points="462,1250 462,1129" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="466,1142 462,1129 458,1142" stroke="#0000ff" stroke-width="1"/>
+   <text x="444" y="1223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="503" y="1158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="503" y="1168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Test</text>
+   <polyline fill="none" points="876,1124 689,1124 689,1111 503,1111" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="517,1107 503,1111 517,1115" stroke="#0000ff" stroke-width="1"/>
+   <text x="857" y="1148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="555" y="1093" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="555" y="1103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Test</text>
+   <polyline fill="none" points="550,457 712,457 712,444 876,444" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="876,444 866,448 857,444 866,439" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="570" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="832" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="832" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Pty</text>
+   <polyline fill="none" points="414,941 106,941" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="119,937 106,941 119,945" stroke="#0000ff" stroke-width="1"/>
+   <text x="385" y="950" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="152" y="920" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="152" y="930" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Type</text>
+   <polyline fill="none" points="462,747 462,864" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="458,851 462,864 466,851" stroke="#0000ff" stroke-width="1"/>
+   <text x="474" y="773" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="430" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="430" y="844" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid</text>
+   <polyline fill="none" points="876,710 520,710" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="533,706 520,710 533,714" stroke="#0000ff" stroke-width="1"/>
+   <text x="855" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="569" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="569" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Activity</text>
+   <polyline fill="none" points="876,929 510,929" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="523,925 510,929 523,933" stroke="#0000ff" stroke-width="1"/>
+   <text x="853" y="943" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="548" y="905" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="548" y="915" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid</text>
+   <polyline fill="none" points="77,729 77,887 414,887" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="400,891 414,887 400,883" stroke="#0000ff" stroke-width="1"/>
+   <text x="88" y="754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="374" y="904" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="374" y="914" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid</text>
+   <polyline fill="none" points="74,669 74,453" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="78,467 74,453 70,467" stroke="#0000ff" stroke-width="1"/>
+   <text x="61" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="101" y="467" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="101" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gas_Type</text>
+   <rect x="420" y="1081" fill="#ffffff" width="83" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="461" y="1092" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Test</text>
+   <line x1="420" x2="503" y1="1098" y2="1098" stroke="#0000ff" stroke-width="1"/>
+   <rect x="414" y="864" fill="#ffffff" width="96" height="105" stroke="#0000ff" stroke-width="1"/>
+   <text x="462" y="875" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid</text>
+   <line x1="414" x2="510" y1="881" y2="881" stroke="#0000ff" stroke-width="1"/>
+   <image x="414" y="959" width="10" height="10" xlink:href="WS_A4_svg_Files/svg_bitmap1.png"/>
+   <rect x="368" y="369" fill="#ffffff" width="182" height="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="459" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Mud_Pty</text>
+   <line x1="368" x2="550" y1="386" y2="386" stroke="#0000ff" stroke-width="1"/>
+   <text x="373" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="539" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="373" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Date_Circulation_Stopped</text>
+   <text x="387" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elapsed_Time_Circ_Stopped</text>
+   <text x="387" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Filtrate_Res_At_BHT</text>
+   <text x="387" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Filtrate_Resistivity</text>
+   <text x="387" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Filtrate_Source</text>
+   <text x="387" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Filtrate_Temperature</text>
+   <text x="387" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Resistivity_At_BHT</text>
+   <text x="387" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Sample_Resistivity</text>
+   <text x="387" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Sample_Source</text>
+   <text x="387" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Sample_Temperature</text>
+   <text x="387" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mudcake_Sample_Resistivity</text>
+   <text x="387" y="539" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mudcake_Sample_Source</text>
+   <text x="387" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mudcake_Sample_Temperature</text>
+   <text x="387" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Mud_Samples</text>
+   <rect x="396" y="1250" fill="#ffffff" width="132" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="462" y="1261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rheometer_Reading</text>
+   <line x1="396" x2="528" y1="1267" y2="1267" stroke="#0000ff" stroke-width="1"/>
+   <text x="401" y="1277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="401" y="1290" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="401" y="1303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="401" y="1316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="415" y="1277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Angular_Velocity</text>
+   <text x="415" y="1290" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fann_Coefficient</text>
+   <text x="415" y="1303" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rheometer_Deviation</text>
+   <text x="415" y="1316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <rect x="36" y="919" fill="#ffff80" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="71" y="930" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Drill_Fluid</text>
+   <line x1="36" x2="106" y1="936" y2="936" stroke="#0000ff" stroke-width="1"/>
+   <image x="36" y="957" width="10" height="10" xlink:href="WS_A4_svg_Files/svg_bitmap1.png"/>
+   <rect x="1586" y="1402" rx="11" ry="11" fill="#ffffff" width="169" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1672" y="1410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1590" y="1425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1590" y="1440" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: WS_Activity</text>
+   <text x="1590" y="1455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 05 Drill Fluids Properties</text>
+   <text x="1590" y="1470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1755" y="1470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1590" y="1485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1586" x2="1755" y1="1477" y2="1477" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1586" x2="1755" y1="1462" y2="1462" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1586" x2="1755" y1="1447" y2="1447" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1586" x2="1755" y1="1432" y2="1432" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1586" x2="1755" y1="1417" y2="1417" stroke="#0000ff" stroke-width="1"/>
+   <rect x="876" y="15" fill="#ffffff" width="179" height="1541" stroke="#0000ff" stroke-width="1"/>
+   <text x="965" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Pty</text>
+   <line x1="876" x2="1055" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="880" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="731" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="744" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="757" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="795" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="847" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="860" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="899" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="912" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="925" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="938" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="951" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="964" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="977" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="990" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1003" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1016" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1029" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1042" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1055" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1068" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1081" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1094" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="880" y="1549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="894" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Aniline_Point</text>
+   <text x="894" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Avg_Solid_Specific_Gravity</text>
+   <text x="894" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BSW</text>
+   <text x="894" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Background_Gas_Volume</text>
+   <text x="894" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Barite_Conc</text>
+   <text x="894" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bicarbonate_Conc</text>
+   <text x="894" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Hole_Circ_Temp</text>
+   <text x="894" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Hole_Static_Temp</text>
+   <text x="894" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brine_Conc</text>
+   <text x="894" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brine_Salt_Type</text>
+   <text x="894" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Calcium_Chloride_Conc</text>
+   <text x="894" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Calcium_Conc</text>
+   <text x="894" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Carbide_Lag_Test_Gas</text>
+   <text x="894" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Carbonate_Conc</text>
+   <text x="894" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Chloride_Conc</text>
+   <text x="894" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Connection_Gas_Volume</text>
+   <text x="894" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Consistency_Index</text>
+   <text x="894" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cutting_Cation_Exchange_Cap</text>
+   <text x="894" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cutting_Density</text>
+   <text x="894" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cutting_Size</text>
+   <text x="894" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cutting_Type</text>
+   <text x="894" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Density</text>
+   <text x="894" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Density Measured At Pressure</text>
+   <text x="894" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Electrical_Stability</text>
+   <text x="894" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="894" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Equivalent Circulating Density</text>
+   <text x="894" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Excess_Lime</text>
+   <text x="894" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">First_Comp_Strength</text>
+   <text x="894" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">First_Comp_Strength_Temp</text>
+   <text x="894" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">First_Comp_Strength_Time</text>
+   <text x="894" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Behavior_Index</text>
+   <text x="894" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Flow_Line_Temperature</text>
+   <text x="894" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Yield</text>
+   <text x="894" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Funnel_Viscosity</text>
+   <text x="894" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gas_Source</text>
+   <text x="894" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gel_10_Min_Strength</text>
+   <text x="894" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gel_10_Second_Strength</text>
+   <text x="894" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gel_30_Min_Strength</text>
+   <text x="894" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gel_30_Second_Strength</text>
+   <text x="894" y="549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HGS_Conc</text>
+   <text x="894" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HGS_Conc_Pct</text>
+   <text x="894" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HTHP_Filter_Cake_Thickness</text>
+   <text x="894" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HTHP_Filtrate_Volume</text>
+   <text x="894" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HTHP_Pressure</text>
+   <text x="894" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">HTHP_Temperature</text>
+   <text x="894" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrogen_Sulfide_Conc</text>
+   <text x="894" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">K_Prime</text>
+   <text x="894" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LCM_Conc</text>
+   <text x="894" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LCM_Type</text>
+   <text x="894" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LGS_Conc_Pct</text>
+   <text x="894" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LGS_Concentration</text>
+   <text x="894" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LGS_Concentration_Cor</text>
+   <text x="894" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LTLP_Filter_Cake_Thickness</text>
+   <text x="894" y="731" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LTLP_Filtrate_Volume</text>
+   <text x="894" y="744" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">MBT</text>
+   <text x="894" y="757" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Magnesium_Conc</text>
+   <text x="894" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mf_Alkalinity</text>
+   <text x="894" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mf_Titration_Volume</text>
+   <text x="894" y="795" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Check_Location</text>
+   <text x="894" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_In_Density</text>
+   <text x="894" y="821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_In_Temperature</text>
+   <text x="894" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Oil_Ratio</text>
+   <text x="894" y="847" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Oil_Volume</text>
+   <text x="894" y="860" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Out_Density</text>
+   <text x="894" y="873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Out_Temperature</text>
+   <text x="894" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Pit_Gas_Volume</text>
+   <text x="894" y="899" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Water_Content</text>
+   <text x="894" y="912" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mud_Water_Ratio</text>
+   <text x="894" y="925" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">N_Prime</text>
+   <text x="894" y="938" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_Conc</text>
+   <text x="894" y="951" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_In_Cutting</text>
+   <text x="894" y="964" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_In_Cutting_Date</text>
+   <text x="894" y="977" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_In_Cutting_Discharged</text>
+   <text x="894" y="990" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_In_Cutting_MD</text>
+   <text x="894" y="1003" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Oil_Water_Ratio</text>
+   <text x="894" y="1016" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">P1_Alkalinity</text>
+   <text x="894" y="1029" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pf_Alkalinity</text>
+   <text x="894" y="1042" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pf_Titration_Volume</text>
+   <text x="894" y="1055" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plastic_Viscosity</text>
+   <text x="894" y="1068" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pm_Alkalinity</text>
+   <text x="894" y="1081" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pm_Titration_Volume</text>
+   <text x="894" y="1094" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Polymer_Type</text>
+   <text x="894" y="1107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Polymer_Volume</text>
+   <text x="894" y="1120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pore_Pressure</text>
+   <text x="894" y="1133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Potassium_Conc</text>
+   <text x="894" y="1146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Humidity</text>
+   <text x="894" y="1159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rheometer_Ref_Pressure</text>
+   <text x="894" y="1172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rheometer_Temperature</text>
+   <text x="894" y="1185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Salinity</text>
+   <text x="894" y="1198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_MD</text>
+   <text x="894" y="1211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sand_Conc</text>
+   <text x="894" y="1224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Second_Comp_Strength</text>
+   <text x="894" y="1237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Second_Comp_Strength_Temp</text>
+   <text x="894" y="1250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Second_Comp_Strength_Time</text>
+   <text x="894" y="1263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Show_Duration</text>
+   <text x="894" y="1276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sodium_Chloride_Conc</text>
+   <text x="894" y="1289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Solid_Conc</text>
+   <text x="894" y="1302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Solid_Conc_Corrected</text>
+   <text x="894" y="1315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Specific_Gravity</text>
+   <text x="894" y="1328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spurt_Loss</text>
+   <text x="894" y="1341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="894" y="1354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickening_Estimated_Time</text>
+   <text x="894" y="1367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickening_Test_Pressure</text>
+   <text x="894" y="1380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickening_Test_Temperature</text>
+   <text x="894" y="1393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickening_Time</text>
+   <text x="894" y="1406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Dissolved_Solid</text>
+   <text x="894" y="1419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Hardness</text>
+   <text x="894" y="1432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Trip_Gas_Volume</text>
+   <text x="894" y="1445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vsa</text>
+   <text x="894" y="1458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vsa_Titration_Volume</text>
+   <text x="894" y="1471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Water_Activity</text>
+   <text x="894" y="1484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Water_Conc</text>
+   <text x="894" y="1497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weighting_Agent</text>
+   <text x="894" y="1510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whole_Mud_Calcium_Conc</text>
+   <text x="894" y="1523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whole_Mud_Chloride_Conc</text>
+   <text x="894" y="1536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Yield_Stress</text>
+   <text x="894" y="1549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">pH</text>
+   <rect x="404" y="674" fill="#ffffff" width="116" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="462" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Activity</text>
+   <line x1="404" x2="520" y1="691" y2="691" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="409" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="409" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="409" y="740" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="423" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conveyance_Type</text>
+   <text x="423" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Total_Depth</text>
+   <text x="423" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Program_Version</text>
+   <text x="423" y="740" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Quality_Desc</text>
+   <image x="404" y="737" width="10" height="10" xlink:href="WS_A4_svg_Files/svg_bitmap1.png"/>
+   <rect x="21" y="669" fill="#ffffff" width="106" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="74" y="680" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Fluid_Gas_Pty</text>
+   <line x1="21" x2="127" y1="686" y2="686" stroke="#0000ff" stroke-width="1"/>
+   <text x="26" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="26" y="709" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="26" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="40" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Avg_Gas_Value</text>
+   <text x="40" y="709" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Gas_Value</text>
+   <text x="40" y="722" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Gas_Value</text>
+   <rect x="15" y="405" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <line x1="15" x2="132" y1="422" y2="422" stroke="#0000ff" stroke-width="1"/>
+   <image x="15" y="443" width="10" height="10" xlink:href="WS_A4_svg_Files/svg_bitmap1.png"/>
+</svg>

@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="367mm" xmlns="http://www.w3.org/2000/svg" height="242mm" version="1.1" viewBox="0 0 1390 918" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="427,55 534,55 534,73 640,73" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="627,77 640,73 627,69" stroke="#0000ff" stroke-width="1"/>
+   <text x="454" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="565" y="54" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="565" y="64" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Foreign_Repository_System</text>
+   <polyline fill="none" points="632,504 417,504" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="431,500 417,504 431,508" stroke="#0000ff" stroke-width="1"/>
+   <text x="603" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="487" y="479" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="487" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Sample_Format</text>
+   <polyline fill="none" points="641,213 544,213 544,149 446,149" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="460,145 446,149 460,153" stroke="#0000ff" stroke-width="1"/>
+   <text x="627" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="497" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="497" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Line</text>
+   <polyline fill="none" points="701,311 701,279" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="701,279 708,293 695,293" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="939,772 856,772 856,772 771,772" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="784,768 771,772 784,776" stroke="#0000ff" stroke-width="1"/>
+   <text x="909" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="833" y="744" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="833" y="754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset_Id</text>
+   <polyline fill="none" points="986,800 986,845" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="986,845 979,832 992,832" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="926,671 771,671" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="771,671 780,667 790,671 780,676" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="903" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="832" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="832" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="701,359 701,430" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="697,417 701,430 705,417" stroke="#0000ff" stroke-width="1"/>
+   <text x="716" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="658" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="658" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="933,474 771,474" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="784,470 771,474 784,478" stroke="#0000ff" stroke-width="1"/>
+   <text x="905" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="831" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="831" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="1038,466 1183,466" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1170,470 1183,466 1170,462" stroke="#0000ff" stroke-width="1"/>
+   <text x="1066" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1120" y="479" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1120" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geophysical_Inventory</text>
+   <polyline fill="none" points="1183,339 1028,339" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1041,335 1028,339 1041,343" stroke="#0000ff" stroke-width="1"/>
+   <text x="1164" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1070" y="319" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1070" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Media_Type</text>
+   <polyline fill="none" points="632,554 417,554" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="431,550 417,554 431,558" stroke="#0000ff" stroke-width="1"/>
+   <text x="608" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="480" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="480" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Format</text>
+   <polyline fill="none" points="116,583 116,468" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="116,468 120,477 116,486 111,477" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="100" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="161" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="161" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Project_Datastore</text>
+   <polyline fill="none" points="1183,259 1033,259" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1046,255 1033,259 1046,263" stroke="#0000ff" stroke-width="1"/>
+   <text x="1155" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1083" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1083" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Inventory_Type</text>
+   <polyline fill="none" points="1183,412 1020,412" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1034,408 1020,412 1034,416" stroke="#0000ff" stroke-width="1"/>
+   <text x="1167" y="440" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1064" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1064" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">File_Type</text>
+   <polyline fill="none" points="305,56 179,58" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="179,58 192,52 192,65" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="367,109 367,85" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="371,99 367,85 363,99" stroke="#0000ff" stroke-width="1"/>
+   <text x="367" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="367" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="367" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Survey_2D</text>
+   <polyline fill="none" points="926,568 771,568" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="771,568 780,563 790,568 780,572" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="897" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="829" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="829" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="439,756 632,756" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="632,756 622,761 613,756 622,751" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="467" y="752" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="580" y="772" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="580" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Seismic_Dataset</text>
+   <polyline fill="none" points="117,103 117,233" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="113,220 117,233 121,220" stroke="#0000ff" stroke-width="1"/>
+   <text x="95" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="66" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="66" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Application_Project</text>
+   <polyline fill="none" points="116,293 116,382" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="112,368 116,382 120,368" stroke="#0000ff" stroke-width="1"/>
+   <text x="127" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="70" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="70" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Project_Datastore</text>
+   <polyline fill="none" points="632,622 415,622" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="428,618 415,622 428,626" stroke="#0000ff" stroke-width="1"/>
+   <text x="603" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="480" y="602" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="480" y="612" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Domain_Unit</text>
+   <rect x="70" y="382" fill="#ffffff" width="91" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="115" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Project_Datastore</text>
+   <line x1="70" x2="161" y1="399" y2="399" stroke="#0000ff" stroke-width="1"/>
+   <text x="75" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Datastore_SID</text>
+   <text x="75" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Datastore_Type</text>
+   <text x="75" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Executable_Path</text>
+   <text x="75" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Host_Name</text>
+   <text x="75" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Port_Number</text>
+   <rect x="291" y="109" fill="#ffffff" width="155" height="333" stroke="#0000ff" stroke-width="1"/>
+   <text x="368" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Line</text>
+   <line x1="291" x2="446" y1="126" y2="126" stroke="#0000ff" stroke-width="1"/>
+   <text x="296" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">CDP_Increment</text>
+   <text x="296" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Calculated_Line_Length</text>
+   <text x="296" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Calculated_Shot_Interval</text>
+   <text x="296" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coordinate_Sys</text>
+   <text x="296" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coordinate_Sys_Unit</text>
+   <text x="296" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="296" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Shotpoint</text>
+   <text x="296" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="296" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Internal_Reference</text>
+   <text x="296" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_CDP</text>
+   <text x="296" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Shotpoint</text>
+   <text x="296" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Index_Type</text>
+   <text x="296" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Rank</text>
+   <text x="296" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nominal_Line_Length</text>
+   <text x="296" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nominal_Shot_Interval</text>
+   <text x="296" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Project</text>
+   <text x="296" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Proprietary_Flag</text>
+   <text x="296" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Purchased_Flag</text>
+   <text x="296" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Pure_Line_Number</text>
+   <text x="296" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Seismic_Line_Unique_Locator</text>
+   <text x="296" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Shot_Divisor</text>
+   <text x="296" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Shot_Increment</text>
+   <text x="296" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Line_Identifier</text>
+   <text x="296" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Point_Count</text>
+   <rect x="1183" y="233" fill="#ffffff" width="137" height="540" stroke="#0000ff" stroke-width="1"/>
+   <text x="1251" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Geophysical_Inventory</text>
+   <line x1="1183" x2="1320" y1="250" y2="250" stroke="#0000ff" stroke-width="1"/>
+   <text x="1188" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author</text>
+   <text x="1188" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Barcode</text>
+   <text x="1188" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Cable_Count</text>
+   <text x="1188" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Container_Flag</text>
+   <text x="1188" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Shipment_Number</text>
+   <text x="1188" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="1188" y="338" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_File</text>
+   <text x="1188" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_Shot_Id</text>
+   <text x="1188" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_I_Line</text>
+   <text x="1188" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_J_Line</text>
+   <text x="1188" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Shotpoint</text>
+   <text x="1188" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="1188" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Full_Path_Filename</text>
+   <text x="1188" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Inventory_Item_Rank</text>
+   <text x="1188" y="442" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_CDP</text>
+   <text x="1188" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Field_File</text>
+   <text x="1188" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Field_Shot_Id</text>
+   <text x="1188" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_I_Line</text>
+   <text x="1188" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_J_Line</text>
+   <text x="1188" y="507" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Shotpoint</text>
+   <text x="1188" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Line_Spacing</text>
+   <text x="1188" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">MMS_Data_Set_Name</text>
+   <text x="1188" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">MMS_Tape</text>
+   <text x="1188" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Near_Far_Trace_1_Flag</text>
+   <text x="1188" y="572" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Online_Flag</text>
+   <text x="1188" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Location</text>
+   <text x="1188" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Name</text>
+   <text x="1188" y="611" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Problem_Flag</text>
+   <text x="1188" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Received_Date</text>
+   <text x="1188" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Receiver_Base_Depth</text>
+   <text x="1188" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Receiver_Top_Depth</text>
+   <text x="1188" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Record_Length</text>
+   <text x="1188" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Reel_Number</text>
+   <text x="1188" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Base_Depth</text>
+   <text x="1188" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Top_Depth</text>
+   <text x="1188" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Swath_Number</text>
+   <text x="1188" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tape_Creation_Date</text>
+   <text x="1188" y="740" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Trace_Count</text>
+   <text x="1188" y="753" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Visual_Flag</text>
+   <text x="1188" y="766" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Warehouse_Presence_Flag</text>
+   <rect x="305" y="25" fill="#ffffff" width="122" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="366" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Survey_2D</text>
+   <line x1="305" x2="427" y1="42" y2="42" stroke="#0000ff" stroke-width="1"/>
+   <text x="310" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Country_Name</text>
+   <text x="310" y="65" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="310" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Total_Line_Length</text>
+   <rect x="57" y="15" fill="#ffffff" width="122" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="118" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey</text>
+   <text x="175" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="57" x2="179" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="62" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Area_Name</text>
+   <text x="62" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Project_Name</text>
+   <text x="62" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Prospect_Name</text>
+   <text x="62" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Unique_Locator</text>
+   <rect x="632" y="430" fill="#ffffff" width="139" height="398" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Dataset</text>
+   <line x1="632" x2="771" y1="447" y2="447" stroke="#0000ff" stroke-width="1"/>
+   <text x="636" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Compression_Factor</text>
+   <text x="636" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Property_Name</text>
+   <text x="636" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Rank</text>
+   <text x="636" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Unique_Locator</text>
+   <text x="636" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Dataset_Version</text>
+   <text x="636" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Domain_Type</text>
+   <text x="636" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Sample_Offset</text>
+   <text x="636" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Fold</text>
+   <text x="636" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Foreign_Rep_Object_Id</text>
+   <text x="636" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Generate_Live_Trace_Flag</text>
+   <text x="636" y="587" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Live_Trace_Scan_Date</text>
+   <text x="636" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Maximum_Amplitude</text>
+   <text x="636" y="613" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Minimum_Amplitude</text>
+   <text x="636" y="626" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Nav_In_Trace</text>
+   <text x="636" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Number_Of_Samples</text>
+   <text x="636" y="652" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Receiver_Base_Depth</text>
+   <text x="636" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Receiver_Top_Depth</text>
+   <text x="636" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Record_Length</text>
+   <text x="636" y="691" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sample_Interval</text>
+   <text x="636" y="704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scan_Date</text>
+   <text x="636" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scan_Tolerance</text>
+   <text x="636" y="730" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Seismic_Reference_Datum</text>
+   <text x="636" y="743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Slice_Sample_Index</text>
+   <text x="636" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sort_Key1</text>
+   <text x="636" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Sort_Key2</text>
+   <text x="636" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Base_Depth</text>
+   <text x="636" y="795" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Top_Depth</text>
+   <text x="636" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Trace_Count</text>
+   <text x="636" y="821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Traces_Per_Record</text>
+   <rect x="42" y="233" fill="#ffffff" width="148" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="116" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Application_Project</text>
+   <line x1="42" x2="190" y1="250" y2="250" stroke="#0000ff" stroke-width="1"/>
+   <text x="46" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Account_Name</text>
+   <text x="46" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Account_Password</text>
+   <text x="46" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">App_Project_Unique_Locator</text>
+   <rect x="926" y="529" fill="#ffffff" width="97" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="974" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">SP_CDP_Mapping</text>
+   <line x1="926" x2="1023" y1="546" y2="546" stroke="#0000ff" stroke-width="1"/>
+   <text x="930" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="930" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Shotpoint</text>
+   <text x="930" y="582" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_CDP</text>
+   <text x="930" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Shotpoint</text>
+   <rect x="299" y="686" fill="#ffffff" width="140" height="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="369" y="697" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Dataset_Statistics</text>
+   <line x1="299" x2="439" y1="703" y2="703" stroke="#0000ff" stroke-width="1"/>
+   <text x="303" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Maximum</text>
+   <text x="303" y="726" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Mean</text>
+   <text x="303" y="739" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Minimum</text>
+   <text x="303" y="752" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_RMS</text>
+   <text x="303" y="765" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Data_Std_Deviation</text>
+   <text x="303" y="778" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Generation_Date</text>
+   <text x="303" y="791" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_Data</text>
+   <text x="303" y="804" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_End_Time</text>
+   <text x="303" y="817" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_Maximum</text>
+   <text x="303" y="830" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_Sample_Interval</text>
+   <text x="303" y="843" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_Size</text>
+   <text x="303" y="856" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Histogram_Start_Time</text>
+   <text x="303" y="869" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Relative_Size_Indicator</text>
+   <text x="303" y="882" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Trace_Percentage</text>
+   <rect x="52" y="583" fill="#ffffff" width="128" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="116" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Application_Environment</text>
+   <line x1="52" x2="180" y1="600" y2="600" stroke="#0000ff" stroke-width="1"/>
+   <text x="57" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Variable_Name</text>
+   <text x="57" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Variable_Value</text>
+   <rect x="951" y="380" fill="#ffff80" width="69" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="985" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_File_Type</text>
+   <line x1="951" x2="1020" y1="397" y2="397" stroke="#0000ff" stroke-width="1"/>
+   <rect x="939" y="237" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="986" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Inventory_Type</text>
+   <line x1="939" x2="1033" y1="254" y2="254" stroke="#0000ff" stroke-width="1"/>
+   <image x="939" y="275" width="10" height="10" xlink:href="Seis6_svg_Files/svg_bitmap1.png"/>
+   <rect x="320" y="526" fill="#ffff80" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="368" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Seismic_Format</text>
+   <line x1="320" x2="417" y1="543" y2="543" stroke="#0000ff" stroke-width="1"/>
+   <rect x="943" y="307" fill="#ffff80" width="85" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="985" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Media</text>
+   <line x1="943" x2="1028" y1="324" y2="324" stroke="#0000ff" stroke-width="1"/>
+   <text x="948" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Media_Capacity</text>
+   <image x="943" y="345" width="10" height="10" xlink:href="Seis6_svg_Files/svg_bitmap1.png"/>
+   <rect x="933" y="443" fill="#ffffff" width="105" height="52" stroke="#0000ff" stroke-width="1"/>
+   <text x="985" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Dataset_Inventory_X</text>
+   <line x1="933" x2="1038" y1="460" y2="460" stroke="#0000ff" stroke-width="1"/>
+   <text x="938" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">File_Offset</text>
+   <text x="938" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Volume_Sequence_Number</text>
+   <rect x="939" y="752" fill="#ffffff" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="986" y="763" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Dataset_Boundary</text>
+   <line x1="939" x2="1033" y1="769" y2="769" stroke="#0000ff" stroke-width="1"/>
+   <rect x="642" y="311" fill="#ffffff" width="119" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Dataset_Line_Segment</text>
+   <line x1="642" x2="761" y1="328" y2="328" stroke="#0000ff" stroke-width="1"/>
+   <rect x="926" y="632" fill="#ffffff" width="120" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="986" y="643" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Dataset_Representation</text>
+   <line x1="926" x2="1046" y1="649" y2="649" stroke="#0000ff" stroke-width="1"/>
+   <text x="930" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Storage_I_Size</text>
+   <text x="930" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Storage_J_Size</text>
+   <text x="930" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Brick_Storage_K_Size</text>
+   <rect x="915" y="845" fill="#ffffff" width="141" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="985" y="856" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Boundary_Polygon</text>
+   <line x1="915" x2="1056" y1="862" y2="862" stroke="#0000ff" stroke-width="1"/>
+   <rect x="641" y="103" fill="#ffffff" width="121" height="176" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Line_Segment</text>
+   <line x1="641" x2="762" y1="120" y2="120" stroke="#0000ff" stroke-width="1"/>
+   <text x="645" y="130" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_CDP</text>
+   <text x="645" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_File</text>
+   <text x="645" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Field_Shot_Id</text>
+   <text x="645" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Point</text>
+   <text x="645" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">First_Shotpoint</text>
+   <text x="645" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_CDP</text>
+   <text x="645" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Field_File</text>
+   <text x="645" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Field_Shot_Id</text>
+   <text x="645" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Point</text>
+   <text x="645" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Last_Shotpoint</text>
+   <text x="645" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Numbering_System</text>
+   <text x="645" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Traces_Per_Gather</text>
+   <rect x="335" y="467" fill="#ffff80" width="82" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="376" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Data_Format</text>
+   <line x1="335" x2="417" y1="484" y2="484" stroke="#0000ff" stroke-width="1"/>
+   <image x="335" y="505" width="10" height="10" xlink:href="Seis6_svg_Files/svg_bitmap1.png"/>
+   <rect x="640" y="49" fill="#ffff80" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="701" y="60" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Foreign_Rep_System</text>
+   <line x1="640" x2="762" y1="66" y2="66" stroke="#0000ff" stroke-width="1"/>
+   <text x="645" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Account_Name</text>
+   <text x="645" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Account_Password</text>
+   <rect x="1150" y="813" rx="11" ry="11" fill="#ffffff" width="225" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1264" y="821" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1154" y="836" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="1154" y="851" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Seismic</text>
+   <text x="1154" y="866" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 07 Application Project Processed 2D</text>
+   <text x="1154" y="881" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="1375" y="881" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1154" y="896" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="1150" x2="1375" y1="888" y2="888" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1150" x2="1375" y1="873" y2="873" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1150" x2="1375" y1="858" y2="858" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1150" x2="1375" y1="843" y2="843" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1150" x2="1375" y1="828" y2="828" stroke="#0000ff" stroke-width="1"/>
+   <rect x="334" y="592" fill="#ffff80" width="81" height="59" stroke="#0000ff" stroke-width="1"/>
+   <text x="374" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Unit</text>
+   <line x1="334" x2="415" y1="609" y2="609" stroke="#0000ff" stroke-width="1"/>
+   <text x="339" y="619" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Offset</text>
+   <text x="339" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Scale</text>
+   <text x="339" y="645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Standard_Form</text>
+   <image x="334" y="641" width="10" height="10" xlink:href="Seis6_svg_Files/svg_bitmap1.png"/>
+</svg>

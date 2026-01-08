@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="271mm" xmlns="http://www.w3.org/2000/svg" height="212mm" version="1.1" viewBox="0 0 1027 803" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="314,666 314,740" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="310,726 314,740 318,726" stroke="#0000ff" stroke-width="1"/>
+   <text x="331" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="291" y="710" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="291" y="720" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Depth_Adjustment_Reason</text>
+   <polyline fill="none" points="550,563 550,740" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="546,726 550,740 554,726" stroke="#0000ff" stroke-width="1"/>
+   <text x="564" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="520" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="520" y="710" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fauna_Type</text>
+   <polyline fill="none" points="526,63 526,179" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="522,166 526,179 530,166" stroke="#0000ff" stroke-width="1"/>
+   <text x="546" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="483" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="483" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Quality</text>
+   <polyline fill="none" points="270,166 270,206 476,206" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="463,210 476,206 463,202" stroke="#0000ff" stroke-width="1"/>
+   <text x="284" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="430" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="430" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Quality</text>
+   <polyline fill="none" points="461,346 461,419" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="457,405 461,419 465,405" stroke="#0000ff" stroke-width="1"/>
+   <text x="483" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="414" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="414" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plug_Orient_Type</text>
+   <polyline fill="none" points="596,321 596,419" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="592,405 596,419 600,405" stroke="#0000ff" stroke-width="1"/>
+   <text x="616" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="587" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="587" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Outcrop_Sample_Orient_Type</text>
+   <polyline fill="none" points="106,563 106,740" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="102,726 106,740 110,726" stroke="#0000ff" stroke-width="1"/>
+   <text x="128" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="60" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="60" y="721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Preserve_Method</text>
+   <polyline fill="none" points="789,346 789,445 642,445" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="655,441 642,445 655,449" stroke="#0000ff" stroke-width="1"/>
+   <text x="813" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="715" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="715" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Core_Segment_Orient_Type</text>
+   <polyline fill="none" points="857,346 857,462" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="853,448 857,462 861,448" stroke="#0000ff" stroke-width="1"/>
+   <text x="877" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="857" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="857" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Shape</text>
+   <polyline fill="none" points="748,63 748,204 574,204" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="588,200 574,204 588,208" stroke="#0000ff" stroke-width="1"/>
+   <text x="763" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="629" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="629" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Quality</text>
+   <polyline fill="none" points="820,44 847,44 847,179" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="843,166 847,179 851,166" stroke="#0000ff" stroke-width="1"/>
+   <text x="847" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="835" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="835" y="156" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cutting_Type</text>
+   <polyline fill="none" points="251,346 251,449 424,449" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="410,453 424,449 410,445" stroke="#0000ff" stroke-width="1"/>
+   <text x="271" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="340" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="340" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Thin_Section_Orient_Type</text>
+   <polyline fill="none" points="106,515 106,91 208,91" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="195,95 208,91 195,87" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="166" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="166" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample</text>
+   <rect x="243" y="515" fill="#ffffff" width="142" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="314" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Depth_Adjust</text>
+   <line x1="243" x2="385" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="247" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Base_Depth</text>
+   <text x="247" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Depth_Reference</text>
+   <text x="247" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Top_Depth</text>
+   <text x="247" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Depth</text>
+   <text x="247" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Correction</text>
+   <text x="247" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth</text>
+   <text x="247" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Depth_Type</text>
+   <text x="247" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author</text>
+   <text x="247" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Adjustment_Date</text>
+   <text x="247" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Depth_Adjustment_Remarks</text>
+   <rect x="500" y="515" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="549" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Micro_Paleo_Slide</text>
+   <line x1="500" x2="599" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="505" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extraction_Date</text>
+   <rect x="463" y="15" fill="#ffffff" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="526" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sidewall_Core</text>
+   <line x1="463" x2="590" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="467" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Recovered_Length</text>
+   <text x="467" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sidewall_Core_Diameter</text>
+   <a target="_parent" xlink:href="Rock16.htm#1">
+      <rect x="208" y="15" fill="#ffffff" width="125" height="151" stroke="#0000ff" stroke-width="1"/>
+      <text x="270" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Core</text>
+      <line x1="208" x2="333" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+      <text x="213" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Core_Diameter</text>
+      <text x="213" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Core_Exposure_Remarks</text>
+      <text x="213" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Core_Slab_Flag</text>
+      <text x="213" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gamma_Corr_Flag</text>
+      <text x="213" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gamma_Corr_Remarks</text>
+      <text x="213" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Dip</text>
+      <text x="213" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Dip_Azimuth</text>
+      <text x="213" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Dip</text>
+      <text x="213" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Dip_Azimuth</text>
+      <text x="213" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Recovered_Length</text>
+   </a>
+   <rect x="411" y="273" fill="#ffffff" width="83" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="452" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plug</text>
+   <line x1="411" x2="494" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <text x="416" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extraction_Date</text>
+   <text x="416" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Diameter</text>
+   <text x="416" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Length</text>
+   <text x="416" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plug_Objective</text>
+   <rect x="551" y="273" fill="#ffffff" width="88" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="595" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Outcrop_Sample</text>
+   <line x1="551" x2="639" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <text x="555" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip</text>
+   <text x="555" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Strike_Azimuth</text>
+   <rect x="476" y="179" fill="#ffff80" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="525" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sample_Quality</text>
+   <line x1="476" x2="574" y1="196" y2="196" stroke="#0000ff" stroke-width="1"/>
+   <rect x="751" y="273" fill="#ffffff" width="129" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="815" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Core_Segment</text>
+   <line x1="751" x2="880" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <text x="756" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Core_Segment_Diameter</text>
+   <text x="756" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip</text>
+   <text x="756" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip_Azimuth</text>
+   <text x="756" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extraction_Date</text>
+   <rect x="723" y="15" fill="#ffffff" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="771" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cuttings</text>
+   <line x1="723" x2="820" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="727" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Container</text>
+   <text x="727" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Volume</text>
+   <rect x="205" y="273" fill="#ffffff" width="91" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="250" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Thin_Section</text>
+   <line x1="205" x2="296" y1="290" y2="290" stroke="#0000ff" stroke-width="1"/>
+   <text x="210" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Extraction_Date</text>
+   <text x="210" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Preparation_Date</text>
+   <text x="210" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Requested_By</text>
+   <text x="210" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness</text>
+   <rect x="424" y="419" fill="#ffff80" width="218" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="533" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sample_Orientation</text>
+   <line x1="424" x2="642" y1="436" y2="436" stroke="#0000ff" stroke-width="1"/>
+   <rect x="810" y="179" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="842" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Cutting</text>
+   <line x1="810" x2="874" y1="196" y2="196" stroke="#0000ff" stroke-width="1"/>
+   <rect x="518" y="740" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="550" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fauna</text>
+   <line x1="518" x2="582" y1="757" y2="757" stroke="#0000ff" stroke-width="1"/>
+   <rect x="36" y="515" fill="#ffffff" width="141" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="106" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Core_Preservation</text>
+   <line x1="36" x2="177" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="41" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Core_Preservation_Remarks</text>
+   <rect x="55" y="740" fill="#ffff80" width="103" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="106" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Preserve_Method</text>
+   <line x1="55" x2="158" y1="757" y2="757" stroke="#0000ff" stroke-width="1"/>
+   <rect x="239" y="740" fill="#ffff80" width="149" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Depth_Adjustment_Reason</text>
+   <line x1="239" x2="388" y1="757" y2="757" stroke="#0000ff" stroke-width="1"/>
+   <rect x="812" y="462" fill="#ffff80" width="95" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="859" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sample_Shape</text>
+   <line x1="812" x2="907" y1="479" y2="479" stroke="#0000ff" stroke-width="1"/>
+   <rect x="799" y="675" rx="11" ry="11" fill="#ffffff" width="213" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="907" y="683" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="803" y="698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="803" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Rock_Sample</text>
+   <text x="803" y="728" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 11 RockSampleReference Classes</text>
+   <text x="803" y="743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1012" y="743" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="803" y="758" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="799" x2="1012" y1="750" y2="750" stroke="#0000ff" stroke-width="1"/>
+   <line x1="799" x2="1012" y1="735" y2="735" stroke="#0000ff" stroke-width="1"/>
+   <line x1="799" x2="1012" y1="720" y2="720" stroke="#0000ff" stroke-width="1"/>
+   <line x1="799" x2="1012" y1="705" y2="705" stroke="#0000ff" stroke-width="1"/>
+   <line x1="799" x2="1012" y1="690" y2="690" stroke="#0000ff" stroke-width="1"/>
+</svg>

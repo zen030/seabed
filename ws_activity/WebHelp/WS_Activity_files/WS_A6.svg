@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="171mm" xmlns="http://www.w3.org/2000/svg" height="155mm" version="1.1" viewBox="0 0 647 590" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="88,164 88,91" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="88,91 94,104 81,104" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="88,407 88,289" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="92,303 88,289 84,303" stroke="#0000ff" stroke-width="1"/>
+   <text x="68" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="124" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="124" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <polyline fill="none" points="160,227 303,227" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="290,231 303,227 290,223" stroke="#0000ff" stroke-width="1"/>
+   <text x="187" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="269" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="269" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Formation</text>
+   <rect x="15" y="164" fill="#ffffff" width="145" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <line x1="15" x2="160" y1="181" y2="181" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_LOT_Pressure</text>
+   <text x="34" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Expected_LOT_Pressure</text>
+   <text x="34" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Density</text>
+   <text x="34" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Type</text>
+   <text x="34" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_MD</text>
+   <text x="34" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_TVD</text>
+   <text x="34" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fracture_Flag</text>
+   <text x="34" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fracture_Gradient</text>
+   <a target="_parent" xlink:href="WS_A16.htm#1">
+      <rect x="36" y="16" fill="#ffffff" width="104" height="75" stroke="#0000ff" stroke-width="1"/>
+      <text x="88" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+      <text x="136" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+      <line x1="36" x2="140" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="41" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+      <text x="41" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+      <text x="41" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+      <text x="55" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_MD</text>
+      <text x="55" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_MD</text>
+      <text x="55" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Successful_Flag</text>
+   </a>
+   <rect x="32" y="407" fill="#ffffff" width="111" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">LOT_Detail</text>
+   <line x1="32" x2="143" y1="424" y2="424" stroke="#0000ff" stroke-width="1"/>
+   <text x="37" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="37" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="37" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="51" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elapsed_Time</text>
+   <text x="51" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pumped_Volume</text>
+   <text x="51" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Surface_Pressure</text>
+   <rect x="484" y="485" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="560" y="493" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="488" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="488" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: WS_Activity</text>
+   <text x="488" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 07 Leak Off Test</text>
+   <text x="488" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="632" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="488" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="484" x2="632" y1="560" y2="560" stroke="#0000ff" stroke-width="1"/>
+   <line x1="484" x2="632" y1="545" y2="545" stroke="#0000ff" stroke-width="1"/>
+   <line x1="484" x2="632" y1="530" y2="530" stroke="#0000ff" stroke-width="1"/>
+   <line x1="484" x2="632" y1="515" y2="515" stroke="#0000ff" stroke-width="1"/>
+   <line x1="484" x2="632" y1="500" y2="500" stroke="#0000ff" stroke-width="1"/>
+   <rect x="303" y="184" fill="#ffffff" width="120" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="363" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Zone</text>
+   <line x1="303" x2="423" y1="201" y2="201" stroke="#0000ff" stroke-width="1"/>
+   <text x="308" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="308" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="308" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="308" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="308" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="322" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Diameter</text>
+   <text x="322" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="322" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Adjusted_Thickness</text>
+   <text x="322" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cored_Flag</text>
+   <text x="322" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tested_Flag</text>
+   <image x="303" y="260" width="10" height="10" xlink:href="WS_A6_svg_Files/svg_bitmap1.png"/>
+</svg>

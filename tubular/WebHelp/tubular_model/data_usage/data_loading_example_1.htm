@@ -1,0 +1,437 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Loading Example 1</title>
+</head>
+
+<body>
+  <h2>Data Loading Example 1</h2>
+
+  <p class="Tip-Note-Heading">Data Loading example 1 (BHA no components)</p>
+
+  <p>If you use the above configuration, the data would look like the data presented in the following table, if there is no need to store the actual composition of the BHA.</p>
+
+  <p class="Tip-Note-Heading">Drill_String</p>
+
+  <p>The Borehole_Id is a foreign key to the borehole table and is the borehole in which the drill string is used.</p>
+
+  <table width="236" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="22.34%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="36.02%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+
+      <td width="41.64%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">BOREHOLE_ID</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="22.34%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145123</p>
+      </td>
+
+      <td width="36.02%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill String #1</p>
+      </td>
+
+      <td width="41.64%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">125087</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">BHA</p>
+
+  <p>The Bottom Hole Assembly is a logical facility used to hold the individual components that comprise it.</p>
+
+  <table width="108" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="48.98%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="51.02%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="48.98%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145127</p>
+      </td>
+
+      <td width="51.02%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>BHA #1</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Drill_Bit</p>
+
+  <p>Drill_Bit_Type is a foreign key to the R_Drill_Bit class.</p>
+
+  <table width="408" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="12.97%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="14.97%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">DRILL_BIT_<br>
+        TYPE</font></p>
+      </td>
+
+      <td width="19.12%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">DRILL_<br>
+        HOLE_<br>
+        DIAMETER</font></p>
+      </td>
+
+      <td width="27.94%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">MANUFACTURER</font></p>
+      </td>
+
+      <td width="25.00%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">MODEL_NAME</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="12.97%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145124</p>
+      </td>
+
+      <td width="14.97%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>PDC</p>
+      </td>
+
+      <td width="19.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">9.5</p>
+      </td>
+
+      <td width="27.94%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Baker</p>
+      </td>
+
+      <td width="25.00%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>HCR-605</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Generic_Tubular</p>
+
+  <table width="450" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.76%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="18.90%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">CATEGORY</font></p>
+      </td>
+
+      <td width="14.67%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">LENGTH</font></p>
+      </td>
+
+      <td width="25.33%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">MANUFACTURER</font></p>
+      </td>
+
+      <td width="29.33%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">OUTSIDE_DIAMETER</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.76%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145153</p>
+      </td>
+
+      <td width="18.90%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill Pipe</p>
+      </td>
+
+      <td width="14.67%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">597.51</p>
+      </td>
+
+      <td width="25.33%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="29.33%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Facility_Connector</p>
+
+  <p>The facility_id is the foreign key attribute that links this connector to the facility to which it belongs. The attribute Facility_Tbl holds the table name where that facility can be found.</p>
+
+  <table width="516" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="10.26%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="16.49%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">FACILITY_ID</font></p>
+      </td>
+
+      <td width="18.95%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">FACILITY_TBL</font></p>
+      </td>
+
+      <td width="13.60%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">THREAD_TYPE</font></p>
+      </td>
+
+      <td width="23.26%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">THREAD_OUTSIDE_DIAMETER</font></p>
+      </td>
+
+      <td width="17.44%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="10.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145125</p>
+      </td>
+
+      <td width="16.49%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145124</p>
+      </td>
+
+      <td width="18.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill_Bit</p>
+      </td>
+
+      <td width="13.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>API REG</p>
+      </td>
+
+      <td width="23.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">6.626</p>
+      </td>
+
+      <td width="17.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Top</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="10.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145154</p>
+      </td>
+
+      <td width="16.49%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145153</p>
+      </td>
+
+      <td width="18.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Generic_Tubular</p>
+      </td>
+
+      <td width="13.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>FH</p>
+      </td>
+
+      <td width="23.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4</p>
+      </td>
+
+      <td width="17.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Top</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="10.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145155</p>
+      </td>
+
+      <td width="16.49%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145153</p>
+      </td>
+
+      <td width="18.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Generic_Tubular</p>
+      </td>
+
+      <td width="13.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>FH</p>
+      </td>
+
+      <td width="23.26%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4</p>
+      </td>
+
+      <td width="17.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Bottom</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Facility_Composition</p>
+
+  <p>The whole_facility_id is the foreign key attribute to the whole facility, and the attribute whole_facility_tbl holds the name of the table in which this facility_id can be found.</p>
+
+  <p>The part_facility_id is the foreign key attribute to the part facility, and the attribute part_facility_tbl holds the name of the table in which this facility_id can be found.</p>
+
+  <p>The linear_sequence is the sequence in which the components are arranged. The convention in drilling is that the first item placed in the hole is item #1, and so on. In this case, the Drill bit is the first thing in, then the BHA, and finally the drill pipe.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="570" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="9.29%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="12.40%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">WHOLE_<br>
+        FACILITY_TBL</font></p>
+      </td>
+
+      <td width="15.16%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">WHOLE_<br>
+        FACILITY_ID</font></p>
+      </td>
+
+      <td width="17.16%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">PART_<br>
+        FACILITY_TBL</font></p>
+      </td>
+
+      <td width="12.32%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">PART_<br>
+        FACILITY_ID</font></p>
+      </td>
+
+      <td width="18.95%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">PART_FACILITY_ROLE</font></p>
+      </td>
+
+      <td width="14.74%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold;">LINEAR_<br>
+        SEQUENCE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145126</p>
+      </td>
+
+      <td width="12.40%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill_String</p>
+      </td>
+
+      <td width="15.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145123</p>
+      </td>
+
+      <td width="17.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill_Bit</p>
+      </td>
+
+      <td width="12.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145124</p>
+      </td>
+
+      <td width="18.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill Bit</p>
+      </td>
+
+      <td width="14.74%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145156</p>
+      </td>
+
+      <td width="12.40%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill_String</p>
+      </td>
+
+      <td width="15.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145123</p>
+      </td>
+
+      <td width="17.16%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Generic_Tubular</p>
+      </td>
+
+      <td width="12.32%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145153</p>
+      </td>
+
+      <td width="18.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill Pipe</p>
+      </td>
+
+      <td width="14.74%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">3</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="9.29%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145128</p>
+      </td>
+
+      <td width="12.40%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Drill_String</p>
+      </td>
+
+      <td width="15.16%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145123</p>
+      </td>
+
+      <td width="17.16%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>BHA</p>
+      </td>
+
+      <td width="12.32%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">145127</p>
+      </td>
+
+      <td width="18.95%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>BHA</p>
+      </td>
+
+      <td width="14.74%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

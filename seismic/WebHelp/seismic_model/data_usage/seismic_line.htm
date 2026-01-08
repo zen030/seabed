@@ -1,0 +1,100 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>SEISMIC_LINE</title>
+</head>
+
+<body>
+  <h2>SEISMIC_LINE</h2>
+
+  <p>The seismic line table is used to store information about the individual lines in a 2D survey. The line name in the table is comprised of the line prefix in the header of the UKOOA file and the line name in the data section of the UKOAA files. <font style="font-variant:small-caps;">Survey_2D_Id</font> is the foreign key to the instance of <font style="font-variant:small-caps;">Survey_2D</font> to which the 2D seismic line belongs. <font style="font-variant:small-caps;">Line_Geometry_Id</font> is the foreign key to the line created in the spatial portion of the database that contains the navigation points.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="486" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.15%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="18.45%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Name</font></p>
+      </td>
+
+      <td width="12.37%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Survey_2D_Id</font></p>
+      </td>
+
+      <td width="17.28%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Line_<br>
+        Geometry_Id</font></p>
+      </td>
+
+      <td width="20.99%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">First_Shotpoint</font></p>
+      </td>
+
+      <td width="19.75%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Last_Shotpoint</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.15%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100431</p>
+      </td>
+
+      <td width="18.45%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p class="header">GP/94-100</p>
+      </td>
+
+      <td width="12.37%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">310</p>
+      </td>
+
+      <td width="17.28%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">563</p>
+      </td>
+
+      <td width="20.99%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">101</p>
+      </td>
+
+      <td width="19.75%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">107</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.15%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100432</p>
+      </td>
+
+      <td width="18.45%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GP/94-101A</p>
+      </td>
+
+      <td width="12.37%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">310</p>
+      </td>
+
+      <td width="17.28%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">564</p>
+      </td>
+
+      <td width="20.99%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">10001</p>
+      </td>
+
+      <td width="19.75%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">10004</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

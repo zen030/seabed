@@ -1,0 +1,1624 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example - Production_Volume</title>
+</head>
+
+<body>
+  <h2>Example - Production_Volume</h2>
+
+  <p>This Id is automatically populated. The Production_Header_Id is a foreign key to the Production_Header record created in the previous step. Material_Type is a foreign key to R_Production_Material. Flow_Direction_Code is a foreign key to R_Flow_Direction. Depending on the type of material, either the Mass, Moles, Energy, or Volume column should be populated � whichever applies best to the material type. Note that if you specify Temperature_Base and Pressure_Base values, they should be <font style="color:black;">consistent in order to be able to do any kind of mathematical calculations on the volume/mass/energy.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="336" cellspacing='0' cellpadding="1">
+    <tr valign="top">
+      <td width="15.75%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="32.08%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">MATERIAL_TYPE</font></p>
+      </td>
+
+      <td width="20.02%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">VOLUME</font></p>
+      </td>
+
+      <td width="32.14%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">PRODUCTION_<br>
+        HEADER_ID</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="21" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170003</p>
+      </td>
+
+      <td width="32.08%" height="21" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="21" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.468239</p>
+      </td>
+
+      <td width="32.14%" height="21" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170002</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170004</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.014571</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170002</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170005</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170002</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170006</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170002</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170008</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.103095</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170007</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170009</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.006022</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170007</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170010</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170007</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170011</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170007</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170013</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.116014</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170012</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170014</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.003688</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170012</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170015</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170012</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170016</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170012</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170018</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.118495</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170017</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170019</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.002665</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170017</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170020</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170017</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170021</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170017</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170023</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.130635</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170022</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170024</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.002196</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170022</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170025</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170022</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170026</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170022</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170028</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">2.234607</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170027</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170029</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.048377</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170027</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170030</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170027</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170031</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170027</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170033</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.141421</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170032</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170034</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.002988</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170032</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170035</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170032</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170036</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170032</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170038</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.13939</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170037</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170039</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.003328</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170037</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170040</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170037</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170041</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170037</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170043</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.136164</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170042</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170044</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.002346</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170042</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170045</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170042</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170046</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170042</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170048</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.113142</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170047</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170049</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.002036</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170047</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170050</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170047</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170051</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170047</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170053</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.181216</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170052</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170054</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.00339</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170052</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170055</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170052</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170056</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170052</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170058</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.199442</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170057</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170059</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.004447</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170057</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170060</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170057</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170061</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170057</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170063</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.212765</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170062</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170064</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.004883</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170062</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170065</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170062</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170066</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170062</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170068</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.217836</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170067</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170069</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.004848</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170067</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170070</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170067</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170071</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170067</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170073</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.244392</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170072</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170074</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.005675</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170072</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170075</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170072</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170076</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170072</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170078</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.245919</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170077</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170079</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.005609</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170077</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170080</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170077</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170081</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170077</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170083</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.200888</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170082</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170084</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.004525</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170082</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170085</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170082</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170086</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170082</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170088</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.202032</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170087</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170089</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.004302</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170087</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170090</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170087</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170091</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170087</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170093</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">2.587047</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170092</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170094</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.068381</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170092</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170095</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170092</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170096</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170092</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170098</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">5.4798</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170097</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170099</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.205677</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170097</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170100</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170097</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170101</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170097</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170103</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">7.165705</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170102</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170104</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.312821</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170102</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170105</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170102</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170106</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170102</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170108</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.86311</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170107</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170109</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Gas</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0.012434</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170107</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170110</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">NGL</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170107</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.75%" height="17" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170111</p>
+      </td>
+
+      <td width="32.08%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Condensate</p>
+      </td>
+
+      <td width="20.02%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="32.14%" height="17" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170107</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,1095 @@
+<HTML>
+<HEAD><TITLE>Entity BULK_ARRAY in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Bulk_Array</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Bulk_Array</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Main table for the Bulk Array system. This table holds the binary large object (BLOB) (or path to the external bulk  store), the first three dimensions and the first two properties.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="bulk/WebHelp/index.htm">Bulk</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Brick_Size_D1">Brick_Size_D1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+If bricking is supported by the Bulk API, this would be the size of the brick in the Dimension 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Brick_Size_D2">Brick_Size_D2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+If bricking is supported by the Bulk API, this would be the size of the brick in the Dimension 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Brick_Size_D3">Brick_Size_D3</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+If bricking is supported by the Bulk API, this would be the size of the brick in the Dimension 3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Code">Bulk_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_CAT.html">Bulk_Cat</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the bulk category which describes the pre-defined properties and dimensions which apply to this bulk  array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Data">Bulk_Data</A></TD>
+   <TD><A Name="BLOB">BLOB</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The bulk data stored as a Binary Large Object (BLOB). 
+   </TD>
+   <TD><A NAME="0<BR>Empty_Blob()">No<BR>Empty_Blob()</TD>
+   <TD><FONT SIZE=-1>BLOB</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code_D1">Code_D1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of Dimension 1 (e.g., MD, TVD, TWT, Time, Easting).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Code_D2">Code_D2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of Dimension 2 (e.g., MD, TVD, TWT, Time, Easting).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code_D3">Code_D3</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of Dimension 3 (e.g., MD, TVD, TWT, Time, Easting).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Code_P1">Code_P1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of Property 1 (e.g., GR, DT, RHOB, DLS, MD, TVD).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Code_P2">Code_P2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of Property 2 (e.g., GR, DT, RHOB, DLS, MD, TVD).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Compression_Algorithm">Compression_Algorithm</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_COMPRESSION_ALGORITHM.html">R_Compression_Algorithm</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The code, abbreviation, or name that identifies the compression algorithm used to compress the data in the bulk object.  An example of a compression algorithm is "LZ", an implementation of the Ziv-Lempel data compression algorithm.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Coordinate_System">Coordinate_System</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Where bulk data represents a geographic location, the coordinate system in which the X and Y values are valid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Element_Size_P1">Element_Size_P1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Size of the value of Property 1 in bytes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Element_Size_P2">Element_Size_P2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Size of the value of Property 2 in bytes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Element_Type_P1">Element_Type_P1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Type of the value of Property 1. This is one of: int, float, or double.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Element_Type_P2">Element_Type_P2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Type of the value of Property 2. This is one of: int, float, or double.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="File_Path">File_Path</A></TD>
+   <TD><A Name="FILE_NAME_STR">FILE_NAME_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Fully qualified path and file name pointing to the location of the file. For Web based documents this could be a fully  qualified URL.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_Value_D1">First_Value_D1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Start value of the index for Dimension 1 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="First_Value_D2">First_Value_D2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Start value of the index for Dimension 2 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_Value_D3">First_Value_D3</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Start value of the index for Dimension 3 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gating_Method_P1">Gating_Method_P1</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html">R_Gating_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The gating method used to generate a derived property data value for a seed index value that is out of index search  tolerance for Property 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gating_Method_P2">Gating_Method_P2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html">R_Gating_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The gating method used to generate a derived property data value for a seed index value that is out of index search  tolerance for Property 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Index_Tolerance_D1">Index_Tolerance_D1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default search distance for a valid index value. If sample index is within Index_Tolerance of actual index, then it  is snapped to actual index and no gating is performed. The unit in which the tolerance is given is the unit of the index,  Unit_D1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Index_Tolerance_D2">Index_Tolerance_D2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default search distance for a valid index value. If sample index is within Index_Tolerance of actual index, then it  is snapped to actual index and no gating is performed. The unit in which the tolerance is given is the unit of the index,  Unit_D2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Index_Tolerance_D3">Index_Tolerance_D3</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default search distance for a valid index value. If sample index is within Index_Tolerance of actual index, then it  is snapped to actual index and no gating is performed. The unit in which the tolerance is given is the unit of the index,  Unit_D3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Indexed_P1">Indexed_P1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Position of Property 1 explicitly as part of the index channel. NULL means that Property 1 is not part of the index.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Indexed_P2">Indexed_P2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Position of Property 2 explicitly as part of the index channel. NULL means that Property 2 is not part of the index.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Interval_D1">Interval_D1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Interval (increment) value of the index for Dimension 1 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Interval_D2">Interval_D2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Interval (increment) value of the index for Dimension 2 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Interval_D3">Interval_D3</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Interval (increment) value of the index for Dimension 3 for an implicitly indexed dimension.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Measurement_D1">Measurement_D1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Property associated with Dimension 1 (e.g., Length, Depth, Time)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Measurement_D2">Measurement_D2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Property associated with Dimension 2 (e.g., Length, Depth, Time)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Measurement_D3">Measurement_D3</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Property associated with Dimension 3 (e.g., Length, Depth, Time)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Measurement_P1">Measurement_P1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Property associated with Property 1 (e.g., GammaRay, AcousticSlowness, BulkDensity, AnglePerDepth, Depth)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Measurement_P2">Measurement_P2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Property associated with Property 2 (e.g., GammaRay, AcousticSlowness, BulkDensity, AnglePerDepth, Depth)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Index_Separation_D1">Min_Index_Separation_D1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default minimum separation between two successive explicit index values, specified in Unit_D1, the unit of index of  Dimension D1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Min_Index_Separation_D2">Min_Index_Separation_D2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default minimum separation between two successive explicit index values, specified in Unit_D2, the unit of index of  Dimension D2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Min_Index_Separation_D3">Min_Index_Separation_D3</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The default minimum separation between two successive explicit index values, specified in Unit_D3, the unit of index of  Dimension D3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Num_Dimensions">Num_Dimensions</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of dimensions in the bulk array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Num_Properties">Num_Properties</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Total number of properties in the bulk array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Num_Values_D1">Num_Values_D1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of values in Dimension 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Num_Values_D2">Num_Values_D2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of values in Dimension 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Num_Values_D3">Num_Values_D3</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of values in Dimension 3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rank_D1">Rank_D1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The order in which dimensions in a multi-dimensional array increment from one dimension to another. Rank=1 is the  slowest-changing dimension. This is the Rank for the Dimension 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rank_D2">Rank_D2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The order in which dimensions in a multi-dimensional array increment from one dimension to another. Rank=1 is the  slowest-changing dimension. This is the Rank for the Dimension 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rank_D3">Rank_D3</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The order in which dimensions in a multi-dimensional array increment from one dimension to another. Rank=1 is the  slowest-changing dimension. This is the Rank for the Dimension 3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rank_P1">Rank_P1</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The order in which Property 1 appears on the bulk record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rank_P2">Rank_P2</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The order in which Property 2 appears on the bulk record.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Record_Count">Record_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of records in the bulk array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Record_Size">Record_Size</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Size of each record in the bulk array, in bytes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Relative_Size_Indicator">Relative_Size_Indicator</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+An indicator of the relative size of the BLOB (Binary Large OBject) in the Bulk_Data attribute. The possible values are  "Small", "Medium", and "Large". When the partitioning option is selected for a Seabed database, different storage areas  (i.e., tablespace) are created to handle different sized objects more efficiently. The relative size indicator helps  determine which storage area to use within the partitioning scheme. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Unit_D1">Unit_D1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unit of measure of the index of Dimension 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Unit_D2">Unit_D2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unit of measure of the index of Dimension 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Unit_D3">Unit_D3</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unit of measure of the index of Dimension 3.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Unit_P1">Unit_P1</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unit of measure of Property 1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Unit_P2">Unit_P2</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unit of measure of Property 2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY_PART.html">Bulk_Array_Part</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY_PART.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The identifier of the bulk array of which this is a part.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_DIMENSION.html">Bulk_Dimension</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BULK_DIMENSION.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The Bulk_Array record to which this Bulk_Dimension record pertains.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_INDEX_VALUES.html">Bulk_Index_Values</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BULK_INDEX_VALUES.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The Bulk_Array record to which this Bulk_Index_Values record pertains
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_PROPERTY.html">Bulk_Property</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BULK_PROPERTY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The Bulk_Array record to which this Bulk_Property record pertains
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array that stores the time depth pairs of a checkshot survey.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Deviation_Survey_Bulk_Data</A></TD>
+   <TD>
+An association to allow the storage of a Deviation Survey as a bulk array of data
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html">Deviation_Survey_Proc_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the bulk array.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html">Deviation_Survey_Raw_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+Unique identifier for the bulk array.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLAT_LATTICE_GRID.html">Flat_Lattice_Grid</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FLAT_LATTICE_GRID.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the property, unit and grid values for the grid.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html">Geophysical_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array for storage of the seismic data.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP.html">Horizon_2D_Interp</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array for storage of 2D interpretation data.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The identifier of the bulk array containing the data associated with the Log Channel Set.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_HEADER_DOV.html">Log_Header_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_HEADER_DOV.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the bulk array.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG_THRESHOLD.html">Measurement_Tag_Threshold</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_TAG_THRESHOLD.html#_COLUMNS_">Expected_Curve</A></TD>
+   <TD>
+The identifier of the bulk array that will store the expected curve.  The actual values of the measurement tag can be compared to this curve for surveillance purposes.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PARAMETER_BULK.html">Parameter_Bulk</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PARAMETER_BULK.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array record that holds this parameter. Some parameters require to be stored as vectors.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POINT_SET.html">Point_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POINT_SET.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the property values and points. These values are normally associated with a point set geometry.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_POLYLINE_SET.html">Polyline_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POLYLINE_SET.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the polyline header information and the points that compose the polyline.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PROPERTY_CUBE.html">Property_Cube</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PROPERTY_CUBE.html#_COLUMNS_">Bulk_Array</A></TD>
+   <TD>
+The Bulk array containing the property cube values.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS.html">SCAL_Analysis</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS.html#_COLUMNS_">SCAL_Curve_Data_Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the SCAL Curve data when there are more than 4 properties.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_BIN_POINT_SET.html">Seismic_Bin_Point_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_BIN_POINT_SET.html#_COLUMNS_">Seismic_Bin_Annotation</A></TD>
+   <TD>
+The bulk array containing the annotation information, typically inline and crossline numbers,  for the bin locations.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE.html">Seismic_Line</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE.html#_COLUMNS_">Shot_Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the information indexed by CDP (Common Depth Point) when the relationship is irregular. The information includes shotpoint labels, floating datum elevations, receiver elevations, fold and correction velocity.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html">Seismic_Line_Correction</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html#_COLUMNS_">Correction_Bulk_Array</A></TD>
+   <TD>
+The bulk array containing the seismic corrections that have been applied.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html">Spatial_Correlation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SPATIAL_CORRELATION.html#_COLUMNS_">Pair_Comparison</A></TD>
+   <TD>
+The bulk file containing the comparison of the pairs in the dataset.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Array_Parm_3</A></TD>
+   <TD>
+Array-valued parameter 3.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Array_Parm_2</A></TD>
+   <TD>
+Array-valued parameter 2.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Array_Parm_1</A></TD>
+   <TD>
+Array-valued parameter 1.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html">Uncertainty_System</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_UNCERTAINTY_SYSTEM.html#_COLUMNS_">Array_Parm_4</A></TD>
+   <TD>
+Array-valued parameter 4.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_TRACE.html">Well_Test_Trace</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_TRACE.html#_COLUMNS_">Well_Test_Trace_Bulk_Data</A></TD>
+   <TD>
+The identifier of the bulk array that will store the measured or calculated points on a well test trace curve.  For example, a pressure measurement taken at a specific point in time will represent a point on a trace that records pressures at different times.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_CAT.html#_COLUMNS_">Bulk_Code</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_CAT.html">Bulk_Cat</A></TD>
+   <TD> 
+The identifier of the bulk category which describes the pre-defined properties and dimensions which apply to this bulk array.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_COMPRESSION_ALGORITHM.html#_COLUMNS_">Compression_Algorithm</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_COMPRESSION_ALGORITHM.html">R_Compression_Algorithm</A></TD>
+   <TD> 
+The code, abbreviation, or name that identifies the compression algorithm used to compress the data in the bulk object. An example of a compression algorithm is "LZ", an implementation of the Ziv-Lempel data compression algorithm.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html#_COLUMNS_">Gating_Method_P2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html">R_Gating_Method</A></TD>
+   <TD> 
+The gating method used to generate a derived property data value for a seed index value that is out of index search tolerance for Property 2.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html#_COLUMNS_">Gating_Method_P1</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GATING_METHOD.html">R_Gating_Method</A></TD>
+   <TD> 
+The gating method used to generate a derived property data value for a seed index value that is out of index search tolerance for Property 1.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

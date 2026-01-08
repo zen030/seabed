@@ -1,0 +1,86 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Fluid Analysis</title>
+</head>
+
+<body>
+  <h2>Fluid Analysis</h2>
+
+  <p>This ID is generated automatically. Fluid_Sample_Id is a foreign key to the Fluid_Sample record created in the previous step. Analysis_Lab_Id is a foreign key to the Company record that represents ABC Labs - the lab that performed the analysis. (For instructions on how to populate the Company view, refer to the data loading guidelines for the Business Associates model.)</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="528" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.93%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="19.89%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Fluid_Sample_Id</font></p>
+      </td>
+
+      <td width="12.94%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Analysis_Method</font></p>
+      </td>
+
+      <td width="16.60%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Analysis_<br>
+        Temperature</font></p>
+      </td>
+
+      <td width="13.64%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Start_Date</font></p>
+      </td>
+
+      <td width="12.50%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Original_Source</font></p>
+      </td>
+
+      <td width="12.50%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">Analysis_Lab_Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.93%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">107962</p>
+      </td>
+
+      <td width="19.89%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">107659</p>
+      </td>
+
+      <td width="12.94%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Oil Analysis</p>
+      </td>
+
+      <td width="16.60%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">60</p>
+      </td>
+
+      <td width="13.64%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">8/3/2002</p>
+      </td>
+
+      <td width="12.50%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">&nbsp;</p>
+      </td>
+
+      <td width="12.50%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">100642</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, populate the various properties of the fluid sample. There are three views that store fluid sample properties: Material_Composition stores the relative concentrations of the components of a material, Fluid_Non_State_Pty_Set stores the fluid sample properties that are not dependent on the state of the pressure and temperature of the material, and Fluid_State_Pty_Set stores the fluid sample properties that are dependent on the pressure and temperature state of the fluid. Following are the records in each view that you should create to record the data from the above example.</p>
+</body>
+</html>

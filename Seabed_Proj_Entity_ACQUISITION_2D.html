@@ -1,0 +1,1428 @@
+<HTML>
+<HEAD><TITLE>Entity ACQUISITION_2D in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Acquisition_2D</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Acquisition_2D</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>An activity  undertaken for the purpose of collecting seismic data and performed in a line mode.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="seismic/WebHelp/index.htm">Seismic</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#NAME.html">Name</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SURVEY_2D_ID.html">Survey_2D_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_ACQUISITION_ACT.html">Seismic_Acquisition_Act</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Acquisition_Data_Type">Acquisition_Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_DATA.html">R_Acquisition_Data</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to type of data stored with seismic acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Acquisition_Format">Acquisition_Format</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_FORMAT.html">R_Seismic_Format</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Defines the seismic or navigation format associated with the acquisition. For Ex: SEGD, UKOOA_P2.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Acquisition_Method">Acquisition_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_METHOD.html">R_Acquisition_Method</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method used to acquire the data. Examples are Ocean Bottom Cable (OBC), Conventional Cable, and Radio Telemetry.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Activity_State">Activity_State</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The current state, or status, of the activity.  Activity state is a refinement of the lifecycle indicator  Existence_Kind.  For example, a drilling job whose Existence_Kind is "Actual" could have an activity state of "turning to  the right", "suspended due to weather", or "tool makeup or breakdown".  An activity whose Existence_Kind is "Required"  could have State values like "under investigation", "proposed" and "AFE approved".  Note:  The valid list of activity  states will vary from one kind of activity to another, so the values entered into this column are not validated via a  lookup table. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_Template_Id">Activity_Template_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the activity template which activates or characterizes the Activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Auxiliary_Channel_Count">Auxiliary_Channel_Count</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of non-data channels recorded during acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cable_Depth">Cable_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Nominal depth of cables maintained during survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cable_Length">Cable_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The length of the seismic cables used in acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Charge_Per_Hole">Charge_Per_Hole</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The amount of explosive charge used per shot hole. Several shot holes may be drilled for each shotpoint.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Contract_Number">Contract_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A number assigned to the contract, such as an AFE number.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cost">Cost</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The  total cost of the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cost_Currency">Cost_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The currency in which the costs related to the acquisition are expressed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Duration">Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the activity. For planned activities, this would be expected duration.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Energy_Source_Count">Energy_Source_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of sources used for acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Energy_Source_Depth">Energy_Source_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The depth of  the energy source.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Energy_Source_Spacing">Energy_Source_Spacing</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Separation between the sources in an array.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Energy_Source_System">Energy_Source_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ENERGY_SOURCE_SYSTEM.html">R_Energy_Source_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the energy source system used for the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Energy_Sweep_Duration">Energy_Sweep_Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the Vibroseis sweep. (PPDM 3.7)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Environment">Environment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_ENVIRONMENT.html">R_Seismic_Environment</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the environment in which the seismic data was acquired, such as marine or land.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="External_Reference">External_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used by an external organization to reference this activity.  For example, if an external organization  is hired to perform this activity, this column could be used to store the work order or purchase order number that  organization uses to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Far_Receiver_Distance">Far_Receiver_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance from the shotpoint to the farthest receiver.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Field_Test_Date">Field_Test_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date that the field tests used to determine the acquisition parameters were run.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Field_Vessel_Identifier">Field_Vessel_Identifier</A></TD>
+   <TD><A Name="STRING8">STRING8</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Field Vessel Identifier
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(8)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fold">Fold</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Fold coverage number for the entire dataset. This indicates the number of traces used to derive the final seismic trace  at the bin location.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Group_Channel_Count">Group_Channel_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of channels per  receiver group.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gun_Antenna_Distance">Gun_Antenna_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance from the gun to the antenna.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="High_Filter_Frequency">High_Filter_Frequency</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Frequency<BR>Hz</TD>
+   <TD>
+The high frequency cutoff value of the filter used during acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Holes_Per_Row">Holes_Per_Row</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of holes per row.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Holes_Per_Shot">Holes_Per_Shot</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of holes per shot.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Horiz_Charge_Interval">Horiz_Charge_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The horizontal interval between charges during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Horiz_Charge_Length">Horiz_Charge_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The length of the horizontal charge used in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Horiz_Charges_Per_Shot">Horiz_Charges_Per_Shot</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of horizontal charges per shot during the acquisition activity
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Internal_Reference">Internal_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used internally within the organization to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lateral_Control_Method">Lateral_Control_Method</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of the method used to determine shotpoint locations. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Line_Count">Line_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of seismic lines acquired during this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Listen_Time">Listen_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the recording time after the end of the Vibroseis sweep.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Low_Filter_Frequency">Low_Filter_Frequency</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Frequency<BR>Hz</TD>
+   <TD>
+The low frequency cutoff value of the filter used during acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Navigation_System">Navigation_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html">R_Navigation_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the positioning system used for the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Near_Receiver_Distance">Near_Receiver_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance from the shotpoint to the nearest receiver.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nominal_Shot_Interval">Nominal_Shot_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The nominal distance between consecutive locations where seismic energy was released, or shotpoints
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Party_Number">Party_Number</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The seismic crew party number or name.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Polarity">Polarity</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The polarity used during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Purpose">Purpose</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of purpose of the activity or its stage
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Receiver_Count">Receiver_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of receivers,  hydrophones or geophones for example, per receiver group. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Receiver_Group_Count">Receiver_Group_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Number of receiver groups per cable.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Receiver_Group_Interval">Receiver_Group_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Separation between receiver groups.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Receiver_Line_Id">Receiver_Line_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to receiver positions during the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Receiver_Pattern">Receiver_Pattern</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The pattern of received wave signals by the geophone/hydrophone groups.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Receiver_Spacing">Receiver_Spacing</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance between receivers, hydrophones or geophones for example, in a receiver group.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Record_Length">Record_Length</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>Short_Time<BR>ms</TD>
+   <TD>
+The length of the shot record .
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Recording_System">Recording_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_RECORDING_SYSTEM.html">R_Recording_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the recording system used in acquiring the seismic data.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Refraction_Cable_Config">Refraction_Cable_Config</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The configuration of the refraction cable used in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Replacement_Velocity">Replacement_Velocity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Acoustic_Velocity<BR>m/s</TD>
+   <TD>
+Typically the datum velocity for land surveys or the water velocity for marine surveys.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Row_Interval">Row_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The interval between rows in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rows_Per_Shot">Rows_Per_Shot</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of shots per row in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sail_Line_Id">Sail_Line_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SAIL_LINE.html">Sail_Line</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Acquisition 2D associated with Sail Line
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sample_Interval">Sample_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Short_Time<BR>ms</TD>
+   <TD>
+Seismic acquisition sample interval, in milliseconds.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Secondary_Navig_System">Secondary_Navig_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html">R_Navigation_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The secondary navigation system used for the acquisition activity
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Seismic_Receiver_Type">Seismic_Receiver_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_RECEIVER.html">R_Seismic_Receiver</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the type of receiver used in the seismic acquisition activity, such as a hydrophone or geophone.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shooting_Direction">Shooting_Direction</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The compass direction in which the survey or line was shot, specified in degrees.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shot_Count">Shot_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of locations that seismic energy was released, or shotpoints, during this acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Signal_Frequency">Signal_Frequency</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Frequency<BR>Hz</TD>
+   <TD>
+The frequency of the signal used during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Length">Source_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The length of the source used in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source_Line_Id">Source_Line_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the source position during acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Pattern">Source_Pattern</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The source pattern used during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source_Stagger_Distance">Source_Stagger_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The distance from the source to the stagger during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Width">Source_Width</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The width of the source used in the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Spread_Type">Spread_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_SPREAD.html">R_Seismic_Spread</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the type of  receiver spread used in seismic acquisition. Examples are Split or Straddle, inline, L-Spread,  and T-Spread.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be expected start  date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Streamer_Type">Streamer_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STREAMER.html">R_Streamer</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of streamer used during this seismic acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="String_Interval">String_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The interval between strings during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Strings_Per_Group">Strings_Per_Group</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The number of strings per group during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_2D_Id">Survey_2D_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html">Survey_2D</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the survey for which this acquisition is a part.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sweep_Frequency_High">Sweep_Frequency_High</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Frequency<BR>Hz</TD>
+   <TD>
+The high end of the sweep frequency for Vibroseis data.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sweep_Frequency_Low">Sweep_Frequency_Low</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Frequency<BR>Hz</TD>
+   <TD>
+The low end of the sweep frequency for Vibroseis data.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tape_Density">Tape_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The nominal density in bits per inch of the tapes on which  the data was recorded during acquisition. It may vary from  the tape density of individual inventory items associated with the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Time_Delay_Correction">Time_Delay_Correction</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Short_Time<BR>ms</TD>
+   <TD>
+The field time delay correction. This is the amount of bulk shift needed to correct for any recording system delays.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Acquisition_Charge">Total_Acquisition_Charge</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The total amount of explosive charge used in the acquisition. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Area">Total_Area</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Area<BR>m2</TD>
+   <TD>
+The area extent covered by the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Charge_Size">Total_Charge_Size</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The total amount of explosive charge used per shot for explosive source types. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Drill_Depth">Total_Drill_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The sum of the depths of all the shot holes drilled for the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Gun_Pressure">Total_Gun_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The total gun pressure used per shot for air gun energy sources.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Gun_Volume">Total_Gun_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The total gun volume for air gun energy sources.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Line_Length">Total_Line_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The sum the lengths of all the lines acquired during this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Standby_Days">Total_Standby_Days</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The total number of days on standby during the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Total_Survey_Days">Total_Survey_Days</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The total number of days used for the acquisition activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Transaction_Type">Transaction_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_TRANSACTION.html">R_Seismic_Transaction</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the type of seismic transaction that has been arranged, such as sale, trade, lease etc. (PPDM 3.7))
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Transient_Period">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code or name that indicates whether the activity is executed daily, monthly, on demand, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Triggering_Event_Id">Triggering_Event_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the event that triggered the start of this activity.  Events can trigger activities.  For example, an  explosion event could trigger a firefighting activity.  Note that this value should not conflict with, or be confused  with, the value in Activity_Status.Triggering_Event.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Vertical_Control_Method">Vertical_Control_Method</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of the method used to determine shotpoint elevation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Vessel_Name">Vessel_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the vessel used  in the acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html">Geophysical_Inventory</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOPHYSICAL_INVENTORY.html#_COLUMNS_">Acquisition_2D</A></TD>
+   <TD>
+Refers to 2D acquisition to which this data belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEGD_HEADER_INFO.html">SEGD_Header_Info</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEGD_HEADER_INFO.html#_COLUMNS_">Acquisition_2D</A></TD>
+   <TD>
+Refers to SEGD information of 2D seismic acquisition dataset. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE.html">Seismic_Line</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE.html#_COLUMNS_">Acquisition_2D</A></TD>
+   <TD>
+The acquisition activity associated with a seismic line.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SELECTION_ITEM.html">Selection_Item</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SELECTION_ITEM.html#_COLUMNS_">Acquisition_2D</A></TD>
+   <TD>
+Refers to the 2D acquisition set selected for the business associate.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html#_COLUMNS_">Survey_2D</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html">Survey_2D</A></TD>
+   <TD> 
+Refers to the survey for which this acquisition is a part.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_RECEIVER.html#_COLUMNS_">Seismic_Receiver_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_RECEIVER.html">R_Seismic_Receiver</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SAIL_LINE.html#_COLUMNS_">Sail_Line</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SAIL_LINE.html">Sail_Line</A></TD>
+   <TD> 
+Acquisition 2D associated with Sail Line
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html#_COLUMNS_">Receiver_Line</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD> 
+Refers to receiver positions during the acquisition.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html#_COLUMNS_">Activity_Template</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Fulfilled_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html#_COLUMNS_">Triggering_Event</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html#_COLUMNS_">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Super_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_SPREAD.html#_COLUMNS_">Spread_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_SPREAD.html">R_Seismic_Spread</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_STREAMER.html#_COLUMNS_">Streamer_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STREAMER.html">R_Streamer</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_TRANSACTION.html#_COLUMNS_">Transaction_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_TRANSACTION.html">R_Seismic_Transaction</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_DATA.html#_COLUMNS_">Acquisition_Data_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_DATA.html">R_Acquisition_Data</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_FORMAT.html#_COLUMNS_">Acquisition_Format</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_FORMAT.html">R_Seismic_Format</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_METHOD.html#_COLUMNS_">Acquisition_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ACQUISITION_METHOD.html">R_Acquisition_Method</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html#_COLUMNS_">Cost_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_ENERGY_SOURCE_SYSTEM.html#_COLUMNS_">Energy_Source_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_ENERGY_SOURCE_SYSTEM.html">R_Energy_Source_System</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_ENVIRONMENT.html#_COLUMNS_">Environment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_ENVIRONMENT.html">R_Seismic_Environment</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html#_COLUMNS_">Navigation_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html">R_Navigation_System</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_RECORDING_SYSTEM.html#_COLUMNS_">Recording_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_RECORDING_SYSTEM.html">R_Recording_System</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html#_COLUMNS_">Secondary_Navig_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_NAVIGATION_SYSTEM.html">R_Navigation_System</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html#_COLUMNS_">Source_Line</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD> 
+Refers to the source position during acquisition.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Ref. Scope Data - R_CARTO_TRANSFORM</title>
+</head>
+
+<body>
+  <h2>Ref. Scope Data - R_CARTO_TRANSFORM</h2>
+
+  <p>Spatial data can only be directly compared when it is in a single, consistent coordinate system. Therefore, many spatial related processes include conversions of data from one coordinate system to another. The spatial policy states that all spatial data is held in a single storage coordinate system. This suggests that many spatial data items will be converted to the storage coordinate system at load time. The method for transformation of spatial data is contained in R_CARTO_TRANSFORM table. Examples from the reference catalog of cartographic transformations is provided in the Table 2 below. Transformations are necessary wherever there is a process involving differences in the base geodetic coordinate systems. This means that all transformations are between geographic systems and do not include differences in map projections that are based on a single geodetic datum. The data model also allows storage of the original (pre-loaded) spatial data along with the original data�s coordinate system</p>
+
+  <p>Some geodetic applications concatenate a coordinate system with an intended cartographic transformation to a common base system to preserve an intended transformation workflow. While this is not the style exposed here, these coordinate systems can be defined and stored. The catalog of cartographic transforms includes an attribute, REVERSIBLE_FLAG. When a transformation from "A to B" is defined there will not be a value provided for the reverse transform, "B to A." The application should reuse the "A to B" transform for the inverse "B to A" transform if the REVERSIBLE_FLAG is set to "1" (TRUE). Some cartographic transformation methods are not reversible. Examples are grid based methods where inverse solution depends on the location. The non-reversible methods are marked with REVERSIBLE_FLAG is set to "0" (FALSE) and depend on how the underlying component operates. Similar to the definition of the coordinate system, the complete definition of the transformation method is contained in a string attribute <font style="color:black;">OPENGIS_WELL_KNOWN_TEXT following the specification of the OpenGIS Consortium.</font></p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">2</font> <font style="font-weight:bold;">R_CARTO_TRANSFORM example values</font></p>
+
+  <table width="786" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="6.14%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">CODE<br></font><font style="font-weight:bold;">(PK)</font></p>
+      </td>
+
+      <td width="11.42%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h6 class="Heading7"><font style="font-family:'Arial'; font-size:9pt; font-weight:bold;">NAME</font></h6>
+      </td>
+
+      <td width="8.42%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">SOURCE</font></p>
+      </td>
+
+      <td width="11.44%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">FROM_<br>
+        GEOGRAPHIC_CRS</font></p>
+      </td>
+
+      <td width="14.50%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">OPENGIS_WELL_<br>
+        KNOWN_TEXT</font></p>
+      </td>
+
+      <td width="9.17%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">ORIGINAL_SOURCE</font></p>
+      </td>
+
+      <td width="6.86%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">PREFERRED_TRANSFORM_FLAG</font></p>
+      </td>
+
+      <td width="7.62%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">REVERSIBLE_FLAG</font></p>
+      </td>
+
+      <td width="7.62%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">SOURCE_VERSION</font></p>
+      </td>
+
+      <td width="9.17%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">TO_GEOGRAPHIC_CRS</font></p>
+      </td>
+
+      <td width="7.62%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="color:black; font-weight:bold;">ACTIVE_FLAG</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="6.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">8036</p>
+      </td>
+
+      <td width="11.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ED_1950_To_WGS_1984_4&nbsp;</p>
+      </td>
+
+      <td width="8.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="11.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4230</p>
+      </td>
+
+      <td width="14.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">GEOGTRAN["ED_1950_To_WGS_1984_4"�&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="6.86%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">SDE_83&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4326</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="6.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">8037</p>
+      </td>
+
+      <td width="11.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ED_1950_To_WGS_1984_5&nbsp;</p>
+      </td>
+
+      <td width="8.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="11.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4230</p>
+      </td>
+
+      <td width="14.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">GEOGTRAN["ED_1950_To_WGS_1984_5"�&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="6.86%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">SDE_83&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4326</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="6.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">8038</p>
+      </td>
+
+      <td width="11.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ED_1950_To_WGS_1984_6&nbsp;</p>
+      </td>
+
+      <td width="8.42%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="11.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4230</p>
+      </td>
+
+      <td width="14.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">GEOGTRAN["ED_1950_To_WGS_1984_6"�&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">ESRI&nbsp;</p>
+      </td>
+
+      <td width="6.86%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">SDE_83&nbsp;</p>
+      </td>
+
+      <td width="9.17%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">4326</p>
+      </td>
+
+      <td width="7.62%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<HTML>
+<HEAD><TITLE>Entity EXP_GAE_PROS_MID_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">EXP_GAE_PROS_MID_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>EXP_GAE_PROS_MID_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Custom Exporters - EXP_GAE_PROS_MID_DOV
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MID_DEPTH">MID_DEPTH</A></TD>
+   <TD><A Name="NUMBER">NUMBER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW EXP_GAE_PROS_MID_DOV(ID, MID_DEPTH) AS SELECT w.id Id, (MIN (bhp_top.MD) + MAX (bhp_base.MD)) / 2 MID_DEPTH
+    FROM Borehole_Zone z,
+         borehole_point bhp_top,
+         borehole_point bhp_base,
+         Borehole bh,
+         well w,
+         Well_Completion wc,
+         Reservoir r,
+         Stratigraphic_Layer sl,
+         Well_Completion_Reservoir wcr,
+         Facility_Connection fc,
+         (SELECT gafi.Id,
+                 ap.Id Generic_Borehole_Act_Id,
+                 gafi.Facility_Id,
+                 gafi.Activity_Id,
+                 ap.Internal_Reference,
+                 ap.Activity_Class,
+                 ap.activity_type,
+                 ap.Start_Date,
+                 ap.End_Date
+            FROM Generic_Act_Fac_Invl gafi,
+                 (SELECT ID,
+                         internal_reference,
+                         Start_Date,
+                         End_Date,
+                         activity_type,
+                         
+Activity_Class,
+                         EXISTENCE_KIND
+                    FROM generic_borehole_activity
+                  UNION
+                  SELECT ID,
+                         internal_reference,
+                         Start_Date,
+                         End_Date,
+                         activity_program_type activity_type,
+                         Activity_Class,
+                         EXISTENCE_KIND
+                    FROM activity_program
+                  UNION
+                  SELECT ID,
+                         TO_CHAR (water_depth) internal_reference,
+                         Start_Date,
+                         End_Date,
+                         activity_type,
+                         Activity_Class,
+                         EXISTENCE_KIND
+                    FROM rig_planning) ap
+           WHERE     gafi.Activity_Id = ap.Id
+                 AND gafi.Activity_Role = 'STRING_ZONE'
+                 AND NVL (ap.EXISTENCE_KIND, '~') <> 'DERIVED') ga,
+         
+Tubing_String ts
+   WHERE     w.id = bh.well_id
+         AND bh.id = bhp_top.borehole_id
+         AND bhp_top.id = z.zone_top_id
+         AND bh.id = bhp_base.borehole_id
+         AND bhp_base.id = z.zone_base_id
+         AND bh.ID = wc.Borehole_Id
+         AND ts.ID = fc.To_Facility_Id
+         AND fc.From_Facility_Id = wc.ID
+         AND fc.Connection_Type = 'STRING_ZONE'
+         AND wc.Well_Completion_Type = 'STRING_ZONE'
+         AND wcr.Well_Completion_Id = wc.ID
+         AND wcr.Reservoir_Id = r.ID
+         AND sl.ID = r.Geologic_Layer_Id
+         AND z.geologic_layer_id = sl.id
+         AND wc.ID = ga.Facility_Id(+)
+   GROUP BY w.id
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

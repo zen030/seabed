@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="305mm" xmlns="http://www.w3.org/2000/svg" height="239mm" version="1.1" viewBox="0 0 1153 905" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="488,607 488,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="492,535 488,522 484,535" stroke="#0000ff" stroke-width="1"/>
+   <text x="466" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="529" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="529" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Motor_Cat</text>
+   <polyline fill="none" points="786,607 786,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="790,428 786,415 782,428" stroke="#0000ff" stroke-width="1"/>
+   <text x="766" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="842" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="842" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Gas_Device_Cat</text>
+   <polyline fill="none" points="947,607 947,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="951,428 947,415 943,428" stroke="#0000ff" stroke-width="1"/>
+   <text x="926" y="593" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="988" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="988" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Pump_Cat</text>
+   <polyline fill="none" points="385,607 385,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="389,428 385,415 381,428" stroke="#0000ff" stroke-width="1"/>
+   <text x="367" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="433" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="433" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Control_Panel_Cat</text>
+   <polyline fill="none" points="589,607 589,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="593,428 589,415 585,428" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="634" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="634" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Intake_Cat</text>
+   <polyline fill="none" points="281,607 281,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="285,535 281,522 277,535" stroke="#0000ff" stroke-width="1"/>
+   <text x="260" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="322" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="322" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Cable_Cat</text>
+   <polyline fill="none" points="69,607 69,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="73,535 69,522 65,535" stroke="#0000ff" stroke-width="1"/>
+   <text x="49" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="110" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="110" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transformer_Cat</text>
+   <polyline fill="none" points="589,655 589,719" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="589,719 582,706 596,706" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="489,655 489,719" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="489,719 482,706 496,706" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="687,655 687,719" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="687,719 680,706 693,706" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="486,474 486,306" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="486,306 492,319 479,319" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="678,474 678,306" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="678,306 685,319 671,319" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="594,367 594,306" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="594,306 600,319 587,319" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="798,655 798,719" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="798,719 791,706 804,706" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="781,367 781,306" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="781,306 787,319 774,319" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="950,655 950,719" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="950,719 944,706 957,706" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="279,474 279,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="279,175 285,188 272,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="580,258 580,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="580,175 586,188 573,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="384,367 384,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="384,175 391,188 378,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="67,474 67,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="67,175 74,188 60,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="676,607 676,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="680,535 676,522 672,535" stroke="#0000ff" stroke-width="1"/>
+   <text x="657" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="726" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="726" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Protector_Cat</text>
+   <polyline fill="none" points="946,367 946,306" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="946,306 953,319 939,319" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="503,127 503,64" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="503,64 509,77 496,77" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="949,258 949,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="949,175 956,188 942,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="169,367 169,175" stroke="#808080" stroke-width="1"/>
+   <polygon fill="#ffffff" points="169,175 175,188 162,188" stroke="#808080" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="166,607 166,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,428 166,415 162,428" stroke="#0000ff" stroke-width="1"/>
+   <text x="149" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="204" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="204" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor_Cat</text>
+   <rect x="919" y="719" fill="#ffffff" width="64" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="951" y="730" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Pump</text>
+   <text x="979" y="745" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="919" y="757" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="251" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="283" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Cable</text>
+   <rect x="556" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="588" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Intake</text>
+   <rect x="460" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="492" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Motor</text>
+   <rect x="644" y="607" fill="#ffffff" width="77" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="682" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Protector</text>
+   <rect x="917" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="949" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Pump</text>
+   <rect x="436" y="474" fill="#ffff80" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="484" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Motor_Cat</text>
+   <rect x="615" y="474" fill="#ffff80" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="671" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Protector_Cat</text>
+   <rect x="230" y="474" fill="#ffff80" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="279" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Cable_Cat</text>
+   <rect x="540" y="367" fill="#ffff80" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="589" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Intake_Cat</text>
+   <rect x="40" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="72" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transformer</text>
+   <a target="_parent" xlink:href="Arti9.htm#1">
+      <rect x="350" y="607" fill="#ffffff" width="76" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="388" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Control_Panel</text>
+   </a>
+   <rect x="453" y="719" fill="#ffffff" width="390" height="49" stroke="#808080" stroke-width="1"/>
+   <text x="648" y="730" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Component</text>
+   <text x="839" y="745" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="748" y="607" fill="#ffffff" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="793" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP_Gas_Device</text>
+   <rect x="715" y="367" fill="#ffff80" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="778" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Gas_Device_Cat</text>
+   <rect x="897" y="367" fill="#ffff80" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="946" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_ESP_Pump_Cat</text>
+   <rect x="460" y="258" fill="#ffffff" width="395" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="657" y="269" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_ESP_Component_Cat</text>
+   <text x="851" y="284" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="325" y="367" fill="#ffff80" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="380" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Control_Panel_Cat</text>
+   <rect x="15" y="474" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="64" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Transformer_Cat</text>
+   <rect x="435" y="16" fill="#ffffff" width="133" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="501" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Ref_Entity_Surrogate_Key</text>
+   <text x="564" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="435" y="54" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="954" y="800" rx="11" ry="11" fill="#ffffff" width="184" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1048" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="958" y="823" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="958" y="838" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Artificial_Lift</text>
+   <text x="958" y="853" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 ESP Catalog High Level</text>
+   <text x="958" y="868" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1138" y="868" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="958" y="883" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="954" x2="1138" y1="875" y2="875" stroke="#0000ff" stroke-width="1"/>
+   <line x1="954" x2="1138" y1="860" y2="860" stroke="#0000ff" stroke-width="1"/>
+   <line x1="954" x2="1138" y1="845" y2="845" stroke="#0000ff" stroke-width="1"/>
+   <line x1="954" x2="1138" y1="830" y2="830" stroke="#0000ff" stroke-width="1"/>
+   <line x1="954" x2="1138" y1="815" y2="815" stroke="#0000ff" stroke-width="1"/>
+   <rect x="41" y="127" fill="#ffffff" width="926" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="504" y="138" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Cat</text>
+   <text x="963" y="153" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="41" y="165" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="910" y="258" fill="#ffffff" width="71" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="945" y="269" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Pump_Cat</text>
+   <text x="977" y="284" fill="#808080" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="910" y="296" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="129" y="367" fill="#ffff80" width="75" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="166" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sensor_Cat</text>
+   <image x="129" y="405" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+   <rect x="131" y="607" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="163" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sensor</text>
+   <image x="131" y="645" width="10" height="10" xlink:href="Arti2_svg_Files/svg_bitmap1.png"/>
+</svg>

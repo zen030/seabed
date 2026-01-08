@@ -1,0 +1,51 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Issues</title>
+</head>
+
+<body>
+  <h2>Data Issues</h2>
+
+  <h2>The Data Dependency Graph</h2>
+
+  <p>A key goal of the Activity model is to be able to understand the dependency relations among data. The Activity model does not represent data-to-data dependency directly, but this information can be derived from Activity data that <font style="font-style:italic;">is</font> recorded. Actively running applications read and write data items. Associations in the Activity model are used to record the data that is read by an application and the set of data that is written by the application. If you start with a record of the execution, for example, a velocity modeling program producing and consuming particular bits of data, the data inputs and outputs might be represented pictorially as follows:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_1579226821.gif" border="0" height="226" width="687" alt="images\ebx_1579226821.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>An arrow from a data item to the activity object means the data was input to the activity. An arrow from the activity to data means the data was created or updated by the activity. The resulting velocity grids are dependent on the input well markers, seismic data, and so on. If we subsequently used the velocity grids in the preparation of a 3D property model, the resulting property model would be dependent on the velocity grids, but also on the markers and seismic data. Here is the corresponding activity record:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_1322434091.gif" border="0" height="214" width="717" alt="images\ebx_1322434091.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>We can say then that data <font style="font-weight:bold; font-style:italic;">Y</font> depends directly on data <font style="font-weight:bold; font-style:italic;">X</font> if there is an activity record for which <font style="font-weight:bold; font-style:italic;">X</font> is an input and <font style="font-weight:bold; font-style:italic;">Y</font> is an output. Generally, data item <font style="font-weight:bold; font-style:italic;">Z</font> depends on data item <font style="font-weight:bold; font-style:italic;">X</font>, if <font style="font-weight:bold; font-style:italic;">Z</font> is in the <font style="font-style:italic;">transitive closure</font> of the direct dependency relation for <font style="font-weight:bold; font-style:italic;">X</font>.</p>
+
+  <p>Here is a composite representation of the dependency relations among the data described in the examples above.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_-175285567.gif" border="0" height="206" width="717" alt="images\ebx_-175285567.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>This is what is meant by a data dependency graph. It does not usually exist as an explicit structure, but it can be derived when needed. Here, an arrow from data item <font style="font-weight:bold; font-style:italic;">X</font> to data item <font style="font-weight:bold; font-style:italic;">Y</font> represents the fact that <font style="font-weight:bold; font-style:italic;">Y</font> is dependent on <font style="font-weight:bold; font-style:italic;">X</font>. We would like to be able to compute all of the successors of data item <font style="font-weight:bold; font-style:italic;">X</font> (everything that depends on <font style="font-weight:bold; font-style:italic;">X</font>), as well as the predecessors of <font style="font-weight:bold; font-style:italic;">X</font> (everything that <font style="font-weight:bold; font-style:italic;">X</font> depends on).</p>
+
+  <p>In the general case, data is typically changed in place, potentially many times, after it is created. This is the default behavior for databases and most repository implementations. Unfortunately, altering an intermediate piece of data (like the velocity grid in the example above) after it has been used in another computation, changes the dependency relation in complex ways. When this happens, data that was dependent on the originally computed value of the velocity grids may need to be recomputed. Such data is referred to as <font style="font-weight:bold;">stale</font>.</p>
+
+  <p>Issues of activity and data dependency tracking, in light of data that may be changed at any time, is the subject of the following topics.</p>
+</body>
+</html>

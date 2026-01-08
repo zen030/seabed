@@ -1,0 +1,964 @@
+<HTML>
+<HEAD><TITLE>Entity BASIC_CORE_ANALYSIS in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Basic_Core_Analysis</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Basic_Core_Analysis</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Basic core analysis is the most commonly performed analysis of a rock sample.  It is an activity normally carried out on  plugs or whole core segments. It typically generates a set of measurements that include porosity, permeability, fluid  saturation, and a lithologic description.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="rock_sample_analysis/WebHelp/index.htm">Rock_Sample_Analysis</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ROCK_SAMPLE_ID.html">Rock_Sample_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#BASIC_CORE_ANALYSIS_TYPE.html">Basic_Core_Analysis_Type</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ANALYSIS_ORDER_NUMBER.html">Analysis_Order_Number</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#LAB_NAME.html">Lab_Name</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ANALYST_LIST_TXT.html">Analyst_List_Txt</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#START_DATE.html">Start_Date</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_ANALYSIS.html">Rock_Sample_Analysis</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Activity_State">Activity_State</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The current state, or status, of the activity.  Activity state is a refinement of the lifecycle indicator  Existence_Kind.  For example, a drilling job whose Existence_Kind is "Actual" could have an activity state of "turning to  the right", "suspended due to weather", or "tool makeup or breakdown".  An activity whose Existence_Kind is "Required"  could have State values like "under investigation", "proposed" and "AFE approved".  Note:  The valid list of activity  states will vary from one kind of activity to another, so the values entered into this column are not validated via a  lookup table. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Activity_Template_Id">Activity_Template_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the activity template which activates or characterizes the Activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Ambient_Air_Temperature">Ambient_Air_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The ambient air temperature observed during the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Ambient_Air_Viscosity">Ambient_Air_Viscosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dynamic_Viscosity<BR>cP</TD>
+   <TD>
+The ambient air viscosity observed during the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Order_Number">Analysis_Order_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A number that identifies the order of the sample analysis for a particular sample.  I.e., if this is the 1st analysis  performed on the sample, the value should be 1.  If it is the 2nd analysis, the value should be 2, etc.  
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analyst_List_Txt">Analyst_List_Txt</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text used to specify the analyst or list of analysts who performed the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Basic_Core_Analysis_Type">Basic_Core_Analysis_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BASIC_CORE_ANALYSIS.html">R_Basic_Core_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the type of basic core analysis performed.  Examples are:  Basic Core Plug Analysis, Basic Full  Diameter Core Analysis, Basic Sidewall Core Analysis, etc..
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Vol_Analysis_Method">Bulk_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BULK_VOL_ANALYSIS_METH.html">R_Bulk_Vol_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The bulk volume analysis method utilized to determine the values for porosity.  Example methods include; Mercury  Displacement and Caliper Measurement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Confining_Temperature">Confining_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+A measurement that represents the value of the confining temperature under which the analysis was performed.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Density_Analysis_Method">Density_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DENSITY_ANALYSIS_METH.html">R_Density_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The analysis method utilized to determine the values for bulk density.  Example methods include: Comparison to Density  log and Balance Measurement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Digital_Format_Avail_Flag">Digital_Format_Avail_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Specifies whether or not the sample analysis is available in digital format.  "1" = sample analysis is available in  digital format.  "0" = sample analysis is not available in digital format.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Duration">Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The duration of the activity. For planned activities, this would be expected duration.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="External_Reference">External_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used by an external organization to reference this activity.  For example, if an external organization  is hired to perform this activity, this column could be used to store the work order or purchase order number that  organization uses to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Grain_Vol_Analysis_Method">Grain_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_VOL_ANALYSIS_METH.html">R_Grain_Vol_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The grain volume analysis method utilized to determine the values for matrix volume.  Example methods include:  Boyles  Law (double cell) and Disaggregated Sample Grain Density.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Internal_Reference">Internal_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used internally within the organization to reference this activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Jacketing_Material">Jacketing_Material</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_JACKETING_MATERIAL.html">R_Jacketing_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A value that represents the type of the jacketing material used to provide stability to the sample during analysis.  Examples include Hassler Sleeve, Rubber Sleeve, or Teflon Sleeve.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lab_Business_Associate_Id">Lab_Business_Associate_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The business associate ID of the lab who performed the sample analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lab_File_Number">Lab_File_Number</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The file number assigned to the analysis by the lab.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Lab_Name">Lab_Name</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the lab who performed the sample analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Analysis_Equipment_Id">Perm_Analysis_Equipment_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The piece of analysis equipment utilized to determine the values for permeability. Example values are:  High Pressure  Axial Flow Permeameter, Full-Diameter Radial Flow Permeameter and Probe Permeameter.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_Analysis_Fluid_Id">Perm_Analysis_Fluid_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the type of fluid used during permeability analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Analysis_Method">Perm_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PERM_ANALYSIS_METH.html">R_Perm_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The analysis method utilized to determine the values for permeability.  Example methods include Steady State and  Unsteady State.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_Confining_Stress">Perm_Confining_Stress</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The amount of confining stress, or load per unit area, inflicted on the rock sample during permeability analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Stress_Appl_Method">Perm_Stress_Appl_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html">R_Stress_Application_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of the stress application method applied to a sample during permeability analysis.   A stress application  method is used to apply confining stress to a sample during sample analysis.  Examples are:  isostatic stress, triaxial  stress, biaxial stress, or uniaxial strain.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pore_Vol_Analysis_Method">Pore_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PORE_VOL_ANALYSIS_METH.html">R_Pore_Vol_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The pore volume analysis method utilized to determine the values for porosity.  Example methods include; Boyles Law  (single cell) and Summation of Fluids.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Porosity_Analysis_Equipment_Id">Porosity_Analysis_Equipment_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The piece of analysis equipment utilized to determine the values for porosity.   Example values are Archimedes Mercury  Immersion Apparatus,  and Volumetric Mercury Displacement Pump.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Porosity_Analysis_Fluid_Id">Porosity_Analysis_Fluid_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the type of fluid used during porosity analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Porosity_Confining_Stress">Porosity_Confining_Stress</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The amount of confining stress, or load per unit area, inflicted on the rock sample during porosity analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Porosity_Stress_Appl_Method">Porosity_Stress_Appl_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html">R_Stress_Application_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The type of stress application method applied to a sample during porosity analysis.   A stress application method is  used to apply confining stress to a sample during sample analysis.  Examples are:  isostatic stress, triaxial stress,  biaxial stress, or uniaxial strain.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Prep_Solvent_Density">Prep_Solvent_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the solvent used during the analysis of the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Purpose">Purpose</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A description of purpose of the activity or its stage
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Restored_State_Reserv_Anal_Id">Restored_State_Reserv_Anal_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ANALYSIS.html">Reservoir_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A sequence-generated identifier that uniquely identifies the reservoir analysis containing the properties representing  the in situ reservoir conditions.  The fundamental objective of core analysis is to obtain data representative of in situ  reservoir rock properties. A reservoir analysis provides the in situ stress state as a target for approximating reservoir  stresses in laboratory.  Then Basic and SCAL measurements can be made to obtain values closer to expected in situ  reservoir permeabilities and porosities via a restored state analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Sample_Id">Rock_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The rock sample on which this analysis was performed.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_State_Desc">Sample_State_Desc</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Text used to describe a lab analysts interpretation of the state of a sample at the time of analysis.  For example,  whether the oil/salt has been extracted, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sat_Analysis_Equipment_Id">Sat_Analysis_Equipment_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The piece of analysis equipment utilized to determine the values of the fluid saturation. Example values are Stainless  Steel Retort and Dean Stark Tube.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sat_Analysis_Fluid_Density">Sat_Analysis_Fluid_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+A measurement that represents the value of the density of the fluid used in the saturation analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Saturation_Analysis_Fluid_Id">Saturation_Analysis_Fluid_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the type of fluid used during saturation analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Saturation_Analysis_Method">Saturation_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SATURATN_ANALYSIS_METH.html">R_Saturatn_Analysis_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The analysis method utilized to determine the values for fluid saturations.  Example methods include: Distillation  Extraction and High Temperature Retort.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sleeve_Durometer_Measure">Sleeve_Durometer_Measure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+A measurement that represents the value of the sleeve durometer (i.e., hardness of the sleeve) used during permeability  analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be expected start  date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Transient_Period">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code or name that indicates whether the activity is executed daily, monthly, on demand, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Triggering_Event_Id">Triggering_Event_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the event that triggered the start of this activity.  Events can trigger activities.  For example, an  explosion event could trigger a firefighting activity.  Note that this value should not conflict with, or be confused  with, the value in Activity_Status.Triggering_Event.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_ANALYSIS_RESULT_SET.html">Basic_Analysis_Result_Set</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html">Plug_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html#_COLUMNS_">Basic_Core_Analysis</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the basic core analysis.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS.html">SCAL_Analysis</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SCAL_ANALYSIS.html#_COLUMNS_">Basic_Core_Analysis</A></TD>
+   <TD>
+The basic core analysis that was performed on this sample while it was in the same state as during this SCAL analysis.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html#_COLUMNS_">Perm_Stress_Appl_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html">R_Stress_Application_Meth</A></TD>
+   <TD> 
+The type of the stress application method applied to a sample during permeability analysis.   A stress application method is used to apply confining stress to a sample during sample analysis.  Examples are:  isostatic stress, triaxial stress, biaxial stress, or uniaxial strain.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html#_COLUMNS_">Lab_Business_Associate</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BUSINESS_ASSOCIATE.html">Business_Associate</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html#_COLUMNS_">Porosity_Analysis_Equipment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD> 
+The piece of analysis equipment utilized to determine the values for porosity.   Example values are Archimedes Mercury Immersion Apparatus,  and Volumetric Mercury Displacement Pump.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PERM_ANALYSIS_METH.html#_COLUMNS_">Perm_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PERM_ANALYSIS_METH.html">R_Perm_Analysis_Meth</A></TD>
+   <TD> 
+The analysis method utilized to determine the values for permeability.  Example methods include Steady State and Unsteady State.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html#_COLUMNS_">Porosity_Stress_Appl_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_STRESS_APPLICATION_METH.html">R_Stress_Application_Meth</A></TD>
+   <TD> 
+The type of stress application method applied to a sample during porosity analysis.   A stress application method is used to apply confining stress to a sample during sample analysis.  Examples are:  isostatic stress, triaxial stress, biaxial stress, or uniaxial strain.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html#_COLUMNS_">Sat_Analysis_Equipment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD> 
+The piece of analysis equipment utilized to determine the values of the fluid saturation. Example values are Stainless Steel Retort and Dean Stark Tube.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html#_COLUMNS_">Saturation_Analysis_Fluid</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD> 
+The name of the type of fluid used during saturation analysis.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SATURATN_ANALYSIS_METH.html#_COLUMNS_">Saturation_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SATURATN_ANALYSIS_METH.html">R_Saturatn_Analysis_Meth</A></TD>
+   <TD> 
+The analysis method utilized to determine the values for fluid saturations.  Example methods include: Distillation Extraction and High Temperature Retort.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_BASIC_CORE_ANALYSIS.html#_COLUMNS_">Basic_Core_Analysis_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BASIC_CORE_ANALYSIS.html">R_Basic_Core_Analysis</A></TD>
+   <TD> 
+A value that represents the type of basic core analysis performed.  Examples are:  Basic Core Plug Analysis, Basic Full Diameter Core Analysis, Basic Sidewall Core Analysis, etc..
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_BULK_VOL_ANALYSIS_METH.html#_COLUMNS_">Bulk_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BULK_VOL_ANALYSIS_METH.html">R_Bulk_Vol_Analysis_Meth</A></TD>
+   <TD> 
+The bulk volume analysis method utilized to determine the values for porosity.  Example methods include; Mercury Displacement and Caliper Measurement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html#_COLUMNS_">Porosity_Analysis_Fluid</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD> 
+The name of the type of fluid used during porosity analysis.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html#_COLUMNS_">Perm_Analysis_Fluid</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_MATERIAL.html">Generic_Material</A></TD>
+   <TD> 
+The name of the type of fluid used during permeability analysis.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html#_COLUMNS_">Perm_Analysis_Equipment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_FACILITY.html">Generic_Facility</A></TD>
+   <TD> 
+The piece of analysis equipment utilized to determine the values for permeability. Example values are:  High Pressure Axial Flow Permeameter, Full-Diameter Radial Flow Permeameter and Probe Permeameter.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_JACKETING_MATERIAL.html#_COLUMNS_">Jacketing_Material</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_JACKETING_MATERIAL.html">R_Jacketing_Material</A></TD>
+   <TD> 
+A value that represents the type of the jacketing material used to provide stability to the sample during analysis. Examples include Hassler Sleeve, Rubber Sleeve, or Teflon Sleeve.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_VOL_ANALYSIS_METH.html#_COLUMNS_">Grain_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_GRAIN_VOL_ANALYSIS_METH.html">R_Grain_Vol_Analysis_Meth</A></TD>
+   <TD> 
+The grain volume analysis method utilized to determine the values for matrix volume.  Example methods include:  Boyles Law (double cell) and Disaggregated Sample Grain Density.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_DENSITY_ANALYSIS_METH.html#_COLUMNS_">Density_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_DENSITY_ANALYSIS_METH.html">R_Density_Analysis_Meth</A></TD>
+   <TD> 
+The analysis method utilized to determine the values for bulk density.  Example methods include: Comparison to Density log and Balance Measurement.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html#_COLUMNS_">Activity_Template</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_TEMPLATE.html">Activity_Template</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Fulfilled_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to Many</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html#_COLUMNS_">Triggering_Event</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html#_COLUMNS_">Transient_Period</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_TRANSIENT_PERIOD.html">R_Transient_Period</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html#_COLUMNS_">Super_Activity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY.html">Activity</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html#_COLUMNS_">Rock_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE.html">Rock_Sample</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ANALYSIS.html#_COLUMNS_">Restored_State_Reserv_Anal</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_RESERVOIR_ANALYSIS.html">Reservoir_Analysis</A></TD>
+   <TD> 
+_
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_PORE_VOL_ANALYSIS_METH.html#_COLUMNS_">Pore_Vol_Analysis_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PORE_VOL_ANALYSIS_METH.html">R_Pore_Vol_Analysis_Meth</A></TD>
+   <TD> 
+The pore volume analysis method utilized to determine the values for porosity.  Example methods include; Boyles Law (single cell) and Summation of Fluids.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

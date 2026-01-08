@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="267mm" xmlns="http://www.w3.org/2000/svg" height="153mm" version="1.1" viewBox="0 0 1010 581" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="864,227 864,86 768,86" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="782,82 768,86 782,90" stroke="#0000ff" stroke-width="1"/>
+   <text x="844" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="824" y="66" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="824" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Production_Entity</text>
+   <polyline fill="none" points="750,272 538,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="552,268 538,272 552,276" stroke="#0000ff" stroke-width="1"/>
+   <text x="732" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="612" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="612" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Factor_Group</text>
+   <polyline fill="none" points="275,296 275,460" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="271,446 275,460 279,446" stroke="#0000ff" stroke-width="1"/>
+   <text x="292" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="211" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="211" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Calc_Method_Code</text>
+   <polyline fill="none" points="386,296 386,460" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="382,446 386,460 390,446" stroke="#0000ff" stroke-width="1"/>
+   <text x="400" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="347" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="347" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Type</text>
+   <polyline fill="none" points="525,247 525,86 676,86" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="663,90 676,86 663,82" stroke="#0000ff" stroke-width="1"/>
+   <text x="510" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="625" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="625" y="112" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Production_Entity</text>
+   <polyline fill="none" points="262,272 132,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="146,268 132,272 146,276" stroke="#0000ff" stroke-width="1"/>
+   <text x="245" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="180" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="180" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Material_Type</text>
+   <polyline fill="none" points="280,247 280,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="284,77 280,63 276,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="263" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="297" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="297" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Flow_Direction_Code</text>
+   <polyline fill="none" points="526,296 526,460" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="522,446 526,460 530,446" stroke="#0000ff" stroke-width="1"/>
+   <text x="542" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="498" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="498" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Factor_Type</text>
+   <polyline fill="none" points="397,247 397,65" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="401,78 397,65 393,78" stroke="#0000ff" stroke-width="1"/>
+   <text x="384" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="444" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="444" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Material_Disposition_Code</text>
+   <rect x="676" y="57" fill="#ffffff" width="92" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="722" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Production_Entity</text>
+   <line x1="676" x2="768" y1="74" y2="74" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="248" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Production_Material</text>
+   <text x="73" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="15" x2="132" y1="278" y2="278" stroke="#0000ff" stroke-width="1"/>
+   <image x="15" y="286" width="10" height="10" xlink:href="Prod2_svg_Files/svg_bitmap1.png"/>
+   <rect x="262" y="247" fill="#ffffff" width="276" height="49" stroke="#0000ff" stroke-width="1"/>
+   <text x="400" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Factor_Group</text>
+   <line x1="262" x2="538" y1="264" y2="264" stroke="#0000ff" stroke-width="1"/>
+   <text x="266" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <text x="266" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <a target="_parent" xlink:href="Prod8.htm#1">
+      <rect x="750" y="227" fill="#ffffff" width="227" height="90" stroke="#0000ff" stroke-width="1"/>
+      <text x="863" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Allocation_Factor</text>
+      <line x1="750" x2="977" y1="244" y2="244" stroke="#0000ff" stroke-width="1"/>
+      <text x="755" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Allocation_Factor</text>
+      <text x="755" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Remarks</text>
+   </a>
+   <rect x="147" y="460" fill="#ffff80" width="138" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="216" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Allocation_Calc_Method</text>
+   <line x1="147" x2="285" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <rect x="343" y="460" fill="#ffff80" width="69" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="377" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Allocation</text>
+   <line x1="343" x2="412" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <rect x="847" y="476" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="923" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="851" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="851" y="514" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Production</text>
+   <text x="851" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 04 Allocations</text>
+   <text x="851" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="995" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="851" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="847" x2="995" y1="551" y2="551" stroke="#0000ff" stroke-width="1"/>
+   <line x1="847" x2="995" y1="536" y2="536" stroke="#0000ff" stroke-width="1"/>
+   <line x1="847" x2="995" y1="521" y2="521" stroke="#0000ff" stroke-width="1"/>
+   <line x1="847" x2="995" y1="506" y2="506" stroke="#0000ff" stroke-width="1"/>
+   <line x1="847" x2="995" y1="491" y2="491" stroke="#0000ff" stroke-width="1"/>
+   <rect x="232" y="15" fill="#ffff80" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="277" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Flow_Direction</text>
+   <text x="277" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="232" x2="323" y1="45" y2="45" stroke="#0000ff" stroke-width="1"/>
+   <image x="232" y="53" width="10" height="10" xlink:href="Prod2_svg_Files/svg_bitmap1.png"/>
+   <rect x="458" y="460" fill="#ffff80" width="104" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="510" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Allocation_Factor</text>
+   <line x1="458" x2="562" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <rect x="358" y="17" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="416" y="30" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_Material_Disposition</text>
+   <text x="416" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Reference)</text>
+   <line x1="358" x2="475" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <image x="358" y="55" width="10" height="10" xlink:href="Prod2_svg_Files/svg_bitmap1.png"/>
+</svg>

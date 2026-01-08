@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Checkshot Survey</title>
+</head>
+
+<body>
+  <h2>Checkshot Survey</h2>
+
+  <p>The Checkshot_Survey table is used to store header type information about the entire survey. Since the raw information as well as the corrected information was included in the file two Checkshot_Surveys entries have been created. The raw information is stored in the first entry with Id 200525 and the information relating to the processed survey is stored in the second entry.</p>
+
+  <p>The foreign key to the Borehole in which the checkshot survey was shot is stored in Borehole_Id for both surveys. The Corrected_Time_Flag is set to �N� for the raw survey and �Y� for the processed survey.</p>
+
+  <p>The property of the depth measurements in the Time_Depth_Pair table is denoted by setting Depth_Property. According to the information given about the file raw information was recorded in measured depth and processing was performed to vertical depths relative to MSL, Measured_Depth is stored for this attribute in the first entry and Subsea_Vertical_Depth for this attribute in the second entry.</p>
+
+  <p>Depth_Vertical_Reference is a foreign key to the coordinate system in which the checkshot depths are measured, which has a vertical reference. In the case of the raw survey the coordinate system referenced is working coordinate system for the borehole that has a vertical reference at the casing flange. Since the raw checkshot depth datum is the KB which is defined and one meter above the casing flange 1 is entered in Depth_Elevation. Similarly the Depth_Vertical_Reference for the second entry containing the information on the processed survey is set to the key to a coordinate system defined for the borehole, but which has a vertical reference of CF which is 3.5 meters above MSL, so �3.5 is stored in Datum_Elevation for the second entry.</p>
+
+  <p>Since the processed survey contains the vertical depths and travel times it is the one which would be more preferred to use for time depth information so �N� is stored in this column for the first entry and �Y� is entered for the processed survey in the second row.</p>
+
+  <p>.A foreign key to the raw survey, Raw_Checkshot_Survey_Id, is entered in the second checkshot.</p>
+
+  <p style="margin-top:0;margin-bottom:0">Synthetic_Point_Depth and Synthetic_Point_Velocity are used to define a surface layer so that a more accurate velocity can be determined for the layer below the surface layer. Since the water depth has been given as 128 meters we may enter this the Synthetic_Point_Depth and enter a water velocity of 1500 meters/second as the Synthetic_Point_Depth.&nbsp;</p>
+
+  <p>The Time_Property is set to One_Way_Time since this is what is given in the file.</p>
+
+  <p>Similarly to the Depth_Vertical_Reference, Time_Vertical_Reference contains the foreign key to the working coordinate system for the borehole.</p>
+
+  <p>The work order number from the file is stored in the Work_Order_Number column.</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="552" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.70%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Id</font></p>
+      </td>
+
+      <td width="8.70%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Borehole_ID</font></p>
+      </td>
+
+      <td width="4.35%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Corrected_Time_Flag</font></p>
+      </td>
+
+      <td width="4.83%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h5><font style="font-size:9pt; font-weight:bold; font-variant:small-caps;">Datum_Elevation</font></h5>
+      </td>
+
+      <td width="10.87%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Depth_Property</font></p>
+      </td>
+
+      <td width="8.70%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Depth_Vertical_Reference_Id</font></p>
+      </td>
+
+      <td width="6.58%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h5><font style="font-size:9pt; font-weight:bold; font-variant:small-caps;">Preferred_Flag</font></h5>
+      </td>
+
+      <td width="10.81%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Raw_Checkshot_Survey_Id</font></p>
+      </td>
+
+      <td width="6.04%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h5><font style="font-size:9pt; font-weight:bold; font-variant:small-caps;">Synthetic_Point_Depth</font></h5>
+      </td>
+
+      <td width="6.52%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h5><font style="font-size:9pt; font-weight:bold; font-variant:small-caps;">Synthetic_Point_Velocity</font></h5>
+      </td>
+
+      <td width="6.52%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <h5><font style="font-size:9pt; font-weight:bold; font-variant:small-caps;">Time_Property</font></h5>
+      </td>
+
+      <td width="8.70%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Time_Vertical_Reference_Id</font></p>
+      </td>
+
+      <td width="8.70%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Work_Order_Number</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">104004</p>
+      </td>
+
+      <td width="4.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">N</p>
+      </td>
+
+      <td width="4.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">0</p>
+      </td>
+
+      <td width="10.87%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">&nbsp;</p>
+
+        <p>Measured_Depth</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">103806</p>
+      </td>
+
+      <td width="6.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">N</p>
+      </td>
+
+      <td width="10.81%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="6.04%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="6.52%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="6.52%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">One_Way_Time</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">103806</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">112233</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">104004</p>
+      </td>
+
+      <td width="4.35%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">Y</p>
+      </td>
+
+      <td width="4.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">-3.5</p>
+      </td>
+
+      <td width="10.87%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Subsea_Vertical_Depth</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">103805</p>
+      </td>
+
+      <td width="6.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">Y</p>
+      </td>
+
+      <td width="10.81%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="6.04%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">128</p>
+      </td>
+
+      <td width="6.52%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1500</p>
+      </td>
+
+      <td width="6.52%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">One_Way_Time</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">103805</p>
+      </td>
+
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">112233</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

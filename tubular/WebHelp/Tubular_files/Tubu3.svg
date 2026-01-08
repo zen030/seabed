@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="198mm" xmlns="http://www.w3.org/2000/svg" height="158mm" version="1.1" viewBox="0 0 749 600" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="295,402 235,402 235,438 176,438" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="176,438 189,431 189,444" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="335,241 176,241" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="176,241 189,234 189,247" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="399,243 593,243" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="579,247 593,243 579,239" stroke="#0000ff" stroke-width="1"/>
+   <text x="414" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="553" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="553" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_Spec</text>
+   <polyline fill="none" points="352,88 352,70 176,70" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="176,70 189,64 189,77" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="412,111 593,111" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="579,115 593,111 579,107" stroke="#0000ff" stroke-width="1"/>
+   <text x="440" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="529" y="126" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="529" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_Accessory_Type</text>
+   <rect x="295" y="344" fill="#ffffff" width="143" height="138" stroke="#0000ff" stroke-width="1"/>
+   <text x="366" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Slotted_Liner</text>
+   <line x1="295" x2="438" y1="361" y2="361" stroke="#0000ff" stroke-width="1"/>
+   <text x="300" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="314" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Free_Bottom_Length</text>
+   <text x="314" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Free_Top_Length</text>
+   <text x="314" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Open_Area_Percentage</text>
+   <text x="314" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Screen_Gauge</text>
+   <text x="314" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slot_Description</text>
+   <text x="314" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slot_Length</text>
+   <text x="314" y="449" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slot_Spacing_Interval</text>
+   <text x="314" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slot_Width</text>
+   <text x="314" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slots_Row_Count</text>
+   <rect x="335" y="219" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="367" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing</text>
+   <line x1="335" x2="399" y1="236" y2="236" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="15" fill="#ffffff" width="161" height="491" stroke="#0000ff" stroke-width="1"/>
+   <text x="95" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tubular</text>
+   <text x="172" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="176" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Absolute_Roughness</text>
+   <text x="34" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Axial_Stiffness</text>
+   <text x="34" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bend_Stiffness</text>
+   <text x="34" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Burst_Pressure</text>
+   <text x="34" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coating_Desc</text>
+   <text x="34" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Collapse_Pressure</text>
+   <text x="34" y="135" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Compressive_Strength</text>
+   <text x="34" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Displacement_Volume</text>
+   <text x="34" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drift_Diameter</text>
+   <text x="34" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fatigue_Endurance_Limit</text>
+   <text x="34" y="187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fishneck_Inside_Diameter</text>
+   <text x="34" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fishneck_Length</text>
+   <text x="34" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fishneck_Outside_Diameter</text>
+   <text x="34" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Heavyweight_Flag</text>
+   <text x="34" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydraulic_Diameter</text>
+   <text x="34" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrostatic_Test_Pressure</text>
+   <text x="34" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inside_Diameter</text>
+   <text x="34" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Joint_Count</text>
+   <text x="34" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="34" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Linear_Weight</text>
+   <text x="34" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Dog_Leg_Severity</text>
+   <text x="34" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Make_Up_Torque</text>
+   <text x="34" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Outside_Diameter</text>
+   <text x="34" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Make_Up_Torque</text>
+   <text x="34" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Non_Magnetic_Flag</text>
+   <text x="34" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outside_Diameter</text>
+   <text x="34" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Steel_Grade</text>
+   <text x="34" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tensile_Strength</text>
+   <text x="34" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thread_Lock_Flag</text>
+   <text x="34" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Torsional_Stiffness</text>
+   <text x="34" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Torsional_Strength</text>
+   <text x="34" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Used_Class</text>
+   <text x="34" y="473" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">VME_Rating</text>
+   <text x="34" y="486" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Wall_Thickness</text>
+   <text x="34" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="593" y="215" fill="#ffff80" width="139" height="56" stroke="#0000ff" stroke-width="1"/>
+   <text x="662" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Casing_Cat</text>
+   <line x1="593" x2="732" y1="232" y2="232" stroke="#0000ff" stroke-width="1"/>
+   <text x="597" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="597" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="611" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Body_Yield_Strength</text>
+   <text x="611" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Joint_Strength</text>
+   <rect x="586" y="495" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="662" y="503" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="590" y="518" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="590" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Tubular</text>
+   <text x="590" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 04 Casing</text>
+   <text x="590" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="734" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="590" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="586" x2="734" y1="570" y2="570" stroke="#0000ff" stroke-width="1"/>
+   <line x1="586" x2="734" y1="555" y2="555" stroke="#0000ff" stroke-width="1"/>
+   <line x1="586" x2="734" y1="540" y2="540" stroke="#0000ff" stroke-width="1"/>
+   <line x1="586" x2="734" y1="525" y2="525" stroke="#0000ff" stroke-width="1"/>
+   <line x1="586" x2="734" y1="510" y2="510" stroke="#0000ff" stroke-width="1"/>
+   <rect x="321" y="88" fill="#ffffff" width="91" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="366" y="99" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_Accessory</text>
+   <line x1="321" x2="412" y1="105" y2="105" stroke="#0000ff" stroke-width="1"/>
+   <rect x="593" y="84" fill="#ffff80" width="124" height="50" stroke="#0000ff" stroke-width="1"/>
+   <text x="655" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Casing_Accessory</text>
+   <line x1="593" x2="717" y1="101" y2="101" stroke="#0000ff" stroke-width="1"/>
+</svg>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="229mm" xmlns="http://www.w3.org/2000/svg" height="179mm" version="1.1" viewBox="0 0 869 678" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="150,513 150,615" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="146,601 150,615 154,601" stroke="#0000ff" stroke-width="1"/>
+   <text x="162" y="527" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="83" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="83" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellhead_Comp_Category</text>
+   <polyline fill="none" points="757,417 757,346" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="757,346 764,360 751,360" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="443,205 443,117" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="443,117 450,130 437,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="587,206 587,117" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="587,117 594,130 580,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="310,206 310,117" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="310,117 316,130 303,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="765,193 765,117" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="765,117 772,130 758,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="146,206 146,117" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="146,117 152,130 139,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="67" y="206" fill="#ffffff" width="166" height="307" stroke="#0000ff" stroke-width="1"/>
+   <text x="150" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellhead_Component</text>
+   <line x1="67" x2="233" y1="223" y2="223" stroke="#0000ff" stroke-width="1"/>
+   <text x="71" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Product_Spec_Level</text>
+   <text x="71" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Temperature_Class</text>
+   <text x="71" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Side_API_Ring_Number</text>
+   <text x="71" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Side_Connection_Type</text>
+   <text x="71" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Side_Nominal_Size</text>
+   <text x="71" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Side_Rated_Pressure</text>
+   <text x="71" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Height</text>
+   <text x="71" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Maximum_Load_Capacity</text>
+   <text x="71" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outlet_Count</text>
+   <text x="71" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outlet_Nominal_Size</text>
+   <text x="71" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outlet_Rated_Pressure</text>
+   <text x="71" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Outlet_Type</text>
+   <text x="71" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Packoff_Rated_Pressure</text>
+   <text x="71" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Packoff_Size</text>
+   <text x="71" y="415" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Packoff_Type</text>
+   <text x="71" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="71" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Side_API_Ring_Number</text>
+   <text x="71" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Side_Connection_Type</text>
+   <text x="71" y="467" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Side_Nominal_Size</text>
+   <text x="71" y="480" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Side_Rated_Pressure</text>
+   <text x="71" y="493" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertical_Bore_Diameter</text>
+   <text x="71" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="86" y="615" fill="#ffff80" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="149" y="626" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Wellhead_Component</text>
+   <line x1="86" x2="213" y1="632" y2="632" stroke="#0000ff" stroke-width="1"/>
+   <rect x="523" y="206" fill="#ffffff" width="130" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="588" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Choke_Manifold</text>
+   <line x1="523" x2="653" y1="223" y2="223" stroke="#0000ff" stroke-width="1"/>
+   <text x="527" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Product_Spec_Level</text>
+   <text x="527" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">API_Temperature_Class</text>
+   <text x="527" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="527" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <text x="527" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remote_Console_Type</text>
+   <text x="527" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="527" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valve_Pattern_Desc</text>
+   <rect x="384" y="205" fill="#ffffff" width="126" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="447" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Choke</text>
+   <line x1="384" x2="510" y1="222" y2="222" stroke="#0000ff" stroke-width="1"/>
+   <text x="389" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="389" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Orifice_Size</text>
+   <text x="389" y="258" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <text x="389" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="254" y="206" fill="#ffffff" width="102" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">High_Pressure_Line</text>
+   <line x1="254" x2="356" y1="223" y2="223" stroke="#0000ff" stroke-width="1"/>
+   <text x="259" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="259" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="259" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <text x="259" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="691" y="193" fill="#ffffff" width="132" height="153" stroke="#0000ff" stroke-width="1"/>
+   <text x="757" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Valve</text>
+   <text x="819" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="691" x2="823" y1="225" y2="225" stroke="#0000ff" stroke-width="1"/>
+   <text x="696" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">ANSI_Rated_Pressure</text>
+   <text x="696" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actuation_Type</text>
+   <text x="696" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Aperture_Area</text>
+   <text x="696" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="696" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Differential_Pressure</text>
+   <text x="696" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Rated_Temperature</text>
+   <text x="696" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Rated_Temperature</text>
+   <text x="696" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Nominal_Size</text>
+   <text x="696" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <rect x="718" y="417" fill="#ffffff" width="78" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="757" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Valve</text>
+   <line x1="718" x2="796" y1="434" y2="434" stroke="#0000ff" stroke-width="1"/>
+   <text x="723" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="723" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="653" y="570" rx="11" ry="11" fill="#ffffff" width="201" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="755" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="657" y="593" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="657" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: WS_Surface_Facility</text>
+   <text x="657" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Wellhead &amp; Choke Manifold</text>
+   <text x="657" y="638" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="854" y="638" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="657" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="653" x2="854" y1="645" y2="645" stroke="#0000ff" stroke-width="1"/>
+   <line x1="653" x2="854" y1="630" y2="630" stroke="#0000ff" stroke-width="1"/>
+   <line x1="653" x2="854" y1="615" y2="615" stroke="#0000ff" stroke-width="1"/>
+   <line x1="653" x2="854" y1="600" y2="600" stroke="#0000ff" stroke-width="1"/>
+   <line x1="653" x2="854" y1="585" y2="585" stroke="#0000ff" stroke-width="1"/>
+   <rect x="55" y="15" fill="#ffffff" width="780" height="102" stroke="#0000ff" stroke-width="1"/>
+   <text x="445" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="831" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="55" x2="835" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="60" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="60" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="60" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="60" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="60" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="60" y="122" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Material_Type</text>
+   <image x="55" y="107" width="10" height="10" xlink:href="WS_S1_svg_Files/svg_bitmap1.png"/>
+</svg>

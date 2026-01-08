@@ -1,0 +1,573 @@
+<HTML>
+<HEAD><TITLE>Entity SEISMIC_SURVEY_3D_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Seismic_Survey_3D_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Seismic_Survey_3D_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Seismic Survey 3D DOV.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Application_Project_Id">Application_Project_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Application Project.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Application_Project_Name">Application_Project_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of a collection of exploration and production data stored in a database and managed by a software application.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Area_Id">Area_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the Area.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bin_Node_Inc_On_I_Axis">Bin_Node_Inc_On_I_Axis</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The difference between adjacent annotations on the I Axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bin_Node_Inc_On_J_Axis">Bin_Node_Inc_On_J_Axis</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The difference between adjacent annotations on the J Axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Cube_Lattice_Id">Cube_Lattice_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CUBE_LATTICE.html">Cube_Lattice</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Cube Lattice.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_I_Coordinate_Line">First_I_Coordinate_Line</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value of the I axis annotation at the first corner point where I and J coordinates are 0.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="First_J_Coordinate_Line">First_J_Coordinate_Line</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value of the J axis annotation at the first corner point where I an J coordinates are 0.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="I_Axis_Description">I_Axis_Description</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name commonly used with I Axis. It is the same as I_Alternate_Description in bin definition of SEGY .
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="I_Coordinate_Line_Count">I_Coordinate_Line_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Total number of lines along I coordinate axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="J_Axis_Description">J_Axis_Description</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name commonly used with J_Axis. It is the same as J_Alternate_Description in bin definition of SEGY
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="J_Coordinate_Line_Count">J_Coordinate_Line_Count</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Total number of lines along J coordinate axis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Last_I_Coordinate_Line">Last_I_Coordinate_Line</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value of the I axis annotation at the last corner point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Last_J_Coordinate_Line">Last_J_Coordinate_Line</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The value of the J axis annotation at the last corner point.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="License_Holder_Id">License_Holder_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the License Holder Company.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="License_Holder_Name">License_Holder_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the owner (i.e., the license holder) of the survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Business_Associate, or project source that originally provided this entity, e.g. "IHS-EnergyData" or "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Project_Datastore_Id">Project_Datastore_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html">Project_Datastore</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Project Datastore.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Project_Datastore_Name">Project_Datastore_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of a database of the seismic data belonging to the interpretation project.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Binary spatial representation of the area.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Area_Name">Survey_Area_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Area where the survey has been conducted. Examples: "Gulf of MEXICO", "North Sea" , "Western Australia" etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Boundary_Id">Survey_Boundary_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_BOUNDARY.html">Survey_Boundary</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Survey Boundary.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_CRS">Survey_CRS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: The projected or geographic CRS code of the Coordinate System for this survey
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_CRS_Id">Survey_CRS_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Unique identifier for the coordinate system
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_CRS_Name">Survey_CRS_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The spelled-out name for the projected or geographic CRS code of the Coordinate System for this survey
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Name">Survey_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Survey Name
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Project_Name">Survey_Project_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Project name given for the seismic survey at the time of acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Prospect_Name">Survey_Prospect_Name</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Prospect name for the survey. This further identifies the survey region.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Source">Survey_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_Unique_Locator">Survey_Unique_Locator</A></TD>
+   <TD><A Name="FILE_NAME_STR">FILE_NAME_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique identifier to locate interpretation application project 3D survey.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Survey_CRS</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+Unique identifier for the coordinate system
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CUBE_LATTICE.html#_COLUMNS_">Cube_Lattice</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CUBE_LATTICE.html">Cube_Lattice</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Cube Lattice.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_BOUNDARY.html#_COLUMNS_">Survey_Boundary</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_BOUNDARY.html">Survey_Boundary</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Survey Boundary.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html#_COLUMNS_">Application_Project</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_APPLICATION_PROJECT.html">Application_Project</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Application Project.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html#_COLUMNS_">License_Holder</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the License Holder Company.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html#_COLUMNS_">Project_Datastore</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PROJECT_DATASTORE.html">Project_Datastore</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Project Datastore.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html#_COLUMNS_">Area</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_AREA.html">Area</A></TD>
+   <TD> 
+Unique identifier for the Area.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Seismic_Survey_3D_DOV(ID, SURVEY_NAME, SURVEY_AREA_NAME, SURVEY_SOURCE, ORIGINAL_SOURCE, SURVEY_CRS_ID, SURVEY_CRS, SURVEY_CRS_NAME, SURVEY_PROJECT_NAME, SURVEY_PROSPECT_NAME, SURVEY_UNIQUE_LOCATOR, LICENSE_HOLDER_NAME, PROJECT_DATASTORE_NAME, APPLICATION_PROJECT_NAME, FIRST_I_COORDINATE_LINE, LAST_I_COORDINATE_LINE, FIRST_J_COORDINATE_LINE, LAST_J_COORDINATE_LINE, BIN_NODE_INC_ON_I_AXIS, BIN_NODE_INC_ON_J_AXIS, I_COORDINATE_LINE_COUNT, J_COORDINATE_LINE_COUNT, I_AXIS_DESCRIPTION, J_AXIS_DESCRIPTION, REMARKS, SHAPE, INSERT_DATE, INSERT_USER, CUBE_LATTICE_ID, SURVEY_BOUNDARY_ID, AREA_ID, LICENSE_HOLDER_ID, PROJECT_DATASTORE_ID, APPLICATION_PROJECT_ID) AS select  s3.id                                                   Id,
+        s3.name                                                 Survey_Name,
+        s3.survey_area_name                                     Survey_Area_Name,
+        s3.source                                               Survey_Source,
+   
+     s3.original_source                                      Original_Source,
+        s3.Survey_CRS_Id                                        Survey_CRS_Id,
+        cs.crs                                                  Survey_CRS,
+        crs.Name                                                Survey_CRS_Name,
+        s3.Survey_Project_Name                                  Survey_Project_Name,
+        s3.Survey_Prospect_Name                                 Survey_Prospect_Name,
+        s3.Survey_Unique_Locator                                Survey_Unique_Locator,
+        co.Name                                                 License_Holder_Name,
+        pds.Name                                                Project_Datastore_Name,
+        ap.Name                                                 Application_Project_Name,
+        cl.i_annotation_at_0_0                                  First_I_Coordinate_Line,
+        cl.i_annotation_at_0_0 +
+                (cl.i_count - 1) * 
+cl.i_annotation_increment    Last_I_Coordinate_Line,
+        cl.j_annotation_at_0_0                                  First_J_Coordinate_Line,
+        cl.j_annotation_at_0_0 +
+                (cl.j_count - 1) * cl.j_annotation_increment    Last_J_Coordinate_Line,
+        cl.i_annotation_increment                               Bin_Node_Inc_On_I_Axis,
+        cl.j_annotation_increment                               Bin_Node_Inc_On_J_Axis,
+        cl.i_count                                              I_Coordinate_Line_Count,
+        cl.j_count                                              J_Coordinate_Line_Count,
+        cl.i_axis_description                                   I_Axis_Description,
+        cl.j_axis_description                                   J_Axis_Description,
+        s3.Remarks                                              Remarks,
+        area.shape                                              Shape,
+        s3.insert_date                                          
+Insert_Date,
+        s3.insert_user                                          Insert_User,
+        cl.id                                                   Cube_Lattice_Id,
+        sb.id                                                   Survey_Boundary_Id,
+        area.id                                                 Area_Id,
+        co.Id                                                   License_Holder_Id,
+        pds.Id                                                  Project_Datastore_Id,
+        ap.Id                                                   Application_Project_Id
+from Survey_3D               s3,
+     Cube_Lattice            cl,
+     Company                 co,
+     Application_Project     ap,
+     Project_Datastore       pds,
+     Coordinate_System       cs,
+     R_Coordinate_Ref_System crs,
+     Survey_Boundary         sb,
+     Area                    area
+where s3.License_Holder_Id = co.id (+)
+  and s3.survey_crs_id = cs.id(+)
+  and cs.crs = crs.code (+)
+  and s3.id = 
+cl.survey_3d_id(+)
+  and s3.id = sb.survey_3d_id(+)
+  and sb.polygon_geometry_id = area.id(+)
+  and s3.Application_Project_Id = ap.Id(+)
+  and ap.Project_Datastore_Id = pds.Id (+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Land_Description</title>
+</head>
+
+<body>
+  <h2>Land_Description</h2>
+
+  <p>Id is automatically populated. Land_Description_Type is a foreign key reference to R_Land_Description, a view that contains the permissible types of land descriptions. Name should store a meaningful value that uniquely identifies Joe�s ranch property. Bounding_Area_Id is a foreign key to Area. Area is a view in the Spatial model that is used to define the boundaries of a particular geographical area. It is assumed in this example that the Area record has already been created and that its primary key value is 105622. For instructions on how to populate the Area view or use the spatial model, refer to the spatial model data loading guidelines.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="536" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="24.85%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="25.05%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Land_Description_Type</font></p>
+      </td>
+
+      <td width="25.05%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Name</font></p>
+      </td>
+
+      <td width="25.05%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Bounding_Area_<br>
+        Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="24.85%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107902</font></p>
+      </td>
+
+      <td width="25.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Land Agreement</font></p>
+      </td>
+
+      <td width="25.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Joe's Ranch</font></p>
+      </td>
+
+      <td width="25.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">105622</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, create a Land_Agreement record to store the details about the contractual agreement.</p>
+</body>
+</html>

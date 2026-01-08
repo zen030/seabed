@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="220mm" xmlns="http://www.w3.org/2000/svg" height="197mm" version="1.1" viewBox="0 0 833 748" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="383,324 165,324" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="178,320 165,324 178,328" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="234" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="234" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <polyline fill="none" points="93,583 93,420" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="97,433 93,420 89,433" stroke="#0000ff" stroke-width="1"/>
+   <text x="81" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="140" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="140" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <polyline fill="none" points="552,324 673,324" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="659,328 673,324 659,320" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="632" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="632" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <polyline fill="none" points="93,228 93,128" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="97,141 93,128 89,141" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="125" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="125" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Job</text>
+   <rect x="673" y="262" fill="#ffffff" width="145" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="745" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <line x1="673" x2="818" y1="279" y2="279" stroke="#0000ff" stroke-width="1"/>
+   <text x="677" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="677" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="691" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_LOT_Pressure</text>
+   <text x="691" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Expected_LOT_Pressure</text>
+   <text x="691" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Density</text>
+   <text x="691" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Type</text>
+   <text x="691" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_MD</text>
+   <text x="691" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_TVD</text>
+   <text x="691" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fracture_Flag</text>
+   <text x="691" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fracture_Gradient</text>
+   <image x="673" y="377" width="10" height="10" xlink:href="Ceme2_svg_Files/svg_bitmap1.png"/>
+   <rect x="20" y="583" fill="#ffffff" width="147" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="93" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Bond_Log</text>
+   <line x1="20" x2="167" y1="600" y2="600" stroke="#0000ff" stroke-width="1"/>
+   <text x="25" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="25" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="39" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CBL_Pressure</text>
+   <text x="39" y="623" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CBL_Quality_Description</text>
+   <rect x="15" y="16" fill="#ffffff" width="157" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="93" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing</text>
+   <line x1="15" x2="172" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coiled_Tubing_Used_Flag</text>
+   <text x="34" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Foam_Job_Flag</text>
+   <text x="34" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Return_Description</text>
+   <text x="34" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tag_Method</text>
+   <text x="34" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tagged_Date</text>
+   <text x="34" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tagged_MD</text>
+   <text x="34" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WOC_Time</text>
+   <rect x="383" y="164" fill="#ffffff" width="169" height="320" stroke="#0000ff" stroke-width="1"/>
+   <text x="467" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Evaluation</text>
+   <line x1="383" x2="552" y1="181" y2="181" stroke="#0000ff" stroke-width="1"/>
+   <text x="387" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="387" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="401" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BHT_Run_Flag</text>
+   <text x="401" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CBL_Run_Flag</text>
+   <text x="401" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CET_Quality_Description</text>
+   <text x="401" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CET_Run_Flag</text>
+   <text x="401" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Test_Duration</text>
+   <text x="401" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Casing_Test_Pressure</text>
+   <text x="401" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cement_Drilled_Out_Flag</text>
+   <text x="401" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cement_Top_Sufficient_Flag</text>
+   <text x="401" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Collar_Shoe_Cement_Flag</text>
+   <text x="401" y="308" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Evaluation_Method_Desc</text>
+   <text x="401" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Job_Quality</text>
+   <text x="401" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Neg_Test_Tool_Flag</text>
+   <text x="401" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Negative_Test_MWE</text>
+   <text x="401" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Overlap_Length</text>
+   <text x="401" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Pos_Test_Tool_Flag</text>
+   <text x="401" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Positive_Test_MWE</text>
+   <text x="401" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Tool_Cement_Flag</text>
+   <text x="401" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liner_Waiting_Time</text>
+   <text x="401" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Time</text>
+   <text x="401" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remedy_Required_Flag</text>
+   <text x="401" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shoe_Pressure</text>
+   <text x="401" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Slack_Off_Weight</text>
+   <text x="401" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Test_Wait_Time</text>
+   <rect x="601" y="643" rx="11" ry="11" fill="#ffffff" width="180" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="693" y="651" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="605" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="605" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Cementing</text>
+   <text x="605" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 03 Cement Job Evaluation</text>
+   <text x="605" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="781" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="605" y="726" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="601" x2="781" y1="718" y2="718" stroke="#0000ff" stroke-width="1"/>
+   <line x1="601" x2="781" y1="703" y2="703" stroke="#0000ff" stroke-width="1"/>
+   <line x1="601" x2="781" y1="688" y2="688" stroke="#0000ff" stroke-width="1"/>
+   <line x1="601" x2="781" y1="673" y2="673" stroke="#0000ff" stroke-width="1"/>
+   <line x1="601" x2="781" y1="658" y2="658" stroke="#0000ff" stroke-width="1"/>
+   <rect x="22" y="228" fill="#ffffff" width="143" height="192" stroke="#0000ff" stroke-width="1"/>
+   <text x="93" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <text x="161" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="22" x2="165" y1="260" y2="260" stroke="#0000ff" stroke-width="1"/>
+   <text x="27" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="400" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="27" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="41" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BH_Circ_Temperature</text>
+   <text x="41" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BH_Static_Temperature</text>
+   <text x="41" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Casing_Pressure</text>
+   <text x="41" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Tubing_Pressure</text>
+   <text x="41" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Casing_Pressure</text>
+   <text x="41" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Tubing_Pressure</text>
+   <text x="41" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Flag</text>
+   <text x="41" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Length</text>
+   <text x="41" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Size</text>
+   <text x="41" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tail_Pipe_Type</text>
+   <text x="41" y="400" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth_Method</text>
+   <text x="41" y="413" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Cement_Volume</text>
+</svg>

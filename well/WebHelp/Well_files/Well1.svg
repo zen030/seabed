@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="194mm" xmlns="http://www.w3.org/2000/svg" height="151mm" version="1.1" viewBox="0 0 735 573" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <path d="M474,112 L509,112 A8,8 0 0,0 517,104 L517,55 A8,8 0 0,0 509,47 L472,47 A8,8 0 0,0 464,55 L464,78" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="460,65 464,78 468,65" stroke="#0000ff" stroke-width="1"/>
+   <text x="489" y="101" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="458" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="458" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tie_In_Borehole</text>
+   <polyline fill="none" points="349,178 187,178" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="200,174 187,178 200,182" stroke="#0000ff" stroke-width="1"/>
+   <text x="332" y="192" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="227" y="157" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="227" y="167" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Legal_Survey</text>
+   <polyline fill="none" points="349,260 187,260" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="200,256 187,260 200,264" stroke="#0000ff" stroke-width="1"/>
+   <text x="329" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="238" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="238" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Preferred_Survey</text>
+   <path d="M187,97 L218,97 A8,8 0 0,0 226,89 L226,54 A8,8 0 0,0 218,46 L179,46 A8,8 0 0,0 171,54 L171,76" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="167,62 171,76 175,62" stroke="#0000ff" stroke-width="1"/>
+   <text x="200" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="173" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="173" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Survey</text>
+   <polyline fill="none" points="187,341 349,341" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="336,345 349,341 336,337" stroke="#0000ff" stroke-width="1"/>
+   <text x="211" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="319" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="319" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <rect x="349" y="78" fill="#ffffff" width="125" height="307" stroke="#0000ff" stroke-width="1"/>
+   <text x="411" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="349" x2="474" y1="95" y2="95" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="354" y="118" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="354" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="354" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="354" y="157" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="354" y="170" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="354" y="183" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="354" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="354" y="209" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="354" y="222" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="354" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="354" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="354" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="354" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="354" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="354" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="354" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="354" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="354" y="339" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="354" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="354" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="354" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <rect x="15" y="76" fill="#ffffff" width="172" height="313" stroke="#0000ff" stroke-width="1"/>
+   <text x="101" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey</text>
+   <line x1="15" x2="187" y1="93" y2="93" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Declination_Correction</text>
+   <text x="20" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Error_Model_Method</text>
+   <text x="20" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Maximum_Inclination</text>
+   <text x="20" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mercury_Method_Tool_Length</text>
+   <text x="20" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Preferred_Flag</text>
+   <text x="20" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Processed_Date</text>
+   <text x="20" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Survey_Date</text>
+   <text x="20" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Survey_Quality</text>
+   <image x="15" y="379" width="10" height="10" xlink:href="Well1_svg_Files/svg_bitmap1.png"/>
+   <rect x="558" y="468" rx="11" ry="11" fill="#ffffff" width="162" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="641" y="476" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="562" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="562" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Well</text>
+   <text x="562" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Borehole Trajectory</text>
+   <text x="562" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="720" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="562" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="558" x2="720" y1="543" y2="543" stroke="#0000ff" stroke-width="1"/>
+   <line x1="558" x2="720" y1="528" y2="528" stroke="#0000ff" stroke-width="1"/>
+   <line x1="558" x2="720" y1="513" y2="513" stroke="#0000ff" stroke-width="1"/>
+   <line x1="558" x2="720" y1="498" y2="498" stroke="#0000ff" stroke-width="1"/>
+   <line x1="558" x2="720" y1="483" y2="483" stroke="#0000ff" stroke-width="1"/>
+</svg>

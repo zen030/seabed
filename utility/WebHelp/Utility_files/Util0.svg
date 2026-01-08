@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="259mm" xmlns="http://www.w3.org/2000/svg" height="202mm" version="1.1" viewBox="0 0 980 763" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="103,363 103,454" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="99,441 103,454 107,441" stroke="#0000ff" stroke-width="1"/>
+   <text x="117" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="55" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="55" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Default_Viewer</text>
+   <polyline fill="none" points="727,209 556,209" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="569,205 556,209 569,213" stroke="#0000ff" stroke-width="1"/>
+   <text x="707" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="608" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="608" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document</text>
+   <polyline fill="none" points="335,343 157,343" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,339 157,343 170,347" stroke="#0000ff" stroke-width="1"/>
+   <text x="307" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="222" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="222" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Format</text>
+   <polyline fill="none" points="335,243 138,243" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="151,239 138,243 151,247" stroke="#0000ff" stroke-width="1"/>
+   <text x="311" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="182" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="182" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Type</text>
+   <polyline fill="none" points="335,487 157,487" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="170,483 157,487 170,491" stroke="#0000ff" stroke-width="1"/>
+   <text x="317" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="187" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="187" y="480" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Viewer</text>
+   <polyline fill="none" points="446,189 446,111" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="446,111 452,124 439,124" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="727,64 488,64" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="501,60 488,64 501,68" stroke="#0000ff" stroke-width="1"/>
+   <text x="706" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="513" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="513" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <polyline fill="none" points="550,528 550,661" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="546,648 550,661 554,648" stroke="#0000ff" stroke-width="1"/>
+   <text x="561" y="553" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="502" y="631" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="502" y="641" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Folder</text>
+   <path d="M613,685 L643,685 A8,8 0 0,0 651,677 L651,645 A8,8 0 0,0 643,637 L610,637 A8,8 0 0,0 602,645 L602,661" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="598,648 602,661 606,648" stroke="#0000ff" stroke-width="1"/>
+   <text x="626" y="678" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="617" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="617" y="631" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Folder</text>
+   <polyline fill="none" points="416,664 416,528" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="420,541 416,528 412,541" stroke="#0000ff" stroke-width="1"/>
+   <text x="404" y="645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="451" y="556" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="451" y="566" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Id</text>
+   <polyline fill="none" points="793,242 793,317" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="789,303 793,317 797,303" stroke="#0000ff" stroke-width="1"/>
+   <text x="806" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="761" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="761" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Index_Type</text>
+   <polyline fill="none" points="164,631 342,631 342,528" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="342,528 347,537 342,547 337,537" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="196" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="369" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="369" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document</text>
+   <polyline fill="none" points="747,505 556,505" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="569,501 556,505 569,509" stroke="#0000ff" stroke-width="1"/>
+   <text x="719" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="605" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="605" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Image</text>
+   <polyline fill="none" points="793,485 793,411" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="797,424 793,411 789,424" stroke="#0000ff" stroke-width="1"/>
+   <text x="779" y="477" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="824" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="824" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Index_Type</text>
+   <rect x="335" y="189" fill="#ffffff" width="221" height="339" stroke="#0000ff" stroke-width="1"/>
+   <text x="445" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document</text>
+   <line x1="335" x2="556" y1="206" y2="206" stroke="#0000ff" stroke-width="1"/>
+   <text x="340" y="216" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Contributor</text>
+   <text x="340" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coverage</text>
+   <text x="340" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Creator</text>
+   <text x="340" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Body</text>
+   <text x="340" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Date</text>
+   <text x="340" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Identifier</text>
+   <text x="340" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">File_Size</text>
+   <text x="340" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Media_Type</text>
+   <text x="340" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Path</text>
+   <text x="340" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Path</text>
+   <text x="340" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Publisher</text>
+   <text x="340" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Size_Indicator</text>
+   <text x="340" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rights</text>
+   <text x="340" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source_Language</text>
+   <text x="340" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Subject</text>
+   <text x="340" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Title</text>
+   <rect x="727" y="50" fill="#ffffff" width="132" height="192" stroke="#0000ff" stroke-width="1"/>
+   <text x="793" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity_Doc_Involvement</text>
+   <line x1="727" x2="859" y1="67" y2="67" stroke="#0000ff" stroke-width="1"/>
+   <text x="732" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Index</text>
+   <text x="732" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Index_Reference</text>
+   <text x="732" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Index</text>
+   <rect x="49" y="315" fill="#ffff80" width="108" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="103" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Document_Format</text>
+   <line x1="49" x2="157" y1="332" y2="332" stroke="#0000ff" stroke-width="1"/>
+   <rect x="69" y="217" fill="#ffff80" width="69" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="103" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Document</text>
+   <line x1="69" x2="138" y1="234" y2="234" stroke="#0000ff" stroke-width="1"/>
+   <rect x="50" y="454" fill="#ffff80" width="107" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="103" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Document_Viewer</text>
+   <line x1="50" x2="157" y1="471" y2="471" stroke="#0000ff" stroke-width="1"/>
+   <text x="54" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Application_Path</text>
+   <text x="54" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Executable_Name</text>
+   <rect x="403" y="15" fill="#c0c0c0" width="85" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="445" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <text x="484" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="403" x2="488" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="408" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Name</text>
+   <text x="408" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Source</text>
+   <text x="408" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Remarks</text>
+   <text x="408" y="96" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source</text>
+   <image x="403" y="101" width="10" height="10" xlink:href="Util0_svg_Files/svg_bitmap1.png"/>
+   <rect x="782" y="646" rx="11" ry="11" fill="#ffffff" width="183" height="89" stroke="#0000ff" stroke-width="1"/>
+   <text x="875" y="654" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="786" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="786" y="684" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Utility</text>
+   <text x="786" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Document Management</text>
+   <text x="786" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="965" y="713" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="786" y="728" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="782" x2="965" y1="720" y2="720" stroke="#0000ff" stroke-width="1"/>
+   <line x1="782" x2="965" y1="705" y2="705" stroke="#0000ff" stroke-width="1"/>
+   <line x1="782" x2="965" y1="690" y2="690" stroke="#0000ff" stroke-width="1"/>
+   <line x1="782" x2="965" y1="676" y2="676" stroke="#0000ff" stroke-width="1"/>
+   <line x1="782" x2="965" y1="661" y2="661" stroke="#0000ff" stroke-width="1"/>
+   <rect x="495" y="661" fill="#ffffff" width="118" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Folder</text>
+   <line x1="495" x2="613" y1="678" y2="678" stroke="#0000ff" stroke-width="1"/>
+   <rect x="737" y="317" fill="#ffff80" width="112" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="793" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Property</text>
+   <line x1="737" x2="849" y1="334" y2="334" stroke="#0000ff" stroke-width="1"/>
+   <text x="742" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <text x="742" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Hierarchy</text>
+   <text x="742" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit</text>
+   <text x="742" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit</text>
+   <text x="742" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Semantic_Parent</text>
+   <image x="737" y="401" width="10" height="10" xlink:href="Util0_svg_Files/svg_bitmap1.png"/>
+   <rect x="350" y="664" fill="#ffffff" width="122" height="84" stroke="#0000ff" stroke-width="1"/>
+   <text x="411" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Document_Body_Part</text>
+   <line x1="350" x2="472" y1="681" y2="681" stroke="#0000ff" stroke-width="1"/>
+   <text x="355" y="691" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Part</text>
+   <text x="355" y="704" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Size_Indicator</text>
+   <text x="355" y="717" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <rect x="63" y="563" fill="#ffffff" width="101" height="138" stroke="#0000ff" stroke-width="1"/>
+   <text x="113" y="574" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Image</text>
+   <line x1="63" x2="164" y1="580" y2="580" stroke="#0000ff" stroke-width="1"/>
+   <text x="68" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Absolute_Scale_1</text>
+   <text x="68" y="603" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Absolute_Scale_2</text>
+   <text x="68" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="68" y="629" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Run</text>
+   <text x="68" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Status</text>
+   <text x="68" y="655" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Scale_1</text>
+   <text x="68" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Scale_2</text>
+   <text x="68" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tape_Reference</text>
+   <text x="68" y="694" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tool_String</text>
+   <rect x="747" y="485" fill="#ffffff" width="92" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="793" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Image_Part</text>
+   <line x1="747" x2="839" y1="502" y2="502" stroke="#0000ff" stroke-width="1"/>
+   <text x="752" y="512" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Image_Row</text>
+   <text x="752" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Index</text>
+   <text x="752" y="538" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Image_Row</text>
+   <text x="752" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Index</text>
+</svg>

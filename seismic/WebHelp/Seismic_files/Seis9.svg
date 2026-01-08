@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="189mm" xmlns="http://www.w3.org/2000/svg" height="126mm" version="1.1" viewBox="0 0 715 478" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <rect x="457" y="373" rx="11" ry="11" fill="#ffffff" width="219" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="568" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="461" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="461" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Seismic</text>
+   <text x="461" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 10 Seismic Survey BA Involvement</text>
+   <text x="461" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="676" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="461" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="457" x2="676" y1="448" y2="448" stroke="#0000ff" stroke-width="1"/>
+   <line x1="457" x2="676" y1="433" y2="433" stroke="#0000ff" stroke-width="1"/>
+   <line x1="457" x2="676" y1="418" y2="418" stroke="#0000ff" stroke-width="1"/>
+   <line x1="457" x2="676" y1="403" y2="403" stroke="#0000ff" stroke-width="1"/>
+   <line x1="457" x2="676" y1="388" y2="388" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="307,90 307,215" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="303,202 307,215 311,202" stroke="#0000ff" stroke-width="1"/>
+   <text x="319" y="115" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="260" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="260" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Involvement_Role</text>
+   <polyline fill="none" points="285,66 137,66" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="151,62 137,66 151,70" stroke="#0000ff" stroke-width="1"/>
+   <text x="267" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="198" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="198" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey_Id</text>
+   <polyline fill="none" points="402,213 402,90" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="406,103 402,90 398,103" stroke="#0000ff" stroke-width="1"/>
+   <text x="388" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="465" y="104" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="465" y="114" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey_BA_Invl</text>
+   <polyline fill="none" points="509,241 623,241" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="610,245 623,241 610,237" stroke="#0000ff" stroke-width="1"/>
+   <text x="529" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="576" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="576" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Interest_Type</text>
+   <polyline fill="none" points="411,64 596,64" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="583,68 596,64 583,60" stroke="#0000ff" stroke-width="1"/>
+   <text x="432" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="529" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="529" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Business_Associate_Id</text>
+   <rect x="196" y="215" fill="#ffff80" width="144" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="268" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Seismic_Survey_BA_Role</text>
+   <line x1="196" x2="340" y1="232" y2="232" stroke="#0000ff" stroke-width="1"/>
+   <rect x="388" y="213" fill="#ffffff" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="448" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey_BA_Int</text>
+   <line x1="388" x2="509" y1="230" y2="230" stroke="#0000ff" stroke-width="1"/>
+   <text x="393" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Interest_Percent</text>
+   <rect x="285" y="42" fill="#ffffff" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="348" y="53" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey_BA_Invl</text>
+   <line x1="285" x2="411" y1="59" y2="59" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="22" fill="#ffffff" width="122" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="76" y="33" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Seismic_Survey</text>
+   <text x="133" y="48" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="137" y1="54" y2="54" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="64" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Area_Name</text>
+   <text x="20" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Project_Name</text>
+   <text x="20" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Prospect_Name</text>
+   <text x="20" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Unique_Locator</text>
+   <rect x="623" y="213" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="655" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Interest</text>
+   <text x="655" y="236" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">(Reference)</text>
+   <line x1="623" x2="687" y1="243" y2="243" stroke="#0000ff" stroke-width="1"/>
+   <image x="623" y="251" width="10" height="10" xlink:href="Seis9_svg_Files/svg_bitmap1.png"/>
+   <rect x="596" y="15" fill="#ffffff" width="104" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="648" y="28" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Business_Associate</text>
+   <text x="648" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Business_Associate)</text>
+   <line x1="596" x2="700" y1="45" y2="45" stroke="#0000ff" stroke-width="1"/>
+   <text x="601" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Flag</text>
+   <text x="601" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_Date</text>
+   <text x="601" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_Date</text>
+   <text x="601" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Unique_Identifier</text>
+   <image x="596" y="99" width="10" height="10" xlink:href="Seis9_svg_Files/svg_bitmap1.png"/>
+</svg>

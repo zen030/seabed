@@ -1,0 +1,41 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Preprocessing</title>
+</head>
+
+<body>
+  <h2>Preprocessing</h2>
+
+  <p>The data recorded in the field multiplexed, that is, samples from more than one trace are mixed in a record. During loading the data is demultiplexed and converted into a format used in the rest of the processing. The format depends upon the system used to process the data. An example of demultiplexed a few common shot gathers from a 2D acquisition is shown in the figure below. Note that the earlier arrivals are the strongest while arrivals coming later in the trace from deeper reflectors are weaker. The vertical axis is in seconds.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../../../images/ebx_1281145381.gif" border="0" height="341" width="543" alt="images\ebx_1281145381.gif"></p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">20</font> <font style="font-weight:bold;">Common shot gathers after demultipexing (Yilmaz, 1987)</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Trace editing deletes those traces with noise glitches and traces from consistently noisy hydrophones or geophones. The noise may come from defects in the equipment or sources such as cars, boats, machinery, or random noises in the acquisition environment.</p>
+
+  <p>Gain recovery is used to compensate for energy loss as the wavefront travels through the earth. As noted earlier the wavefront propagates away from the source in all directions. The result is that the further away from the source the less energy there is at any point and the reflections become weaker. A correction is applied to the data to compensate for this <font style="font-weight:bold;">spherical divergence.</font> The gain applied becomes greater the as one moves down the trace. The energy in the wavefront is also reduced by <font style="font-weight:bold;">attenuation</font>, which is primarily caused by conversion of vibrational energy into heat. An exponential gain factor may also be applied at this stage to compensate for the effects of attenuation. The figure below shows the shotpoint gathers with divergence correction applied. Note that the amplitudes of the later arrivals have been greater increased.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="caption"><img src="../../../../images/ebx_1652053180.gif" border="0" height="450" width="584" alt="images\ebx_1652053180.gif"></p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">21</font> <font style="font-weight:bold;">Common shot gather after divergence correction (Yilmaz,1987)</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Bandpass filtering is used to eliminate coherent noise. It has previously been noted that the signal produced by seismic sources is frequency band limited. Any part of the signal that is outside the frequency range produced by the source is noise and may be removed. Monofrequency, for example, 50 or 60 Hertz noise, or other limited bandwith noise that may have been introduced by the equipment or the environment but which is not serious enough to cause the entire trace to be rejected in the trace editing phase may also be filtered out in this step.</p>
+
+  <p>The field geometry, or information about the location and elevation of the sources and receivers is taken from the filed tapes. This is use to make <font style="font-weight:bold;">static corrections</font> to adjust all the traces to a common reference elevation, or <font style="font-weight:bold;">datum,</font> such as mean sea level. A static correction is constant time shift made to an entire trace. Since each source and each receiver may be at a different elevation, the correction applied to a trace is the sum of the correction for the receiver elevation and the source elevation.</p>
+</body>
+</html>

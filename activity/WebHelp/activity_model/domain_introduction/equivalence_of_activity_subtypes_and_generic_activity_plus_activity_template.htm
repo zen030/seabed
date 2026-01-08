@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Equivalence of Activity Subtypes and Generic_Activity Plus Activity_Template</title>
+</head>
+
+<body>
+  <h2>Equivalence of Activity Subtypes and Generic_Activity Plus Activity_Template</h2>
+
+  <p>This topic is provided for the benefit of individuals interested in defining Activity pattern objects, not as instances of the Activity_Template object type, but as defined subtypes or specializations of</p>
+
+  <p>the abstract Activity object type. The approach of using a specific Activity subtype to describe the involvements (associations) between the Activity object and the data it relates to, is equivalent to using a generic or unspecialized Activity subtype, and describing its entity involvements as part of the Activity_Template and Act_Tmpl_Data_Role parts of the data model.</p>
+
+  <p>Activity_Template and the companion Act_Tmpl_Data_Role objects allow a description of a workflow in terms of its involvements with data entities � which could be input and output data, objects representing facilities, business associates, and so on. For example, there could be a workflow named Process_Directional_Survey, which takes an object of type Directional_Survey as input, and produces an object of type Deviation_Survey. The definition is a single object or row in the Activity_Template table and one object each in the</p>
+
+  <p>Act_Tmpl_Data_Role table. This example is similar to the Simple_Gridder workflow example in the next topic. Therefore, the instance diagrams will not be repeated here. The equivalent implementation using an Activity subtype would be to create a subtype named Process_Directional_Survey and define associations with Directional_Survey and Deviation_Survey as Input_Survey and Output_Survey, respectively. The class diagram would look like this:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-align:center;"><img src="../../images/ebx_104347218.gif" border="0" height="374" width="434" alt="images\ebx_104347218.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The new type Process_Directional_Survey contains, in addition its local attribute, Computation_Method, all the attributes of its supertype Activity (inheritance), and some attributes inherited from Entity. Therefore, the actual Process_Directional_Survey table will have all these attributes, Activity_State, Start_Date, and about 12 others. In this case, the associations to the survey objects are through simple foreign key references into their respective</p>
+
+  <p>tables.</p>
+
+  <p>The equivalence of the approaches immediately raises a number of questions: how does one choose between them? If one has defined the templates, what is the justification for also defining specific Activity subtypes? If one is relying principally on Activity subtypes, how can its data inputs and outputs participate in the data dependency graph? If one is relying principally on Activity subtypes, how can they be used by for example, Workflow editors that support tailoring and composition of defined workflows? In addition, maybe most importantly, how can a uniform view be provided to users of the system that hides this implementation choice?</p>
+
+  <p>The following topics deal with these questions in turn.</p>
+</body>
+</html>

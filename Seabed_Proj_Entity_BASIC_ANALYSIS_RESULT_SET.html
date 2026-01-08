@@ -1,0 +1,629 @@
+<HTML>
+<HEAD><TITLE>Entity BASIC_ANALYSIS_RESULT_SET in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Basic_Analysis_Result_Set</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Basic_Analysis_Result_Set</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Extension of <A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html"> Basic_Core_Analysis</A>
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The set of measurements determined via a basic core analysis activity.  The measurements typically include porosity,  permeability, fluid saturation, and a lithologic description.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="rock_sample_analysis/WebHelp/index.htm">Rock_Sample_Analysis</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#BASIC_CORE_ANALYSIS_ID">Basic_Core_Analysis_Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Lithology_Desc">Analysis_Lithology_Desc</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Lithologic Description as revealed via sample analysis by a lab analyst.  (As opposed to a lithologic description  revealed via a lith log or via sight-analysis at the well site.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Basic_Core_Analysis_Id">Basic_Core_Analysis_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html">Basic_Core_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The basic core analysis activity that generated this set of results.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Break_Time">Break_Time</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+The time it takes a fluid to travel through the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Density">Bulk_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+A measurement that represents the bulk density of the core sample. Bulk density is the combined density of rock and  fluids in the pore spaces.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Mass_Oil">Bulk_Mass_Oil</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+A measurement that represents the bulk mass of the oil.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Mass_Sand">Bulk_Mass_Sand</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+A measurement that represents the bulk mass of the sand.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Mass_Water">Bulk_Mass_Water</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+A measurement that represents the bulk mass of the water.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bulk_Volume_Oil">Bulk_Volume_Oil</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage of crude oil in a unit volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Bulk_Volume_Water">Bulk_Volume_Water</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage of water in a unit volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Calc_Solid_Volume">Calc_Solid_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The calculated solid volume of the rock sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Effective_Porosity">Effective_Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+A measurement that represents the percent volume of pore space in a sample with a capacity for storing fluids.  The  effective porosity measurement takes into account only the interconnected pores.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Flow_Zone_Indicator">Flow_Zone_Indicator</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+Flow Zone Indicator (FZI) is a calculated value used to quantify the flow characteristics of a reservoir. This is  calculated from core, log and petrophysics data.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Porosity">Gas_Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+A measurement that represents the percent volume of pore space in a sample with a capacity for storing gas.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Sat_Vol">Gas_Sat_Vol</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percent of gas saturation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Grain_Density">Grain_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+A measurement that represents the grain density of the core sample. Grain density is the unit volume of minerals with  zero porosity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Grain_Mass_Oil">Grain_Mass_Oil</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+A measurement that represents the grain mass of oil.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Grain_Mass_Water">Grain_Mass_Water</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+A measurement that represents the grain mass of water.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Inertial_Adjustment_Method">Inertial_Adjustment_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html">R_Measurement_Adjust_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method of measurement adjustment used to determine the value of the Gas Inertial Factor for this sample.  Valid  values are:  measured, empirical, or not applied.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Irreducible_Oil_Sat">Irreducible_Oil_Sat</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Volume_Ratio<BR>m3/m3</TD>
+   <TD>
+The fractional oil saturation in this rock sample that is immobile and bound to the pore interstices. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Irreducible_Water_Sat">Irreducible_Water_Sat</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Volume_Ratio<BR>m3/m3</TD>
+   <TD>
+The fractional water saturation in this rock sample that is immobile and bound to the pore interstices. Irreducible  water saturation is often abbreviated Siw and may be referred to as interstitial or connate water saturation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Klinkenberg_Adjust_Method">Klinkenberg_Adjust_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html">R_Measurement_Adjust_Meth</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The method of measurement adjustment used to determine the value of the Klinkenberg Factor for this sample.  Valid  values are:  measured, empirical, or not applied.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_Weight_Correction_Flag">Oil_Weight_Correction_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not a change has been made to correct oil volume for specific oil gravity.  1 = oil  weight correction has been applied; 0 = oil weight correction has not been applied.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_135">Perm_135</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the horizontal permeability measured 135 angular degrees from the maximum horizontal  permeability.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_45">Perm_45</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the horizontal permeability measured 45 angular degrees from the maximum horizontal  permeability.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_90">Perm_90</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the horizontal permeability measured 90 angular degrees from the maximum horizontal  permeability.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Air">Perm_Air</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measure that represents the ability of air to flow through a rock sample when the sample is only saturated with air.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_Brine">Perm_Brine</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measure that represents the ability of air to flow through a rock sample when the sample is only saturated with a  brine solution.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Equivalent_Liquid">Perm_Equivalent_Liquid</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the value of the absolute permeability corrected for Klinkenberg effect.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_Horizontal">Perm_Horizontal</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the permeability measured with respect to the horizontal orientation of the core.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Perm_Max">Perm_Max</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the maximum horizontal permeability. This measurement is generally made parallel to the  direction of principle fracture.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Perm_Vertical">Perm_Vertical</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measurement that represents the permeability measured with respect to the vertical orientation of the core.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pore_Volume_Oil">Pore_Volume_Oil</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage volume of oil saturation in the pore spaces of the core sample (residual  oil saturation).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pore_Volume_Water">Pore_Volume_Water</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage volume of water saturation in the pore spaces of the core sample (residual  water saturation).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Porosity">Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+A measurement that represents the percent volume of pore space in a sample with a capacity for storing fluids.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SWC_Gas_Detector_Units">SWC_Gas_Detector_Units</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A count of the number of head space gas units measured with a Wheatstone Bridge (usually during sidewall core analysis).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SWC_Probable_Prod_Type">SWC_Probable_Prod_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROBABLE_PROD_MATERIAL.html">R_Probable_Prod_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A best guess estimate of the type of expected  producible reservoir fluid based on combined porosity, permeability and  water saturation values for a series of samples.  Example values are:  GAS, WATER,  OIL, and TRANS (for Transition Zone -  an interval of increasing water saturation approaching the water contact.).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_Dry_Weight">Sample_Dry_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The weight of the sample measured when the sample has been dried.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sample_Immersed_Weight">Sample_Immersed_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Mass<BR>kg</TD>
+   <TD>
+The weight of the sample measured while the sample is immersed in water.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sat_Water_Critical">Sat_Water_Critical</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+A measurement that represents the water saturation measurement that is the critical upper limit for formation water  saturation, above which a significant amount of water will be produced.  It is commonly abbreviated Sciw.  This saturation  is correlated with basic rock properties including, porosity, permeability, water resistivity, and fluid saturations.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Solvent_Density">Solvent_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the solvent used during the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Pore_Volume">Total_Pore_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The total volume of the pores in the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Water_Vol_Correction_Flag">Water_Vol_Correction_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that specifies whether or not a correction has been made to water volume for fluid mechanically retained in the  condensing tube.  1 = water volume correction has been applied; 0 = water volume correction has not been applied.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html">Plug_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html#_COLUMNS_">Basic_Analysis_Result_Set</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the basic analysis result.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PROBABLE_PROD_MATERIAL.html#_COLUMNS_">SWC_Probable_Prod_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PROBABLE_PROD_MATERIAL.html">R_Probable_Prod_Material</A></TD>
+   <TD> 
+A best guess estimate of the type of expected  producible reservoir fluid based on combined porosity, permeability and water saturation values for a series of samples.  Example values are:  GAS, WATER,  OIL, and TRANS (for Transition Zone - an interval of increasing water saturation approaching the water contact.).
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html#_COLUMNS_">Basic_Core_Analysis</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html">Basic_Core_Analysis</A></TD>
+   <TD> 
+The basic core analysis activity that generated this set of results.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html#_COLUMNS_">Inertial_Adjustment_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html">R_Measurement_Adjust_Meth</A></TD>
+   <TD> 
+The method of measurement adjustment used to determine the value of the Gas Inertial Factor for this sample.  Valid values are:  measured, empirical, or not applied.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html#_COLUMNS_">Klinkenberg_Adjust_Method</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_MEASUREMENT_ADJUST_METH.html">R_Measurement_Adjust_Meth</A></TD>
+   <TD> 
+The method of measurement adjustment used to determine the value of the Klinkenberg Factor for this sample.  Valid values are:  measured, empirical, or not applied.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

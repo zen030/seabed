@@ -1,0 +1,526 @@
+<HTML>
+<HEAD><TITLE>Entity PLUG_ANALYSIS_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Plug_Analysis_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Plug_Analysis_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Plug Analysis DOV provides basic information about the analysis of the properties of a plug rock sample such as porosity and density.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Air_Permeability">Air_Permeability</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Permeability<BR>mD</TD>
+   <TD>
+A measure that represents the ability of air to flow through a rock sample when the sample is only  saturated with air.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analysis_Order_Number">Analysis_Order_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A number that identifies the order that the analysis was performed on the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analyst_Names">Analyst_Names</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Free-form text used to specify the analyst or list of analysts who performed the analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analyzing_Company">Analyzing_Company</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the lab who performed the sample analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Basic_Analysis_Result_Set_Id">Basic_Analysis_Result_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_ANALYSIS_RESULT_SET.html">Basic_Analysis_Result_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the basic analysis result.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Basic_Core_Analysis_Id">Basic_Core_Analysis_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html">Basic_Core_Analysis</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the basic core analysis.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Core_Id">Core_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CORE.html">Core</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Core.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Core_Top_Depth">Core_Top_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The depth measurement that represents the top of the rock sample. This is the shallowest or first encountered sample depth along the borehole path and is not related to stratigraphic position.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Date_Of_Analysis">Date_Of_Analysis</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Saturation_Volume">Gas_Saturation_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percent of gas saturation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Grain_Density">Grain_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+A measurement that represents the grain density of the core sample. Grain density is the unit volume of  minerals with zero porosity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Laboratory_File_Number">Laboratory_File_Number</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The file number assigned to the analysis by the lab.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lithology_Description">Lithology_Description</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Lithologic Description as revealed via sample analysis by a lab analyst.  (As opposed to a lithologic  description revealed via a lith log or via sight-analysis at the well site.)
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Plug_Depth">Plug_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Standard_Depth_Index<BR>m</TD>
+   <TD>
+The depth measurement that represents the top of the rock sample.  This is the shallowest or first  encountered sample depth along the borehole path and is not related to stratigraphic position.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Plug_Id">Plug_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PLUG.html">Plug</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the plug.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Plug_Orientation">Plug_Orientation</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The name of the type of rock sample orientation.  A rock sample orientation type describes the direction  the sample was extracted with respect to the parent sample.  Examples include AXIAL, TRANSVERSE, PERPENDICULAR TO BEDDING,  PARALLEL TO BEDDING, NO ORIENTATION, RADIAL and VERTICAL.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Plug_Quality">Plug_Quality</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Text used to describe a lab analysts interpretation of the state of a sample at the time of analysis.  For example, whether the oil/salt has been extracted, etc..
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Pore_Volume_Oil">Pore_Volume_Oil</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage volume of oil saturation in the pore spaces of the core  sample (residual oil saturation).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pore_Volume_Water">Pore_Volume_Water</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+A measurement that represents the percentage of water in a unit volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Porosity">Porosity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Porosity<BR>m3/m3</TD>
+   <TD>
+A measurement that represents the percent volume of pore space in a sample with a capacity for storing  fluids.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Rock_Sample_Analysis_Prep_Id">Rock_Sample_Analysis_Prep_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_ANALYSIS_PREP.html">Rock_Sample_Analysis_Prep</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the rock sample analysis preparation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rock_Sample_Preparation_Id">Rock_Sample_Preparation_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_PREPARATION.html">Rock_Sample_Preparation</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the rock sample preparation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sample_Prep_Order_Number">Sample_Prep_Order_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+A number that identifies the order that the preparation method was performed on the sample.  I.e., if  this is the 1st time this preparation method was performed on this sample, the value should be "1". If it is the 2nd time,  the value should be "2", etc.  The value should start over at "1" for each new preparation method performed on this  sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sample_Preparation_Method">Sample_Preparation_Method</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The sample preparation method utilized to prepare this rock sample for analysis.  Examples include  convection oven drying, flow-through cleaning, and rock sample staining.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PLUG.html#_COLUMNS_">Plug</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_PLUG.html">Plug</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the plug.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CORE.html#_COLUMNS_">Core</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_CORE.html">Core</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Core.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_ANALYSIS_RESULT_SET.html#_COLUMNS_">Basic_Analysis_Result_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_ANALYSIS_RESULT_SET.html">Basic_Analysis_Result_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the basic analysis result.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html#_COLUMNS_">Basic_Core_Analysis</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BASIC_CORE_ANALYSIS.html">Basic_Core_Analysis</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the basic core analysis.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_ANALYSIS_PREP.html#_COLUMNS_">Rock_Sample_Analysis_Prep</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_ANALYSIS_PREP.html">Rock_Sample_Analysis_Prep</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the rock sample analysis preparation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_PREPARATION.html#_COLUMNS_">Rock_Sample_Preparation</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ROCK_SAMPLE_PREPARATION.html">Rock_Sample_Preparation</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the rock sample preparation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Plug_Analysis_DOV(ID, UBHI, BOREHOLE_NAME, CORE_TOP_DEPTH, PLUG_DEPTH, PLUG_ORIENTATION, SAMPLE_PREPARATION_METHOD, SAMPLE_PREP_ORDER_NUMBER, ANALYSIS_ORDER_NUMBER, ANALYST_NAMES, DATE_OF_ANALYSIS, LABORATORY_FILE_NUMBER, ANALYZING_COMPANY, PLUG_QUALITY, LITHOLOGY_DESCRIPTION, PORE_VOLUME_WATER, GAS_SATURATION_VOLUME, GRAIN_DENSITY, AIR_PERMEABILITY, PORE_VOLUME_OIL, POROSITY, INSERT_DATE, INSERT_USER, BOREHOLE_ID, PLUG_ID, CORE_ID, ROCK_SAMPLE_PREPARATION_ID, BASIC_CORE_ANALYSIS_ID, ROCK_SAMPLE_ANALYSIS_PREP_ID, BASIC_ANALYSIS_RESULT_SET_ID) AS SELECT
+ bca.id                       Id,
+ bh.UBHI                      UBHI,
+ bh.Name                      Borehole_Name,
+ co.top_depth                 Core_Top_Depth,
+ pl.top_depth			Plug_Depth,
+ pl.plug_orient_type		Plug_Orientation,
+ rsp.preparation_method       Sample_Preparation_Method,
+ rsp.prep_method_order_number Sample_Prep_Order_Number,
+ bca.analysis_order_number    Analysis_Order_Number,
+ 
+bca.analyst_list_txt         Analyst_Names,
+ bca.start_date               Date_Of_Analysis,
+ bca.lab_file_number          Laboratory_File_Number,
+ bca.lab_name                 Analyzing_Company,
+ bca.sample_state_desc        Plug_Quality,
+ bars.analysis_lithology_desc Lithology_Description,
+ bars.bulk_volume_water       Pore_Volume_Water,
+ bars.gas_sat_vol             Gas_Saturation_Volume,
+ bars.grain_density           Grain_Density,
+ bars.perm_air                Air_permeability,
+ bars.pore_volume_oil         Pore_Volume_Oil,
+ bars.porosity                Porosity,
+ bca.insert_date              Insert_Date,
+ bca.insert_user              Insert_User,
+ bh.Id			      Borehole_Id,
+ pl.Id			      Plug_Id,
+ co.Id                        Core_Id,
+ rsp.Id			      Rock_Sample_Preparation_Id,
+ bca.Id                       Basic_Core_Analysis_Id,
+ rsap.Id                      Rock_Sample_Analysis_Prep_Id,
+ bars.Basic_Core_Analysis_Id  Basic_Analysis_Result_Set_Id
+from  Core                    
+co,
+      Basic_Core_Analysis     bca,
+      Borehole		      bh,
+      Plug		      pl,
+      Rock_Sample_Preparation rsp,
+      Rock_Sample_Analysis_Prep rsap,
+      Basic_Analysis_Result_Set bars
+where bh.Id = co.Borehole_Id
+  and co.Id = pl.parent_rock_sample_id
+  and pl.Id = bca.Rock_Sample_Id
+  and bars.basic_core_analysis_id = bca.Id
+  and rsap.Rock_Sample_Analysis_Id (+) = bca.Id
+  and rsp.Id(+) = rsap.Rock_Sample_Preparation_Id
+  and rsap.Rock_Sample_Analysis_Tbl (+) = 'Basic_Core_Analysis'
+  and bca.basic_core_analysis_type='Basic Core Plug Analysis'
+
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

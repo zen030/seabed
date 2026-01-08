@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Scalability and Lifecycle Issues</title>
+</head>
+
+<body>
+  <h2>Scalability and Lifecycle Issues</h2>
+
+  <p>A key design element of the model to be developed is that it must support an <font style="font-style:italic;">appropriate</font> level of use. Obviously, we could kill the performance of any system by insisting that minute details about every operation be maintained. Likewise, the Activity model will not bring much value if it is only used to track very high-level activities and their relations to data. The goal is to get to an advantageous point on the value versus granularity curve.</p>
+
+  <p>The mechanisms described here say nothing about the level of detail at which they are applied. This question will be answered by business justification. We probably will maintain information about the decision to go ahead with the drilling of a well as long as we maintain records on the well; we probably will not maintain makeup information about every joint of drill-pipe associated with a tool run-in operation. This issue represents a decision about how far down in the activity-sub-activity hierarchy we will track history.</p>
+
+  <p>Aside from level-of-detail issues, there are still data lifecycle issues that must be supported. We expect that as interpretive or value added data is created and processed, a relatively large amount of history data will accompany it. As the data ages and declines in value, the amount of history data maintained will generally decline. An exception will probably be data for which more historical data is required by regulatory agencies, or data that played a critical role in important business decisions.</p>
+
+  <p>The model must support a meaningful spectrum of choices in the stripping away of history detail as it becomes irrelevant. That is, it is not an all or nothing affair. An example is the creation of an archived dataset for later use. In some cases, we expect that users will only be interested in saving the data (no history associated). In other cases, a user will want to be able to identify the processing that was applied to a given piece of data. A user will expect to be able to continue processing on the saved data, for example, recomputing with changed parameters, and so on (which may require some of the dependent data as well as the history proper), and merge the new and old histories together into a seamless whole. This represents a need for the level of detail associated with tracked data to be scalable.</p>
+
+  <p>There is some overlap of activity tracking with data lifecycle attributes maintained automatically by the low-level database services. These apply generally to all subtypes of Entity, and include automatic logging:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create_User&nbsp;Database account running the Activity which creates the Entity</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create_Date&nbsp;Time and date at which the Entity creation took place</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Update_User &nbsp;Database account updating the Entity</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Update_Date &nbsp;Time and date at which the Entity modification took place</p>
+
+  <p style="text-align:justify;">&nbsp;</p>
+
+  <p style="text-align:justify;">These attributes exist and remain with the entities regardless of whether a fuller activity history was created, or survives.</p>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="318mm" xmlns="http://www.w3.org/2000/svg" height="232mm" version="1.1" viewBox="0 0 1203 878" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="811,417 811,482" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="807,469 811,482 815,469" stroke="#0000ff" stroke-width="1"/>
+   <text x="825" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="768" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="768" y="465" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Discovery_Well</text>
+   <polyline fill="none" points="440,278 566,278" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="553,282 566,278 553,274" stroke="#0000ff" stroke-width="1"/>
+   <text x="454" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="521" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="521" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bottom_Location</text>
+   <polyline fill="none" points="319,665 319,572 376,572" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,576 376,572 362,568" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="658" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="343" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="343" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="202,306 376,306" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,310 376,306 362,302" stroke="#0000ff" stroke-width="1"/>
+   <text x="216" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="339" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="339" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="645,663 645,530" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="649,544 645,530 641,544" stroke="#0000ff" stroke-width="1"/>
+   <text x="629" y="657" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="665" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="665" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="900,482 900,417" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="904,430 900,417 896,430" stroke="#0000ff" stroke-width="1"/>
+   <text x="885" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="922" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="922" y="448" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <polyline fill="none" points="202,520 376,520" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,524 376,520 362,516" stroke="#0000ff" stroke-width="1"/>
+   <text x="229" y="516" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="344" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="344" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="376,439 202,439" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="215,435 202,439 215,443" stroke="#0000ff" stroke-width="1"/>
+   <text x="347" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Preferred_Survey</text>
+   <polyline fill="none" points="754,663 754,530" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="758,544 754,530 750,544" stroke="#0000ff" stroke-width="1"/>
+   <text x="742" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="776" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="776" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="855,663 855,530" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="859,544 855,530 851,544" stroke="#0000ff" stroke-width="1"/>
+   <text x="841" y="656" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="870" y="557" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="870" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <polyline fill="none" points="590,482 590,304" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="594,317 590,304 586,317" stroke="#0000ff" stroke-width="1"/>
+   <text x="571" y="469" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="632" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="632" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Surface_Location</text>
+   <polyline fill="none" points="440,506 584,506" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="570,510 584,506 570,502" stroke="#0000ff" stroke-width="1"/>
+   <text x="482" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="482" y="494" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_List</text>
+   <text x="565" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="565" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <polyline fill="none" points="376,247 203,247" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="217,243 203,247 217,251" stroke="#0000ff" stroke-width="1"/>
+   <text x="351" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="248" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="248" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Type</text>
+   <polyline fill="none" points="515,663 515,558 440,558" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="453,554 440,558 453,562" stroke="#0000ff" stroke-width="1"/>
+   <text x="503" y="648" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="477" y="541" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="477" y="551" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="376,483 202,483" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="215,479 202,483 215,487" stroke="#0000ff" stroke-width="1"/>
+   <text x="346" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="242" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="242" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Legal_Survey</text>
+   <polyline fill="none" points="203,372 376,372" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,376 376,372 362,368" stroke="#0000ff" stroke-width="1"/>
+   <text x="229" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="341" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="341" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <path d="M440,89 L471,89 A8,8 0 0,0 479,81 L479,58 A8,8 0 0,0 471,50 L438,50 A8,8 0 0,0 430,58 L430,79" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="426,66 430,79 434,66" stroke="#0000ff" stroke-width="1"/>
+   <text x="456" y="76" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="444" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="444" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tie_In_Borehole</text>
+   <polyline fill="none" points="992,507 1090,507" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1077,511 1090,507 1077,503" stroke="#0000ff" stroke-width="1"/>
+   <text x="1007" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1051" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1051" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address</text>
+   <polyline fill="none" points="696,482 696,304" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="700,317 696,304 692,317" stroke="#0000ff" stroke-width="1"/>
+   <text x="679" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="734" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="734" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Structure</text>
+   <polyline fill="none" points="477,711 477,781" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="473,768 477,781 481,768" stroke="#0000ff" stroke-width="1"/>
+   <text x="488" y="723" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="456" y="759" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="456" y="769" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Status</text>
+   <polyline fill="none" points="376,94 277,94" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="290,90 277,94 290,98" stroke="#0000ff" stroke-width="1"/>
+   <text x="347" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="324" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="324" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <polyline fill="none" points="440,110 871,110" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="857,114 871,110 857,106" stroke="#0000ff" stroke-width="1"/>
+   <text x="453" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="802" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="802" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Working_Coord_System</text>
+   <polyline fill="none" points="987,482 987,123" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="991,136 987,123 983,136" stroke="#0000ff" stroke-width="1"/>
+   <text x="974" y="463" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1053" y="144" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1053" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Permanent_Coord_System</text>
+   <polyline fill="none" points="440,159 601,159" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="587,163 601,159 587,155" stroke="#0000ff" stroke-width="1"/>
+   <text x="453" y="170" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="546" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="546" y="148" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Shape</text>
+   <polyline fill="none" points="409,582 409,781" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="405,768 409,781 413,768" stroke="#0000ff" stroke-width="1"/>
+   <text x="396" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="371" y="746" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="371" y="756" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Current_Status</text>
+   <polyline fill="none" points="276,175 376,175" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="362,179 376,175 362,171" stroke="#0000ff" stroke-width="1"/>
+   <text x="289" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="327" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="327" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="212,182 105,182" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="118,178 105,182 118,186" stroke="#0000ff" stroke-width="1"/>
+   <text x="195" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="139" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="139" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Method</text>
+   <polyline fill="none" points="799,369 799,300" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="803,314 799,300 795,314" stroke="#0000ff" stroke-width="1"/>
+   <text x="788" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="828" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="828" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field_Type</text>
+   <polyline fill="none" points="1128,204 1128,101 1031,101" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1045,97 1031,101 1045,105" stroke="#0000ff" stroke-width="1"/>
+   <text x="1111" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1099" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1099" y="87" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <polyline fill="none" points="1134,252 1134,355" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1130,342 1134,355 1138,342" stroke="#0000ff" stroke-width="1"/>
+   <text x="1145" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1082" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="1082" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vertical_Reference</text>
+   <polyline fill="none" points="886,687 940,687 1000,686" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="987,690 1000,686 987,682" stroke="#0000ff" stroke-width="1"/>
+   <text x="904" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="962" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="962" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Alias_Type</text>
+   <polyline fill="none" points="283,689 175,689" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="189,685 175,689 189,693" stroke="#0000ff" stroke-width="1"/>
+   <text x="270" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="215" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="215" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Alias_Type</text>
+   <polyline fill="none" points="440,229 590,229" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="577,233 590,229 577,225" stroke="#0000ff" stroke-width="1"/>
+   <text x="455" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="529" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="529" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Nominal_Prod_Material</text>
+   <polyline fill="none" points="891,369 891,298" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="895,311 891,298 887,311" stroke="#0000ff" stroke-width="1"/>
+   <text x="876" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="930" y="313" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="930" y="323" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Boundary_Area</text>
+   <polyline fill="none" points="884,250 884,123" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="888,136 884,123 880,136" stroke="#0000ff" stroke-width="1"/>
+   <text x="871" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="920" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="920" y="156" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Original_Coord_System</text>
+   <path d="M105,146 L128,146 A8,8 0 0,0 136,138 L136,108 A8,8 0 0,0 128,100 L93,100 A8,8 0 0,0 85,108 L85,133" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="81,120 85,133 89,120" stroke="#0000ff" stroke-width="1"/>
+   <text x="118" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="83" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="83" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Lift_Method</text>
+   <rect x="780" y="369" fill="#ffffff" width="140" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="850" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <rect x="584" y="482" fill="#ffffff" width="408" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="788" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <rect x="376" y="79" fill="#ffffff" width="64" height="503" stroke="#0000ff" stroke-width="1"/>
+   <text x="408" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <rect x="566" y="256" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="598" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <image x="566" y="294" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="283" y="665" fill="#ffffff" width="80" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="323" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Alias</text>
+   <rect x="111" y="428" fill="#ffffff" width="91" height="114" stroke="#0000ff" stroke-width="1"/>
+   <text x="156" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Deviation_Survey</text>
+   <image x="111" y="532" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="110" y="283" fill="#ffffff" width="92" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="156" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Remark</text>
+   <rect x="611" y="663" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="643" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Status</text>
+   <rect x="717" y="663" fill="#ffffff" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="752" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Remark</text>
+   <rect x="822" y="663" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="854" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Alias</text>
+   <rect x="109" y="217" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="156" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Borehole</text>
+   <rect x="465" y="663" fill="#ffffff" width="86" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="508" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Status</text>
+   <rect x="110" y="349" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="156" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Section</text>
+   <rect x="1009" y="773" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="781" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1013" y="796" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1013" y="811" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Well</text>
+   <text x="1013" y="826" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 High Level</text>
+   <text x="1013" y="841" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1157" y="841" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1013" y="856" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1009" x2="1157" y1="848" y2="848" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1009" x2="1157" y1="833" y2="833" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1009" x2="1157" y1="818" y2="818" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1009" x2="1157" y1="803" y2="803" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1009" x2="1157" y1="788" y2="788" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1090" y="483" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1122" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address</text>
+   <image x="1090" y="521" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="664" y="256" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="710" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Structure</text>
+   <image x="664" y="294" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="388" y="781" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="437" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Borehole_Status</text>
+   <rect x="184" y="67" fill="#ffffff" width="93" height="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="230" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="273" y="92" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="184" y="104" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="871" y="75" fill="#ffffff" width="160" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="951" y="102" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <image x="871" y="113" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="601" y="128" fill="#ffff80" width="101" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="651" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Borehole_Shape</text>
+   <rect x="15" y="133" fill="#ffff80" width="90" height="61" stroke="#0000ff" stroke-width="1"/>
+   <text x="60" y="166" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Lift_Method</text>
+   <image x="15" y="184" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="212" y="150" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="244" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lift_Method</text>
+   <rect x="780" y="252" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="812" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Field</text>
+   <a target="_parent" xlink:href="Well11.htm#1">
+      <rect x="1079" y="204" fill="#ffffff" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="1130" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Alternate_Elevation</text>
+   </a>
+   <rect x="1076" y="355" fill="#ffff80" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1131" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Vertical_Reference</text>
+   <image x="1076" y="393" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="82" y="665" fill="#ffff80" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="128" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Borehole_Alias</text>
+   <rect x="1000" y="662" fill="#ffff80" width="71" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1035" y="689" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Well_Alias</text>
+   <rect x="590" y="194" fill="#ffff80" width="117" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="648" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Production_Material</text>
+   <image x="590" y="232" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="867" y="250" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="899" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Area</text>
+   <image x="867" y="288" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+</svg>

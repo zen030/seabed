@@ -1,0 +1,81 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Activity Subtype Defined - Why Use More of the Activity Model?</title>
+</head>
+
+<body>
+  <h2>Activity Subtype Defined - Why Use More of the Activity Model?</h2>
+
+  <p>This topic begins with the premise that explicit Activity subtypes were created following the example of Process_Deviation_Survey above. Hence, the details of associating this object with the data entities it must reference, have been worked out in light of the table of implementation methods shown above. The following table summarizes the actions that must be taken if it is necessary to recover more of the general behavior for Activities:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="583" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="37.54%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Desired Behavior</font></p>
+      </td>
+
+      <td width="62.46%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Candidate Ways to Implement</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="37.54%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Data participates as tracked input or tracked output.</p>
+      </td>
+
+      <td width="62.46%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Promote the association (if necessary) from the activity subtype to the data to use the Assoc relationship methodology.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="37.54%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Data participates as tracked input or tracked output.</p>
+      </td>
+
+      <td width="62.46%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Define Activity_Template and Act_Tmpl_Data_Role objects and rely on standard system behavior. The Role_Type attribute of Act_Tmpl_Data_Role is used to indicate whether a given data role is a tracked input, a tracked output, or just an incidental data involvement.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="37.54%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Allow the Activity subtype to participate as a tailorable and composable workflow in for example, graphical workflow editors.</p>
+      </td>
+
+      <td width="62.46%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Define Activity_Template and Act_Tmpl_Data_Role objects and rely on standard system behavior.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="37.54%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Employ standard system interactors to help bind activity data inputs.</p>
+      </td>
+
+      <td width="62.46%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Define Activity_Template and Act_Tmpl_Data_Role objects and rely on standard system behavior; attributes to specify data interactors, their invocation order, and so on. Can be found in Act_Tmpl_Data_Role.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="37.54%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Allow the Activity subtype to be referenced as a Best Practice.</p>
+      </td>
+
+      <td width="62.46%" height="23" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Define corresponding Activity_Temp objects and create the needed entries in Best_Practice_Act_Tmpl.</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

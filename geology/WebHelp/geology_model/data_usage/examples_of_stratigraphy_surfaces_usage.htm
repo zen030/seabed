@@ -1,0 +1,782 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Examples of Stratigraphy Surfaces Usage</title>
+</head>
+
+<body>
+  <h2>Examples of Stratigraphy Surfaces Usage</h2>
+
+  <p>The footprint of the data model used to load the stratigraphic surfaces examples are shown in the Figure 4 below. The physical database will include; R_GEOLOGIC_SURFACE, R_STRAT_SURFACE tables and the view STRATIGRAPHIC_SURFACE on the GEOLOGIC_SURFACE table.</p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">4</font> <font style="font-weight:bold;">Stratigraphic Surfaces Usage</font></p>
+
+  <p><img src="../../images/ebx_-1960262452.gif" border="0" height="707" width="379" alt="images\ebx_-1960262452.gif"></p>
+
+  <p class="Tip-Note-Heading">Reference Scope Data - R_GEOLOGIC_SURFACE</p>
+
+  <p>Stratigraphic definitions must first exist in order for standard geologic names to be loaded. Unlike other reference data in the database these values are not pre-populated with any content. The reason is that stratigraphic data is only locally relevant and can be extremely voluminous. We expect users to load their own stratigraphic data directly after creating the project and if there is a need to share these definitions across projects or sites, separated processes will need to be arranged. In Table 1 below, all of the standard surfaces names given in the North Sea example data are shown as they would be loaded into the data dictionary. R_GEOLOGIC_SURFACE provides what is essentially a list of standard names that can be combined with other elements in the project area to build a full stratigraphic description. Notice there are no entries in reference scope for informal stratigraphic names. If, over time, informal names achieve common usage they may be added to the data dictionary so they can be shared locally.</p>
+
+  <p><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">1</font> <font style="font-weight:bold;">R_GEOLOGIC_SURFACE example values</font></p>
+
+  <table width="576" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="14.58%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">CODE<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="12.50%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+
+      <td width="44.79%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">DESCRIPTION</font></p>
+      </td>
+
+      <td width="13.54%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ACTIVE_<br>
+        FLAG</font></p>
+      </td>
+
+      <td width="14.58%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">SOURCE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Utsira</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Utsira layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Rogaland</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Rogaland layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Sele</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Sele layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Upper Lista</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Upper_Lista layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lower Lista</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Lower_Lista layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Vaale</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Vaale layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Shetland</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Shetland layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Tor</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Tor layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Hod</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Hod layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Cromerknoll</p>
+      </td>
+
+      <td width="12.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="44.79%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The surface at the top of the Cromerknoll layer.</p>
+      </td>
+
+      <td width="13.54%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="14.58%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+    </tr>
+  </table>
+
+  <p class="Tip-Note-Heading">Reference Scope Data, - R_STRAT_SURFACE</p>
+
+  <p>Standard definitions may include an explanation of the type of surface described. It is often considered bad practice to mix surface types when establishing a stratigraphic sequence. An example that could be considered incorrect would be using a chronostratigraphic surface to define a lithostratigraphic formation. The full set of stratigraphic surfaces provided out of the box is shown in Table 2 below. If more definitions are needed they should be added.</p>
+
+  <p><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">2</font> <font style="font-weight:bold;">R_STRAT_SURFACE example values</font></p>
+
+  <table width="630" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="20.14%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">CODE<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="10.48%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+
+      <td width="15.24%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">SURFACE_<br>
+        CHARACTER</font></p>
+      </td>
+
+      <td width="34.29%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">DESCRIPTION</font></p>
+      </td>
+
+      <td width="9.39%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ACTIVE_FLAG</font></p>
+      </td>
+
+      <td width="10.48%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">SOURCE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Layer Contact</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A geologic boundary of no significant thickness between two distinct layers, such as stratigraphic formations.</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Chronostratigraphic Contact</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A geologic boundary of no significant thickness between two distinct layers. It is based on chronostratigraphic criteria..</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lithostratigraphic Contact</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A geologic boundary of no significant thickness between two distinct layers. It is based on lithostratigraphic criteria..</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Biostratigraphic Contact</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A geologic boundary of no significant thickness between two distinct layers. It is based on biostratigraphic criteria..</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Facies Contact</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Conformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A geologic boundary of no significant thickness between two distinct layers. It is based on facies criteria..</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Angular Unconformity</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Unconformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>An unconformity in which younger sediments rest upon the eroded surface of tilted or folded older rocks.</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Diastem</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Unconformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A relatively short interruption of deposition, involving a brief period of time, with little or no erosion before deposition is resumed.</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Disconformity</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Unconformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>An unconformity between beds that are parallel.</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.14%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Nonconformity</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="15.24%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Unconformity</p>
+      </td>
+
+      <td width="34.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>An unconformity between stratified rocks above and unstratified rocks igneous or metamorphic rocks below.</p>
+      </td>
+
+      <td width="9.39%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>1</p>
+      </td>
+
+      <td width="10.48%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>SLB</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Project Scope Data - STRATIGRAPHIC_SURFACE</p>
+
+  <p>Stratigraphic surface definitions are assembled in the project as STRATIGRAPHIC_SURFACE instances. The natural key for a stratigraphic surface is it�s formal name, STANDARD_GEOLOGIC_SURFACE, it�s informal name, NAME, and the SOURCE of the definition. The physical database implements STRATIGRAPHIC_SURFACE as a view on the GEOLOGIC_SURFACE table.</p>
+
+  <p><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">3</font> <font style="font-weight:bold;">STRATIGRAPHIC_SURFACE example values</font></p>
+
+  <table width="726" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="7.44%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ID<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="11.57%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">STANDARD_GEOLOGIC_SURFACE<br>
+        (NK)</font></p>
+      </td>
+
+      <td width="14.88%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">NAME<br>
+        (NK)</font></p>
+      </td>
+
+      <td width="9.09%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">SOURCE<br>
+        (NK)</font></p>
+      </td>
+
+      <td width="19.83%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">STRAT_SURFACE_TYPE</font></p>
+      </td>
+
+      <td width="11.57%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">GEOLOGIC_AGE</font></p>
+      </td>
+
+      <td width="14.05%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">GEOLOGIC_<br>
+        AGE_DURATION</font></p>
+      </td>
+
+      <td width="11.57%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">UNCONFORMITY_FLAG</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100001</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Shetland</p>
+      </td>
+
+      <td width="14.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Shetland_Top</p>
+      </td>
+
+      <td width="9.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+
+      <td width="19.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lithostratigraphic Contact</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>64.0</p>
+      </td>
+
+      <td width="14.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0.0</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100003</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Tor</p>
+      </td>
+
+      <td width="14.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Tor_Top</p>
+      </td>
+
+      <td width="9.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+
+      <td width="19.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lithostratigraphic Contact</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>65.2</p>
+      </td>
+
+      <td width="14.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0.0</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100005</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Hod</p>
+      </td>
+
+      <td width="14.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Hod_Top</p>
+      </td>
+
+      <td width="9.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+
+      <td width="19.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lithostratigraphic Contact</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>65.8</p>
+      </td>
+
+      <td width="14.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0.0</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100007</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Cromerknoll</p>
+      </td>
+
+      <td width="14.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Cromerknoll_Top</p>
+      </td>
+
+      <td width="9.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>NPD</p>
+      </td>
+
+      <td width="19.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Lithostratigraphic Contact</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>66.4</p>
+      </td>
+
+      <td width="14.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0.0</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>0</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="7.44%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100009</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="14.88%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>M Sand</p>
+      </td>
+
+      <td width="9.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>John Doe</p>
+      </td>
+
+      <td width="19.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Layer Contact</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="14.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="11.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Tip-Note-Heading">Patterns For Defining Stratigraphic Surfaces</p>
+
+  <p>There is a broad degree of flexibility in the combination of attributes that define a surface definition. This is because there are strong, conflicting, requirements for both formal and informal stratigraphic name assignments to geologic features. For example, a surface can have either an informal NAME like �M Sand Top� or a formal STANDARD_GEOLOGIC_SURFACE name like �Shetland� or include both a NAME and a STANDARD_GEOLOGIC_SURFACE which amounts to a local extension of a standard name. Similarly, different SOURCEs can be invoked to differentiate how these names apply. Also, with the application of sequence stratigraphy to interpretation problems, there is a strong trend to include the geologic age in millions of years as a way of identifying and correlating geologic features by establishing an absolute time based grid for comparison. This trend is very helpful in providing some context for events that link features across geologic time in different areas.</p>
+
+  <p>The example data shown in Table 3 above has a variety of surface data for use in different situations. The instance with ID = �100001� is a formal name �Sheland� provided by NPD in the chart on Figure 1. The instance with ID = �100009� is an informal name perhaps used by a single individual in his study. These informal names may change and develop as the study evolves allowing for a late-binding between the interpretation and name of the feature studied. Also, it is common for an interpretation to combine both formal picks that are regional in scope with local informal markers that define the reservoir architecture of a field, prospect or trend.</p>
+
+  <p>Many geologic studies rely solely on stratigraphic surfaces to create a �wire frame� interpretation. An advantage of this approach is its simplicity. However, surfaces are limited because they do not have any real material properties, such as lithology or water saturation, that can be measured.</p>
+
+  <p class="Tip-Note-Heading">Stratigraphic Surfaces Loading Sequence</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Load the required list of reference surface names to R_GEOLOGIC_SURFACE. Remember that any requirements for integration or sharing of this standard list of names must be arranged separately.</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Check the available reference data provided in R_STRAT_SURFACE and make extensions if needed.</p>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create (assemble) instances of STRATIGRAPHIC_SURFACE with attributes STANDARD_GEOLOGIC_SURFACE (foreign key references to R_GEOLOGIC_SURFACE), STRAT_SURFACE_TYPE (foreign key references to R_STRAT_SURFACE), NAME, and SOURCE as needed. Additionally, add values for GEOLOGIC_AGE and GEOLOGIC_AGE_DURATION if there are any expectations to use sequence stratigraphic methods or to apply a consistent time based grid to geologic objects.</h2>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">4.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Repeat steps 1 through 3 for each project STRATIGRAPHIC_SURFACE. Remember that formal names may not have values for NAME and informal names may not have STANDARD_GEOLOGIC_SURFACE names.</p>
+</body>
+</html>

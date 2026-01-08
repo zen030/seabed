@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="266mm" xmlns="http://www.w3.org/2000/svg" height="224mm" version="1.1" viewBox="0 0 1006 849" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="114,354 767,354" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="753,358 767,354 753,350" stroke="#0000ff" stroke-width="1"/>
+   <text x="134" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="719" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="719" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Cat</text>
+   <polyline fill="none" points="67,552 67,357" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="71,371 67,357 63,371" stroke="#0000ff" stroke-width="1"/>
+   <text x="51" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="85" y="371" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="85" y="381" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank</text>
+   <polyline fill="none" points="767,304 627,304 627,276 488,276" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="502,272 488,276 502,280" stroke="#0000ff" stroke-width="1"/>
+   <text x="751" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="573" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="573" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">First_Tank_End_Shape_Code</text>
+   <polyline fill="none" points="818,274 818,221 472,221" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="486,217 472,221 486,225" stroke="#0000ff" stroke-width="1"/>
+   <text x="805" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="519" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="519" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Orientation_Code</text>
+   <polyline fill="none" points="814,360 814,535" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="810,522 814,535 818,522" stroke="#0000ff" stroke-width="1"/>
+   <text x="829" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="756" y="518" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="756" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Strapping_Table</text>
+   <polyline fill="none" points="118,575 749,575" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="736,579 749,575 736,571" stroke="#0000ff" stroke-width="1"/>
+   <text x="136" y="590" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="672" y="557" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="672" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Strapping_Table</text>
+   <polyline fill="none" points="814,274 814,98" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="814,98 821,111 808,111" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="73,271 73,218 398,218" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="385,222 398,218 385,214" stroke="#0000ff" stroke-width="1"/>
+   <text x="77" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="342" y="230" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="342" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Orientation_Code</text>
+   <polyline fill="none" points="114,302 248,302 248,272 382,272" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="369,276 382,272 369,268" stroke="#0000ff" stroke-width="1"/>
+   <text x="137" y="292" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="299" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="299" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">First_Tank_End_Shape_Code</text>
+   <polyline fill="none" points="809,360 809,392 467,392" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="481,388 467,392 481,396" stroke="#0000ff" stroke-width="1"/>
+   <text x="810" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="512" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="512" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Type</text>
+   <polyline fill="none" points="65,357 65,396 403,396" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="390,400 403,396 390,392" stroke="#0000ff" stroke-width="1"/>
+   <text x="77" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="360" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="360" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Type</text>
+   <polyline fill="none" points="814,675 814,583" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="818,597 814,583 810,597" stroke="#0000ff" stroke-width="1"/>
+   <text x="792" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="871" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="871" y="608" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Strapping_Table</text>
+   <polyline fill="none" points="114,320 248,320 248,335 382,335" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="369,339 382,335 369,331" stroke="#0000ff" stroke-width="1"/>
+   <text x="133" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="290" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="290" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Second_Tank_End_Shape_Code</text>
+   <polyline fill="none" points="767,322 488,322" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="502,318 488,322 502,326" stroke="#0000ff" stroke-width="1"/>
+   <text x="752" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="578" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="578" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Second_Tank_End_Shape_Code</text>
+   <rect x="19" y="271" fill="#ffffff" width="95" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="66" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank</text>
+   <line x1="19" x2="114" y1="288" y2="288" stroke="#0000ff" stroke-width="1"/>
+   <text x="24" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Height</text>
+   <text x="24" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conversion_Factor</text>
+   <text x="24" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diameter</text>
+   <text x="24" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Height</text>
+   <text x="24" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Storage_Capacity</text>
+   <rect x="767" y="274" fill="#ffff80" width="95" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="814" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Tank_Cat</text>
+   <line x1="767" x2="862" y1="291" y2="291" stroke="#0000ff" stroke-width="1"/>
+   <text x="771" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cone_Height</text>
+   <text x="771" y="314" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conversion_Factor</text>
+   <text x="771" y="327" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diameter</text>
+   <text x="771" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Height</text>
+   <text x="771" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Storage_Capacity</text>
+   <rect x="15" y="552" fill="#ffffff" width="103" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="66" y="563" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Oper_Pty_Set</text>
+   <line x1="15" x2="118" y1="569" y2="569" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BSW</text>
+   <text x="20" y="592" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Level</text>
+   <text x="20" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Temperature</text>
+   <text x="20" y="618" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sand_Cut</text>
+   <text x="20" y="631" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume</text>
+   <text x="20" y="644" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume_Percent</text>
+   <rect x="382" y="260" fill="#ffff80" width="106" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="435" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Tank_End_Shape</text>
+   <line x1="382" x2="488" y1="277" y2="277" stroke="#0000ff" stroke-width="1"/>
+   <rect x="398" y="197" fill="#ffff80" width="74" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="435" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Orientation</text>
+   <line x1="398" x2="472" y1="214" y2="214" stroke="#0000ff" stroke-width="1"/>
+   <rect x="770" y="15" fill="#ffff80" width="88" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="814" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Cat</text>
+   <text x="854" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="770" x2="858" y1="47" y2="47" stroke="#0000ff" stroke-width="1"/>
+   <text x="775" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="775" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="775" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <image x="770" y="88" width="10" height="10" xlink:href="Faci12_svg_Files/svg_bitmap1.png"/>
+   <rect x="403" y="367" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="435" y="378" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Tank</text>
+   <line x1="403" x2="467" y1="384" y2="384" stroke="#0000ff" stroke-width="1"/>
+   <rect x="843" y="744" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="919" y="752" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="847" y="767" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="847" y="782" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Facility</text>
+   <text x="847" y="797" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 13 Tank</text>
+   <text x="847" y="812" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="991" y="812" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="847" y="827" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="843" x2="991" y1="819" y2="819" stroke="#0000ff" stroke-width="1"/>
+   <line x1="843" x2="991" y1="804" y2="804" stroke="#0000ff" stroke-width="1"/>
+   <line x1="843" x2="991" y1="789" y2="789" stroke="#0000ff" stroke-width="1"/>
+   <line x1="843" x2="991" y1="774" y2="774" stroke="#0000ff" stroke-width="1"/>
+   <line x1="843" x2="991" y1="759" y2="759" stroke="#0000ff" stroke-width="1"/>
+   <rect x="748" y="675" fill="#ffff80" width="131" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="813" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Strapping_Table_Entry</text>
+   <line x1="748" x2="879" y1="692" y2="692" stroke="#0000ff" stroke-width="1"/>
+   <text x="752" y="702" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fluid_Level</text>
+   <text x="752" y="715" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Volume</text>
+   <rect x="749" y="535" fill="#ffff80" width="130" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="814" y="546" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Tank_Strapping_Table</text>
+   <line x1="749" x2="879" y1="552" y2="552" stroke="#0000ff" stroke-width="1"/>
+   <text x="754" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="754" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+</svg>

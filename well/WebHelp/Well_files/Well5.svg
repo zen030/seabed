@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="249mm" xmlns="http://www.w3.org/2000/svg" height="184mm" version="1.1" viewBox="0 0 944 698" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="564,435 564,337" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="568,350 564,337 560,350" stroke="#0000ff" stroke-width="1"/>
+   <text x="548" y="427" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="601" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="601" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="466,435 466,337" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="470,350 466,337 462,350" stroke="#0000ff" stroke-width="1"/>
+   <text x="449" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="496" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="496" y="368" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Id</text>
+   <polyline fill="none" points="88,435 88,245" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="92,259 88,245 84,259" stroke="#0000ff" stroke-width="1"/>
+   <text x="75" y="415" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="113" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="113" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="191,435 191,245" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="195,259 191,245 187,259" stroke="#0000ff" stroke-width="1"/>
+   <text x="170" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="212" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="212" y="279" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <polyline fill="none" points="438,176 209,176" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="223,172 209,176 223,180" stroke="#0000ff" stroke-width="1"/>
+   <text x="395" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="395" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_List</text>
+   <text x="235" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="235" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <polyline fill="none" points="623,484 744,484" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="730,488 744,484 730,480" stroke="#0000ff" stroke-width="1"/>
+   <text x="650" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="719" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="719" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Status</text>
+   <polyline fill="none" points="65,533 65,627 209,627" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="195,631 209,627 195,623" stroke="#0000ff" stroke-width="1"/>
+   <text x="76" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="162" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="162" y="649" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Remark_Type</text>
+   <polyline fill="none" points="446,533 446,627 361,627" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="374,623 361,627 374,631" stroke="#0000ff" stroke-width="1"/>
+   <text x="458" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="403" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="403" y="611" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Remark_Type</text>
+   <rect x="392" y="435" fill="#ffffff" width="99" height="98" stroke="#0000ff" stroke-width="1"/>
+   <text x="441" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Remark</text>
+   <line x1="392" x2="491" y1="452" y2="452" stroke="#0000ff" stroke-width="1"/>
+   <text x="397" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="397" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remark</text>
+   <text x="397" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <text x="397" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="397" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="397" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <rect x="438" y="15" fill="#ffffff" width="146" height="322" stroke="#0000ff" stroke-width="1"/>
+   <text x="511" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="438" x2="584" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="443" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="443" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="443" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="443" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="443" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="443" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="443" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="443" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="443" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="443" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="443" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="443" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="443" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="443" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="443" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="443" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="443" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="443" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="443" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="443" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="443" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="443" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <rect x="68" y="107" fill="#ffffff" width="141" height="138" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="118" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <line x1="68" x2="209" y1="124" y2="124" stroke="#0000ff" stroke-width="1"/>
+   <text x="73" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UWI</text>
+   <text x="73" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="73" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="73" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drill_Slot_Name</text>
+   <text x="73" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H2S_Flag</text>
+   <text x="73" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Security_Classification</text>
+   <text x="73" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="73" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Pressure</text>
+   <text x="73" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Temperature</text>
+   <rect x="537" y="435" fill="#ffffff" width="86" height="98" stroke="#0000ff" stroke-width="1"/>
+   <text x="580" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Status</text>
+   <line x1="537" x2="623" y1="452" y2="452" stroke="#0000ff" stroke-width="1"/>
+   <text x="541" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="541" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="541" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="541" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="541" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <text x="541" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Status_MD</text>
+   <rect x="165" y="435" fill="#ffffff" width="85" height="98" stroke="#0000ff" stroke-width="1"/>
+   <text x="207" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Status</text>
+   <line x1="165" x2="250" y1="452" y2="452" stroke="#0000ff" stroke-width="1"/>
+   <text x="169" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="169" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Status</text>
+   <text x="169" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="169" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="169" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="169" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <rect x="15" y="435" fill="#ffffff" width="100" height="98" stroke="#0000ff" stroke-width="1"/>
+   <text x="65" y="446" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Remark</text>
+   <line x1="15" x2="115" y1="452" y2="452" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="20" y="475" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remark</text>
+   <text x="20" y="488" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <text x="20" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="20" y="513" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="20" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <rect x="734" y="593" rx="11" ry="11" fill="#ffffff" width="195" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="833" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="738" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="738" y="631" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Well</text>
+   <text x="738" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 06 Well Remarks and Statuses</text>
+   <text x="738" y="661" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="929" y="661" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="738" y="676" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="734" x2="929" y1="668" y2="668" stroke="#0000ff" stroke-width="1"/>
+   <line x1="734" x2="929" y1="653" y2="653" stroke="#0000ff" stroke-width="1"/>
+   <line x1="734" x2="929" y1="638" y2="638" stroke="#0000ff" stroke-width="1"/>
+   <line x1="734" x2="929" y1="623" y2="623" stroke="#0000ff" stroke-width="1"/>
+   <line x1="734" x2="929" y1="608" y2="608" stroke="#0000ff" stroke-width="1"/>
+   <rect x="744" y="460" fill="#ffff80" width="151" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="819" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Borehole_Status</text>
+   <line x1="744" x2="895" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <text x="748" y="487" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Life_Cycle_Sequence_Num</text>
+   <rect x="209" y="603" fill="#ffff80" width="152" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="285" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Remark</text>
+   <line x1="209" x2="361" y1="620" y2="620" stroke="#0000ff" stroke-width="1"/>
+   <image x="209" y="641" width="10" height="10" xlink:href="Well5_svg_Files/svg_bitmap1.png"/>
+</svg>

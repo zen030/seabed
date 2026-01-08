@@ -1,0 +1,94 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Ocean Support for Assoc_Type</title>
+</head>
+
+<body>
+  <h2>Ocean Support for Assoc_Type</h2>
+
+  <p><font style="font-weight:bold;">Ocean currently does not support the Assoc_Type</font> column on the Assoc_table. Assoc_Type conflicts with the Ocean view of Assoc_as having no semantics beyond the existence of named and ranked associations for an entity, and furthermore conflicts with the consistency management required for in-memory transactions.</p>
+
+  <p>The workaround is to compensate for the lack of Assoc_Type as an explicit column of Assoc_ by joining to obtain this information from Act_Tmpl_Data_Role. This imposes a number of restrictions on the model use, and in time may result in Ocean implementation decisions being reconsidered.</p>
+
+  <p><font style="font-weight:bold;">Performance.</font> The join imposes processing overhead as shown by the following SQL phrases to compute data successor for an Entity whose <font style="font-weight:bold;">Id</font> is <font style="font-weight:bold;">some_entity_id</font>. For both examples, the query depends on two Assoc_views: <font style="font-weight:bold;">produced</font> and <font style="font-weight:bold;">consumed</font> and looks like this (for Oracle only since it uses the <font style="font-style:italic;">connect by</font> and <font style="font-style:italic;">start with</font> operatives):</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-left:27.00pt;"><font style="font-family:'Courier New';">select unique produced.property_type, produced.property_id from produced, consumed<br>
+  where<br>
+  &nbsp;consumed.entity_id = produced.entity<br>
+  connect by<br>
+  &nbsp;consumed.property_id = prior produced.property_id<br>
+  start with<br>
+  &nbsp;consumed.property_id = some_entity_id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>With Assoc_.Assoc_Type support, the produced and consumed view definitions look like this:</p>
+
+  <p style="margin-left:27.00pt;"><font style="font-family:'Courier New';">create view</font> <font style="font-family:'Courier New'; font-weight:bold;">produced</font> <font style="font-family:'Courier New';">as select property_code,property_id,property_type,entity_type,rank,entity_id,update_date from assoc_ where assoc_type = 2; -- 2 is the constant indicating</font> <font style="font-family:'Courier New'; font-weight:bold; font-style:italic;">Write</font></p>
+
+  <p style="margin-left:27.00pt;text-indent:27.00pt;">&nbsp;</p>
+
+  <p style="margin-left:27.00pt;"><font style="font-family:'Courier New';">create view</font> <font style="font-family:'Courier New'; font-weight:bold;">consumed</font> <font style="font-family:'Courier New';">as select property_code,property_id,property_type,entity_type,rank,entity_id,update_date from assoc_ where<br>
+  assoc_type = 1; -- 1 is the constant indicating</font> <font style="font-family:'Courier New'; font-weight:bold; font-style:italic;">Read</font></p>
+
+  <p style="margin-left:27.00pt;text-indent:27.00pt;">&nbsp;</p>
+
+  <p>Without Assoc_Type, the processing is more involved and involves both union (over all Activity subtypes) and join operations:</p>
+
+  <p style="margin-left:27.00pt;"><font style="font-family:'Courier New';">create view</font> <font style="font-family:'Courier New'; font-weight:bold;">produced</font> <font style="font-family:'Courier New';">as<br>
+  select (Activity subtype 1)<br>
+  union<br>
+  select (Activity subtype 2)<br>
+  union<br>
+  �</font></p>
+
+  <p style="margin-left:27.00pt;">&nbsp;</p>
+
+  <p style="margin-left:27.00pt;">where the query for a given subtype, e.g. generic_activity looks like this:</p>
+
+  <p style="margin-left:27.00pt;"><br>
+  <font style="font-family:'Courier New';">select entity_type,entity_id,property_code,property_type,property_id,assoc_.update_date,rank from<br>
+  assoc_, generic_activity, act_tmpl_data_role where<br>
+  generic_activity.activity_template_id = act_tmpl_data_role.activity_template_id and<br>
+  generic_activity.id = assoc_.entity_id and<br>
+  assoc_.property_code = act_tmpl_data_role.role_name and<br>
+  role_type = 2; -- 2 is the constant indicating</font> <font style="font-family:'Courier New'; font-weight:bold; font-style:italic;">Write</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-left:27.00pt;"><font style="font-family:'Courier New';">create view</font> <font style="font-family:'Courier New'; font-weight:bold;">consumed</font> <font style="font-family:'Courier New';">as<br>
+  select (Activity subtype 1)<br>
+  union<br>
+  select (Activity subtype 2)<br>
+  union<br>
+  �</font></p>
+
+  <p style="margin-left:27.00pt;">&nbsp;</p>
+
+  <p style="margin-left:27.00pt;">where the query for a given subtype, e.g. generic_activity looks like this:</p>
+
+  <p style="margin-left:27.00pt;"><br>
+  <font style="font-family:'Courier New';">select entity_type,entity_id,property_code,property_type,property_id,assoc_.update_date,rank from<br>
+  assoc_, generic_activity, act_tmpl_data_role where<br>
+  generic_activity.activity_template_id = act_tmpl_data_role.activity_template_id and<br>
+  generic_activity.id = assoc_.entity_id and<br>
+  assoc_.property_code = act_tmpl_data_role.role_name and<br>
+  role_type = 1; -- 1 is the constant indicating</font> <font style="font-family:'Courier New'; font-weight:bold; font-style:italic;">Read</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">Template Optionality.</font> Although the template objects corresponding to activity graphs remain optional, the strategy of joining to obtain Assoc_Type requires that Activity_Template and Act_Tmpl_Data_Role objects must exist for the corresponding data to participate as tracked data.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">Precision in Staleness Computation.</font> Data with both an input and output role has the problem that the Assoc_association timestamp is generalized for access, and it does not discriminate between the read time and the write time. Safety concerns (against the possibility of failing to detect stale data) dictate that the time be updated at both reads and writes are generally considered to be a write time. The undesirable consequence is that data will sometimes meet the condition to be considered stale when in fact it is up to date. Workarounds would be to separately track the read and write time, or better still, simply give each role a distinct name. For example, a program accepting a grid as input and making an optional update to it could simply declare an input role named "In_Grid", and an output role "Out_Grid". This is also consistent with the earlier discussion about versioned versus mutable data, which was partially aimed at letting the system decide whether such input/output data should result in a new version of the input (versioned), or let the application update the data item in place (mutable).</p>
+</body>
+</html>

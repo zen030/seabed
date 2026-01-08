@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example - Production Entity</title>
+</head>
+
+<body>
+  <h2>Example - Production Entity</h2>
+
+  <p>This Id is automatically populated via a sequence generator. Production_Entity_Subtype is where you specify what the production entity is (for example, whether it is a well, a well completion, a borehole, etc). Note that if the value in Production_Entity_Subtype is "Well_Completion," then Production_Entity.Well_Completion_Id should be populated. If the value in Production_Entity_Subtype is "Well," then Production_Entity.Well_Id should be populated, etc. Well_Completion_Id is a foreign key to Well_Completion; Well_Id is a foreign key to Well, etc. In this case, because the production entity is a well, "Well" is populated in Production_Entity_Subtype and Well_Id is populated with a foreign key reference to the well to which the production volumes apply.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="264" cellspacing='0' cellpadding="1">
+    <tr valign="top">
+      <td width="20.05%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">ID</font></p>
+      </td>
+
+      <td width="34.12%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">WELL_ID</font></p>
+      </td>
+
+      <td width="45.83%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-weight:bold;">PRODUCTION_<br>
+        ENTITY_SUBTYPE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="20.05%" style="border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">170001</p>
+      </td>
+
+      <td width="34.12%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">165000</p>
+      </td>
+
+      <td width="45.83%" style="border-bottom:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;">Well</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

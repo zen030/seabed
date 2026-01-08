@@ -1,0 +1,115 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Views to Recover Relational Style from the Activity_Template Approach</title>
+</head>
+
+<body>
+  <h2>Views to Recover Relational Style from the Activity_Template Approach</h2>
+
+  <p>An important, desirable feature of creating explicit activity subtypes is that a physical table would exist for each, which helps <font style="font-style:italic;">make it real</font> for users, allows access via ODBC, and so on. This topic shows how to reestablish a relational face in the model. This allows a uniform (relational) view to be presented to a user of the system regardless of the implementation method.</p>
+
+  <p>Of course, a pure table view does not suffice to represent all the cases covered in the association method table above. For the subset of cases where there is a one-to-one association of the activity with the entity, and each association is made with a single concrete subtype, the corresponding view can be established via:</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New';">create view Process_Directional_Survey</font></p>
+
+  <p><font style="font-family:'Courier New';">(ID,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;INSERT_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;INSERT_USER,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;UPDATE_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;UPDATE_USER,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;NAME,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;ORIGINAL_SOURCE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;PRODUCED_BY,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;REMARKS,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;SOURCE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;ACTIVITY_STATE</font><font style="font-family:'Courier New';">,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;EXISTENCE_KIND</font><font style="font-family:'Courier New';">,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;START_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;</font><font style="font-family:'Courier New';">END_DATE</font><font style="font-family:'Courier New';">,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;TRANSIENT_PERIOD,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;ACTIVITY_TEMPLATE_ID,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;INPUT_SURVEY_ID,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;OUTPUT_SURVEY_ID)</font></p>
+
+  <p><font style="font-family:'Courier New';">as select</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.ID,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.INSERT_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.INSERT_USER,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.UPDATE_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.UPDATE_USER,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.NAME,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.ORIGINAL_SOURCE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.PRODUCED_BY,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.REMARKS,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.SOURCE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.ACTIVITY_STATE ,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.EXISTENCE_KIND ,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.START_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.STOP_DATE,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.TRANSIENT_PERIOD,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;GENERIC_ACTIVITY.ACTIVITY_TEMPLATE_ID,</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;DIR_ASSOC.PROPERTY_ID,</font></p>
+
+  <p style="text-indent:36.00pt;"><font style="font-family:'Courier New';">DEV_ ASSOC.PROPERTY_ID</font></p>
+
+  <p><font style="font-family:'Courier New';">from GENERIC_ACTIVITY, ASSOC_ DIR_ASSOC, ASSOC_</font> <font style="font-family:'Courier New';">DEV_ ASSOC</font></p>
+
+  <p><font style="font-family:'Courier New';">where Category = �Process_Directional_Survey�</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;and DIR_ASSOC.ENTITY_ID=GENERIC_ACTIVITY.ID</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;and DIR_ASSOC.PROPERTY_CODE=�Input_Survey�</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;and DEV_ASSOC.ENTITY_ID=GENERIC_ACTIVITY.ID</font></p>
+
+  <p><font style="font-family:'Courier New';">&nbsp;and DEV_ASSOC.PROPERTY_CODE =�Output_Survey�;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>To follow the original example, Process_Directional_Survey would have been created as an Activity Subtype (to get the Computation_Method attribute), but the main point is harmonizing the associations with involved data.</p>
+
+  <p>Thus, a user or ODBC connection from outside the repository would see this as if a physical table had been created to hold the instances. This establishes, by example, that relational views can be used to recover any relational style lost when implementing workflows using Activity_Template. A reasonable time to create such a view is at the end of the step where the workflow definition is created, for example, in a graphical workflow editor. It is expected that it will be possible to automatically get access to such views in subsequently created project and analyst accounts using the Seabed Extensibility services [3].</p>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Usage Introduction</title>
+</head>
+
+<body>
+  <h2>Data Usage Introduction</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_-467841432.gif" border="0" height="419" width="564" alt="images\ebx_-467841432.gif"></p>
+
+  <p>As you can see from the diagram above, in the Seabed database the major classes Perforation_Activity and Perforated_Interval represent the concept of a perforation job.</p>
+
+  <p>A perforation job can perforate more than one interval within a borehole. Therefore, the depths at the Perforation_Activity level are from the top of the top-most interval to the base of the bottom-most interval.</p>
+
+  <p>To record a Perforation Activity in the Seabed database you should first create the actual activity, which must be tied to a borehole (assuming that it already exists). The completion engineer responsible for the job can then be associated via the Activity_BA_Invl (assuming the he/she already exists) with a role of "Completion Engineer".</p>
+
+  <p>For each interval of the borehole perforated by this job there should be a record created with the appropriate Top_Interval_MD and Base_Interval_MD.</p>
+
+  <p>Each perforated interval can have a status that is represented in the Seabed database by an entry in the Perf_Interval_Status table in addition to the current status also being denormalized into the Perforation_Interval.</p>
+</body>
+</html>

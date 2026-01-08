@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="289mm" xmlns="http://www.w3.org/2000/svg" height="141mm" version="1.1" viewBox="0 0 1095 536" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="496,403 496,261" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="500,275 496,261 492,275" stroke="#0000ff" stroke-width="1"/>
+   <text x="483" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="531" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="531" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document_Id</text>
+   <polyline fill="none" points="340,115 141,115" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="155,111 141,115 155,119" stroke="#0000ff" stroke-width="1"/>
+   <text x="312" y="125" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="200" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="200" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document_Type</text>
+   <polyline fill="none" points="394,455 120,455 120,300" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="124,314 120,300 116,314" stroke="#0000ff" stroke-width="1"/>
+   <text x="365" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="145" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="145" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document_Parameter_Code</text>
+   <polyline fill="none" points="647,431 669,431 669,393 849,393" stroke="#0080ff" stroke-width="1"/>
+   <polyline fill="none" points="836,397 849,393 836,389" stroke="#0080ff" stroke-width="1"/>
+   <text x="674" y="427" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="789" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="789" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Logging_Pass_Id</text>
+   <defs>
+      <linearGradient id="Gradient1" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#aee4ff"/>
+      </linearGradient>
+   </defs>
+   <rect x="340" y="16" fill="url(#Gradient1)" width="238" height="245" stroke="#0080ff" stroke-width="1"/>
+   <text x="459" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document</text>
+   <line x1="340" x2="578" y1="32" y2="32" stroke="#0080ff" stroke-width="1"/>
+   <text x="345" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="345" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="359" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Contributor</text>
+   <text x="359" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Coverage</text>
+   <text x="359" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Creator</text>
+   <text x="359" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Body</text>
+   <text x="359" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Date</text>
+   <text x="359" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Identifier</text>
+   <text x="359" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">File_Size</text>
+   <text x="359" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Media_Type</text>
+   <text x="359" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Original_Path</text>
+   <text x="359" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Path</text>
+   <text x="359" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Publisher</text>
+   <text x="359" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Relative_Size_Indicator</text>
+   <text x="359" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Rights</text>
+   <text x="359" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Source_Language</text>
+   <text x="359" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Subject</text>
+   <text x="359" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Title</text>
+   <text x="480" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <text x="480" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: BLOB</text>
+   <text x="480" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: DATE</text>
+   <text x="480" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(128)</text>
+   <text x="480" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <text x="480" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(999)</text>
+   <text x="480" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(999)</text>
+   <text x="480" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(128)</text>
+   <text x="480" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="480" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(128)</text>
+   <text x="480" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(255)</text>
+   <line x1="340" x2="578" y1="244" y2="244" stroke="#0080ff" stroke-width="1"/>
+   <defs>
+      <linearGradient id="Gradient2" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#aee4ff"/>
+      </linearGradient>
+   </defs>
+   <rect x="394" y="403" fill="url(#Gradient2)" width="253" height="118" stroke="#0080ff" stroke-width="1"/>
+   <text x="520" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Document_Parameter</text>
+   <line x1="394" x2="647" y1="420" y2="420" stroke="#0080ff" stroke-width="1"/>
+   <text x="398" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="398" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="398" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="412" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Parameter_Code</text>
+   <text x="412" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Document_Parameter_Type</text>
+   <text x="412" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Logging_Pass_Id</text>
+   <text x="554" y="430" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="554" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="554" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER</text>
+   <line x1="394" x2="647" y1="463" y2="463" stroke="#0080ff" stroke-width="1"/>
+   <rect x="15" y="237" fill="#ffff80" width="252" height="63" stroke="#0000ff" stroke-width="1"/>
+   <text x="141" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Document_Parameter</text>
+   <line x1="15" x2="267" y1="254" y2="254" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code</text>
+   <text x="34" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Parameter_Type</text>
+   <text x="175" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: VARCHAR2(64)</text>
+   <text x="175" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">: VARCHAR2(64)</text>
+   <line x1="15" x2="267" y1="283" y2="283" stroke="#0000ff" stroke-width="1"/>
+   <rect x="72" y="87" fill="#ffff80" width="69" height="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="106" y="98" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Document</text>
+   <line x1="72" x2="141" y1="104" y2="104" stroke="#0000ff" stroke-width="1"/>
+   <line x1="72" x2="141" y1="121" y2="121" stroke="#0000ff" stroke-width="1"/>
+   <defs>
+      <linearGradient id="Gradient3" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#aee4ff"/>
+      </linearGradient>
+   </defs>
+   <rect x="849" y="278" fill="url(#Gradient3)" width="230" height="116" stroke="#0080ff" stroke-width="1"/>
+   <text x="964" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Logging_Pass</text>
+   <text x="964" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">(Well_Log)</text>
+   <line x1="849" x2="1079" y1="308" y2="308" stroke="#0080ff" stroke-width="1"/>
+   <text x="854" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="854" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="854" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="854" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="854" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="868" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">File_Number</text>
+   <text x="868" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Log_Pass</text>
+   <text x="868" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Log_Pass_Type</text>
+   <text x="868" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Logging_Direction</text>
+   <text x="868" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tool_Sticking_Message</text>
+   <text x="988" y="318" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: NUMBER(10)</text>
+   <text x="988" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="988" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <text x="988" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(8)</text>
+   <text x="988" y="370" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">: VARCHAR2(64)</text>
+   <line x1="849" x2="1079" y1="377" y2="377" stroke="#0080ff" stroke-width="1"/>
+   <image x="849" y="384" width="10" height="10" xlink:href="Util6_svg_Files/svg_bitmap1.png"/>
+</svg>

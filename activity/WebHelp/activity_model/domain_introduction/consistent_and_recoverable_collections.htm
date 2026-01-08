@@ -1,0 +1,21 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Consistent and Recoverable Collections</title>
+</head>
+
+<body>
+  <h2>Consistent and Recoverable Collections</h2>
+
+  <p>Just as versioned data is mentioned in terms of a uniform way to implement this and connect to activities, we expect that a uniform means of implementing consistent collections of heterogeneous data will be provided. Thus, it will be possible to have application-defined or user-defined collections of consistent data. The latter is more meaningful, since applications can already associate consistent results by placing them in a common transaction. Thus, a database-level undo capability exists through the mechanism of transaction rollbacks.</p>
+
+  <p>Collection, as described here, is analogous to GeoFrame�s Collection data item. This enables you to associate a group of data items, not necessarily of the same data item type, for managing the collection as a unit.</p>
+
+  <p>Collections are made recoverable as described under <a href="mutability_recoverability_and_traceabilty.htm">mutable and versioned data</a>. Making a collection recoverable requires that its constituent members be made recoverable as well.</p>
+</body>
+</html>

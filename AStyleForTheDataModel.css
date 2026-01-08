@@ -1,0 +1,95 @@
+body {
+	background-color: #ffffff;
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-weight: normal;
+	font-size: 11px;
+	color: #000000
+}
+
+p {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: normal;
+	color: #000000;
+}
+
+.tableHead {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	color: #000000;
+}
+
+table {
+	border: 1px;
+	border-color: #e9e9e9;
+	border-style: solid;
+}
+
+
+.highlight_on {
+	background-color: #e9e9e9
+}
+
+.highlight_off {
+	background-color: #ffffff;
+}
+
+th {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	background-color: #1F3873;
+	font-size: 11px;
+	font-weight: bold;
+	color: #ffffff;
+	vertical-align: top;
+}
+
+td {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: normal;
+	color: #000000;
+	vertical-align: top;
+}
+
+h1 {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	color: #1F3873;
+}
+
+h2 {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #1F3873;
+}
+
+h3 {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: normal;
+	color: #FFFFCC;
+}
+
+h4 {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFFFCC;
+}
+
+h5, h6 {
+	font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #1F3873;
+}
+
+a {
+	color: #1F3873;
+}
+a.headLink {
+	color:#ffffff;
+}

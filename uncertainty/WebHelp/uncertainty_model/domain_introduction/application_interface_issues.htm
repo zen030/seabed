@@ -1,0 +1,291 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Application Interface Issues</title>
+</head>
+
+<body>
+  <h2>Application Interface Issues</h2>
+
+  <h2>The Domain Object View</h2>
+
+  <p>A key milestone will be the provision of a simple and regular way (service library or programmatic interface) for applications to create and especially access uncertainty information. History has shown that developers are reluctant to undertake tedious navigation of database objects, or deal with predictable exceptions, when a simpler interface can be provided. This will be especially true when such navigation will finally arrive at uncertainty descriptions with which the developer is unfamiliar. Provision of an interface of this type is probably a key success factor for uptake of this model.</p>
+
+  <p>This section refers to object types by name. These are defined in the data model in a later section.</p>
+
+  <h2>Methods on what?</h2>
+
+  <p>If we were to cast as a domain object, we would almost like the class to be the measurement, and the instances to be individual attributes. So once you had gotten to an individual measurement instance, it would be reasonable to invoke methods to assert or query for its uncertainty, confidence limits, etc. Unfortunately, this is counter to the fact that most stored measurements are attributes, not entity or class-level instances (which is where the methods would be found). Hence as a domain object we take uncertainty_system, and the supported methods take data object instances and attribute names, etc. as arguments.</p>
+
+  <h2>Defaulting behavior and granularity of attribution</h2>
+
+  <p>Uncertainty data is sparse, but application developers may want an interface to reliably return uncertainty info so they don't have to check status flags, and implement their own approaches to default values to use if none is found. Here are three bases for defaulting to consider:</p>
+
+  <p>It might be useful to implement a system of nested defaults based on a measurement class hierarchy. Hence a given data item might have a measurement of porosity, which may or may not have an associated uncertainty - an error bar say. If not, it might be useful for a query about its uncertainty to be taken from a default associated with all porosities, or from porosities derived from core samples. There is an analogy with prior probabilities. One could start with defaults representing the priors and then use this mechanism to refine as more info becomes available. It would be useful for this to be tied to an accepted hierarchy controlled e.g. by OSDD, so uncertainty does not turn into something specific to, and usable only by a given application.</p>
+
+  <p>Similarly, it might be useful to support defaulting based on data aggregation. So we would like to flag all porosity in one collection to be fundamentally less certain that those in another collection. This lets us say for example that porosities interpreted by Smith have less uncertainty than those interpreted by Jones. This reflects the fact that uncertainty/quality info is sometimes represented for an aggregate, e.g., a quality indicator at the level of a seismic survey as opposed to an individual trace.</p>
+
+  <p>Finally we might imagine that at a type level, some attributes are inherently more certain than others, even if they share a measurement class. Hence a VSP Acoustic_Velocity might be expected to have lower standard deviation than a Seismic Velocity.</p>
+
+  <h2>Caching</h2>
+
+  <p>An issue to be dealt with in the eventual interface design is the degree to which database contents are effectively cached in memory. The data model says nothing about this of course. Although it is unlikely that all uncertainty data would be cached, certainly the information relating to defaulting based on measurement class, data and attribute type, and large-grained collections would certainly be candidates for caching. A related class of information or basis for caching is the information that has been provided on parts of the model that are masked against further refinement.</p>
+
+  <p>These decisions would typically be taken in consideration of the performance implications, with issues of cache-consistency kept in mind.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Methods on Uncertainty_System</h2>
+
+  <p>No interface based on the Seabed Uncertainty Model currently exists. This section is speculative but serves as an example of the kind of service that can be supported with the model. Most people find it easier to reason about the behavior of the service than the schema or the data representation, so if we can agree on desired behavior, this can be used to identify requirements and usage for the data model.</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">create</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: creates an uncertainty system instance. The dimension</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;argument anticipates later extensions to let uncertainty</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;vary by one or more dimension, e.g. to be a function of</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;depth (1-D), areal position (2-D) or volume position (3-D).</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;For scalar uncertainty, dimension is always 0. For now</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;only 0-D uncertainty is supported. Hence we could say</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;the a depth grid has an error of +/- 2%, but not that</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;it is better in Williamson than in Travis counties.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: uncertainty_code, dimension, parmvector</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: nothing</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">set_as_global_default_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: associates this uncertainty system as the global</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;default for all properties unless one is provided via</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;set_as_property_default_uncertainty_system.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;Defaults will probably be uncertainty systems like SNR</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;or relative error. They make no mention of unit.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: property name</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: nothing</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">set_as_property_default_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: associates this uncertainty system as the</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;default for a named property like "density"; this is</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;the uncertainty system that will</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;be returned by later calls to get_attribute_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;unless a different one has been provided specific to a</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;given property instance via put_attribute_uncertainty_system.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;Defaults will probably be uncertainty systems like SNR</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;or relative error. They make no mention of unit.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: property name</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: nothing</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">get_default_property_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: returns the default uncertainty system for a named property</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;like "density". The returned global_default_flag indicates</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;whether the returned uncertainty system was from the global</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;default.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: property name</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: uncertainty_code, parmvector, global_default_flag</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">set_as_attribute_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: associates this uncertainty system with</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;a given entity type, instance, attribute and rank; this is</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;the uncertainty system that will</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;be returned by later calls to get_attribute_uncertainty_system.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: entity_type, id, attribute, rank</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: nothing</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">get_attribute_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: returns the uncertainty system associated with</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;a given entity type, instance, attribute and rank.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;The returned property_default_flag tells the caller</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;whether the returned uncertainty system was from a</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;default. Granularity telescoping can be addressed</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;on failure to find a specific uncertainty_system,</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;by looking for membership of the object in a collection.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;Have to sort out priority between telescoping between</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;property defaults and collection defaults.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: entity_type, id, attribute, rank, property</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: uncertainty_code, parmvector, property_default_flag</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">get_attribute_interval</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: returns a value interval associated with</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;a given entity type, instance, attribute, rank and property.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;The returned interval would correspond to e.g. 95% confidence</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;interval, or the interval established by means of relative</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;error or explicit error bars.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: entity_type, id, attribute, rank, property</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: low, high values in attribute units</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;invokes: get_attribute_uncertainty_system</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">get_attribute_confidence_interval</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: returns a value interval associated with the provided confidence</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;level for a given entity type, instance, attribute and rank and</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;property. For uncertainty systems that do not support specific</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;confidence levels in interval calculation, this returns the</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;same interval as get_attribute_interval.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: entity_type, id, attribute, rank, property, confidence (0-100)</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: low, high values in attribute units</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;invokes: get_attribute_uncertainty_system</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">estimate_attribute_value_likelihood</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: returns (1-confidence) for the smallest one-sided interval</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;containing the value. This might be normalized so that</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;the function serves to flag unlikely values. Consider a</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;normal random variable with std dev 1000000 and mean</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;1000000000; unnormalized this would make all values appear</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;fairly unlikely, but you'd like to</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;distinguish the case of 1000000000 (single most likely) as</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;opposed to 2000000000 (extremely unlikely)</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: entity_type, id, attribute, rank, property, value</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: likelihood</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;invokes: get_attribute_uncertainty_system</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">identify_preferred_source</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: compare the uncertainties associated with a set of entity, attribute</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;pairs, and return the identity and value of the one with minimum</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;uncertainty over the input set.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: a named property, and a set of tuples describing a particular entity</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;and attribute values: entity_type, id, attribute, rank</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: the entity_type, id, attribute, rank and value associated with the</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;highest quality (lowest uncertainty) source.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;invokes: get_attribute_uncertainty_system</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New'; font-weight:bold;">generate_monte_carlo_cases</font></p>
+
+  <p style="text-indent:18.00pt;">&nbsp;</p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;descr: generates a number of "possible instances" for a set of</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;attributes based on the governing uncertainty_systems for the</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;attributes. This might eventually reflect joint uncertainty.</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;inputs: a set of entity and attribute pairs, and the number of cases, N,</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;&nbsp;to generate</font></p>
+
+  <p style="text-indent:18.00pt;"><font style="font-family:'Courier New';">&nbsp;outputs: the N vectors of values.</font></p>
+</body>
+</html>

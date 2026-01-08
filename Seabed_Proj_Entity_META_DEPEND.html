@@ -1,0 +1,162 @@
+<HTML>
+<HEAD><TITLE>Entity META_DEPEND in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Meta_Depend</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Meta_Depend</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>External</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Attribute evaluation dependencies are recorded in Meta_Depends table.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="meta/WebHelp/index.htm">Meta</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Meta
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY">Entity</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#ATTRIBUTE">Attribute</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#DEPENDENCY_ENTITY">Dependency_Entity</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#DEPENDENCY_ATTRIBUTE">Dependency_Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ATTRIBUTE.html">Attribute</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#DEPENDENCY_ENTITY.html">Dependency_Entity</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#DEPENDENCY_ATTRIBUTE.html">Dependency_Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Attribute">Attribute</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Derived attribute declared in meta_attribute for entity or an ancestor. Can not be a link.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Dependency_Attribute">Dependency_Attribute</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Attribute within entity depended upon.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Dependency_Entity">Dependency_Entity</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Entity depended upon. Default value is Entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Entity">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Rank">Rank</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Physical definition order of dependency attributes. Automatically populated by the meta-system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(2)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html#_COLUMNS_">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD> 
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

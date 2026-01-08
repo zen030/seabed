@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>SURVEY_2D</title>
+</head>
+
+<body>
+  <h2>SURVEY_2D</h2>
+
+  <p>The Survey_2D entity must exist in order for the navigation data to be loaded. In this example, the name is derived from the Line Prefix in header record H0203 and the first two characters found in each of the lines. The table created should look like the one the below. Id is a unique surrogate key automatically generated and assigned to the <font style="font-variant:small-caps;">Survey_2D</font> when the instance is created and Name contains the name of the 2D survey. Survey_CRS contains the surrogate key to the existing instance in Coordinate_System that corresponds to the coordinate system in which data is plotted as described in the UKOOA P1/90 header records. In this example, the coordinate system referenced is UTM Zone 31 North projection using the ED50 datum and the 1924 International spheroid. The documentation for the Spatial model contains information on how to define this coordinate system if it does not exist. <font style="font-variant:small-caps;">License_Holder_Id</font> is the surrogate key to the existing instance in <font style="font-variant:small-caps;">Business_Associate</font> where name is Conoco, Norway.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="348" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="15.50%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="15.57%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Name</font></p>
+      </td>
+
+      <td width="25.29%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Survey_Area_Name</font></p>
+      </td>
+
+      <td width="20.93%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">Survey_<br>
+        CRS</font></p>
+      </td>
+
+      <td width="22.71%" height="12" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">License_<br>
+        Holder_Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.50%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100310</p>
+      </td>
+
+      <td width="15.57%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GP/94</p>
+      </td>
+
+      <td width="25.29%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>North Sea</p>
+      </td>
+
+      <td width="20.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">23031</p>
+      </td>
+
+      <td width="22.71%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">500112</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

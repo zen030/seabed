@@ -1,0 +1,23 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Systems Integration</title>
+</head>
+
+<body>
+  <h2>Systems Integration</h2>
+
+  <h2>Strategy</h2>
+
+  <p>The motivation for the integrating the ArcSDE Projection Engine into the database is to create a core engine to manage coordinate system creation and transformation that is the dame in the database as in the application tier.. It�s designed to be modular and fit into various architectural layers.</p>
+
+  <h2>Extensibility</h2>
+
+  <p>Any extension made by the addition of newly defined coordinates systems must be done within the capacity of the ArcSDE projection engine in order to be processed by the projection engine at a later time. Also, because many spatial objects are composed of other component objects. These component must be defined within the projection engine as well. For example, a geographic coordinate system has a unit of measure. Any new units must be defined and their use controlled. Changing a low-level object like a unit of measure will affect any other objects that use the unit. For example, if you change the definition of a US survey foot, all NAD 1927 State Plane coordinate systems will be affected. This includes differences in spelling and users making CRS additions must be concerned with mundane issues like whether �meter� or �metre� is preferred.</p>
+</body>
+</html>

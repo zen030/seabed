@@ -1,0 +1,749 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Time_Depth_Pair</title>
+</head>
+
+<body>
+  <h2>Time_Depth_Pair</h2>
+
+  <p>Time_Depth_Pair is used to store the acoustic travel time and depth values of the checkshot survey. Checkshot_Survey_Id is the foreign key to checkshot survey to which each pair belongs, so the first 16 entries are for the raw checkshot which is the first row in the Checkshot_Survey table in the example above, and the last 16 entries belong to the processed checkshot survey. Travel_Time entries are converted to seconds since this is the canonical unit for One_Way_Time which is given as the Time_Property in the Velocity_Set.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="390" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="16.55%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Id</font></p>
+      </td>
+
+      <td width="21.91%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Checkshot_Survey_Id</font></p>
+      </td>
+
+      <td width="21.54%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Seismic_<br>
+        Energy_<br>
+        Source_Id</font></p>
+      </td>
+
+      <td width="14.50%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Depth</font></p>
+      </td>
+
+      <td width="25.50%" height="16" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Travel_Time</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200570</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200567</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">300.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.14062</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200571</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200567</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">450.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.18482</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200572</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">600.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.23346</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200573</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">750.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.28123</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200574</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">900.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.32840</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200575</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1050.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.37505</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200576</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1200.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.42151</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200577</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1350.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.46766</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200578</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1500.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.51339</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200579</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1650.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.55891</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200580</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1800.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.60390</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200581</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1950.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.64788</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200582</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2100.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.69098</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200583</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2250.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.73235</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200584</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2400.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.77106</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200585</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200525</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200537</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2540.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.80556</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200677</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">277.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.13938</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200678</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">427.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.18321</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200679</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">577.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.23171</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200680</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">727.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.27940</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200681</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">877.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.32652</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200682</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1027.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.37314</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200683</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1177.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.41958</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200684</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1327.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.46571</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200685</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1477.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.51143</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200686</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1627.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.55693</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200687</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1777.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.60192</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200688</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">1927.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.64589</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200689</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2077.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.68898</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200690</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2227.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.73034</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200691</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2377.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.76905</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.55%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200692</p>
+      </td>
+
+      <td width="21.91%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200607</p>
+      </td>
+
+      <td width="21.54%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200609</p>
+      </td>
+
+      <td width="14.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">2517.00</p>
+      </td>
+
+      <td width="25.50%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">0.80355</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

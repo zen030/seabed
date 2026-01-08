@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Ref. Scope Data - R_COORDINATE_REF_SYSTEM</title>
+</head>
+
+<body>
+  <h2>Ref. Scope Data - R_COORDINATE_REF_SYSTEM</h2>
+
+  <p>Standard geodetic definitions must first exist in order for the spatial data to be loaded. Out of the box, these values are pre-populated with the full suite of ESRI coordinate system content. A few instances are shown in Table 1 below. These coordinate systems include both geographic and projected coordinate systems. All projected coordinate systems must be based on an underlying geographic coordinate system. The full and complete definition of the coordinate system, including datum, meridian, and units is held as a string in OPENGIS_WELL_KNOWN_TEXT following the specification provided by the OpenGIS Consortium. The composition of this string may not be directly comparable across vendors or applications due to minor variations in syntax or completeness. Also, for extensibility, any additional locally defined or custom coordinate systems must be added with the ESRI ArcSDE utilities before they can be used. CODE is the primary key for this table and provides project data with standard, dictionary controlled definitions. The CODE values are provided by ESRI in accordance with rules set by OpenGIS Consortium. Because the CODE value is based on a publicly available standard, it is shareable across installations. Customized additions to R_COORDINATE_REF_SYSTEM must follow the rules provided by ESRI for reliable use within the projection engine utility.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">1</font> <font style="font-weight:bold;">R_COORDINATE_REF_SYSTEM example values</font></p>
+
+  <table width="621" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="8.70%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">CODE<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="24.12%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">NAME</font></p>
+      </td>
+
+      <td width="14.83%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">BASE_<br>
+        GEOGRAPHIC_REF_SYS</font></p>
+      </td>
+
+      <td width="38.60%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">OPENGIS_WELL_KNOWN_TEXT</font></p>
+      </td>
+
+      <td width="13.76%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">TYPE</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>4326</p>
+      </td>
+
+      <td width="24.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GCS_WGS_1984</p>
+      </td>
+
+      <td width="14.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="38.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984"�</p>
+      </td>
+
+      <td width="13.76%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>geographic</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>4230</p>
+      </td>
+
+      <td width="24.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GCS_European_1950</p>
+      </td>
+
+      <td width="14.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+
+      <td width="38.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>GEOGCS["GCS_European_1950",DATUM["D_European_1950"�</p>
+      </td>
+
+      <td width="13.76%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>geographic</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="8.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>23031</p>
+      </td>
+
+      <td width="24.12%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>ED_1950_UTM_Zone_31N</p>
+      </td>
+
+      <td width="14.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>4230</p>
+      </td>
+
+      <td width="38.60%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>PROJCS["ED_1950_UTM_Zone_31N",GEOGCS["GCS_European_1950"�</p>
+      </td>
+
+      <td width="13.76%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>projected</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

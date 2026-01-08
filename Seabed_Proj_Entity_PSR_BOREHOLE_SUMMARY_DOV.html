@@ -1,0 +1,444 @@
+<HTML>
+<HEAD><TITLE>Entity PSR_BOREHOLE_SUMMARY_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">PSR_Borehole_Summary_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>PSR_Borehole_Summary_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. A borehole provides a conduit for operations within a well. The Borehole Summary DOV contains basic information about a borehole such as its name, shape, various depth measurements, spud and completion dates, parent well id, position id, elevation reference, and working coordinate system.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BASE_X">BASE_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Longitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="BASE_Y">BASE_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Latitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BOREHOLE_NAME">BOREHOLE_NAME</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="BOREHOLE_SHAPE">BOREHOLE_SHAPE</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Defines a valid instance of a type of wellbore trajectory shape. Common types are: build and hold, S  shaped, vertical, horizontal. In the early stages of well planning, this information, along with some key parameters, are  used to generate an approximate well profile - without the requirement for detailed trajectory planning. This information  is also of value for wells that have already been drilled because it is difficult to categorize wells by their detailed  trajectory.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="CURRENT_STATUS">CURRENT_STATUS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Current status of the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="DRILLER_PBTD">DRILLER_PBTD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Measured Depth of the current bottom of the borehole as recorded by the drilling contractor. It is the  physical bottom of the borehole which is plugged either by a cement or by a mechanical plug. The P.B.T.D. can change in  time. It is smaller than the Drilled Total Depth
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="DRILLER_TD_MD">DRILLER_TD_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The total depth of the well borehole as reported by the drilling contractor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="FORMATION_AT_TD">FORMATION_AT_TD</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The formation at the total depth of the borehole. This is a denormalization of the association between  Borehole and Geologic_Feature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="ID">ID</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="INITIAL_COMPLETION_DATE">INITIAL_COMPLETION_DATE</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date of the initial completion of this borehole. This is a denormalization of the information in the  Generic_Borehole_Activity record for the initial completion activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="INSERT_DATE">INSERT_DATE</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="INSERT_USER">INSERT_USER</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="LOGGER_PBTD">LOGGER_PBTD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Measured Depth of the current bottom of the borehole as recorded by the logging contractor. It is the  physical bottom of the borehole which is plugged either by a cement or by a mechanical plug. The P.B.T.D. can change in  time. It is smaller than the Drilled Total Depth
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="LOGGER_TD_MD">LOGGER_TD_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The total depth of the well borehole as reported by the logging contractor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="ORIGINAL_BASE_X">ORIGINAL_BASE_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+X coordinate, or longitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="ORIGINAL_BASE_Y">ORIGINAL_BASE_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Y coordinate, or latitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="ORIGINAL_COORD_SYSTEM_ID">ORIGINAL_COORD_SYSTEM_ID</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique identifier for the coordinate system of the incoming (i.e., original) Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="ORIGINAL_COORD_SYSTEM_NAME">ORIGINAL_COORD_SYSTEM_NAME</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The name of the Original Coordinate System.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="ORIGINAL_CRS">ORIGINAL_CRS</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The code for the original projected or geographic coordinate system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="POSITION_ID">POSITION_ID</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="PRIMARY_SOURCE">PRIMARY_SOURCE</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data  technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="REMARKS">REMARKS</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="RIG_RELEASE_DATE">RIG_RELEASE_DATE</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date that the rig was released after drilling this borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SPUD_DATE">SPUD_DATE</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time when activities to drill the borehole begin to create a hole in the earth. For a  sidetrack, this is the date kickoff operations began.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Binary spatial representation of the position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UWI">UWI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique Well Identifier
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="WELL_ID">WELL_ID</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the well.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="WORKING_COORD_SYSTEM_ID">WORKING_COORD_SYSTEM_ID</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the working coordinate system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="WORKING_ELEVATION">WORKING_ELEVATION</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Vertical offset of the current Coordinate System and the From_Coordinate_System.  Z offsets are measured  as a depth system with values increasing in a downward direction. If the current coordinate system is below the original  coordinate system, the offset is positive. If the current coordinate system is above the original coordinate system, the  offset is negative. Z_Offset is one of the "six degrees of freedom" for motion, or change in position, and is often  referred to as "heave". This attribute is only used with "Local" coordinate systems.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="WORKING_ELEVATION_REF">WORKING_ELEVATION_REF</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Reference table for all elevation reference types, e.g., KB, DF, etc.  The vertical reference provides  the zero measurement point for the vertical axis of the coordinate system.  For instance a measured depth coordinate  system will have a depth equal to zero at it"s KB, the vertical reference. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW PSR_Borehole_Summary_DOV(ID, UBHI, BOREHOLE_NAME, UWI, PRIMARY_SOURCE, SHAPE, BASE_X, BASE_Y, ORIGINAL_COORD_SYSTEM_ID, ORIGINAL_COORD_SYSTEM_NAME, ORIGINAL_CRS, ORIGINAL_BASE_X, ORIGINAL_BASE_Y, WORKING_ELEVATION, WORKING_ELEVATION_REF, DRILLER_TD_MD, LOGGER_TD_MD, DRILLER_PBTD, LOGGER_PBTD, RIG_RELEASE_DATE, INITIAL_COMPLETION_DATE, FORMATION_AT_TD, CURRENT_STATUS, SPUD_DATE, BOREHOLE_SHAPE, REMARKS, INSERT_DATE, INSERT_USER, POSITION_ID, WORKING_COORD_SYSTEM_ID, WELL_ID) AS SELECT bh.ID ID, bh.ubhi ubhi, bh.NAME borehole_name, well.uwi uwi,
+          bh.SOURCE primary_source, pos.shape shape,
+          DECODE (sds_spatial.sde_enabled (),
+                  1, NVL (pos.normal_longitude,
+                          SDE.ST_X(pos.shape)
+                         ),
+                  pos.normal_longitude
+                 ) base_x,
+          DECODE (sds_spatial.sde_enabled (),
+                  1, NVL (pos.normal_latitude,
+                          
+SDE.ST_Y(pos.shape)
+                         ),
+                  pos.normal_latitude
+                 ) base_y,
+          pos.original_coord_system_id original_coord_system_id,
+          cs1.NAME original_coord_system_name, cs1.crs original_crs,
+          pos.original_x_longitude original_base_x,
+          pos.original_y_latitude original_base_y,
+          cs.z_offset working_elevation,
+          cs.vertical_reference working_elevation_ref,
+          bh.driller_td_md driller_td_md, bh.logger_td_md logger_td_md,
+          bh.driller_pbtd driller_pbtd, bh.logger_pbtd logger_pbtd,
+          bh.final_rig_release_date rig_release_date,
+          bh.initial_completion_date initial_completion_date,
+          bh.formation_at_td formation_at_td,
+          bh.current_status current_status, bh.spud_date spud_date,
+          bh.borehole_shape borehole_shape, bh.remarks remarks,
+          bh.insert_date insert_date, bh.insert_user insert_user,
+          pos.ID position_id, cs.ID 
+working_coord_system_id, well.ID well_id
+     FROM borehole bh,
+          well,
+          POSITION pos,
+          coordinate_system cs,
+          coordinate_system cs1
+    WHERE bh.well_id = well.ID
+      AND bh.bottom_location_id = pos.ID(+)
+      AND pos.original_coord_system_id = cs1.ID(+)
+      AND bh.working_coord_system_id = cs.ID(+)
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

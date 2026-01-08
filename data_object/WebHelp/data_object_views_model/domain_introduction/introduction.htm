@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Introduction</title>
+</head>
+
+<body>
+  <h2>Introduction</h2>
+
+  <p>A data object view (DOV) is an extension of the Seabed data model with behavior defined for a specific interaction with a user or an application. DOVs are composed of attributes from one or more entities and contain added business rules or logic that support its interactions with users or applications. Since DOVs appear as normal Seabed entities, the loaders and exporters can use DOVs to load and export data without modification. Seabed supports both read-only and writable/updateable DOVs. Updateable DOVs consist of attributes that can be updated by the user and attributes that cannot be changed once the data is loaded, which are used for display purposes only.</p>
+
+  <p>For example, if you are adding perforation data to the Perforation Summary DOV, the borehole name is a read-only attribute. Attributes that are read-only can be neither inserted nor updated. You can add information to the following updateable attributes in the Perforation Summary DOV:</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>operator user ID</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>perforation date</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>top depth</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>bottom depth</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>status</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>gun type</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>gun outer diameter</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>over balance pressure</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>under balance pressure</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>phasing</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>shots per foot</p>
+
+  <p style="margin-left:41.75pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>remarks</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The read-only borehole attributes imply the borehole record must already exist or must be loaded at the same time as a Perforation Summary DOV that references the borehole.</p>
+
+  <p>The documentation for each object includes DOV attributes, mapping of attributes to their corresponding Seabed entities, data type and measurement. Read-only attributes are identified.</p>
+
+  <p><font style="font-weight:bold;">Note:</font> <font style="font-style:italic;">DOVs are supported</font> <font style="font-weight:bold; font-style:italic;">only</font> <font style="font-style:italic;">on Oracle installations of</font> Seabed</p>
+
+  <p>For more information on DOVs, refer to the individual DOV in the Web Report under the Data_Object submodel.</p>
+
+  <p><font style="font-weight:bold;">Note:</font> <font style="font-style:italic;">DOVs in the Web Report may display attributes with an _ID suffix. These attributes are used for internal data retrieval for the DOVs.</font></p>
+
+  <p><font style="font-weight:bold;">Note:</font> When loading data into the DOVs using loaders, the data validation is performed in the DOV triggers. Any errors result in termination of the load process. In this case, the data in the staging area cannot be re-merged. The user must fix the data errors and re-load the data file.</p>
+</body>
+</html>

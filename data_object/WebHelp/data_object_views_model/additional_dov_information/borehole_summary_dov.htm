@@ -1,0 +1,33 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Borehole Summary DOV</title>
+</head>
+
+<body>
+  <h2>Borehole Summary DOV</h2>
+
+  <p>This DOV provides the basic information related to a borehole; such as name, TD location and depths, coordinate system, source, important dates, and current status. Please be aware of the following information for this DOV:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>The Completion Date is the date of the first completion in this borehole</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>The Spud Date cannot be greater than the Initial Completion Date and Rig Release Date. Therefore, the Spud Date &lt;= Initial Completion Date, and the Spud Date &lt;= Rig Release Date</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>When creating a borehole you must create a working coordinate system for the borehole</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>If the database attributes are spatially enabled, this DOV becomes a "spatial" DOV. Refer to the Spatial DOVs section of this document for more information.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-12.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Original_Base_X and Original_Base_Y</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:36.00pt;text-indent:-15.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Before Original_Base_X and Original_Base_Y can be entered, the Original Coordinate System in which they are expressed must exist or be created. Note that Original_Coord_System_Id can be entered in the DOV without entering Original_Base_X and Original_Base_Y.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:36.00pt;text-indent:-15.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The Original_Base_X and Original_Base_Y must be entered in the Coordinate System represented by Original_Coord_System_Id.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:36.00pt;text-indent:-15.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>No coordinate conversion is supported by the DOV to convert Original_Base_X/Original_Base_Y into Base_X/Base_Y. These columns should be manually kept in sync when entering data directly into the DOV using SQL or GAL. Coordinate conversion can be performed using an external program such as ProSource.</p>
+</body>
+</html>

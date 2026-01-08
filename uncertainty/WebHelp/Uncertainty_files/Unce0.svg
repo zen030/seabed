@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="233mm" xmlns="http://www.w3.org/2000/svg" height="178mm" version="1.1" viewBox="0 0 881 676" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="348,364 145,364" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="159,360 145,364 159,368" stroke="#0000ff" stroke-width="1"/>
+   <text x="331" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="209" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="209" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Uncertainty_Family</text>
+   <polyline fill="none" points="87,479 87,394" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="91,408 87,394 83,408" stroke="#0000ff" stroke-width="1"/>
+   <text x="71" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="140" y="417" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="140" y="427" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Uncertainty_Family</text>
+   <polyline fill="none" points="602,166 602,294" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="598,281 602,294 606,281" stroke="#0000ff" stroke-width="1"/>
+   <text x="614" y="191" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="551" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="551" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Uncertainty_System</text>
+   <polyline fill="none" points="472,294 472,78 133,78" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="146,74 133,78 146,82" stroke="#0000ff" stroke-width="1"/>
+   <text x="454" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="197" y="60" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="197" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Restrict_To_Type</text>
+   <polyline fill="none" points="373,432 373,553" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="369,540 373,553 377,540" stroke="#0000ff" stroke-width="1"/>
+   <text x="390" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="332" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="332" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Array_Parm_1</text>
+   <polyline fill="none" points="463,432 463,553" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="459,540 463,553 467,540" stroke="#0000ff" stroke-width="1"/>
+   <text x="475" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="425" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="425" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Array_Parm_2</text>
+   <polyline fill="none" points="536,432 536,553" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="532,540 536,553 540,540" stroke="#0000ff" stroke-width="1"/>
+   <text x="549" y="457" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="499" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="499" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Array_Parm_3</text>
+   <polyline fill="none" points="612,432 612,553" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="608,540 612,553 616,540" stroke="#0000ff" stroke-width="1"/>
+   <text x="627" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="575" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="575" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Array_Parm_4</text>
+   <polyline fill="none" points="645,49 729,49 729,140" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="725,127 729,140 733,127" stroke="#0000ff" stroke-width="1"/>
+   <text x="670" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="796" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="796" y="117" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity_Containing_Attribute</text>
+   <polyline fill="none" points="383,294 383,160 291,160" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="304,156 291,160 304,164" stroke="#0000ff" stroke-width="1"/>
+   <text x="368" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="358" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="358" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Restrict_To_Property</text>
+   <rect x="699" y="140" fill="#c0c0c0" width="85" height="96" stroke="#0000ff" stroke-width="1"/>
+   <text x="741" y="151" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Entity</text>
+   <text x="780" y="166" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="699" x2="784" y1="172" y2="172" stroke="#0000ff" stroke-width="1"/>
+   <text x="704" y="182" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="704" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Source</text>
+   <text x="704" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="704" y="221" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <image x="699" y="226" width="10" height="10" xlink:href="Unce0_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="479" fill="#ffff80" width="131" height="138" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Uncertainty_Parm</text>
+   <line x1="15" x2="146" y1="496" y2="496" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Parm_Name</text>
+   <text x="20" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Parm_Sequence_Number</text>
+   <text x="20" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Active_Flag</text>
+   <text x="20" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Description</text>
+   <text x="20" y="558" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Insert_Date</text>
+   <text x="20" y="571" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Insert_User</text>
+   <text x="20" y="584" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Source</text>
+   <text x="20" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Update_Date</text>
+   <text x="20" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Update_User</text>
+   <rect x="33" y="334" fill="#ffff80" width="112" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="89" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Uncertainty_Family</text>
+   <line x1="33" x2="145" y1="351" y2="351" stroke="#0000ff" stroke-width="1"/>
+   <text x="38" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mean</text>
+   <text x="38" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">PDF</text>
+   <text x="38" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Variance</text>
+   <rect x="348" y="294" fill="#ffffff" width="294" height="138" stroke="#0000ff" stroke-width="1"/>
+   <text x="495" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Uncertainty_System</text>
+   <line x1="348" x2="642" y1="311" y2="311" stroke="#0000ff" stroke-width="1"/>
+   <text x="353" y="321" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Refinement_Allowed_Flag</text>
+   <text x="353" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Restrict_To_Attribute</text>
+   <text x="353" y="347" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_1</text>
+   <text x="353" y="360" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_2</text>
+   <text x="353" y="373" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_3</text>
+   <text x="353" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_4</text>
+   <text x="353" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_5</text>
+   <text x="353" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scalar_Parm_6</text>
+   <text x="353" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Uncertainty_Class</text>
+   <rect x="674" y="571" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="579" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="678" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="678" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Uncertainty</text>
+   <text x="678" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="678" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="822" y="639" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="678" y="654" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="674" x2="822" y1="646" y2="646" stroke="#0000ff" stroke-width="1"/>
+   <line x1="674" x2="822" y1="631" y2="631" stroke="#0000ff" stroke-width="1"/>
+   <line x1="674" x2="822" y1="616" y2="616" stroke="#0000ff" stroke-width="1"/>
+   <line x1="674" x2="822" y1="601" y2="601" stroke="#0000ff" stroke-width="1"/>
+   <line x1="674" x2="822" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <rect x="34" y="18" fill="#c0c0c0" width="99" height="250" stroke="#0000ff" stroke-width="1"/>
+   <text x="83" y="29" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meta_Entity</text>
+   <line x1="34" x2="133" y1="35" y2="35" stroke="#0000ff" stroke-width="1"/>
+   <text x="38" y="45" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity</text>
+   <text x="38" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Completion_Date</text>
+   <text x="38" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Description</text>
+   <text x="38" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity_Scope</text>
+   <text x="38" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Entity_Type</text>
+   <text x="38" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Events</text>
+   <text x="38" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final</text>
+   <text x="38" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Generate</text>
+   <text x="38" y="149" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Instantiable</text>
+   <text x="38" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">License</text>
+   <text x="38" y="175" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Merge</text>
+   <text x="38" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Modify_Date</text>
+   <text x="38" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="38" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Parent</text>
+   <text x="38" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Submodel</text>
+   <text x="38" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Secured</text>
+   <text x="38" y="253" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Type_Count</text>
+   <image x="34" y="258" width="10" height="10" xlink:href="Unce0_svg_Files/svg_bitmap1.png"/>
+   <rect x="348" y="553" fill="#ffffff" width="286" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="491" y="564" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Bulk_Array</text>
+   <line x1="348" x2="634" y1="570" y2="570" stroke="#0000ff" stroke-width="1"/>
+   <text x="353" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D1</text>
+   <text x="353" y="593" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D2</text>
+   <text x="353" y="606" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Brick_Size_D3</text>
+   <text x="353" y="619" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bulk_Data</text>
+   <image x="348" y="616" width="10" height="10" xlink:href="Unce0_svg_Files/svg_bitmap1.png"/>
+   <rect x="541" y="15" fill="#ffffff" width="104" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="593" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Attribute_Relation</text>
+   <line x1="541" x2="645" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="546" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Associated_Attribute</text>
+   <text x="546" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_1_Max</text>
+   <text x="546" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_1_Min</text>
+   <text x="546" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_2_Max</text>
+   <text x="546" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_2_Min</text>
+   <text x="546" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_3_Max</text>
+   <text x="546" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_3_Min</text>
+   <text x="546" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_4_Max</text>
+   <text x="546" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dimn_4_Min</text>
+   <text x="546" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Segment_Name</text>
+   <rect x="178" y="134" fill="#ffff80" width="113" height="94" stroke="#0000ff" stroke-width="1"/>
+   <text x="234" y="145" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Property</text>
+   <line x1="178" x2="291" y1="151" y2="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="183" y="161" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Canonical_Unit</text>
+   <text x="183" y="174" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cumulative_Hierarchy</text>
+   <text x="183" y="187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_High_Limit</text>
+   <text x="183" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Num_Low_Limit</text>
+   <text x="183" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Semantic_Parent</text>
+   <image x="178" y="218" width="10" height="10" xlink:href="Unce0_svg_Files/svg_bitmap1.png"/>
+</svg>

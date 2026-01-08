@@ -1,0 +1,49 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta name="generator" content="HTML Tidy for Windows (vers 15 August 2007), see www.w3.org">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Spatial DOVs</title>
+</head>
+
+<body>
+  <h1>Spatial DOVs</h1>
+
+  <p>A DOV becomes a spatial view (is "spatially enabled") if ArcSDE is enabled in your database. For more information, see "ArcSDE Data - Oracle Only" within the "Loaders" chapter of the <font style="font-style:italic;">Seabed User Guide</font>.</p>
+
+  <p>If a database is spatially enabled,</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-9.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">��</span>The DOV is created as a spatial view.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-9.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">��</span>The spatial attributes are stored in the spatial shape and are queried from the spatial shape.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-9.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">��</span>Corresponding relational columns in the database are empty.</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:18.00pt;text-indent:-9.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">��</span>When you enter/edit data in this DOV through SQL*Plus or any other Oracle utility, the Coordinate_System_Id is enterable and Coordinate_System_Name, CRS, and Azimuth_Reference_Type are READ ONLY. In GAL, the Coordinate_System_Id is enterable only by reference to a Coordinate_System entity.</p><br>
+
+  <p>Of the sample DOVs listed in this document, the following types are considered capable of becoming spatial DOVs through the enablement of ArcSDE:</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Borehole_Summary_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Deviation Survey_Proc_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Lease_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Marker_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Seismic_Line_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Seismic_Survey_3D_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Seismic_Line_DOV</p>
+
+  <p class="Topic-Text-Bulleted" style="margin-left:22.50pt;text-indent:-13.50pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">����</span>Well_Summary_DOV</p><!--
+    if (window.writeIntopicBar)
+        writeIntopicBar(0);
+    //-->
+</body>
+</html>

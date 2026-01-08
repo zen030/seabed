@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="187mm" xmlns="http://www.w3.org/2000/svg" height="153mm" version="1.1" viewBox="0 0 708 582" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="257,479 257,394" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="261,408 257,394 253,408" stroke="#0000ff" stroke-width="1"/>
+   <text x="240" y="469" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="277" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="277" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BOP</text>
+   <polyline fill="none" points="418,479 418,277" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="422,291 418,277 414,291" stroke="#0000ff" stroke-width="1"/>
+   <text x="397" y="469" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="477" y="306" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="477" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BOP_Accumulator_Unit</text>
+   <polyline fill="none" points="254,191 254,116" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="254,116 260,130 247,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="413,191 413,116" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="413,116 420,130 406,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="86,191 86,116" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="86,116 93,130 80,130" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <a target="_parent" xlink:href="WS_S8.htm#1">
+      <rect x="356" y="479" fill="#ffffff" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="419" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Accumulator_Unit_Pump</text>
+      <line x1="356" x2="482" y1="496" y2="496" stroke="#0000ff" stroke-width="1"/>
+      <text x="361" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+      <text x="361" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   </a>
+   <rect x="25" y="191" fill="#ffffff" width="122" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="86" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Spool_Adapter</text>
+   <line x1="25" x2="147" y1="208" y2="208" stroke="#0000ff" stroke-width="1"/>
+   <text x="30" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Nominal_Size</text>
+   <text x="30" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Rated_Pressure</text>
+   <text x="30" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Height</text>
+   <text x="30" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="30" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Nominal_Size</text>
+   <text x="30" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Rated_Pressure</text>
+   <text x="30" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Vertical_Bore_Diameter</text>
+   <text x="30" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <rect x="181" y="479" fill="#ffffff" width="150" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="256" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BOP_Ram</text>
+   <line x1="181" x2="331" y1="496" y2="496" stroke="#0000ff" stroke-width="1"/>
+   <text x="186" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Max_Sealing_Pipe_Diameter</text>
+   <text x="186" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Min_Sealing_Pipe_Diameter</text>
+   <text x="186" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ram_Type</text>
+   <rect x="193" y="191" fill="#ffffff" width="122" height="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="254" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Blowout_Preventer</text>
+   <line x1="193" x2="315" y1="208" y2="208" stroke="#0000ff" stroke-width="1"/>
+   <text x="197" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BOP_Size</text>
+   <text x="197" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottom_Rated_Pressure</text>
+   <text x="197" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Closing_Ratio</text>
+   <text x="197" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Closing_Volume</text>
+   <text x="197" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Height</text>
+   <text x="197" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="197" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Open_Length</text>
+   <text x="197" y="309" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Open_Width</text>
+   <text x="197" y="322" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Opening_Ratio</text>
+   <text x="197" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Opening_Volume</text>
+   <text x="197" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="197" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Rated_Pressure</text>
+   <text x="197" y="374" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weight</text>
+   <text x="197" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Width</text>
+   <rect x="354" y="191" fill="#ffffff" width="126" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="417" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BOP_Accumulator_Unit</text>
+   <line x1="354" x2="480" y1="208" y2="208" stroke="#0000ff" stroke-width="1"/>
+   <text x="358" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottle_Count</text>
+   <text x="358" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bottle_Volume</text>
+   <text x="358" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rated_Pressure</text>
+   <text x="358" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <text x="358" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Reservoir_Volume</text>
+   <rect x="15" y="16" fill="#ffffff" width="477" height="100" stroke="#0000ff" stroke-width="1"/>
+   <text x="253" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="488" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="15" x2="492" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Cost</text>
+   <text x="20" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="20" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inventory_Id</text>
+   <text x="20" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacture_Date</text>
+   <text x="20" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <image x="15" y="106" width="10" height="10" xlink:href="WS_S4_svg_Files/svg_bitmap1.png"/>
+   <rect x="540" y="477" rx="11" ry="11" fill="#ffffff" width="152" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="618" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="544" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="544" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: WS_Surface_Facility</text>
+   <text x="544" y="530" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 05 BOP</text>
+   <text x="544" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="692" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="544" y="560" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="540" x2="692" y1="552" y2="552" stroke="#0000ff" stroke-width="1"/>
+   <line x1="540" x2="692" y1="537" y2="537" stroke="#0000ff" stroke-width="1"/>
+   <line x1="540" x2="692" y1="522" y2="522" stroke="#0000ff" stroke-width="1"/>
+   <line x1="540" x2="692" y1="507" y2="507" stroke="#0000ff" stroke-width="1"/>
+   <line x1="540" x2="692" y1="492" y2="492" stroke="#0000ff" stroke-width="1"/>
+</svg>

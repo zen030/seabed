@@ -1,0 +1,853 @@
+<HTML>
+<HEAD><TITLE>Entity GAS_FLUID_ANALYSIS_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Gas_Fluid_Analysis_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Gas_Fluid_Analysis_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The Gas Fluid Analysis DOV contains information about a set of laboratory procedures performed to identify the physical properties of gas samples. For example, a fluid analysis might be performed to determine the concentration of carbon dioxide in a gas sample.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Date">Analysis_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analysis_Lab">Analysis_Lab</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Analysis_Lab_Id">Analysis_Lab_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Analysis Lab Company.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Analyzed_By">Analyzed_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Business_Associate, or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "Finder\Upper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="C1">C1</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="C1_Id">C1_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="C2">C2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="C2_Id">C2_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="C3">C3</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="C3_Id">C3_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="C6plus">C6plus</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="C6plus_Id">C6plus_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="CO2">CO2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="CO2_Id">CO2_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Completion_Name">Completion_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Non_State_Pty_Set_Id">Fluid_Non_State_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html">Fluid_Non_State_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_Sample_Acquisition_Id">Fluid_Sample_Acquisition_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html">Fluid_Sample_Acquisition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid_Sample Acquisition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Sample_Id">Fluid_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid Sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_State_Pty_Set_Id">Fluid_State_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Specific_Gravity">Gas_Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of the material at a given temperature to the weight of an  equal volume of a standard substance at the same temperature.  In determining the specific gravity of gases, the  comparison is made with the standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="H2S">H2S</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="H2S_Id">H2S_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Molecular_Weight">Molecular_Weight</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The sum of all the atomic weights of the constituent atoms of a molecule of the fluid.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="N2">N2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="N2_Id">N2_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="O2">O2</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="O2_Id">O2_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Sampling_Date">Sampling_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tubing_String_Name">Tubing_String_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Completion_Id">Well_Completion_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="iC4">iC4</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="iC4_Id">iC4_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="iC5">iC5</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="iC5_Id">iC5_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="nC4">nC4</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="nC4_Id">nC4_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="nC5">nC5</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The fraction of the sample that this material represents calculated on a mole basis
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="nC5_Id">nC5_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">C6plus</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html#_COLUMNS_">Fluid_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid Sample.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html#_COLUMNS_">Fluid_Non_State_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_NON_STATE_PTY_SET.html">Fluid_Non_State_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid Non State Property Set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html#_COLUMNS_">Fluid_Sample_Acquisition</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE_ACQUISITION.html">Fluid_Sample_Acquisition</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Fluid_Sample Acquisition.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html#_COLUMNS_">Analysis_Lab</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COMPANY.html">Company</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Analysis Lab Company.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">C1</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">C2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">C3</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">iC4</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">nC4</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">iC5</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">nC5</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">CO2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">O2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">N2</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html#_COLUMNS_">H2S</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_MATERIAL_COMPOSITION.html">Material_Composition</A></TD>
+   <TD> 
+READ ONLY: Material composition identifier.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html#_COLUMNS_">Well_Completion</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Gas_Fluid_Analysis_DOV(ID, UBHI, BOREHOLE_NAME, COMPLETION_NAME, TUBING_STRING_NAME, SAMPLING_DATE, ANALYSIS_DATE, ANALYZED_BY, ANALYSIS_LAB, C1, C2, C3, IC4, NC4, IC5, NC5, C6PLUS, CO2, O2, N2, H2S, GAS_SPECIFIC_GRAVITY, MOLECULAR_WEIGHT, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, WELL_COMPLETION_ID, FLUID_SAMPLE_ID, FLUID_STATE_PTY_SET_ID, FLUID_NON_STATE_PTY_SET_ID, FLUID_SAMPLE_ACQUISITION_ID, ANALYSIS_LAB_ID, C1_ID, C2_ID, C3_ID, IC4_ID, NC4_ID, IC5_ID, NC5_ID, CO2_ID, O2_ID, N2_ID, H2S_ID, C6PLUS_ID) AS SELECT
+  fa.id                        Id,
+  bh.UBHI                      UBHI,
+  bh.Name                      Borehole_Name,
+  wc.name		       Completion_Name,
+  ts.name                      Tubing_String_Name,
+  fsa.end_date                 Sampling_Date,
+  fa.start_date                Analysis_Date,
+  fa.original_source           Analyzed_By,
+  co.name                      Analysis_Lab,
+  mc1.mole_fraction            C1,
+  mc2.mole_fraction     
+       C2,
+  mc3.mole_fraction            C3,
+  mc4.mole_fraction            iC4,
+  mc5.mole_fraction            nC4,
+  mc6.mole_fraction            iC5,
+  mc7.mole_fraction            nC5,
+  mc12.mole_fraction           C6plus,
+  mc8.mole_fraction            CO2,
+  mc9.mole_fraction            O2,
+  mc10.mole_fraction           N2,
+  mc11.mole_fraction           H2S,
+  fsps.specific_gravity        Gas_Specific_Gravity,
+  fnsps.molecular_weight       Molecular_weight,
+  fa.remarks                   Remarks,
+  fa.insert_date               Insert_Date,
+  fa.insert_user               Insert_User,
+  bh.Id                        Borehole_Id,
+  wc.Id                        Well_Completion_Id,
+  fs.id                        Fluid_Sample_Id,
+  fsps.id                      Fluid_State_Pty_Set_Id,
+  fnsps.id                     Fluid_Non_State_Pty_Set_Id,
+  fsa.id                       Fluid_Sample_Acquisition_Id,
+  co.id                        Analysis_Lab_Id,
+  mc1.id                       
+C1_Id,
+  mc2.id                       C2_Id,
+  mc3.id                       C3_Id,
+  mc4.id                       iC4_Id,
+  mc5.id                       nC4_Id,
+  mc6.id                       iC5_Id,
+  mc7.id                       nC5_Id,
+  mc8.id                       CO2_Id,
+  mc9.id                       O2_Id,
+  mc10.id                      N2_Id,
+  mc11.id                      H2S_Id,
+  mc12.id                      C6plus_Id
+ from
+      borehole                     bh,
+      well_completion              wc,
+      tubing_string                ts,
+      fluid_sample_acquisition     fsa,
+      fluid_sample                 fs,
+      fluid_analysis               fa,
+      company                      co,
+      fluid_state_pty_set          fsps,
+      fluid_non_state_pty_set      fnsps,
+      material_composition         mc1,
+      material_composition         mc2,
+      material_composition         mc3,
+      material_composition         mc4,
+      material_composition         mc5,
+   
+   material_composition         mc6,
+      material_composition         mc7,
+      material_composition         mc8,
+      material_composition         mc9,
+      material_composition         mc10,
+      material_composition         mc11,
+      material_composition         mc12
+  where bh.id = wc.borehole_id
+   and wc.tubing_string_id = ts.id (+)
+   and wc.id = fsa.acquired_from_facility_id
+   and fsa.acquired_from_facility_tbl = 'Well_Completion'
+   and fsa.id = fs.fluid_acquisition_id
+   and fs.material_type = 'Gas'
+   and fs.id = fa.fluid_sample_id
+   and fa.analysis_method = 'Gas Analysis'
+   and fa.Analysis_Lab_Id = co.id(+)
+   and fa.id = fsps.fluid_analysis_id (+)
+   and fa.id = fnsps.fluid_analysis_id (+)
+   and fa.id = mc1.fluid_analysis_id (+)
+   and mc1.component_material_type(+) = 'C1'
+   and fa.id = mc2.fluid_analysis_id (+)
+   and mc2.component_material_type(+) = 'C2'
+   and fa.id = mc3.fluid_analysis_id (+)
+   and mc3.component_material_type(+) = 'C3'
+   and fa.id = 
+mc4.fluid_analysis_id (+)
+   and mc4.component_material_type(+) = 'iC4'
+   and fa.id = mc5.fluid_analysis_id (+)
+   and mc5.component_material_type(+) = 'nC4'
+   and fa.id = mc6.fluid_analysis_id (+)
+   and mc6.component_material_type(+) = 'iC5'
+   and fa.id = mc7.fluid_analysis_id (+)
+   and mc7.component_material_type(+) = 'nC5'
+   and fa.id = mc8.fluid_analysis_id (+)
+   and mc8.component_material_type(+) = 'CO2'
+   and fa.id = mc9.fluid_analysis_id (+)
+   and mc9.component_material_type(+) = 'O2'
+   and fa.id = mc10.fluid_analysis_id (+)
+   and mc10.component_material_type(+) = 'N2'
+   and fa.id = mc11.fluid_analysis_id (+)
+   and mc11.component_material_type(+) = 'H2S'
+   and fa.id = mc12.fluid_analysis_id (+)
+   and mc12.component_material_type(+) = 'C6plus'
+
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

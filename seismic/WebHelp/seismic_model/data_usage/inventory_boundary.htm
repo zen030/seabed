@@ -1,0 +1,59 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>INVENTORY_BOUNDARY</title>
+</head>
+
+<body>
+  <h2>INVENTORY_BOUNDARY</h2>
+
+  <p class="header"><font style="font-variant:small-caps;">INventory_Boundary</font> is a polygon describing the border around a <font style="font-variant:small-caps;">Geophysical_Inventory</font> item. It has a foreign key to the instance of <font style="font-variant:small-caps;">Geophysical_Inventory</font>, <font style="font-variant:small-caps;">Geophysical_Inventory_Id</font>. Similary to <font style="font-variant:small-caps;">Dataset_Boundary,</font> it also has a foreign key <font style="font-variant:small-caps;">Polygon_Geometry_Id to Area</font>, which contains the definition of the polygon. <font style="font-variant:small-caps;">Inventory_Boundary</font> is also a view on the table <font style="font-variant:small-caps;">Seismic_Boundary_Polygon</font> that stores many different types of polygons, so the SUB_TYPE must be set to Inventory_Boundary.</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="366" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="11.73%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Id</font></p>
+      </td>
+
+      <td width="29.25%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Geophysical_<br>
+        Inventory_Id</font></p>
+      </td>
+
+      <td width="27.87%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Polygon_<br>
+        Geometry_Id</font></p>
+      </td>
+
+      <td width="31.15%" height="15" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;"><font style="font-weight:bold; font-variant:small-caps;">Sub_Type</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="11.73%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">985</p>
+      </td>
+
+      <td width="29.25%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">100775</p>
+      </td>
+
+      <td width="27.87%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:right;">200955</p>
+      </td>
+
+      <td width="31.15%" height="20" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Inventory_Boundary</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

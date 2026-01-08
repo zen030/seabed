@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <link rel='stylesheet' href='../../../../DomainIntroductionStyle.css' type="text/css">
+
+  <title>Data Usage</title><!--
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+        origWidth = innerWidth;
+        origHeight = innerHeight;
+        onresize = reDo;
+}
+onerror = null; 
+//-->
+</head>
+
+<body>
+  <h2>Data Usage</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><img src="../../images/ebx_-277640068.gif" border="0" height="504" width="612" alt="images\ebx_-277640068.gif"></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>From the diagram above in the SDS database the concept of a deviation survey is represented by 3 major classes (Deviation_Survey, Deviation_Survey_Point and Tie_In_Point).</p>
+
+  <p>To create a deviation survey in the SDS database you should create a record in the Deviation_Survey table for the survey information such as the type of survey, the mode of the survey and the survey date. The data that defines the tie-in point of the Survey is stored in the class called Tie_In_Point. A deviation survey should be described in association with a coordinate reference system and by convention this should be the same coordinate system that is defined as being the working coordinate system for the borehole. By doing this surveys can more easily be compared to each other.</p>
+
+  <p>A deviation survey is composed on a number of points along a borehole where the inclination (deviation from the vertical), azimuth (deviation from North) and Measured Depth (measured from the vertical reference of the coordinate system). In addition to this when a survey is processed then the calculated data such as true vertical depth (TVD) and East and North offset can be calculated and entered into the survey point entries.</p>
+</body>
+</html>

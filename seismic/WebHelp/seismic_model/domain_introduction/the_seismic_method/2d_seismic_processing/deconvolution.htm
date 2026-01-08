@@ -1,0 +1,29 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Deconvolution</title>
+</head>
+
+<body>
+  <h2>Deconvolution</h2>
+
+  <p>There are two aims to deconvolution. As noted earlier, real sources produce a signals that are not perfect spikes, but ones that has some duration. The first type of deconvolution, <font style="font-weight:bold;">spiking deconvolution</font>, attempts to adjust the trace so that it is what would be received if the source signal, or <font style="font-weight:bold;">wavelet</font>, were a spike. This is also referred to as wavelet compression. Due to noise and other limitations it is not possible to completely compress the wavelet to a spike, so an approximation is used. The figure below shows the a wavelet, or source signature from an airgun before and after deconvolution and one seismic trace produced by the airgun before and after deconvolution.</p>
+
+  <p>The second aim of deconvolution is to remove multiples using <font style="font-weight:bold;">predictive deconvolution</font>. Since multiples are the primary signal that has been reflected between two or more surfaces, they have the same shape as the primary signal but are delayed in time. In predictive deconvolution we use a part of the trace as the desired output and try to design a model that will make the trace look like a time-shifted version of itself.&nbsp; Subtracting the model response from the trace removes the multiples. The figure below show the common shot gathers after spiking deconvolution has been applied. Careful comparison to the previous figure will show that the reflections have been compressed and reverberations from the source have been reduced.</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="caption"><img src="../../../../images/ebx_-903599583.gif" border="0" height="319" width="432" alt="images\ebx_-903599583.gif"></p>
+
+  <p><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">22</font> <font style="font-weight:bold;">CMP gathers after spiking deconvolution.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The second aim of deconvolution is to remove multiples using <font style="font-weight:bold;">predictive deconvolution</font>. Since multiples are the primary signal that has been reflected between two or more surfaces, they have the same shape as the primary signal but are delayed in time. In predictive deconvolution we use a part of the trace as the desired output and try to design a model that will make the trace look like a time-shifted version of itself.&nbsp; Subtracting the model response from the trace removes the multiples. The figure above shows the common shot gathers after spiking deconvolution has been applied. Careful comparison to the previous figure will show that the reflections have been compressed and reverberations from the source have been reduced.</p>
+</body>
+</html>

@@ -1,0 +1,922 @@
+<HTML>
+<HEAD><TITLE>Entity MS_EVENT_DETAIL_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">MS_EVENT_DETAIL_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>MS_EVENT_DETAIL_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. The MicroSeismic Event Data DOV.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Borehole Id associated with the event.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Event_Id">Event_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Event Id associated with the event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Event_Name">Event_Name</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+String Defining Type of the Event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Event_Type">Event_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Type of the Event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the insertion of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Job_Time">Job_Time</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+DateTime of Microseismic Event.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_Coord_System_Id">MS_Coord_System_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+READ ONLY: The code for the original projected or geographic coordinate system.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_Det_SNR">MS_Det_SNR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Detection inversion objective function
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_Distance">MS_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+MS_Distance
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_EIGVAL_Max">MS_EIGVAL_Max</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+MS_EIGVAL_Max
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_EIGVAL_Mid">MS_EIGVAL_Mid</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+MS_EIGVAL_Mid
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_EIGVAL_Min">MS_EIGVAL_Min</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+MS_EIGVAL_Min
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_EIGVEC_Max_E">MS_EIGVEC_Max_E</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Max_E
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_EIGVEC_Max_N">MS_EIGVEC_Max_N</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Max_N
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_EIGVEC_Max_U">MS_EIGVEC_Max_U</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Max_U
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_EIGVEC_Mid_E">MS_EIGVEC_Mid_E</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Mid_E
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_EIGVEC_Mid_N">MS_EIGVEC_Mid_N</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Mid_N
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_EIGVEC_Mid_U">MS_EIGVEC_Mid_U</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS_EIGVEC_Mid_U
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_Event_Identifier">MS_Event_Identifier</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MS Event Identifier
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_Loc_SNR">MS_Loc_SNR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+Location inversion objective function
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_Location_X">MS_Location_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+X coordinate, or longitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_Location_Y">MS_Location_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Y coordinate, or latitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MS_Location_Z">MS_Location_Z</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Vertical offset of the current Coordinate System and the From_Coordinate_System.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MS_Stage_Id">MS_Stage_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Microseismic Event Stage Id associated with the event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MT_Moment_XX">MT_Moment_XX</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_XX
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MT_Moment_XY">MT_Moment_XY</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_XY
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MT_Moment_XZ">MT_Moment_XZ</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_XZ
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MT_Moment_YY">MT_Moment_YY</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_YY
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="MT_Moment_YZ">MT_Moment_YZ</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_YZ
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="MT_Moment_ZZ">MT_Moment_ZZ</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+MT_Moment_ZZ
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Noise_Level">Noise_Level</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+RMS Noise level
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="PSH_Ampl_Ratio">PSH_Ampl_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+P and Sh amplitude ratio
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_Coord_System_id">QC_Coord_System_id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_Distance">QC_Distance</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Final event distance from center of sensor array to Mocroseismic Event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_EIGVAL_Max">QC_EIGVAL_Max</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Final error ellipsoid major axis length
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_EIGVAL_Mid">QC_EIGVAL_Mid</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Final error ellipsoid semi-major axis length
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_EIGVAL_Min">QC_EIGVAL_Min</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Final error ellipsoid minor axis length
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_EIGVEC_Max_E">QC_EIGVEC_Max_E</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid major axis east unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_EIGVEC_Max_N">QC_EIGVEC_Max_N</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid major axis north unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_EIGVEC_Max_U">QC_EIGVEC_Max_U</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid major axis elevation unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_EIGVEC_Mid_E">QC_EIGVEC_Mid_E</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid semi-major axis east unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_EIGVEC_Mid_N">QC_EIGVEC_Mid_N</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid semi-major axis north unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_EIGVEC_Mid_U">QC_EIGVEC_Mid_U</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Final error ellipsoid semi-major axis elevation unit vector
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_Location_Id">QC_Location_Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Position Id associated with the QC location data
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_Location_X">QC_Location_X</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+X coordinate, or longitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QC_Location_Y">QC_Location_Y</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Plane_Angle<BR>deg</TD>
+   <TD>
+Y coordinate, or latitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QC_Location_Z">QC_Location_Z</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Vertical offset of the current Coordinate System and the From_Coordinate_System.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QI_Confidence">QI_Confidence</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Confidence Indicator [0-5]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QI_Data_Location">QI_Data_Location</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Data location quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QI_Orthogonality">QI_Orthogonality</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Orthogonality quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QI_Polarization_Azm">QI_Polarization_Azm</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Polarization inclination quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QI_Polarization_Inc">QI_Polarization_Inc</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Polarization inclination quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QI_Polarization_Residual">QI_Polarization_Residual</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Polarization residual quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QI_Time_Residual">QI_Time_Residual</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+QI_Time_Residual
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QI_Tracedata">QI_Tracedata</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Trace data quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="QI_Tracedata_P">QI_Tracedata_P</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+P trace quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="QI_Tracedata_S">QI_Tracedata_S</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+S trace quality indicator [0-1]
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SP_Energy">SP_Energy</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+SP_Energy
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SP_Magnitude">SP_Magnitude</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Moment Magnitude of Microseismic event
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SP_Moment">SP_Moment</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+SP_Moment
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SP_Radius">SP_Radius</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+SP_Radius
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SP_Stress_Drop">SP_Stress_Drop</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+SP_Stress_Drop
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SVSH_Ampl_Ratio">SVSH_Ampl_Ratio</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Sv and Sh amplitude ratio
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Binary spatial representation of the position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entity"s E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+DateTime of Microseismic Event.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+_
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the insertion of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW MS_EVENT_DETAIL_DOV(ID, UBHI, BOREHOLE_NAME, EVENT_TYPE, EVENT_NAME, START_DATE, JOB_TIME, MS_DET_SNR, MS_DISTANCE, MS_EIGVAL_MAX, MS_EIGVAL_MID, MS_EIGVAL_MIN, MS_EIGVEC_MAX_E, MS_EIGVEC_MAX_N, MS_EIGVEC_MAX_U, MS_EIGVEC_MID_E, MS_EIGVEC_MID_N, MS_EIGVEC_MID_U, MS_EVENT_IDENTIFIER, MS_LOC_SNR, MT_MOMENT_XX, MT_MOMENT_XY, MT_MOMENT_XZ, MT_MOMENT_YY, MT_MOMENT_YZ, MT_MOMENT_ZZ, NOISE_LEVEL, SOURCE, PSH_AMPL_RATIO, QC_DISTANCE, QC_EIGVAL_MAX, QC_EIGVAL_MID, QC_EIGVAL_MIN, QC_EIGVEC_MAX_E, QC_EIGVEC_MAX_N, QC_EIGVEC_MAX_U, QC_EIGVEC_MID_E, QC_EIGVEC_MID_N, QC_EIGVEC_MID_U, QI_CONFIDENCE, QI_DATA_LOCATION, QI_ORTHOGONALITY, QI_POLARIZATION_AZM, QI_POLARIZATION_INC, QI_POLARIZATION_RESIDUAL, QI_TIME_RESIDUAL, QI_TRACEDATA, QI_TRACEDATA_P, QI_TRACEDATA_S, REMARKS, SP_ENERGY, SP_MAGNITUDE, SP_MOMENT, SP_RADIUS, SP_STRESS_DROP, SVSH_AMPL_RATIO, SHAPE, MS_LOCATION_X, MS_LOCATION_Y, MS_LOCATION_Z, QC_LOCATION_X, QC_LOCATION_Y, QC_LOCATION_Z, INSERT_DATE, 
+INSERT_USER, UPDATE_DATE, UPDATE_USER, BOREHOLE_ID, EVENT_ID, MS_STAGE_ID, QC_LOCATION_ID, QC_COORD_SYSTEM_ID, MS_COORD_SYSTEM_ID) AS SELECT
+	msed.Id 								Id,
+	bh.UBHI 								UBHI,
+	bh.Name 								Borehole_Name,
+	mses.Event_Type 							Event_Type,
+	rmset.Name 								Event_Name,
+	ev.Start_Date 								Start_Date,
+	msed.Job_Time 								Job_Time,
+	msed.MS_Det_SNR 							MS_Det_SNR,
+	msed.MS_Distance 							MS_Distance,
+	msed.MS_EIGVAL_Max 							MS_EIGVAL_Max,
+	msed.MS_EIGVAL_Mid 							MS_EIGVAL_Mid,
+	msed.MS_EIGVAL_Min 							MS_EIGVAL_Min,
+	msed.MS_EIGVEC_Max_E 							MS_EIGVEC_Max_E,
+	msed.MS_EIGVEC_Max_N 							MS_EIGVEC_Max_N,
+	msed.MS_EIGVEC_Max_U 							MS_EIGVEC_Max_U,
+	msed.MS_EIGVEC_Mid_E 							MS_EIGVEC_Mid_E,
+	msed.MS_EIGVEC_Mid_N 							MS_EIGVEC_Mid_N,
+	msed.MS_EIGVEC_Mid_U 							MS_EIGVEC_Mid_U,
+	msed.MS_Event_Identifier 						MS_Event_Identifier,
+	msed.MS_Loc_SNR 							MS_Loc_SNR,
+	msed.MT_Moment_XX 							MT_Moment_XX,
+	msed.MT_Moment_XY 
+							MT_Moment_XY,
+	msed.MT_Moment_XZ 							MT_Moment_XZ,
+	msed.MT_Moment_YY 							MT_Moment_YY,
+	msed.MT_Moment_YZ 							MT_Moment_YZ,
+	msed.MT_Moment_ZZ 							MT_Moment_ZZ,
+	msed.Noise_Level 							Noise_Level,
+	msed.Source 								Source,
+	msed.PSH_Ampl_Ratio	 						PSH_Ampl_Ratio,
+	msed.QC_Distance 							QC_Distance,
+	msed.QC_EIGVAL_Max 							QC_EIGVAL_Max,
+	msed.QC_EIGVAL_Mid 							QC_EIGVAL_Mid,
+	msed.QC_EIGVAL_Min 							QC_EIGVAL_Min,
+	msed.QC_EIGVEC_Max_E 							QC_EIGVEC_Max_E,
+	msed.QC_EIGVEC_Max_N 							QC_EIGVEC_Max_N,
+	msed.QC_EIGVEC_Max_U 							QC_EIGVEC_Max_U,
+	msed.QC_EIGVEC_Mid_E 							QC_EIGVEC_Mid_E,
+	msed.QC_EIGVEC_Mid_N 							QC_EIGVEC_Mid_N,
+	msed.QC_EIGVEC_Mid_U 							QC_EIGVEC_Mid_U,
+	msed.QI_Confidence 							QI_Confidence,
+	msed.QI_Data_Location 							QI_Data_Location,
+	msed.QI_Orthogonality 
+							QI_Orthogonality,
+	msed.QI_Polarization_Azm						QI_Polarization_Azm,
+	msed.QI_Polarization_Inc						QI_Polarization_Inc,
+	msed.QI_Polarization_Residual 						QI_Polarization_Residual,
+	msed.QI_Time_Residual 							QI_Time_Residual,
+	msed.QI_Tracedata 							QI_Tracedata,
+	msed.QI_Tracedata_P 							QI_Tracedata_P,
+	msed.QI_Tracedata_S 							QI_Tracedata_S,
+	msed.Remarks 								Remarks,
+	msed.SP_Energy 								SP_Energy,
+	msed.SP_Magnitude 							SP_Magnitude,
+	msed.SP_Moment 								SP_Moment,
+	msed.SP_Radius 								SP_Radius,
+	msed.SP_Stress_Drop 							SP_Stress_Drop,
+	msed.SVSH_Ampl_Ratio 							SVSH_Ampl_Ratio,
+	ps.Shape 								Shape,
+	ps.Original_X_Longitude 						MS_Location_X,
+	ps.Original_Y_Latitude 							MS_Location_Y,
+	MSCS.Z_Offset 								MS_Location_Z,
+	DECODE (sds_spatial.sde_enabled (),1,
+		NVL (ps.Normal_Longitude, SDE.ST_X(ps.Shape)), ps.Normal_Longitude) QC_Location_X,
+	DECODE (sds_spatial.sde_enabled (),1,
+		NVL (ps.Normal_Latitude, SDE.ST_Y(ps.Shape)), 
+ps.Normal_Latitude) QC_Location_Y,
+	QCCS.Z_Offset 								QC_Location_Z,
+	msed.Insert_Date 							Insert_Date,
+	msed.Insert_User 							Insert_User,
+	msed.Update_Date 							Update_Date,
+	msed.Update_User 							Update_User,
+	bh.Id 									Borehole_Id,
+	mses.Event_Id 								Event_Id,
+	mses.Id 								MS_Stage_Id,
+	msed.QC_Location_Id 							QC_Location_Id,
+	QCCS.Id 								QC_Coord_System_id,
+	MSCS.Id 								MS_Coord_System_Id
+FROM
+	MS_Event_Detail msed,
+	Event ev,
+	R_MS_Event_Type rmset,
+	Position ps,
+	Borehole bh,
+	Coordinate_System MSCS,
+	Coordinate_System QCCS,
+	MS_Event_Stage mses
+WHERE
+	ev.Borehole_Id = bh.Id
+	AND mses.Event_Type = rmset.Code
+	AND mses.Event_Id = ev.Id
+	AND mses.Treatment_Borehole_Id = bh.Id
+	AND msed.QC_Location_Id = ps.Id
+	AND msed.MS_Event_Stage_Id = mses.Id
+	AND ps.original_coord_system_id = MSCS.id
+	AND ps.coordinate_system_id = QCCS.id
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

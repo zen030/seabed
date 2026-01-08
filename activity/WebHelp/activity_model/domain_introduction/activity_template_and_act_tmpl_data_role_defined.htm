@@ -1,0 +1,17 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Activity_Template and Act_Tmpl_Data_Role Defined</title>
+</head>
+
+<body>
+  <h2>Activity_Template and Act_Tmpl_Data_Role Defined: Why Also Create the Activity Subtype?</h2>
+
+  <p>This would be done to tightly associate additional attributes with the Activity object. The Process_Deviation_Survey example serves as an illustration. Suppose we had the Activity_Template and Act_Tmpl_Data_Role objects defined to show the involvement of the input and output surveys. Since we also want a new attribute in the activity object to convey the computational method, an easy way to get that result is to subtype Activity and define a Computational_Method_Name attribute in the subtype. Judgment would still be required when doing this, since it is also possible to associate things like a simple string or numeric value using Activity_Parameter object.</p>
+</body>
+</html>

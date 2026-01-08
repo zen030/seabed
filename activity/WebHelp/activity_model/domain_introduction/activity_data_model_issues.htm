@@ -1,0 +1,21 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Activity Data Model Issues</title>
+</head>
+
+<body>
+  <h2>Activity Data Model Issues</h2>
+
+  <p>Entity types in object modeling exhibit hierarchy induced by the kind-of relationship. Hence drilling an outreach well is a more specific kind of a generic drilling operation, and may require different associated equipment, may have involvements with a new type of business associate, may involve different default values for things like expected cost per foot of well, and so on. A practical consequence is that the workflow Drill_Outreach_Well might be a subtype of Drill_Well, and therefore, inherit any properties and relationships present in Drill_Well. If Drill_Well includes a property for Spud_Date and a relationship to a business associate in the driller role, then these properties and relationships would be inherited by Drill_Outreach_Well.</p>
+
+  <p>Fine distinctions in the object subtypes become unnecessary to represent explicitly in the subtype hierarchy. Other, lighter methods can be used to make the distinction, if in fact it needs to be made at all. The justification depends on how different the property and association needs are. If the needs are very different between an object and a candidate subtype, then the subtype is probably justified.</p>
+
+  <p>Although meaningful subtyping is expected under the Activity object, the single Workflow class is expected to suffice for all kinds of workflow definitions. In this case, the specialization is through additional or different involvements with data, facility, etc. The Workflow side of the Activity model could be viewed as an alternate way of specifying Activity subtypes. This is by design, and some pains have been taken to reconcile these ways of specifying behavior. Workflow supports user-extensibility and predictable interaction with framework elements at activation.</p>
+</body>
+</html>

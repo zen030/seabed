@@ -1,0 +1,1285 @@
+<HTML>
+<HEAD><TITLE>Entity BOREHOLE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Borehole</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Borehole</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A unique, oriented hole from the intended bottom of a drilled interval to the surface of the earth. If more than one  path exists from a borehole bottom point to a surface point, more than one borehole exists. The borehole provides a  conduit for operations within a well.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="well/WebHelp/index.htm">Well</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#UBHI.html">UBHI</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Actual_Hole_Cost">Actual_Hole_Cost</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The actual cost of drilling the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Number">Borehole_Number</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+Sidetrack number of Borehole relative to Well (0 for first/only Borehole of Well) 
+   </TD>
+   <TD><A NAME="1<BR>0"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>0</TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Reason">Borehole_Reason</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The reason for the Borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Shape">Borehole_Shape</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_SHAPE.html">R_Borehole_Shape</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The shape of the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Type">Borehole_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE.html">R_Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the type of a borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Bottom_Location_Id">Bottom_Location_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the position that marks the bottom location of this Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Cost_Currency">Cost_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The currency used for all cost attributes on the borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Current_Status">Current_Status</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_STATUS.html">R_Borehole_Status</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The status of the borehole that is currently in effect.  This column represents a denormalization; and its value should  be equal to the Borehole_Status.Status value in the Borehole_Status record where End_Date is NULL.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Current_Status_Date">Current_Status_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The effective date of the current status of the borehole. This column represents a denormalization; and its value  should be equal to the Borehole_Status.Start_Date value in the Borehole_Status record where End_Date is NULL.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Driller_PBTD">Driller_PBTD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured Depth of the current bottom of the borehole as recorded by the drilling contractor. It is the physical bottom  of the borehole which is plugged either by a cement or by a mechanical plug. The P.B.T.D. can change in time. It is  smaller than the Drilled Total Depth
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Driller_TD_MD">Driller_TD_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The total depth of the well borehole as reported by the drilling contractor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Driller_TD_TVD">Driller_TD_TVD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The true total depth of the well borehole as reported by the drilling contractor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Final_Drill_Date">Final_Drill_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date that the drilling operation for this borehole were completed
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Final_Rig_Release_Date">Final_Rig_Release_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date the last rig used in the drilling phase of this borehole was released. This is specifically not the date of any  completion, stimulation, workover or pulling rigs. This is a denormalization of data derivable from elsewhere within the  database
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Formation_At_TD">Formation_At_TD</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The formation at the total depth of the borehole. This is a denormalization of the association between Borehole and  Geologic_Feature
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Hole_Condition">Hole_Condition</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The type of a borehole condition.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Initial_Completion_Date">Initial_Completion_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date of the initial completion of this borehole. This is a denormalization of the information in the  Generic_Borehole_Activity record for the initial completion activity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Initial_Lahee_Class">Initial_Lahee_Class</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html">R_Lahee_Class</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The initial Lahee class for a borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Injection_Date">Injection_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+On Injection Date for this well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Kickoff_Method">Kickoff_Method</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The method or equipment type used to kick off this borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Lahee_Class">Lahee_Class</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html">R_Lahee_Class</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The Lahee class for the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Legal_Survey_Id">Legal_Survey_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the Legal Survey for this Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Logger_PBTD">Logger_PBTD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Measured Depth of the current bottom of the borehole as recorded by the logging contractor. It is the physical bottom of  the borehole which is plugged either by a cement or by a mechanical plug. The P.B.T.D. can change in time. It is smaller  than the Drilled Total Depth
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Logger_TD_MD">Logger_TD_MD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The total depth of the well borehole as reported by the logging contractor.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Logger_TD_TVD">Logger_TD_TVD</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+The true total depth of the well borehole as reported by the logging contractor
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nominal_Prod_Material">Nominal_Prod_Material</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The nominal material produced by a borehole. Used to classify a well as a gas, oil or water well. This does not reflect  the actual production from a borehole over the life time of the well.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Plan_Hole_Cost">Plan_Hole_Cost</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The planned cost of the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Preferred_Survey_Id">Preferred_Survey_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the Preferred Survey for a particular borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Production_Date">Production_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+On Production Date for this well
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Spud_Date">Spud_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time when activities to drill the borehole begin to create a hole in the earth. For a sidetrack, this is  the date kickoff operations began.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tie_In_Borehole_Id">Tie_In_Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the borehole to which this borehole ties in.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Total_Depth_Date">Total_Depth_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date at which total depth was reached
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Id">Well_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The identifier of the well to which a borehole belongs.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Whipstock_Depth">Whipstock_Depth</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Depth<BR>m</TD>
+   <TD>
+Depth to the kickoff point from a vertical hole section to the deviated portion. Formerly, this was the depth at which  the whipstock was located.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Working_Coord_System_Id">Working_Coord_System_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The working coordinate system defined for the borehole
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_NDC_BOREHOLE.html">NDC_Borehole</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html#_COLUMNS_">Site_Borehole</A></TD>
+   <TD>
+The borehole in which the facility (e.g. A permanent Gauge) is installed or used. In general, this should be used only when a facility is installed or its depth is changed inside a borehole. For activities which utilize a downhole facility, this should be used when the activity involves multiple boreholes. 
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Tie_In_Borehole</A></TD>
+   <TD>
+The identifier of the borehole to which this borehole ties in.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY.html">Borehole_Activity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole in which the activity occurred.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_PROGRAM.html">Borehole_Activity_Program</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ACTIVITY_PROGRAM.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole for this Borehole Activity Program
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ALIAS.html">Borehole_Alias</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_ALIAS.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole to which this alias applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_BA_INVOLVEMENT.html">Borehole_BA_Involvement</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_BA_INVOLVEMENT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole for which this involvement is valid.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_FORMATION_EVAL.html">Borehole_Formation_Eval</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_FORMATION_EVAL.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole for which the formation evaluation was performed.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_GRADIENT.html">Borehole_Gradient</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_GRADIENT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole for which the gradient is derived.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+Borehole which contains this point
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_REMARK.html">Borehole_Remark</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_REMARK.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole to which this remark applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SECTION.html">Borehole_Section</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SECTION.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+Reference to the borehole for which the section is defined.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html">Borehole_Seismic_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html#_COLUMNS_">Receiver_Borehole</A></TD>
+   <TD>
+The borehole in which the receivers used in the vertical seismic profile were located.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html">Borehole_Seismic_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html#_COLUMNS_">Source_Borehole</A></TD>
+   <TD>
+The borehole in which the sources used in the vertical seismic profile were located, if the sources were downhole.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_STATUS.html">Borehole_Status</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_STATUS.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole to which the status refers. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_TARGET.html">Borehole_Target</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_TARGET.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole to which this target applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_VELOCITY.html">Borehole_Velocity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_VELOCITY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which the borehole velocity function applies. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html">Checkshot_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CHECKSHOT_SURVEY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole in which the checkshot was acquired or is attributed to.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CORE.html">Core</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CORE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole that produced this core.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COST_ALLOCATION.html">Cost_Allocation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_COST_ALLOCATION.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which the cost has been allocated
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_CUTTINGS.html">Cuttings</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CUTTINGS.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole that produced these cuttings.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html">Daily_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DAILY_PROD_VOL_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which the Deviation Survey refers
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html">Deviation_Survey_Proc_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_PROC_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html">Deviation_Survey_Raw_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_RAW_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DOWNHOLE_ASSEMBLY.html">Downhole_Assembly</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DOWNHOLE_ASSEMBLY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole in which the Downhole Assembly is installed
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_EVENT.html">Event</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_EVENT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+Link to borehole defining where the event took place.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html">Gas_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GAS_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_ROCK_SAMPLE.html">Generic_Rock_Sample</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GENERIC_ROCK_SAMPLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole from which the sample was extracted, if extracted from a borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GRADIENT_COMPARISON.html">Gradient_Comparison</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GRADIENT_COMPARISON.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole for  which the two gradients are derived. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GRADIENT_FLUID_CONTACT.html">Gradient_Fluid_Contact</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GRADIENT_FLUID_CONTACT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole that the fluid gradient contact is associated with.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LIFT_METHOD.html">Lift_Method</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LIFT_METHOD.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which this lift method refers.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html">Lithologic_Log</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LITHOLOGIC_LOG.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which the descriptive record of lithology applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html">Log_Channel_Set</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_CHANNEL_SET.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole from which the data in the set of log channels was derived.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_HEADER_DOV.html">Log_Header_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_HEADER_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LOG_TAPE_INDEX.html">Log_Tape_Index</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LOG_TAPE_INDEX.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which this log tape index belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MS_EVENT_STAGE.html">MS_Event_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MS_EVENT_STAGE.html#_COLUMNS_">Reference_Borehole</A></TD>
+   <TD>
+Reference borehole associated with MicroSeismic event stage
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MS_EVENT_STAGE.html">MS_Event_Stage</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MS_EVENT_STAGE.html#_COLUMNS_">Treatment_Borehole</A></TD>
+   <TD>
+Treatment borehole associated with MicroSeismic event stage
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html">Marker_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_POINT.html">Measurement_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_POINT.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the Borehole for which this measurement was taken.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html">Monthly_Prod_Vol_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MONTHLY_PROD_VOL_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html">Oil_Fluid_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OIL_FLUID_ANALYSIS_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PSFO_ACTIVITY_FILE.html">PSFO_Activity_File</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PSFO_ACTIVITY_FILE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+Borehole_Id associated with PSFO Activity File
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PERFORATED_INTERVAL.html">Perforated_Interval</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PERFORATED_INTERVAL.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole in which this perforated interval resides.  NOTE:  If this perforated interval record is referenced in the Well_Completion_Perf table in order to specify the well completion into which it produces, this value should be in sync with the corresponding Well_Completion.Borehole_Id value.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PERFORATION_SUMMARY_DOV.html">Perforation_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PERFORATION_SUMMARY_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html">Plug_Analysis_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PLUG_ANALYSIS_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PLUG_DOV.html">Plug_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PLUG_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html">Production_Entity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_ENTITY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole that is represented by the production entity.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html">Production_Test_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_PRODUCTION_TEST_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SHOW_SUMMARY.html">Show_Summary</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SHOW_SUMMARY.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which the show description is associated. 
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SIDEWALL_CORE.html">Sidewall_Core</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SIDEWALL_CORE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole that produced this sidewall core.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_STUDY_BOREHOLE.html">Study_Borehole</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_STUDY_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of a borehole that is an element of the study
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_STYLOLITE.html">Stylolite</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_STYLOLITE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole to which this stylolite belongs.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the borehole where the completion is located
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION_DOV.html">Well_Completion_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_FILL_INTERVAL.html">Well_Fill_Interval</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_FILL_INTERVAL.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The well that this interval is associated with
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST.html">Well_Test</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The borehole from which the test was conducted.  If the well test was conducted at multiple boreholes, specify the primary borehole in this column and specify the others in the Well_Test_Site table.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_SITE.html">Well_Test_Site</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_TEST_SITE.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+The identifier of the Borehole being tested
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ZONE_DOV.html">Zone_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ZONE_DOV.html#_COLUMNS_">Borehole</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Tie_In_Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+The identifier of the borehole to which this borehole ties in.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Preferred_Survey</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD> 
+The identifier of the Preferred Survey for a particular borehole.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html#_COLUMNS_">Nominal_Prod_Material</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_PRODUCTION_MATERIAL.html">R_Production_Material</A></TD>
+   <TD> 
+The nominal material produced by a borehole. Used to classify a well as a gas, oil or water well. This does not reflect the actual production from a borehole over the life time of the well.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Working_Coord_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+The working coordinate system defined for the borehole
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html#_COLUMNS_">Well</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+   <TD> 
+The identifier of the well to which a borehole belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_SHAPE.html#_COLUMNS_">Borehole_Shape</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_SHAPE.html">R_Borehole_Shape</A></TD>
+   <TD> 
+The shape of the borehole
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE.html#_COLUMNS_">Borehole_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE.html">R_Borehole</A></TD>
+   <TD> 
+The identifier of the type of a borehole.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html#_COLUMNS_">Bottom_Location</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_POSITION.html">Position</A></TD>
+   <TD> 
+The identifier of the position that marks the bottom location of this Borehole.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html#_COLUMNS_">Cost_Currency</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_CURRENCY.html">R_Currency</A></TD>
+   <TD> 
+The currency used for all cost attributes on the borehole.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_STATUS.html#_COLUMNS_">Current_Status</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_BOREHOLE_STATUS.html">R_Borehole_Status</A></TD>
+   <TD> 
+The status of the borehole that is currently in effect.  This column represents a denormalization; and its value should be equal to the Borehole_Status.Status value in the Borehole_Status record where End_Date is NULL.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_FEATURE.html#_COLUMNS_">Geologic_Feature</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_FEATURE.html">Geologic_Feature</A></TD>
+   <TD> 
+The geologic feature at the total depth point of the borehole.
+   </TD>
+   <TD>Assoc to One</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html#_COLUMNS_">Initial_Lahee_Class</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html">R_Lahee_Class</A></TD>
+   <TD> 
+The initial Lahee class for a borehole
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html#_COLUMNS_">Lahee_Class</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_LAHEE_CLASS.html">R_Lahee_Class</A></TD>
+   <TD> 
+The Lahee class for the borehole
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html#_COLUMNS_">Legal_Survey</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY.html">Deviation_Survey</A></TD>
+   <TD> 
+The identifier of the Legal Survey for this Borehole.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

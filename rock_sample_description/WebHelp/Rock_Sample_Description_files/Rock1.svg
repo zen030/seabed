@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="413mm" xmlns="http://www.w3.org/2000/svg" height="270mm" version="1.1" viewBox="0 0 1563 1023" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="711,230 877,230" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="864,234 877,230 864,226" stroke="#0000ff" stroke-width="1"/>
+   <text x="738" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="828" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="828" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample</text>
+   <polyline fill="none" points="545,434 170,434" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,430 170,434 183,438" stroke="#0000ff" stroke-width="1"/>
+   <text x="530" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="233" y="414" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="233" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fracture_Condition</text>
+   <polyline fill="none" points="545,508 170,508" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,504 170,508 183,512" stroke="#0000ff" stroke-width="1"/>
+   <text x="531" y="518" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="225" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="225" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fracture_Origin</text>
+   <polyline fill="none" points="545,408 410,408" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="423,404 410,408 423,412" stroke="#0000ff" stroke-width="1"/>
+   <text x="530" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="465" y="387" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="465" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fracture_Geometry</text>
+   <polyline fill="none" points="545,769 407,769" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="420,765 407,769 420,773" stroke="#0000ff" stroke-width="1"/>
+   <text x="527" y="780" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="457" y="749" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="457" y="759" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sample_Hardness</text>
+   <polyline fill="none" points="545,817 167,817" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="181,813 167,817 181,821" stroke="#0000ff" stroke-width="1"/>
+   <text x="530" y="829" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="221" y="795" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="221" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Type</text>
+   <polyline fill="none" points="545,256 170,256" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,252 170,256 183,260" stroke="#0000ff" stroke-width="1"/>
+   <text x="532" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="228" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="228" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Primary_Porosity</text>
+   <polyline fill="none" points="711,412 859,412" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="846,416 859,412 846,408" stroke="#0000ff" stroke-width="1"/>
+   <text x="729" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="796" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="796" y="436" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Fraction</text>
+   <polyline fill="none" points="929,369 929,248" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="933,262 929,248 925,262" stroke="#0000ff" stroke-width="1"/>
+   <text x="911" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="969" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="969" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample</text>
+   <polyline fill="none" points="984,369 984,317 1139,317" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1125,321 1139,317 1125,313" stroke="#0000ff" stroke-width="1"/>
+   <text x="967" y="362" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1085" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1085" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Part</text>
+   <polyline fill="none" points="545,287 170,287" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,283 170,287 183,291" stroke="#0000ff" stroke-width="1"/>
+   <text x="530" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="235" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="235" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Secondary_Porosity</text>
+   <polyline fill="none" points="545,578 168,578" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="181,574 168,578 181,582" stroke="#0000ff" stroke-width="1"/>
+   <text x="528" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="214" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="214" y="569" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Matrix</text>
+   <polyline fill="none" points="545,618 398,618" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="411,614 398,618 411,622" stroke="#0000ff" stroke-width="1"/>
+   <text x="525" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="442" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="442" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Grain_Sorting</text>
+   <polyline fill="none" points="545,474 404,474" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="417,470 404,474 417,478" stroke="#0000ff" stroke-width="1"/>
+   <text x="527" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="451" y="451" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="451" y="461" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Grain_Rounding</text>
+   <polyline fill="none" points="859,816 711,816" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="724,812 711,816 724,820" stroke="#0000ff" stroke-width="1"/>
+   <text x="843" y="829" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="754" y="796" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="754" y="806" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology</text>
+   <polyline fill="none" points="963,813 1398,813" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1385,817 1398,813 1385,809" stroke="#0000ff" stroke-width="1"/>
+   <text x="978" y="808" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1337" y="827" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1337" y="837" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Accessory_Mineral</text>
+   <polyline fill="none" points="995,391 1398,391" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1385,395 1398,391 1385,387" stroke="#0000ff" stroke-width="1"/>
+   <text x="1013" y="384" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1336" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1336" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Mineral_Fraction</text>
+   <polyline fill="none" points="984,606 1151,606" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1138,610 1151,606 1138,602" stroke="#0000ff" stroke-width="1"/>
+   <text x="999" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1097" y="622" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1097" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Accessory_Particle</text>
+   <polyline fill="none" points="856,611 711,611" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="724,607 711,611 724,615" stroke="#0000ff" stroke-width="1"/>
+   <text x="836" y="626" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="744" y="589" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="744" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology</text>
+   <polyline fill="none" points="995,435 1164,435 1164,561" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1160,548 1164,561 1168,548" stroke="#0000ff" stroke-width="1"/>
+   <text x="1013" y="426" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1123" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1123" y="531" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Carbonate_Particle</text>
+   <polyline fill="none" points="545,546 404,546" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="417,542 404,546 417,550" stroke="#0000ff" stroke-width="1"/>
+   <text x="526" y="559" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="455" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="455" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Grain_Sphericity</text>
+   <polyline fill="none" points="856,690 711,690" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="724,686 711,690 724,694" stroke="#0000ff" stroke-width="1"/>
+   <text x="837" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="756" y="671" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="756" y="681" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Id</text>
+   <polyline fill="none" points="985,692 1175,692" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1161,696 1175,692 1161,688" stroke="#0000ff" stroke-width="1"/>
+   <text x="1009" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1113" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1113" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sedimentary_Structure</text>
+   <path d="M1238,597 L1276,597 A8,8 0 0,0 1284,589 L1284,545 A8,8 0 0,0 1276,537 L1232,537 A8,8 0 0,0 1224,545 L1224,561" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1220,548 1224,561 1228,548" stroke="#0000ff" stroke-width="1"/>
+   <text x="1253" y="592" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1228" y="517" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1228" y="527" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent</text>
+   <path d="M1304,692 L1330,692 A8,8 0 0,0 1338,684 L1338,646 A8,8 0 0,0 1330,638 L1289,638 A8,8 0 0,0 1281,646 L1281,668" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1277,654 1281,668 1285,654" stroke="#0000ff" stroke-width="1"/>
+   <text x="1316" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1293" y="622" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1293" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent</text>
+   <polyline fill="none" points="859,512 711,512" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="711,512 720,507 729,512 720,516" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="835" y="527" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="748" y="491" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="748" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology</text>
+   <polyline fill="none" points="545,212 170,212" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,208 170,212 183,216" stroke="#0000ff" stroke-width="1"/>
+   <text x="524" y="227" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="255" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="255" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Depositional_Environment</text>
+   <path d="M48,202 L23,202 A8,8 0 0,1 15,194 L15,160 A8,8 0 0,1 23,152 L63,152 A8,8 0 0,1 71,160 L71,186" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="67,172 71,186 75,172" stroke="#0000ff" stroke-width="1"/>
+   <text x="34" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="91" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="91" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent</text>
+   <polyline fill="none" points="298,870 170,870" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,866 170,870 183,874" stroke="#0000ff" stroke-width="1"/>
+   <text x="270" y="879" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="213" y="852" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="213" y="862" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Diagenesis</text>
+   <polyline fill="none" points="410,869 545,869" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="532,873 545,869 532,865" stroke="#0000ff" stroke-width="1"/>
+   <text x="430" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="497" y="844" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="497" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Id</text>
+   <polyline fill="none" points="297,340 170,340" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,336 170,340 183,344" stroke="#0000ff" stroke-width="1"/>
+   <text x="269" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="209" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="209" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Grain_Size</text>
+   <polyline fill="none" points="411,336 545,336" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="532,340 545,336 532,332" stroke="#0000ff" stroke-width="1"/>
+   <text x="439" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="499" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="499" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Id</text>
+   <polyline fill="none" points="404,690 545,690" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="532,694 545,690 532,686" stroke="#0000ff" stroke-width="1"/>
+   <text x="427" y="700" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="494" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="494" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Id</text>
+   <polyline fill="none" points="304,686 170,686" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="183,682 170,686 183,690" stroke="#0000ff" stroke-width="1"/>
+   <text x="276" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="218" y="667" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="218" y="677" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Color</text>
+   <polyline fill="none" points="628,202 628,96" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="632,110 628,96 624,110" stroke="#0000ff" stroke-width="1"/>
+   <text x="616" y="183" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="670" y="110" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="670" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <rect x="1370" y="918" rx="11" ry="11" fill="#ffffff" width="177" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1460" y="926" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1374" y="941" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1374" y="956" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Rock_Sample_Description</text>
+   <text x="1374" y="971" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 02 Basic Lithology</text>
+   <text x="1374" y="986" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1547" y="986" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1374" y="1001" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1370" x2="1547" y1="993" y2="993" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1370" x2="1547" y1="978" y2="978" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1370" x2="1547" y1="963" y2="963" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1370" x2="1547" y1="948" y2="948" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1370" x2="1547" y1="933" y2="933" stroke="#0000ff" stroke-width="1"/>
+   <rect x="545" y="202" fill="#ffffff" width="166" height="679" stroke="#0000ff" stroke-width="1"/>
+   <text x="628" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology</text>
+   <line x1="545" x2="711" y1="219" y2="219" stroke="#0000ff" stroke-width="1"/>
+   <text x="550" y="229" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author</text>
+   <text x="550" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Framework_Percent</text>
+   <text x="550" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithology_Base_Depth</text>
+   <text x="550" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithology_Desc_Date</text>
+   <text x="550" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithology_Top_Depth</text>
+   <text x="550" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Porosity_Length</text>
+   <text x="550" y="307" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Age</text>
+   <text x="550" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Form</text>
+   <text x="550" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rock_Matrix_Percent</text>
+   <text x="550" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Profile</text>
+   <text x="550" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Solid_Hydrocarbon_Percent</text>
+   <text x="550" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Solid_Hydrocarbon_Type</text>
+   <text x="550" y="385" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thin_Bed_Flag</text>
+   <rect x="877" y="89" fill="#ffffff" width="112" height="159" stroke="#0000ff" stroke-width="1"/>
+   <text x="933" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample</text>
+   <line x1="877" x2="989" y1="106" y2="106" stroke="#0000ff" stroke-width="1"/>
+   <text x="882" y="116" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Base_Depth</text>
+   <text x="882" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Top_Depth</text>
+   <text x="882" y="142" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Box_Number</text>
+   <text x="882" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cabinet_Number</text>
+   <text x="882" y="168" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Opr_Sample_Number</text>
+   <text x="882" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Other_Services_Desc</text>
+   <text x="882" y="194" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rack_Number</text>
+   <text x="882" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Row_Number</text>
+   <text x="882" y="220" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Condition</text>
+   <text x="882" y="233" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Storage_Location</text>
+   <image x="877" y="238" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="59" y="401" fill="#ffff80" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="114" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fracture_Condition</text>
+   <line x1="59" x2="170" y1="418" y2="418" stroke="#0000ff" stroke-width="1"/>
+   <rect x="76" y="488" fill="#ffff80" width="94" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="123" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fracture_Origin</text>
+   <line x1="76" x2="170" y1="505" y2="505" stroke="#0000ff" stroke-width="1"/>
+   <image x="76" y="526" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="299" y="375" fill="#ffff80" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="386" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fracture_Geometry</text>
+   <line x1="299" x2="410" y1="392" y2="392" stroke="#0000ff" stroke-width="1"/>
+   <rect x="301" y="748" fill="#ffff80" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="759" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sample_Hardness</text>
+   <line x1="301" x2="407" y1="765" y2="765" stroke="#0000ff" stroke-width="1"/>
+   <image x="301" y="786" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="81" y="749" fill="#ffff80" width="86" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="124" y="760" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Lithology</text>
+   <line x1="81" x2="167" y1="766" y2="766" stroke="#0000ff" stroke-width="1"/>
+   <text x="85" y="776" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Classification</text>
+   <text x="85" y="789" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Genesis</text>
+   <text x="85" y="802" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="85" y="815" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Subclassification</text>
+   <image x="81" y="820" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="106" y="240" fill="#ffff80" width="64" height="63" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Porosity</text>
+   <line x1="106" x2="170" y1="257" y2="257" stroke="#0000ff" stroke-width="1"/>
+   <image x="106" y="293" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="859" y="369" fill="#ffffff" width="136" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="927" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rock_Sample_Fraction</text>
+   <line x1="859" x2="995" y1="386" y2="386" stroke="#0000ff" stroke-width="1"/>
+   <text x="864" y="396" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fraction_Distribution</text>
+   <text x="864" y="409" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fraction_Percentage</text>
+   <text x="864" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rock_Sample_Observation</text>
+   <text x="864" y="435" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <rect x="1139" y="293" fill="#ffff80" width="130" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1204" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Rock_Sample_Fraction</text>
+   <line x1="1139" x2="1269" y1="310" y2="310" stroke="#0000ff" stroke-width="1"/>
+   <image x="1139" y="331" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="90" y="559" fill="#ffff80" width="78" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="129" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Rock_Matrix</text>
+   <line x1="90" x2="168" y1="576" y2="576" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Origin_Process</text>
+   <rect x="96" y="661" fill="#ffff80" width="74" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="133" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Rock_Color</text>
+   <line x1="96" x2="170" y1="678" y2="678" stroke="#0000ff" stroke-width="1"/>
+   <rect x="98" y="845" fill="#ffff80" width="72" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="134" y="856" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Diagenesis</text>
+   <line x1="98" x2="170" y1="862" y2="862" stroke="#0000ff" stroke-width="1"/>
+   <rect x="96" y="323" fill="#ffff80" width="74" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="133" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Grain_Size</text>
+   <line x1="96" x2="170" y1="340" y2="340" stroke="#0000ff" stroke-width="1"/>
+   <text x="101" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Code</text>
+   <rect x="311" y="584" fill="#ffff80" width="87" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Grain_Sorting</text>
+   <line x1="311" x2="398" y1="601" y2="601" stroke="#0000ff" stroke-width="1"/>
+   <rect x="305" y="445" fill="#ffff80" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="456" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Grain_Rounding</text>
+   <line x1="305" x2="404" y1="462" y2="462" stroke="#0000ff" stroke-width="1"/>
+   <rect x="859" y="778" fill="#ffffff" width="104" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="911" y="789" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Minerals</text>
+   <line x1="859" x2="963" y1="795" y2="795" stroke="#0000ff" stroke-width="1"/>
+   <text x="864" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mineral_Percentage</text>
+   <rect x="1398" y="16" fill="#ffff80" width="90" height="893" stroke="#0000ff" stroke-width="1"/>
+   <text x="1443" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Mineral</text>
+   <line x1="1398" x2="1488" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="1403" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Al_Calc</text>
+   <text x="1403" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Al_Meas</text>
+   <text x="1403" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BMod_Calc</text>
+   <text x="1403" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">B_Calc</text>
+   <text x="1403" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">B_Meas</text>
+   <text x="1403" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ba_Calc</text>
+   <text x="1403" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">C_Calc</text>
+   <text x="1403" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ca_Calc</text>
+   <text x="1403" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ca_Meas</text>
+   <text x="1403" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cl_Calc</text>
+   <text x="1403" y="172" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Cu_Calc</text>
+   <text x="1403" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">DTC_Calc</text>
+   <text x="1403" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">DTS_Calc</text>
+   <text x="1403" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Epi_Calc</text>
+   <text x="1403" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Epi_Meas</text>
+   <text x="1403" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">F_Calc</text>
+   <text x="1403" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fe_Calc</text>
+   <text x="1403" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fe_Meas</text>
+   <text x="1403" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formula</text>
+   <text x="1403" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">GR_Meas</text>
+   <text x="1403" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gd_Meas</text>
+   <text x="1403" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H_Calc</text>
+   <text x="1403" y="328" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H_LOI_Meas</text>
+   <text x="1403" y="341" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">K_Calc</text>
+   <text x="1403" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">K_Meas</text>
+   <text x="1403" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LD_Calc</text>
+   <text x="1403" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LOI_Meas</text>
+   <text x="1403" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">LS_Calc</text>
+   <text x="1403" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mg_Calc</text>
+   <text x="1403" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mg_Meas</text>
+   <text x="1403" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mineral_Class</text>
+   <text x="1403" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mineral_Group</text>
+   <text x="1403" y="458" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mn_Calc</text>
+   <text x="1403" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Mol_Wt_Calc</text>
+   <text x="1403" y="484" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">N_Calc</text>
+   <text x="1403" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Na_Calc</text>
+   <text x="1403" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Na_Meas</text>
+   <text x="1403" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">O_Calc</text>
+   <text x="1403" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Occurrence</text>
+   <text x="1403" y="549" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">PEF_Calc</text>
+   <text x="1403" y="562" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">PEF_Meas</text>
+   <text x="1403" y="575" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">PR_Calc</text>
+   <text x="1403" y="588" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">P_Calc</text>
+   <text x="1403" y="601" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Pb_Calc</text>
+   <text x="1403" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="1403" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rho_Calc</text>
+   <text x="1403" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rhoe_Calc</text>
+   <text x="1403" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rhol_Calc</text>
+   <text x="1403" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">SMod_Calc</text>
+   <text x="1403" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">S_Calc</text>
+   <text x="1403" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">S_Meas</text>
+   <text x="1403" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Si_Calc</text>
+   <text x="1403" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Si_Meas</text>
+   <text x="1403" y="731" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sigma_Calc</text>
+   <text x="1403" y="744" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sigma_Meas</text>
+   <text x="1403" y="757" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sr_Calc</text>
+   <text x="1403" y="770" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Th_Meas</text>
+   <text x="1403" y="783" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Therm_Calc</text>
+   <text x="1403" y="796" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Therm_Meas</text>
+   <text x="1403" y="809" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ti_Calc</text>
+   <text x="1403" y="822" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ti_Meas</text>
+   <text x="1403" y="835" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tp_Calc</text>
+   <text x="1403" y="848" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Trace_Elements</text>
+   <text x="1403" y="861" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UMA_Calc</text>
+   <text x="1403" y="874" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">U_Meas</text>
+   <text x="1403" y="887" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Zn_Calc</text>
+   <text x="1403" y="900" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Zr_Calc</text>
+   <rect x="856" y="588" fill="#ffffff" width="128" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="920" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_CaCO3_Grains</text>
+   <line x1="856" x2="984" y1="605" y2="605" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1151" y="561" fill="#ffff80" width="87" height="71" stroke="#0000ff" stroke-width="1"/>
+   <text x="1194" y="572" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_CaCO3_Grain</text>
+   <line x1="1151" x2="1238" y1="578" y2="578" stroke="#0000ff" stroke-width="1"/>
+   <rect x="304" y="517" fill="#ffff80" width="100" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Grain_Sphericity</text>
+   <line x1="304" x2="404" y1="534" y2="534" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1175" y="668" fill="#ffff80" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1239" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Sedimentary_Structure</text>
+   <line x1="1175" x2="1304" y1="685" y2="685" stroke="#0000ff" stroke-width="1"/>
+   <text x="1179" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Origin_Process</text>
+   <rect x="856" y="671" fill="#ffffff" width="129" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="920" y="682" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Sed_Structures</text>
+   <line x1="856" x2="985" y1="688" y2="688" stroke="#0000ff" stroke-width="1"/>
+   <text x="861" y="698" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Abundance</text>
+   <text x="861" y="711" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <rect x="859" y="470" fill="#ffffff" width="146" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="932" y="481" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithology_Remarks</text>
+   <line x1="859" x2="1005" y1="487" y2="487" stroke="#0000ff" stroke-width="1"/>
+   <text x="864" y="497" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagenesis_Desc</text>
+   <text x="864" y="510" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Porosity_Desc</text>
+   <text x="864" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rock_Color_Desc</text>
+   <text x="864" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sedimentary_Structure_Desc</text>
+   <rect x="48" y="186" fill="#ffff80" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="109" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Depositional_Environ</text>
+   <line x1="48" x2="170" y1="203" y2="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="53" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <image x="48" y="224" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+   <rect x="298" y="846" fill="#ffffff" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="857" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithologic_Diagenesis</text>
+   <line x1="298" x2="410" y1="863" y2="863" stroke="#0000ff" stroke-width="1"/>
+   <text x="303" y="873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagenesis_Percent</text>
+   <text x="303" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <rect x="297" y="309" fill="#ffffff" width="114" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithologic_Grain_Size</text>
+   <line x1="297" x2="411" y1="326" y2="326" stroke="#0000ff" stroke-width="1"/>
+   <text x="302" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+   <a target="_parent" xlink:href="Rock6.htm#1">
+      <rect x="304" y="646" fill="#ffffff" width="100" height="86" stroke="#0000ff" stroke-width="1"/>
+      <text x="354" y="657" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Lithologic_Color</text>
+      <line x1="304" x2="404" y1="663" y2="663" stroke="#0000ff" stroke-width="1"/>
+      <text x="309" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Distribution</text>
+      <text x="309" y="686" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dominant_Flag</text>
+      <text x="309" y="699" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Intensity</text>
+      <text x="309" y="712" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sequence_Number</text>
+      <text x="309" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Weathered_Flag</text>
+   </a>
+   <rect x="560" y="41" fill="#ffffff" width="136" height="55" stroke="#0000ff" stroke-width="1"/>
+   <text x="628" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Layer</text>
+   <line x1="560" x2="696" y1="58" y2="58" stroke="#0000ff" stroke-width="1"/>
+   <text x="565" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hydrocarbon_System_Role</text>
+   <text x="565" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithologic_Description</text>
+   <image x="560" y="86" width="10" height="10" xlink:href="Rock1_svg_Files/svg_bitmap1.png"/>
+</svg>

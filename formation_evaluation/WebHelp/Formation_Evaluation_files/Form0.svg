@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="201mm" xmlns="http://www.w3.org/2000/svg" height="185mm" version="1.1" viewBox="0 0 762 702" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <rect x="576" y="597" rx="11" ry="11" fill="#ffffff" width="171" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="663" y="605" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="580" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="580" y="635" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Formation_Evaluation</text>
+   <text x="580" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Formation Evaluation</text>
+   <text x="580" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="747" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="580" y="680" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="576" x2="747" y1="672" y2="672" stroke="#0000ff" stroke-width="1"/>
+   <line x1="576" x2="747" y1="657" y2="657" stroke="#0000ff" stroke-width="1"/>
+   <line x1="576" x2="747" y1="642" y2="642" stroke="#0000ff" stroke-width="1"/>
+   <line x1="576" x2="747" y1="627" y2="627" stroke="#0000ff" stroke-width="1"/>
+   <line x1="576" x2="747" y1="612" y2="612" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="283,448 283,508 283,508 283,569" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="279,556 283,569 287,556" stroke="#0000ff" stroke-width="1"/>
+   <text x="304" y="464" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="246" y="533" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="246" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Software_Application</text>
+   <polyline fill="none" points="433,448 433,569" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="429,556 433,569 437,556" stroke="#0000ff" stroke-width="1"/>
+   <text x="442" y="466" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="412" y="532" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="412" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Formation_Evaluation_Type</text>
+   <polyline fill="none" points="355,400 355,326" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="359,339 355,326 351,339" stroke="#0000ff" stroke-width="1"/>
+   <text x="338" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="380" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="380" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="259,411 133,386" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="133,386 148,382 145,395" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <path d="M133,304 L173,304 A8,8 0 0,0 181,296 L181,238 A8,8 0 0,0 173,230 L101,230 A8,8 0 0,0 93,238 L93,269" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="89,256 93,269 97,256" stroke="#0000ff" stroke-width="1"/>
+   <text x="161" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="53" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="53" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Super_Activity</text>
+   <rect x="211" y="569" fill="#ffff80" width="109" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="265" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Application_Name</text>
+   <line x1="211" x2="320" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <text x="215" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Application_Version</text>
+   <image x="211" y="607" width="10" height="10" xlink:href="Form0_svg_Files/svg_bitmap1.png"/>
+   <rect x="259" y="400" fill="#ffffff" width="191" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Formation_Eval</text>
+   <line x1="259" x2="450" y1="417" y2="417" stroke="#0000ff" stroke-width="1"/>
+   <rect x="379" y="569" fill="#ffff80" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="442" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Formation_Evaluation</text>
+   <line x1="379" x2="505" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <rect x="298" y="16" fill="#ffffff" width="144" height="310" stroke="#0000ff" stroke-width="1"/>
+   <text x="370" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="298" x2="442" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="302" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="302" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="302" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="302" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="302" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="302" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="302" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="302" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="302" y="147" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="302" y="160" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="302" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="302" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="302" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="302" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="302" y="225" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="302" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="302" y="251" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="302" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="302" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="302" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="302" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="302" y="315" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <image x="298" y="316" width="10" height="10" xlink:href="Form0_svg_Files/svg_bitmap1.png"/>
+   <rect x="32" y="269" fill="#ffffff" width="101" height="135" stroke="#0000ff" stroke-width="1"/>
+   <text x="82" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="129" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="32" x2="133" y1="301" y2="301" stroke="#0000ff" stroke-width="1"/>
+   <text x="37" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="37" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="37" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="37" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="37" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="37" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="37" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="32" y="394" width="10" height="10" xlink:href="Form0_svg_Files/svg_bitmap1.png"/>
+</svg>

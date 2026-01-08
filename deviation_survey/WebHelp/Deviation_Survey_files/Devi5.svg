@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="218mm" xmlns="http://www.w3.org/2000/svg" height="109mm" version="1.1" viewBox="0 0 825 413" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="705,54 509,54" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="523,50 509,54 523,58" stroke="#0000ff" stroke-width="1"/>
+   <text x="688" y="65" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="555" y="36" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="555" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Whole_Survey</text>
+   <polyline fill="none" points="705,105 509,105" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="523,101 509,105 523,109" stroke="#0000ff" stroke-width="1"/>
+   <text x="690" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="549" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">1..1</text>
+   <text x="549" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Part_Survey</text>
+   <polyline fill="none" points="333,79 135,79" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="149,75 135,79 149,83" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="100" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="193" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..1</text>
+   <text x="193" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Survey_Acquisition</text>
+   <rect x="638" y="308" rx="11" ry="11" fill="#ffffff" width="163" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="721" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="642" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="642" y="346" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Deviation_Survey</text>
+   <text x="642" y="361" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 06 Survey Composition</text>
+   <text x="642" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="801" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="642" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="638" x2="801" y1="383" y2="383" stroke="#0000ff" stroke-width="1"/>
+   <line x1="638" x2="801" y1="368" y2="368" stroke="#0000ff" stroke-width="1"/>
+   <line x1="638" x2="801" y1="353" y2="353" stroke="#0000ff" stroke-width="1"/>
+   <line x1="638" x2="801" y1="338" y2="338" stroke="#0000ff" stroke-width="1"/>
+   <line x1="638" x2="801" y1="323" y2="323" stroke="#0000ff" stroke-width="1"/>
+   <rect x="333" y="19" fill="#ffffff" width="176" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="421" y="30" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Deviation_Survey</text>
+   <line x1="333" x2="509" y1="36" y2="36" stroke="#0000ff" stroke-width="1"/>
+   <text x="338" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="98" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="124" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="338" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="352" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Declination_Correction</text>
+   <text x="352" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Error_Model_Method</text>
+   <text x="352" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Maximum_Inclination</text>
+   <text x="352" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Mercury_Method_Tool_Length</text>
+   <text x="352" y="98" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Preferred_Flag</text>
+   <text x="352" y="111" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Processed_Date</text>
+   <text x="352" y="124" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Date</text>
+   <text x="352" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Quality</text>
+   <rect x="705" y="32" fill="#ffffff" width="105" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="757" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Survey_Composition</text>
+   <line x1="705" x2="810" y1="49" y2="49" stroke="#0000ff" stroke-width="1"/>
+   <text x="710" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="710" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="724" y="59" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Base_MD</text>
+   <text x="724" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Top_MD</text>
+   <rect x="15" y="16" fill="#ffffff" width="120" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="75" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Deviation_Survey_Acq</text>
+   <line x1="15" x2="135" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Active_Flag</text>
+   <text x="34" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Diameter</text>
+   <text x="34" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Casing_Diameter</text>
+   <text x="34" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Default_Rank</text>
+   <text x="34" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Preferred_Rank</text>
+   <text x="34" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Survey_Frequency</text>
+   <text x="34" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tool_Code</text>
+   <text x="34" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Tool_Run_Number</text>
+</svg>

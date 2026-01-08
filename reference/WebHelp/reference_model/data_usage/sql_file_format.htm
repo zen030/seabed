@@ -1,0 +1,65 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>SQL file format</title>
+</head>
+
+<body>
+  <h2>SQL file format</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>The SQL file format is a normal SQL script of the form:</p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (c) Copyright 2002-2003 Schlumberger All Rights Reserved</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem ----------------------------------------------------------------------</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem � Copyright 2002-2003 Schlumberger. All rights reserved.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem&nbsp;</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem The contents of this file includes confidential proprietary information</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem in the form of computer programs, data structures and/or processing</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem algorithms, and is a trade secret of Schlumberger.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem It is licensed for use only on equipment designated within the license</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem agreement. All use, disclosure, modification and/or reproduction in any</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem form is prohibited without prior written consent of Schlumberger.</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">rem -------------------------------------------------------------------------</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">insert into R_Drill_Fluid ( Code, Name, Parent, Description)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">values ( 'WBM','Water-Based Mud','','Water based flu � ive, Polymer.');</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">insert into R_Drill_Fluid ( Code, Name, Parent, Description)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">values ( 'NI_WBM','Non-Inhibitive �</font> <font style="font-family:'Courier'; font-size:9pt;">Fluid', 'WBM'Those which � water dilution.');</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">insert into R_Drill_Fluid ( Code, Name, Parent, Description)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">values ( 'Clear_Water','Clear Water','NI_WBM','Clear wat � erate settling.');</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">insert into R_Drill_Fluid ( Code, Name, Parent, Description)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">values ( 'Native_Mud','Native Mud','NI_WBM','In some are � rosion control.');</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">insert into R_Drill_Fluid ( Code, Name, Parent, Description)</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">values ( 'Bentonite_Water_Mud','Bentonite-Water Mud','NI_WBM','Ben � per.');</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">commit;</font></p>
+
+  <p><font style="font-family:'Courier'; font-size:9pt;">exit;</font></p>
+</body>
+</html>

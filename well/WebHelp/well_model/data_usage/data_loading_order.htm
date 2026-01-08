@@ -1,0 +1,27 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Data Loading Order</title>
+</head>
+
+<body>
+  <h2>Data Loading Order</h2>
+
+  <p>This is the order in which the data objects should be loaded. For the purposes of this example, it is assumed that a record has already been created in the Company class for the operator of the well. It is also assumed that the field that holds the well has already been created.</p>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create a coordinate system as the permanent coordinate system of the well. It should reference the Storage coordinate system for the project as it�s From_Coord_Sys_Id. It should also reference the record in the field class as Field_Id.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create a record for the well referencing the coordinate system created in step 1 as the Permanent_Coord_System.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create a coordinate system as the working coordinate system of the borehole. It should reference the Well�s permanent coordinate system.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">4.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create a record for the borehole referencing the coordinate system created in step 3 as the Borehole�s working coordinate system.</h2>
+
+  <h2><font style="font-family:'Arial'; font-size:9pt;">5.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create a record in the Well_BA_Involvement class to associate the record in the Company class for the operator with the well with an involvement_role of "Operator".</h2>
+</body>
+</html>

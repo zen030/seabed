@@ -1,0 +1,51 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Loading Sequence</title>
+</head>
+
+<body>
+  <h2>Loading Sequence</h2>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create the Survey_2D instance with Name and Survey_CRS_Id foreign key to R-Coordinate_Ref_System.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Add License_Holder_Id foreign key in Survey_2D to Business_Associate (Company or Person).</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create Acquisition_2D with foreign key Survey_2D_Id to Survey_2D.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">4.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create foreign keys in Acquisition_2D (Acquisition_Data_Type, Navigation_System, Recording_System, and Acquisition_Format) to reference tables for available acquisition information.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">5.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create an instance of Geophysical_Inventory with Inventory_Type "Other" and Full_Path_Filename set to the path of the input file to store the UKOOA header text.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">6.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create an instance of Header_ Text for each line of the UKOAA header with Id equal to the Id of the Geophysical_Inventory created in previous step, Header_Text, containing one header record and Rank containing the record number within the header.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">7.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Read and parse all records belonging to a line.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">8.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create Seismic_Line with foreign key Survey_Id and Seismic_Line_Type set to Navigation (from R_Seismic_Line_Type).</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">9.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;</span>Create an instance of Line to represent the seismic line and add foreign key Seismic_Line.Line_Id pointing to it.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">10.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Simplify and or segment the latitude and longitude (or X and Y) of navigation points if desired. Convert the points to the project coordinate system if necessary.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">11.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create a Seismic_Dataset_2D instance with foreign key Seismic_Line_Id to the Seismic_Line, Seismic_Data_Type to "Postplot_Navigation", Seismic_Format to "UKOOA P1/90," and Processing_Contractor_Id set to the Id of Business_Associate that processed the navigation data.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">12.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create an instance of Dataset_Inventory_X with Seismic_Dataset_Id equal to the Id of the Seismic_Dataset_2D created in the previous step and Geophysical_Inventory_Id set to the of the Id of the Geophysical_Inventory instance for the UKOOA Header created in step 5.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">13.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create instances of Dataset_Line_Segment with the First_CDP (First_Shotpoint), Last_CDP (Last_Shotpoint), and Numbering_System (CDP or Shotpoint) of the segment and foreign key Dataset_Line_Segment.Seismic_Line_Id as needed.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">14.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create a Dataset_Boundary instance with foreign key Seismic_Dataset_Id to the Seismic_Dataset from the previous step.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">15.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create an Area instance to represent the dataset boundary and add the foreign key Dataset_Boundary.Polygon_Geometry.Id pointing to the Area. Compute the boundary and store the Area.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">16.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Repeat steps 7 through 16 for each 2D seismic line.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">17.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create an instance of Inventory_Boundary with foreign key Geophysical_Inventory_Id equal to the Id of the Geophysical_Inventory instance created in step 5 to store the UKOOA header text.</p>
+
+  <p style="margin-left:54.00pt;text-indent:-18.00pt;"><font style="font-family:'Arial'; font-size:9pt;">18.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;</span>Create an Area instance to represent the inventory item boundary and add the foreign key Inventory_Boundary.Polygon_Geometry.Id pointing to the Area.</p>
+</body>
+</html>

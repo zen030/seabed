@@ -1,0 +1,299 @@
+<HTML>
+<HEAD><TITLE>Entity META_ATTRIBUTE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Meta_Attribute</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Meta_Attribute</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>External</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>The attributes of an Entity are described via the Meta_Attribute table.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="meta/WebHelp/index.htm">Meta</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Meta
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY">Entity</A> 
+, <A HREF="Seabed_Proj_Constraints_TOC.html#ATTRIBUTE">Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ATTRIBUTE.html">Attribute</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Attribute">Attribute</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Physical name of property in database. Maximum length of 30 because of Oracle. This is the name exposed via public SQL interface.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Attribute_Nr">Attribute_Nr</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Physical definition order of attributes. Automatically populated by the meta-system. Not currently exploited.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(3)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Changeable">Changeable</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Is this property changeable? 0 =&gt; Read Only; 1 =&gt; Frozen -- set once during insert; 2 =&gt; Changeable
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Check_Constraint">Check_Constraint</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A la Oracle Derived from R_Value_Domain? It is currently ignored.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(1000)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="DB_Type">DB_Type</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Database type (e.g., VARCHAR2(64), DATE, NUMBER). Cached. It may be derived from R_Value_Domain. SQL Server vs Oracle issue here to be resolved. Use of Value_Domain should eventually replace use of DB_TYPE.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Default_Value">Default_Value</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Implemented at what level? Table, view, or triggers? Only used for default value of Sub_Type today.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Description">Description</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Long description of the Attribute. Primary purpose is for documentation in Web Report.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Entity">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Foreign Key to Meta_Entity
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(25)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Eval_Method">Eval_Method</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Name of evaluation method for derived attributes. Set by .Depend Default for attribute XYZ is Eval_XYZ.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(30)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Hand_Down">Hand_Down</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Specifies that this table attribute is not to appear in any view, including the standard view of the base table, unless explicitly declared.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Implementation_Technique">Implementation_Technique</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Specifies how this attribute is implemented. Enumeration Values: Column: normal relational column. Prop: light-weight Parameter; not currently used. Default value is Column.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Join_Rule">Join_Rule</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Specifies a links relationship. See Meta_Link.Join_Rule for details. Populated when Links are reflected into Meta_Attribute.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Mandatory">Mandatory</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Is this property mandatory? GeoFrame had concept of "Recommended" that was checked in QC Tool. This could be represented by -1.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Measurement">Measurement</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+E.g., Porosity This can be a sub-dimension (e.g., ShortLength). If this is provided, default Value_Domain = Number.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Logical Name of the property. Default value is Attribute replacing spaces by underscores. Appropriate for display purposes.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Property">Property</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Reference to SDM Property Catalog. It can be used to extract defaults for other facets. Do we still want this? Not exploited today.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Unit">Unit</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Storage Unit (from OSDD). Derived from Measurement.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Value_Domain">Value_Domain</A></TD>
+   <TD><A Name=""></A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+This is general mechanism to map to types in underlying system. Use of Value_Domain should eventually replace use of DB_TYPE. It is currently used to map to Oracle, SQL Server. It may eventually be used to map to ADI, Java, C#. E.g., RGB_COLOR
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html#_COLUMNS_">Entity</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_META_ENTITY.html">Meta_Entity</A></TD>
+   <TD> 
+Foreign Key to Meta_Entity
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

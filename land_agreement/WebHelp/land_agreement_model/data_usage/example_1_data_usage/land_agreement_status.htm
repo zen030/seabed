@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Land_Agreement_STatus</title>
+</head>
+
+<body>
+  <h2>Land_Agreement_Status</h2>
+
+  <p>Id is automatically generated. Status_Code is the foreign key to R_Land_Agreement_Status , a view that contains the allowable status codes for land agreements. Land_Agreement_Id is a foreign key reference to the land agreement to which this status records applies. The Start_Date of the status is set to the same date as the Effective_Date of the Land_Agreement. The End_Date is left null.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="406" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="15.21%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="24.55%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Status_Code</font></p>
+      </td>
+
+      <td width="38.41%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Land_Agreement_Id</font></p>
+      </td>
+
+      <td width="21.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Start_Date</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="15.21%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107956</font></p>
+      </td>
+
+      <td width="24.55%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">Executed</font></p>
+      </td>
+
+      <td width="38.41%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107854</font></p>
+      </td>
+
+      <td width="21.83%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">6/1/2004</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, associate the Land_Description with the Land_Agreement. A land agreement may reference many pieces of land and a piece of land may be referred to in more than one land agreement so the association is made in a multi-node intersection view named Land_Desc_Component.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <h2>Land_Desc_Component</h2>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <table width="357" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="16.86%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Id</font></p>
+      </td>
+
+      <td width="41.05%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Land_Agreement_Id</font></p>
+      </td>
+
+      <td width="42.09%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt; font-weight:bold;">Land_Description_Id</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="16.86%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">108832</font></p>
+      </td>
+
+      <td width="41.05%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107854</font></p>
+      </td>
+
+      <td width="42.09%" height="17" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="text-align:center;"><font style="font-size:10pt;">107902</font></p>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p>Next, create two records in the Interest_Set view: one to specify the royalty interest held by Joe Land Owner; and one to specify the working interest held by ABC Petroleum.</p>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="303mm" xmlns="http://www.w3.org/2000/svg" height="196mm" version="1.1" viewBox="0 0 1146 744" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="293,419 113,419" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="127,415 113,419 127,423" stroke="#0000ff" stroke-width="1"/>
+   <text x="276" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="169" y="393" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="169" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Partner_BA_Id</text>
+   <polyline fill="none" points="693,288 928,288" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="915,292 928,288 915,284" stroke="#0000ff" stroke-width="1"/>
+   <text x="715" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="842" y="302" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="842" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel_Id</text>
+   <polyline fill="none" points="693,383 928,383" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="915,387 928,383 915,379" stroke="#0000ff" stroke-width="1"/>
+   <text x="711" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="864" y="400" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="864" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Bid_Id</text>
+   <polyline fill="none" points="693,497 928,497" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="915,501 928,497 915,493" stroke="#0000ff" stroke-width="1"/>
+   <text x="710" y="489" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="857" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="857" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Id</text>
+   <polyline fill="none" points="322,648 322,474" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="326,487 322,474 318,487" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="636" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="333" y="499" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="333" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transfer_From_Partner_Id</text>
+   <polyline fill="none" points="453,648 453,474" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="457,487 453,474 449,487" stroke="#0000ff" stroke-width="1"/>
+   <text x="438" y="634" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="464" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="464" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transfer_To_Partner_Id</text>
+   <polyline fill="none" points="471,678 640,678" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="627,682 640,678 627,674" stroke="#0000ff" stroke-width="1"/>
+   <text x="498" y="673" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="596" y="696" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="596" y="706" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Instrument_Id</text>
+   <polyline fill="none" points="616,271 616,224 449,224" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="462,220 449,224 462,228" stroke="#0000ff" stroke-width="1"/>
+   <text x="600" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="506" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="506" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set_Id</text>
+   <polyline fill="none" points="384,411 384,257" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="388,270 384,257 380,270" stroke="#0000ff" stroke-width="1"/>
+   <text x="373" y="398" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="423" y="277" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="423" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set_Id</text>
+   <polyline fill="none" points="319,227 130,227" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="143,223 130,227 143,231" stroke="#0000ff" stroke-width="1"/>
+   <text x="302" y="217" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="182" y="246" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="182" y="256" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Type</text>
+   <polyline fill="none" points="293,465 164,465 164,525" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="160,512 164,525 168,512" stroke="#0000ff" stroke-width="1"/>
+   <text x="265" y="474" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="117" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="117" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set_Role</text>
+   <rect x="293" y="411" fill="#ffffff" width="181" height="63" stroke="#0000ff" stroke-width="1"/>
+   <text x="383" y="422" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set_Partner</text>
+   <line x1="293" x2="474" y1="428" y2="428" stroke="#0000ff" stroke-width="1"/>
+   <text x="298" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Interest_Percent</text>
+   <rect x="568" y="271" fill="#ffffff" width="125" height="271" stroke="#0000ff" stroke-width="1"/>
+   <text x="630" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set_Component</text>
+   <line x1="568" x2="693" y1="288" y2="288" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="384" fill="#ffffff" width="98" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="64" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <line x1="15" x2="113" y1="401" y2="401" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="20" y="424" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="20" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="20" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="15" y="455" width="10" height="10" xlink:href="Inte0_svg_Files/svg_bitmap1.png"/>
+   <rect x="928" y="443" fill="#ffffff" width="183" height="163" stroke="#0000ff" stroke-width="1"/>
+   <text x="1019" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement</text>
+   <line x1="928" x2="1111" y1="460" y2="460" stroke="#0000ff" stroke-width="1"/>
+   <text x="933" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Expiry_Date</text>
+   <text x="933" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Areal_Extent</text>
+   <text x="933" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Number</text>
+   <text x="933" y="509" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Amended_Expiry_Date</text>
+   <text x="933" y="522" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Per_Unit_Price</text>
+   <text x="933" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Price</text>
+   <text x="933" y="548" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="933" y="561" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Execution_Date</text>
+   <text x="933" y="573" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Expiry_Date</text>
+   <text x="933" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Term_Years</text>
+   <text x="933" y="599" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Publicly_Available_Flag</text>
+   <image x="928" y="596" width="10" height="10" xlink:href="Inte0_svg_Files/svg_bitmap1.png"/>
+   <rect x="928" y="255" fill="#ffffff" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="991" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel</text>
+   <line x1="928" x2="1054" y1="272" y2="272" stroke="#0000ff" stroke-width="1"/>
+   <text x="933" y="282" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Validity_Flag</text>
+   <image x="928" y="293" width="10" height="10" xlink:href="Inte0_svg_Files/svg_bitmap1.png"/>
+   <rect x="928" y="323" fill="#ffffff" width="176" height="102" stroke="#0000ff" stroke-width="1"/>
+   <text x="1016" y="334" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Bid</text>
+   <line x1="928" x2="1104" y1="340" y2="340" stroke="#0000ff" stroke-width="1"/>
+   <text x="933" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Anomalous_Bid_Flag</text>
+   <text x="933" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bank_ABA_Number</text>
+   <text x="933" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bank_Name</text>
+   <text x="933" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Amount</text>
+   <text x="933" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Amount_Per_Unit</text>
+   <text x="933" y="415" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Receipt_Order</text>
+   <text x="933" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Submit_Date</text>
+   <image x="928" y="415" width="10" height="10" xlink:href="Inte0_svg_Files/svg_bitmap1.png"/>
+   <text x="721" y="53" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">An interest set can be used to store companies' shares of interest in a business object.  </text>
+   <text x="721" y="63" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest Set Component allows the interest to be associated with one of many business </text>
+   <text x="721" y="73" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">objects.  Examples are land agreements, bids, etc.</text>
+   <text x="721" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> </text>
+   <text x="721" y="93" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Note that interest set does not necessarily represent a &quot;partnership&quot;.  Instead it represents a </text>
+   <text x="721" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">type of interest in a particular asset (or liability) that can be shared among many entities.  For</text>
+   <text x="721" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> example, if the entities who share ownership interest in a land agreement change, you don't</text>
+   <text x="721" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle"> necessarily need to change the Interest Set effective dates -- just the effective dates in the </text>
+   <text x="721" y="133" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">interest set partner records.  However, it will be very important to maintain the effective dates </text>
+   <text x="721" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">in a consistent manner.</text>
+   <rect x="297" y="648" fill="#ffffff" width="174" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="384" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Transfer_of_Interest</text>
+   <line x1="297" x2="471" y1="665" y2="665" stroke="#0000ff" stroke-width="1"/>
+   <text x="302" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Interest_Percent</text>
+   <text x="302" y="688" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Processing_Order</text>
+   <text x="302" y="701" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Transfer_Approval_Date</text>
+   <text x="302" y="714" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Transfer_Effective_Date</text>
+   <rect x="66" y="201" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="98" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Interest</text>
+   <line x1="66" x2="130" y1="218" y2="218" stroke="#0000ff" stroke-width="1"/>
+   <image x="66" y="239" width="10" height="10" xlink:href="Inte0_svg_Files/svg_bitmap1.png"/>
+   <rect x="640" y="587" fill="#ffffff" width="178" height="142" stroke="#0000ff" stroke-width="1"/>
+   <text x="729" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Instrument</text>
+   <line x1="640" x2="818" y1="604" y2="604" stroke="#0000ff" stroke-width="1"/>
+   <text x="645" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Document_Number</text>
+   <text x="645" y="627" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="645" y="640" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Line_Number</text>
+   <text x="645" y="653" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Page_Number</text>
+   <text x="645" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Received_Date</text>
+   <text x="645" y="679" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Recorded_Date</text>
+   <text x="645" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Registration_Date</text>
+   <text x="645" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Registration_Number</text>
+   <text x="645" y="718" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="319" y="197" fill="#ffffff" width="130" height="60" stroke="#0000ff" stroke-width="1"/>
+   <text x="384" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Interest_Set</text>
+   <line x1="319" x2="449" y1="214" y2="214" stroke="#0000ff" stroke-width="1"/>
+   <text x="323" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Name</text>
+   <text x="323" y="237" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Percent_Equal_100_Flag</text>
+   <text x="323" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="97" y="525" fill="#ffff80" width="105" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="149" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Interest_Set_Role</text>
+   <line x1="97" x2="202" y1="542" y2="542" stroke="#0000ff" stroke-width="1"/>
+   <rect x="983" y="624" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1059" y="632" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="987" y="647" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="987" y="662" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Interest_Set</text>
+   <text x="987" y="677" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="987" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1131" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="987" y="707" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="983" x2="1131" y1="699" y2="699" stroke="#0000ff" stroke-width="1"/>
+   <line x1="983" x2="1131" y1="684" y2="684" stroke="#0000ff" stroke-width="1"/>
+   <line x1="983" x2="1131" y1="669" y2="669" stroke="#0000ff" stroke-width="1"/>
+   <line x1="983" x2="1131" y1="654" y2="654" stroke="#0000ff" stroke-width="1"/>
+   <line x1="983" x2="1131" y1="639" y2="639" stroke="#0000ff" stroke-width="1"/>
+</svg>

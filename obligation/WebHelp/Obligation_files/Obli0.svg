@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="348mm" xmlns="http://www.w3.org/2000/svg" height="289mm" version="1.1" viewBox="0 0 1319 1096" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="829,415 1026,415" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1012,419 1026,415 1012,411" stroke="#0000ff" stroke-width="1"/>
+   <text x="845" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="977" y="433" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="977" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Type</text>
+   <polyline fill="none" points="718,79 718,186" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="714,173 718,186 722,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="730" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="683" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="683" y="165" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Referenced_Obligation</text>
+   <polyline fill="none" points="802,79 802,186" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="798,173 802,186 806,173" stroke="#0000ff" stroke-width="1"/>
+   <text x="814" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="785" y="152" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="785" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Referencing_Obligation</text>
+   <polyline fill="none" points="817,46 1023,46" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1010,50 1023,46 1010,42" stroke="#0000ff" stroke-width="1"/>
+   <text x="844" y="40" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="944" y="60" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="944" y="70" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Reference_Code</text>
+   <polyline fill="none" points="829,553 1026,553" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1012,557 1026,553 1012,549" stroke="#0000ff" stroke-width="1"/>
+   <text x="846" y="543" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="958" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="958" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Category</text>
+   <polyline fill="none" points="537,267 687,267" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="674,271 687,267 674,263" stroke="#0000ff" stroke-width="1"/>
+   <text x="565" y="263" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="636" y="284" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="636" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="544,557 687,557" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="674,561 687,557 674,553" stroke="#0000ff" stroke-width="1"/>
+   <text x="569" y="550" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="641" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="641" y="595" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="425,376 168,376" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="181,372 168,376 181,380" stroke="#0000ff" stroke-width="1"/>
+   <text x="402" y="394" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="237" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="237" y="368" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering_Id</text>
+   <polyline fill="none" points="425,563 313,563 313,563 168,563" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="181,559 168,563 181,567" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="577" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="224" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="224" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Id</text>
+   <polyline fill="none" points="829,627 1029,627" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1015,631 1029,627 1015,623" stroke="#0000ff" stroke-width="1"/>
+   <text x="845" y="621" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="979" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="979" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Currency_Code</text>
+   <polyline fill="none" points="829,802 939,802 939,803 1029,803" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1015,807 1029,803 1015,799" stroke="#0000ff" stroke-width="1"/>
+   <text x="857" y="798" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="953" y="823" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="953" y="833" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Duration_UOM</text>
+   <polyline fill="none" points="829,711 1026,711" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1012,715 1026,711 1012,707" stroke="#0000ff" stroke-width="1"/>
+   <text x="845" y="702" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="955" y="727" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="955" y="737" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Frequency</text>
+   <polyline fill="none" points="829,339 1026,339" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1012,343 1026,339 1012,335" stroke="#0000ff" stroke-width="1"/>
+   <text x="857" y="333" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="983" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="983" y="367" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Resp_BA_Id</text>
+   <polyline fill="none" points="829,484 1026,484" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1012,488 1026,484 1012,480" stroke="#0000ff" stroke-width="1"/>
+   <text x="845" y="471" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="961" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="961" y="511" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Trigger_Code</text>
+   <polyline fill="none" points="106,191 106,115" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="110,128 106,115 102,128" stroke="#0000ff" stroke-width="1"/>
+   <text x="85" y="180" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="153" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="153" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule_Id</text>
+   <polyline fill="none" points="431,265 171,265" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="184,261 171,265 184,269" stroke="#0000ff" stroke-width="1"/>
+   <text x="403" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="251" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule_Detail_Id</text>
+   <polyline fill="none" points="1027,208 829,208" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="842,204 829,208 842,212" stroke="#0000ff" stroke-width="1"/>
+   <text x="999" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="882" y="185" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="882" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Id</text>
+   <polyline fill="none" points="1076,216 1076,289" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1072,276 1076,289 1080,276" stroke="#0000ff" stroke-width="1"/>
+   <text x="1092" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1031" y="271" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1031" y="281" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Made_By_BA_Id</text>
+   <polyline fill="none" points="1126,192 1231,192 1231,289" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1227,275 1231,289 1235,275" stroke="#0000ff" stroke-width="1"/>
+   <text x="1153" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1191" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1191" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Remark_Type</text>
+   <polyline fill="none" points="425,767 135,767" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="148,763 135,767 148,771" stroke="#0000ff" stroke-width="1"/>
+   <text x="396" y="777" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="192" y="744" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="192" y="754" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Bid_Id</text>
+   <polyline fill="none" points="425,488 171,488" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="184,484 171,488 184,492" stroke="#0000ff" stroke-width="1"/>
+   <text x="409" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="251" y="466" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="251" y="476" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel_Id</text>
+   <polyline fill="none" points="425,861 168,861" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="181,857 168,861 181,865" stroke="#0000ff" stroke-width="1"/>
+   <text x="396" y="871" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="213" y="836" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="213" y="846" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Id</text>
+   <polyline fill="none" points="425,965 169,965" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="182,961 169,965 182,969" stroke="#0000ff" stroke-width="1"/>
+   <text x="396" y="975" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="195" y="942" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="195" y="952" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Id</text>
+   <rect x="1026" y="389" fill="#ffff80" width="71" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1061" y="400" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Obligation</text>
+   <line x1="1026" x2="1097" y1="406" y2="406" stroke="#0000ff" stroke-width="1"/>
+   <rect x="705" y="31" fill="#ffffff" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="761" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Reference</text>
+   <line x1="705" x2="817" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="709" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="1023" y="22" fill="#ffff80" width="125" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="33" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Obligation_Reference</text>
+   <line x1="1023" x2="1148" y1="39" y2="39" stroke="#0000ff" stroke-width="1"/>
+   <rect x="1026" y="525" fill="#ffff80" width="119" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1085" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Obligation_Category</text>
+   <line x1="1026" x2="1145" y1="542" y2="542" stroke="#0000ff" stroke-width="1"/>
+   <rect x="431" y="234" fill="#ffffff" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="484" y="245" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Payment</text>
+   <line x1="431" x2="537" y1="251" y2="251" stroke="#0000ff" stroke-width="1"/>
+   <text x="436" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Paid_Flag</text>
+   <text x="436" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Payment_Due_Date</text>
+   <rect x="425" y="353" fill="#ffffff" width="119" height="637" stroke="#0000ff" stroke-width="1"/>
+   <text x="484" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Component</text>
+   <line x1="425" x2="544" y1="370" y2="370" stroke="#0000ff" stroke-width="1"/>
+   <text x="430" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <rect x="40" y="528" fill="#ffffff" width="128" height="171" stroke="#0000ff" stroke-width="1"/>
+   <text x="104" y="539" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement</text>
+   <line x1="40" x2="168" y1="545" y2="545" stroke="#0000ff" stroke-width="1"/>
+   <text x="45" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Expiry_Date</text>
+   <text x="45" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Areal_Extent</text>
+   <text x="45" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Agreement_Number</text>
+   <text x="45" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Amended_Expiry_Date</text>
+   <text x="45" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Per_Unit_Price</text>
+   <text x="45" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bonus_Price</text>
+   <text x="45" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Effective_Date</text>
+   <text x="45" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Execution_Date</text>
+   <text x="45" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Expiry_Date</text>
+   <text x="45" y="672" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Primary_Term_Years</text>
+   <text x="45" y="685" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Publicly_Available_Flag</text>
+   <image x="40" y="689" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="15" y="337" fill="#ffffff" width="153" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="91" y="348" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Offering</text>
+   <line x1="15" x2="168" y1="354" y2="354" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offering_Number</text>
+   <text x="20" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Assigned_Agreement_Number</text>
+   <text x="20" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bidding_Unit_Flag</text>
+   <text x="20" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Withdrawn_Flag</text>
+   <image x="15" y="408" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1029" y="603" fill="#ffff80" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1092" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Currency</text>
+   <line x1="1029" x2="1155" y1="620" y2="620" stroke="#0000ff" stroke-width="1"/>
+   <text x="1033" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Numeric_Currency_Code</text>
+   <image x="1029" y="641" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1029" y="761" fill="#ffff80" width="80" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="1069" y="772" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Unit</text>
+   <line x1="1029" x2="1109" y1="778" y2="778" stroke="#0000ff" stroke-width="1"/>
+   <text x="1033" y="788" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Offset</text>
+   <text x="1033" y="801" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Scale</text>
+   <text x="1033" y="814" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Form</text>
+   <image x="1029" y="819" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1026" y="680" fill="#ffff80" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1077" y="691" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Transient_Period</text>
+   <line x1="1026" x2="1128" y1="697" y2="697" stroke="#0000ff" stroke-width="1"/>
+   <image x="1026" y="718" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1026" y="289" fill="#ffffff" width="98" height="81" stroke="#0000ff" stroke-width="1"/>
+   <text x="1075" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <line x1="1026" x2="1124" y1="306" y2="306" stroke="#0000ff" stroke-width="1"/>
+   <text x="1030" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Flag</text>
+   <text x="1030" y="329" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1030" y="342" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <text x="1030" y="355" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Unique_Identifier</text>
+   <image x="1026" y="360" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1026" y="459" fill="#ffff80" width="90" height="50" stroke="#0000ff" stroke-width="1"/>
+   <text x="1071" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Oblig_Trigger</text>
+   <line x1="1026" x2="1116" y1="476" y2="476" stroke="#0000ff" stroke-width="1"/>
+   <rect x="43" y="16" fill="#ffffff" width="125" height="99" stroke="#0000ff" stroke-width="1"/>
+   <text x="105" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule</text>
+   <line x1="43" x2="168" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <text x="48" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_High_Value</text>
+   <text x="48" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_Low_Value</text>
+   <text x="48" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Basis_Text</text>
+   <text x="48" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="48" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Schedule_Number</text>
+   <text x="48" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="56" y="191" fill="#ffffff" width="115" height="112" stroke="#0000ff" stroke-width="1"/>
+   <text x="113" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rate_Schedule_Detail</text>
+   <line x1="56" x2="171" y1="208" y2="208" stroke="#0000ff" stroke-width="1"/>
+   <text x="61" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="61" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Amount</text>
+   <text x="61" y="244" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Condition_Text</text>
+   <text x="61" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Duration_End</text>
+   <text x="61" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Duration_Start</text>
+   <text x="61" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rate_Formula</text>
+   <text x="61" y="296" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="1027" y="168" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1076" y="179" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation_Remark</text>
+   <line x1="1027" x2="1126" y1="185" y2="185" stroke="#0000ff" stroke-width="1"/>
+   <text x="1032" y="195" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="1032" y="208" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <rect x="1191" y="289" fill="#ffff80" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1247" y="300" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Obligation_Remark</text>
+   <line x1="1191" x2="1303" y1="306" y2="306" stroke="#0000ff" stroke-width="1"/>
+   <a target="_parent" xlink:href="Obli5.htm#1">
+      <rect x="687" y="186" fill="#ffffff" width="142" height="667" stroke="#0000ff" stroke-width="1"/>
+      <text x="758" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Obligation</text>
+      <line x1="687" x2="829" y1="203" y2="203" stroke="#0000ff" stroke-width="1"/>
+      <text x="692" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Active_Flag</text>
+      <text x="692" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Critical_Date</text>
+      <text x="692" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+      <text x="692" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Date</text>
+      <text x="692" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Flag</text>
+      <text x="692" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Fulfilled_Remark</text>
+      <text x="692" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Gross_Obligation_Cost</text>
+      <text x="692" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Inspection_Required_Flag</text>
+      <text x="692" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Liability_Release_Date</text>
+      <text x="692" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Life_Cycle_Stage</text>
+      <text x="692" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Description</text>
+      <text x="692" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Duration</text>
+      <text x="692" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Number</text>
+      <text x="692" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Start_Date</text>
+      <text x="692" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Obligation_Value</text>
+      <text x="692" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Payment_Flag</text>
+      <text x="692" y="421" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Potential_Obligation_Desc</text>
+      <text x="692" y="434" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Potential_Obligation_Flag</text>
+      <text x="692" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Regulatory_Act_Name</text>
+      <text x="692" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   </a>
+   <rect x="20" y="681" fill="#ffffff" width="115" height="184" stroke="#0000ff" stroke-width="1"/>
+   <text x="77" y="692" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Sale_Bid</text>
+   <line x1="20" x2="135" y1="698" y2="698" stroke="#0000ff" stroke-width="1"/>
+   <text x="25" y="708" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Anomalous_Bid_Flag</text>
+   <text x="25" y="721" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bank_ABA_Number</text>
+   <text x="25" y="734" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bank_Name</text>
+   <text x="25" y="747" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Amount</text>
+   <text x="25" y="760" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Amount_Per_Unit</text>
+   <text x="25" y="773" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Receipt_Order</text>
+   <text x="25" y="786" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Submit_Date</text>
+   <text x="25" y="799" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Withdrawal_Date</text>
+   <text x="25" y="812" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bid_Withdrawn_Flag</text>
+   <text x="25" y="825" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rank</text>
+   <text x="25" y="838" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Suspect_Bid_Flag</text>
+   <text x="25" y="851" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Valid_Bid_Flag</text>
+   <image x="20" y="855" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="45" y="451" fill="#ffffff" width="126" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="108" y="462" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Land_Agreement_Parcel</text>
+   <line x1="45" x2="171" y1="468" y2="468" stroke="#0000ff" stroke-width="1"/>
+   <text x="49" y="478" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Validity_Flag</text>
+   <image x="45" y="489" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="40" y="831" fill="#ffffff" width="128" height="57" stroke="#0000ff" stroke-width="1"/>
+   <text x="104" y="842" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <text x="164" y="857" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="40" x2="168" y1="863" y2="863" stroke="#0000ff" stroke-width="1"/>
+   <text x="45" y="873" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Facility_Equipment_Flag</text>
+   <image x="40" y="878" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="50" y="935" fill="#ffffff" width="119" height="146" stroke="#0000ff" stroke-width="1"/>
+   <text x="109" y="946" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <line x1="50" x2="169" y1="952" y2="952" stroke="#0000ff" stroke-width="1"/>
+   <text x="55" y="962" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UWI</text>
+   <text x="55" y="975" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status</text>
+   <text x="55" y="988" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="55" y="1001" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Drill_Slot_Name</text>
+   <text x="55" y="1014" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">H2S_Flag</text>
+   <text x="55" y="1027" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Security_Classification</text>
+   <text x="55" y="1040" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="55" y="1053" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Pressure</text>
+   <text x="55" y="1066" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Standard_Temperature</text>
+   <image x="50" y="1071" width="10" height="10" xlink:href="Obli0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1147" y="966" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1223" y="974" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1151" y="989" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1151" y="1004" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Obligation</text>
+   <text x="1151" y="1019" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="1151" y="1034" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1295" y="1034" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1151" y="1049" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1147" x2="1295" y1="1041" y2="1041" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1147" x2="1295" y1="1026" y2="1026" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1147" x2="1295" y1="1011" y2="1011" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1147" x2="1295" y1="996" y2="996" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1147" x2="1295" y1="981" y2="981" stroke="#0000ff" stroke-width="1"/>
+</svg>

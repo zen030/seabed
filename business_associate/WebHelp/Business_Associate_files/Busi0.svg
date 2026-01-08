@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="191mm" xmlns="http://www.w3.org/2000/svg" height="133mm" version="1.1" viewBox="0 0 725 505" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="510,63 510,170" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="510,170 505,160 510,151 514,160" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="521" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="487" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="487" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address</text>
+   <polyline fill="none" points="487,195 341,195" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="354,191 341,195 354,199" stroke="#0000ff" stroke-width="1"/>
+   <text x="471" y="207" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="403" y="178" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="403" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <polyline fill="none" points="236,63 236,170" stroke="#0000ff" stroke-width="1"/>
+   <polygon fill="#0000ff" points="236,170 231,160 236,151 241,160" stroke="#0000ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="247" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="198" y="127" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="198" y="137" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate_Id</text>
+   <polyline fill="none" points="338,63 338,170" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="334,156 338,170 342,156" stroke="#0000ff" stroke-width="1"/>
+   <text x="349" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="323" y="129" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="323" y="139" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate_Id</text>
+   <polyline fill="none" points="108,176 231,176" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="218,180 231,176 218,172" stroke="#0000ff" stroke-width="1"/>
+   <text x="123" y="162" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="191" y="187" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="191" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Primary_BA</text>
+   <polyline fill="none" points="108,215 231,215" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="218,219 231,215 218,211" stroke="#0000ff" stroke-width="1"/>
+   <text x="123" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="187" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="187" y="238" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Secondary_BA</text>
+   <polyline fill="none" points="499,342 516,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="516,218 520,232 507,230" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="401,289 488,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="488,218 482,231 473,221" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="606,342 530,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="530,218 543,226 531,232" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="451,342 500,218" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="500,218 502,232 489,228" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="247,379 280,228" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="280,228 283,242 270,239" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="317,404 303,228" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="303,228 311,241 298,242" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="187,353 267,228" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="267,228 266,243 255,235" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="130,327 250,228" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="250,228 244,241 236,231" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="629,170 629,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="633,77 629,63 625,77" stroke="#0000ff" stroke-width="1"/>
+   <text x="616" y="150" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="668" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="668" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address_List_Id</text>
+   <polyline fill="none" points="634,218 634,342" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="630,329 634,342 638,329" stroke="#0000ff" stroke-width="1"/>
+   <text x="646" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="620" y="301" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="620" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Physical_Address_Id</text>
+   <polyline fill="none" points="76,63 76,167" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="72,154 76,167 80,154" stroke="#0000ff" stroke-width="1"/>
+   <text x="87" y="89" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="63" y="128" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="63" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Association_Id</text>
+   <a target="_parent" xlink:href="Busi5.htm#1">
+      <rect x="487" y="170" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="519" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address</text>
+   </a>
+   <rect x="465" y="15" fill="#ffffff" width="72" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="501" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Address_Role</text>
+   <rect x="201" y="15" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="233" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Alias</text>
+   <rect x="27" y="167" fill="#ffffff" width="81" height="56" stroke="#0000ff" stroke-width="1"/>
+   <text x="67" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Association</text>
+   <rect x="210" y="379" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="242" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Group</text>
+   <rect x="305" y="15" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="337" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Service</text>
+   <rect x="231" y="170" fill="#ffffff" width="110" height="58" stroke="#0000ff" stroke-width="1"/>
+   <text x="286" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Business_Associate</text>
+   <rect x="140" y="353" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="172" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Company</text>
+   <rect x="368" y="342" fill="#ffffff" width="97" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="416" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Electronic_Address</text>
+   <rect x="337" y="289" fill="#ffffff" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="372" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">FTP_Address</text>
+   <rect x="279" y="404" fill="#ffffff" width="65" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="311" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_BA</text>
+   <rect x="69" y="327" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="101" y="354" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Person</text>
+   <rect x="591" y="342" fill="#ffffff" width="89" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="635" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Physical_Address</text>
+   <rect x="475" y="342" fill="#ffffff" width="104" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="527" y="369" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Telephonic_Address</text>
+   <rect x="523" y="400" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="599" y="408" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="527" y="423" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="527" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Business_Associate</text>
+   <text x="527" y="453" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 High Level</text>
+   <text x="527" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="671" y="468" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="527" y="483" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="523" x2="671" y1="475" y2="475" stroke="#0000ff" stroke-width="1"/>
+   <line x1="523" x2="671" y1="460" y2="460" stroke="#0000ff" stroke-width="1"/>
+   <line x1="523" x2="671" y1="445" y2="445" stroke="#0000ff" stroke-width="1"/>
+   <line x1="523" x2="671" y1="430" y2="430" stroke="#0000ff" stroke-width="1"/>
+   <line x1="523" x2="671" y1="415" y2="415" stroke="#0000ff" stroke-width="1"/>
+   <rect x="570" y="15" fill="#ffffff" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="625" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Physical_Address_List</text>
+   <rect x="581" y="170" fill="#ffffff" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="642" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Physical_Address_XREF</text>
+   <rect x="23" y="15" fill="#ffffff" width="121" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="83" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BA_Association_Interest</text>
+</svg>

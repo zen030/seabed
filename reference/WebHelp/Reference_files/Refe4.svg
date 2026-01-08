@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="200mm" xmlns="http://www.w3.org/2000/svg" height="167mm" version="1.1" viewBox="0 0 758 634" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="80,377 80,296" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="84,310 80,296 76,310" stroke="#0000ff" stroke-width="1"/>
+   <text x="68" y="357" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="131" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="131" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Equipment_Symbol</text>
+   <polyline fill="none" points="81,248 81,205 321,205 322,104" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="322,104 328,117 315,117" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="356,248 356,104" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="356,104 363,117 350,117" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="356,378 356,296" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="360,310 356,296 352,310" stroke="#0000ff" stroke-width="1"/>
+   <text x="344" y="358" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="397" y="310" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="397" y="320" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Display_Pattern</text>
+   <polyline fill="none" points="599,246 599,207 399,207 397,104" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="397,104 404,117 391,117" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="595" y="529" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="671" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="599" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="599" y="567" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: Reference</text>
+   <text x="599" y="582" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 05 Display Symbols</text>
+   <text x="599" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="743" y="597" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="599" y="612" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="595" x2="743" y1="604" y2="604" stroke="#0000ff" stroke-width="1"/>
+   <line x1="595" x2="743" y1="589" y2="589" stroke="#0000ff" stroke-width="1"/>
+   <line x1="595" x2="743" y1="574" y2="574" stroke="#0000ff" stroke-width="1"/>
+   <line x1="595" x2="743" y1="559" y2="559" stroke="#0000ff" stroke-width="1"/>
+   <line x1="595" x2="743" y1="544" y2="544" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="248" fill="#ffff80" width="130" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Equipment_Symbol</text>
+   <line x1="15" x2="145" y1="265" y2="265" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="20" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Equipment_Sub_Type</text>
+   <text x="34" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Equipment_Type</text>
+   <rect x="29" y="377" fill="#ffff80" width="103" height="75" stroke="#0000ff" stroke-width="1"/>
+   <text x="80" y="388" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Cat</text>
+   <text x="128" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="29" x2="132" y1="409" y2="409" stroke="#0000ff" stroke-width="1"/>
+   <text x="34" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="34" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="48" y="419" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Catalog_Number</text>
+   <text x="48" y="432" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Manufacturer</text>
+   <text x="48" y="445" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model_Name</text>
+   <rect x="308" y="16" fill="#ffff80" width="96" height="88" stroke="#0000ff" stroke-width="1"/>
+   <text x="356" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Symbol</text>
+   <text x="400" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="308" x2="404" y1="48" y2="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="313" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="313" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="313" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="313" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="327" y="58" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Attribute_Name</text>
+   <text x="327" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Path</text>
+   <text x="327" y="84" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Symbol</text>
+   <text x="327" y="97" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Table_Name</text>
+   <rect x="295" y="248" fill="#ffff80" width="122" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="356" y="259" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Lithology_Pattern</text>
+   <line x1="295" x2="417" y1="265" y2="265" stroke="#0000ff" stroke-width="1"/>
+   <text x="300" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="300" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="314" y="275" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithology_Sub_Type</text>
+   <text x="314" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Lithology_Type</text>
+   <rect x="306" y="378" fill="#ffff80" width="101" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="356" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Lithology</text>
+   <line x1="306" x2="407" y1="395" y2="395" stroke="#0000ff" stroke-width="1"/>
+   <text x="310" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="310" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="324" y="405" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Classification</text>
+   <text x="324" y="418" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Genesis</text>
+   <text x="324" y="431" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Remarks</text>
+   <text x="324" y="444" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Subclassification</text>
+   <rect x="549" y="246" fill="#ffff80" width="100" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="599" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Generic_Symbol</text>
+   <line x1="549" x2="649" y1="263" y2="263" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="554" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="568" y="273" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="568" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="556" y="372" fill="#ffff80" width="96" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="604" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">R_LOV</text>
+   <line x1="556" x2="652" y1="389" y2="389" stroke="#0000ff" stroke-width="1"/>
+   <text x="561" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="561" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="561" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="561" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">+</text>
+   <text x="575" y="399" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Attribute_Name</text>
+   <text x="575" y="412" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Form_Name</text>
+   <text x="575" y="425" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Namespace</text>
+   <text x="575" y="438" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Display_Order</text>
+</svg>

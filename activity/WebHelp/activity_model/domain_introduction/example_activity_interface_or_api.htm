@@ -1,0 +1,353 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example Activity Interface or API</title>
+</head>
+
+<body>
+  <h2>Example Activity Interface or API</h2>
+
+  <p>This topic is provided to indicate the types of services that are anticipated for classes defined in the Activity model. There is no implication that the described services have been implemented by a particular application framework, or will ever be implemented; they are provided for reference only. SQL expressions are provided as a proof-of-concept implementation for representative operations. Virtually all of these were tested as part of the validation of the Activity model. Actual methods, for example in Ocean, will exercise many of the same pathways, but will probably be written in a procedural programming language like C++. By way of explanation, <font style="font-weight:bold; font-style:italic;">produced</font> and <font style="font-weight:bold; font-style:italic;">consumed</font> are views on Assoc_ (and optionally including joins on other tables) as presented in the previous section.</p>
+
+  <p class="header" style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">ENTITY Methods</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Activity_History<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: find all activity instances that created or updated this<br>
+  &nbsp;&nbsp;object.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (activity type, activity id, write date,<br>
+  &nbsp;&nbsp;property code, rank)<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;&nbsp;select entity_type, entity_id from produced where<br>
+  &nbsp;&nbsp;&nbsp;property_id = This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Successors<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: find all objects that depend on this object.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id)<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;&nbsp;select unique produced.property_type,<br>
+  &nbsp;&nbsp;&nbsp;produced.property_id from<br>
+  &nbsp;&nbsp;produced, consumed where<br>
+  &nbsp;&nbsp;&nbsp;consumed.entity_id = produced.entity_id<br>
+  &nbsp;&nbsp;connect by<br>
+  &nbsp;&nbsp;&nbsp;consumed.property_id =<br>
+  &nbsp;&nbsp;&nbsp;prior produced.property_id<br>
+  &nbsp;&nbsp;start with<br>
+  &nbsp;&nbsp;&nbsp;consumed.property_id = This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Predecessors<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: find all objects that this object depends on.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id)<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;&nbsp;select unique produced.property_type,<br>
+  &nbsp;&nbsp;&nbsp;produced.property_id from<br>
+  &nbsp;&nbsp;produced, consumed where<br>
+  &nbsp;&nbsp;&nbsp;consumed.entity_id = produced.entity_id<br>
+  &nbsp;&nbsp;connect by<br>
+  &nbsp;&nbsp;&nbsp;consumed.property_id =<br>
+  &nbsp;&nbsp;&nbsp;prior produced.property_id<br>
+  &nbsp;&nbsp;start with<br>
+  &nbsp;&nbsp;&nbsp;consumed.property_id = &amp;1;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">Updated_Predecessors<br></font><font style="font-family:'Courier New';">&nbsp;descr: find the set of all objects that have been updated since<br>
+  &nbsp;&nbsp;they were read in the dependency graph resulting in this<br>
+  &nbsp;&nbsp;object.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id)<br>
+  &nbsp;sql equiv: Compound and uses temp tables.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Is_Stale<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: determine whether this object is up to date with respect<br>
+  &nbsp;&nbsp;to its predecessor set. (true iff nonempty result from<br>
+  &nbsp;&nbsp;Updated_Predecessors).<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: Boolean<br>
+  &nbsp;invokes: Entity.Updated_Predecessors (stale if nonempty set)</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Untrack_Activity_Instance_Involvement<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Demote the association between this data entity and the<br>
+  &nbsp;&nbsp;provided activity from tracked_input, or tracked_output<br>
+  &nbsp;&nbsp;to incidental_involvement. Removes these specific<br>
+  &nbsp;&nbsp;involvements from the dependency graph without<br>
+  &nbsp;&nbsp;deleting the data or the activity or fully breaking the<br>
+  &nbsp;&nbsp;association between them.<br>
+  &nbsp;inputs: Activity instance Id<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;variations: Untrack_Activity_Class_Involvement (Activity subtype,<br>
+  &nbsp;&nbsp;category and subcategory), Untrack_All_Activity_Involvement()<br>
+  &nbsp;sql equiv: Impossible with static join through the templates<br>
+  &nbsp;&nbsp;without deleting the association.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">ACTIVITY Methods</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">Create_Tracked_Data_Involvement<br></font>&nbsp;descr: Creates the assoc_ row for an input or output data or<br>
+  <font style="font-family:'Courier New';">&nbsp;&nbsp;parameter involvement if it does not already exist<br>
+  &nbsp;&nbsp;for a unique activity id, entity id, and property_code.<br>
+  &nbsp;&nbsp;When writing outputs, it will probably be necessary to<br>
+  &nbsp;&nbsp;determine if another subactivity takes the entity as<br>
+  &nbsp;&nbsp;input, and if so, create the input involvement using<br>
+  &nbsp;&nbsp;the same method. Could also be two separate methods:<br>
+  &nbsp;&nbsp;Create_Read_Involvement and Create_Write_Involvement<br>
+  &nbsp;inputs: (activity type, activity id, entity type, entity id,<br>
+  &nbsp;&nbsp;property_code, rank, assoc_type)<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;invokes: Activity.Create_Tracked_Data_Involvement<br>
+  &nbsp;sql equiv:</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Refresh_Tracked_Data_Involvement<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Reset the Update_Date of the assoc_ row for an involvement<br>
+  &nbsp;&nbsp;to the current system time.<br>
+  &nbsp;inputs: (some_property_id, some_property_code, some_rank)<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;sql equiv: Date automatically updated on row update:<br>
+  &nbsp;&nbsp;update assoc_ set property_id=some_property_id where<br>
+  &nbsp;&nbsp;&nbsp;entity_id=This.Id and<br>
+  &nbsp;&nbsp;&nbsp;property_code=some_property_code and<br>
+  &nbsp;&nbsp;&nbsp;rank=some_rank;<br>
+  &nbsp;notes: we may eventually want distinct<br>
+  &nbsp;&nbsp;Refresh_Read_Involvement and Refresh_Write_Involvement<br>
+  &nbsp;&nbsp;This follows from the discussion about input-output<br>
+  &nbsp;&nbsp;roles since writes will update the read and write<br>
+  &nbsp;&nbsp;time (sql above), whereas reads just update the read<br>
+  &nbsp;&nbsp;time, as in:<br>
+  &nbsp;&nbsp;update assoc_ set property_id=some_property_id where<br>
+  &nbsp;&nbsp;&nbsp;entity_id=This.Id and<br>
+  &nbsp;&nbsp;&nbsp;property_code=some_property_code and<br>
+  &nbsp;&nbsp;&nbsp;rank=some_rank and<br>
+  &nbsp;&nbsp;&nbsp;assoc_type=1;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Is_Stale<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: determine whether the activity is up to date with respect<br>
+  &nbsp;&nbsp;to its input data involvement set - in data staleness sense:<br>
+  &nbsp;&nbsp;their assoc_.update_date is not less than its latest write<br>
+  &nbsp;&nbsp;date, i.e., the latest assoc_.update_date for an output<br>
+  &nbsp;&nbsp;involvement.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: Boolean<br>
+  &nbsp;sql equiv:</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Input_Data<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: find the data that was has been read by this activity<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id, property code, rank)<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;&nbsp;select property_type, property_id from consumed where<br>
+  &nbsp;&nbsp;&nbsp;entity_id=This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Output_Data<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: find the data that was has been written by this activity<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id, property code, rank)<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;&nbsp;select property_type, property_id from produced where<br>
+  &nbsp;&nbsp;&nbsp;entity_id=This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Run<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: starts the runable application executable(s) and connect<br>
+  &nbsp;&nbsp;each with the Activity object it corresponds to. Invokes<br>
+  &nbsp;&nbsp;itself recursively to run subactivities.<br>
+  &nbsp;inputs: Workflow id, Activity type, activity id<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;invokes: Activity.Run<br>
+  &nbsp;sql equiv: None; framework action involving spawning OS processes<br>
+  &nbsp;&nbsp;to run the applications, monitoring status, handling<br>
+  &nbsp;&nbsp;completions, etc.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Updated_Inputs<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Helps answer the question - should this activity be rerun?<br>
+  &nbsp;&nbsp;If I were to rerun today would I get the same result; could<br>
+  &nbsp;&nbsp;set Stale flag in Activity by adding to the State domain.<br>
+  &nbsp;&nbsp;The idea is even if this result is non-empty, it could<br>
+  &nbsp;&nbsp;be shown to a user to let them decide if it really was<br>
+  &nbsp;&nbsp;worthwhile to recompute.<br>
+  &nbsp;outputs: set of differences between original bindings and those I<br>
+  &nbsp;&nbsp;would get today.<br>
+  &nbsp;sql equiv: Compound; involves initial activation of the application<br>
+  &nbsp;&nbsp;through creation of the activity sub graph, and a list of<br>
+  &nbsp;&nbsp;differences with most-recent full run.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Delete_Subactivities_Recursively<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Recursively delete the subactivities of this activity, and<br>
+  &nbsp;&nbsp;all data and business association involvements (not the<br>
+  &nbsp;&nbsp;data and B_A objects proper). Useful for removing<br>
+  &nbsp;&nbsp;interior detail (e.g. the data dependency details) of the<br>
+  &nbsp;&nbsp;subactivities of a superactivity, while keeping the<br>
+  &nbsp;&nbsp;top-level involvements.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: nothing</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Delete_Activity_Recursively<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Recursively delete this activity, and all its subactivities,<br>
+  &nbsp;&nbsp;and all data and business association involvements (but not<br>
+  &nbsp;&nbsp;associated Entity and Business_Associate subtype instances).<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: nothing</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Untrack_Rolename_Involvements<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: Demote the association from this activity to all instances<br>
+  &nbsp;&nbsp;of data associated through the provided role_name from<br>
+  &nbsp;&nbsp;tracked_input, or tracked_output to incidental_involvement.<br>
+  &nbsp;&nbsp;Removes the data items from the dependency graph without<br>
+  &nbsp;&nbsp;deleting the data or the activity or breaking the<br>
+  &nbsp;&nbsp;association between them.<br>
+  &nbsp;inputs: Role_name<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;variations: Untrack_All_Involvements, Untrack_Rolename_Involvement_I<br>
+  &nbsp;sql equiv: Impossible with the static joining through templates<br>
+  &nbsp;&nbsp;for role_type association type.</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">All_Inputs_For_Data_Role<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: determine the entities bound to a named role for this<br>
+  &nbsp;&nbsp;activity object, which is a subactivity in a graph.<br>
+  &nbsp;&nbsp;This would be useful at subactivity startup or reactivation<br>
+  &nbsp;&nbsp;to determine all data bound to a particular named role.<br>
+  &nbsp;&nbsp;An assumption is that the named role does have a row in<br>
+  &nbsp;&nbsp;the Act_Tmpl_Data_Role whose Role_Type indicates it is<br>
+  &nbsp;&nbsp;an input.<br>
+  &nbsp;inputs: Role_Name<br>
+  &nbsp;outputs: list of entity_type, entity_id<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;select ent_assoc.property_type, ent_assoc.property_id from<br>
+  &nbsp;&nbsp;assoc_ ent_assoc, assoc_ dst_assoc,<br>
+  &nbsp;&nbsp;assoc_ src_assoc, activity_dataflow_arc<br>
+  &nbsp;where<br>
+  &nbsp;&nbsp;activity_dataflow_arc.destination_role_name=Role_Name and<br>
+  &nbsp;&nbsp;dst_assoc.entity_id=activity_dataflow_arc.id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;dst_assoc.property_id=This.Id&nbsp;&nbsp;&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;dst_assoc.property_code='Destination_Activity'&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.entity_id=activity_dataflow_arc.id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.property_code='Source_Activity'&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.property_id=ent_assoc.entity_id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;ent_assoc.property_code=activity_dataflow_arc.source_role_name<br>
+  &nbsp;union<br>
+  &nbsp;select ent_assoc.property_type, ent_assoc.property_id from<br>
+  &nbsp;&nbsp;assoc_ ent_Assoc_where<br>
+  &nbsp;&nbsp;ent_assoc.property_code=Role_Name and<br>
+  &nbsp;&nbsp;ent_assoc.Entity_Id=This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">New_Inputs_For_Data_Role<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: determine the new entities bound to a named role for this<br>
+  &nbsp;&nbsp;activity object, which is a subactivity in a graph.<br>
+  &nbsp;&nbsp;This would be useful when subactivity is reactivated to<br>
+  &nbsp;&nbsp;see how other (e.g. subactivity processing) had<br>
+  &nbsp;&nbsp;altered the set of input data bindings.<br>
+  &nbsp;&nbsp;An assumption is that the named role does have a row in<br>
+  &nbsp;&nbsp;the Act_Tmpl_Data_Role whose Role_Type indicates it is<br>
+  &nbsp;&nbsp;an input.<br>
+  &nbsp;inputs: Role_Name<br>
+  &nbsp;outputs: list of entity_type, entity_id<br>
+  &nbsp;sql equiv:<br>
+  &nbsp;select ent_assoc.property_type, ent_assoc.property_id from<br>
+  &nbsp;&nbsp;assoc_ ent_assoc, assoc_ dst_assoc,<br>
+  &nbsp;&nbsp;assoc_ src_assoc, activity_dataflow_arc<br>
+  &nbsp;where<br>
+  &nbsp;&nbsp;activity_dataflow_arc.destination_role_name=Role_Name and<br>
+  &nbsp;&nbsp;dst_assoc.entity_id=activity_dataflow_arc.id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;dst_assoc.property_id=This.Id&nbsp;&nbsp;&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;dst_assoc.property_code='Destination_Activity'&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.entity_id=activity_dataflow_arc.id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.property_code='Source_Activity'&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;src_assoc.property_id=ent_assoc.entity_id&nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;ent_assoc.property_code=activity_dataflow_arc.source_role_name<br>
+  &nbsp;minus<br>
+  &nbsp;select ent_assoc.property_type, ent_assoc.property_id from<br>
+  &nbsp;&nbsp;assoc_ ent_Assoc_where<br>
+  &nbsp;&nbsp;ent_assoc.property_code=Role_Name &nbsp;&nbsp;and<br>
+  &nbsp;&nbsp;ent_assoc.Entity_Id=This.Id;</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">ACT_TMPL_DATA_ROLE Methods</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Bind_Input_Data<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: determine the data entities to be bound to an input<br>
+  &nbsp;&nbsp;data involvement<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: set of (entity type, entity id, property code, rank)</font></p>
+
+  <p class="Tip-Note-Heading" style="margin-top:4.00pt;">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">ACTIVITY_TEMPLATE Methods</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New';">Activate_Dataflow_Arcs<br>
+  &nbsp;descr: create the Activity_Dataflow_Arcs connecting subactivities;<br>
+  &nbsp;&nbsp;this is roughly isomorphic to connectivity on the workflow<br>
+  &nbsp;&nbsp;side, (Workflow_Dataflow_Arc) but takes into account that<br>
+  &nbsp;&nbsp;the topology in the activity and workflow graphs may differ<br>
+  &nbsp;&nbsp;because of control flow issues (due to missing and replicated<br>
+  &nbsp;&nbsp;subactivities)<br>
+  &nbsp;inputs: Activity subtype and activity id corresponding to the<br>
+  &nbsp;&nbsp;workflow activation<br>
+  &nbsp;outputs: nothing</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-family:'Courier New'; font-weight:bold;">Create_Activity_Graph<br>
+  &nbsp;</font><font style="font-family:'Courier New';">descr: recursively activate all subworkflows, iterate over defined<br>
+  &nbsp;&nbsp;Workflow_Data_Roles to determine the input data bindings,<br>
+  &nbsp;&nbsp;then create the activity subtype instance, connect the<br>
+  &nbsp;&nbsp;dataflow arcs in the activity graph, create initial<br>
+  &nbsp;&nbsp;input data associations for superworkflow. Finally,<br>
+  &nbsp;&nbsp;invoke Activity.Run to start things off.<br>
+  &nbsp;inputs: nothing<br>
+  &nbsp;outputs: nothing<br>
+  &nbsp;invokes: Workflow.Activate,<br>
+  &nbsp;&nbsp;Workflow_Data_Role.Bind_Input_Data,<br>
+  &nbsp;&nbsp;Workflow.Connect_Dataflow_Arcs,<br></font><font style="font-family:'Courier New'; font-weight:bold;">&nbsp;&nbsp;</font><font style="font-family:'Courier New';">Activity.Create_Tracked_Data_Involvement</font></p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p class="Body-Text-Indent-2"><br></p>
+</body>
+</html>

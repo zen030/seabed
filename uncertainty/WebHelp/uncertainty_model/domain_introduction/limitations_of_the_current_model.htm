@@ -1,0 +1,35 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Limitations of the Current Model</title>
+</head>
+
+<body>
+  <h2>Limitations of the Current Model</h2>
+
+  <p>The current model meets all terms in the requirements section except as noted below. Paragraph numbers refer to numbered requirements in the section above.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p><font style="font-weight:bold;">2. Support for uncertainty defaulting.</font> The Measurement support in Seabed is due for an extension to be closer to the GeoFrame concept of Property rather than the current similarity with Unit_Quantity. Association of Uncertainty_Systems with Measurement classes has the same limitation until such time that the Seabed Measurement generalization is complete. This work is planned, but not yet scheduled.</p>
+
+  <p><font style="font-weight:bold;">3.</font> <font style="font-weight:bold;">Minimal set of uncertainty system families�</font> Support for user-defined CDF was dropped in the model since it can be supported procedurally based on the related capability of user-defined PDFs.</p>
+
+  <p><font style="font-weight:bold;">6. Dimensional uncertainty data.</font> The model provides Uncertainty_Systems for simple scalar attributes (0-D), as well as uncertainty representations that are isomorphic to data structures of higher dimension. It does not currently address dimensional isomorphism of uncertainty_systems defined in terms of user-provided PDFs, although these do support segmentwise coverage of dimensional data. Fortunately, we do not anticipate the need to specify a distinct PDF for e.g. every cell in e 2-D grid of values.</p>
+
+  <p><font style="font-weight:bold;">7. Generalization though dimension elision.</font> The model does not address elision of dimension or other functional mappings � such as representing an error function of depth-only that pertains to a full 3-D dataset. In addition to full dimensional uncertainty, generalization is supported at the level of the whole structure (as if it was a scalar) or through segmentation.</p>
+
+  <p><font style="font-weight:bold;">8. Generalization through dimension segmentation.</font> Support for array segmentation is at the level of rectangular subarrays of data defined by index extents per dimension rather than e.g. overlap with lithologic zones, named zones, etc. For documentation purposes, the segments can be named, but the name does not define the segment or have e.g. foreign key relationships with other parts of Seabed.</p>
+
+  <p><font style="font-weight:bold;">9. Joint and dependent uncertainty.</font> Current support for covariance matrices and variograms are little more than placeholders for future refinement. These are expected to include inverse covariance matrices, sparse representations, etc.</p>
+
+  <p><font style="font-weight:bold;">10. Quantifying existence as opposed to uncertainty on measurement or estimation.</font> No support in current model.</p>
+
+  <p><font style="font-weight:bold;">12. Integrating existing types.</font> Existing types tend to be done for-purpose, and without any notion of generalizing for broader use. This requirement to some extent conflicts with others (notably lifecycle, defaulting, and granularity of attribution) and is not yet addressed in the model. Future refinements are expected based on experience gained in attempting to reconcile these two approaches, based on the current model.</p>
+</body>
+</html>

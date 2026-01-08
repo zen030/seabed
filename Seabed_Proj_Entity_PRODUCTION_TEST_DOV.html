@@ -1,0 +1,754 @@
+<HTML>
+<HEAD><TITLE>Entity PRODUCTION_TEST_DOV in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Production_Test_DOV</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Production_Test_DOV</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>ObjectView</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>Data Object View. A well test is a set of procedures, performed under specified conditions, to measure the factors affecting the capability of a well for production. The Production Test DOV provides basic information about a well test such as type, start date, duration, oil and water volume.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="data_object/WebHelp/index.htm">Data_Object</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="BSW">BSW</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Percent<BR>%</TD>
+   <TD>
+The percentage of Basic Sediment and Water in the flow stream. BSW is material coexisting with, yet  foreign to, petroleum liquid. This foreign material includes free water and sediment and/or emulsified water and sediment.  
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Borehole_Id">Borehole_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Name">Borehole_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Casing_Pressure">Casing_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The average of all the pressures measured between the casing and test tool (measured at the surface after  a well has been shut in).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Choke_Size">Choke_Size</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Cylinder_Diameter<BR>mm</TD>
+   <TD>
+The diameter of the choke at the wellhead.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Choke_Size_UOM">Choke_Size_UOM</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The unit of measure in which the tubing choke will be stored.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Completion_Name">Completion_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Condensate_Volume">Condensate_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual  volume that was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Condensate_Volume_Id">Condensate_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Condensate Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Duration">Duration</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Time<BR>s</TD>
+   <TD>
+This is the duration of the well test. This is required when all that is known about a well test is the  start date of the test and the duration of the test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="End_Date">End_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will end or did end. For planned activities, this would be  expected end date.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Fluid_Sample_Id">Fluid_Sample_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the fluid sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Fluid_State_Pty_Set_Id">Fluid_State_Pty_Set_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the fluid property set.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GLR">GLR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The ratio of gas volume to liquid volume in the flow stream.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="GOR">GOR</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Gas_To_Liquid_Ratio<BR>m3/m3</TD>
+   <TD>
+The ratio of gas volume to oil volume in the flow stream.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Lift_Volume">Gas_Lift_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual  volume that was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Lift_Volume_Id">Gas_Lift_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Lift Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Specific_Gravity">Gas_Specific_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Dimensionless<BR> </TD>
+   <TD>
+The ratio of the weight of a given volume of the material at a given temperature to the weight of an  equal volume of a standard substance at the same temperature.  In determining the specific gravity of gases, the  comparison is made with the standard of air or hydrogen.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Gas_Volume">Gas_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual  volume that was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Gas_Volume_Id">Gas_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Gas Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_API_Gravity">Oil_API_Gravity</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>API_Oil_Gravity<BR>dAPI</TD>
+   <TD>
+API gravity of Oil. The measure of the density of liquid petroleum products; derived from relative  density in accordance with the following equation: API Gravity at 60 degrees F = [141.5 /relative density at 60 degrees F]  - 131.5. API Gravity is expressed in degrees API, 10 degrees API being equivalent to 1.0, the relative density of water."
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_Density">Oil_Density</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Density<BR>g/cm3</TD>
+   <TD>
+The density of the sample.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Oil_Volume">Oil_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual  volume that was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Oil_Volume_Id">Oil_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Oil Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="REMARKS_STR">REMARKS_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Sand_Cut">Sand_Cut</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>High_Concentration<BR>%</TD>
+   <TD>
+The ratio of sand volume to total liquid in the flow stream.  It is normally defined as Sand/Total Fluid  Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Separator_Pressure">Separator_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The pressure at the facility during its utilization
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Separator_Temperature">Separator_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The temperature at the facility during its utilization
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the Business_Associate responsible for this entity"s E and P content and quality. Not the data  technologist or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Start_Date">Start_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The date and time at which the activity will start or did start.  For planned activities, this would be  expected start date.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Test_Separator_Name">Test_Separator_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Tubing_String_Id">Tubing_String_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Tubing_String_Name">Tubing_String_Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. Name of Well, Name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="UBHI">UBHI</A></TD>
+   <TD><A Name="WELL_IDENTIFIER">WELL_IDENTIFIER</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The Unique Identifier assigned to a borehole
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Water_Volume">Water_Volume</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Volume<BR>m3</TD>
+   <TD>
+The volume of the material recovered during the well test/well test stage.  Note:  This can be the actual  volume that was measured, or the normalized volume that was calculated for a particular well test/well test stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Water_Volume_Id">Water_Volume_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Water Volume.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Completion_Id">Well_Completion_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Head_Pressure">Well_Head_Pressure</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Pressure<BR>kPa</TD>
+   <TD>
+The average of all the pressures measured within the tubing.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Head_Temperature">Well_Head_Temperature</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Temperature<BR>degC</TD>
+   <TD>
+The average of all the temperatures measured within the tubing.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Well_Test_Stage_Id">Well_Test_Stage_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+READ ONLY: Unique identifier for the Well Test Stage.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Well_Test_Type">Well_Test_Type</A></TD>
+   <TD><A Name="CODE">CODE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that represents the type of well test performed. This attribute is for reference purposes only and will only show tests of type Production Test.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Borehole</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Borehole.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html#_COLUMNS_">Tubing_String</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_TUBING_STRING.html">Tubing_String</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Tubing String.
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html#_COLUMNS_">Well_Completion</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_COMPLETION.html">Well_Completion</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Well Completion.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html#_COLUMNS_">Well_Test_Stage</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_STAGE.html">Well_Test_Stage</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Well Test Stage.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html#_COLUMNS_">Fluid_Sample</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_SAMPLE.html">Fluid_Sample</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the fluid sample.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Condensate_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Condensate Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Oil_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Oil Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Water_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Water Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Gas_Lift_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Gas Lift Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html#_COLUMNS_">Gas_Volume</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_WELL_TEST_FLUID_RECOVERY.html">Well_Test_Fluid_Recovery</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the Gas Volume.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html#_COLUMNS_">Fluid_State_Pty_Set</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_FLUID_STATE_PTY_SET.html">Fluid_State_Pty_Set</A></TD>
+   <TD> 
+READ ONLY: Unique identifier for the fluid property set.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------View Definition------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_SOURCE_">View Definition</A></span> 
+</p>
+[<A HREF="#_REFTO_">Previous</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TD>
+   <FONT FACE="Courier New">
+   <PRE>
+
+CREATE OR REPLACE FORCE VIEW Production_Test_DOV(ID, UBHI, BOREHOLE_NAME, COMPLETION_NAME, TUBING_STRING_NAME, WELL_TEST_TYPE, SOURCE, START_DATE, END_DATE, DURATION, SAND_CUT, OIL_VOLUME, WATER_VOLUME, GAS_LIFT_VOLUME, GAS_VOLUME, CONDENSATE_VOLUME, TEST_SEPARATOR_NAME, SEPARATOR_PRESSURE, SEPARATOR_TEMPERATURE, WELL_HEAD_PRESSURE, WELL_HEAD_TEMPERATURE, CASING_PRESSURE, CHOKE_SIZE, CHOKE_SIZE_UOM, OIL_DENSITY, OIL_API_GRAVITY, GAS_SPECIFIC_GRAVITY, BSW, GOR, GLR, REMARKS, INSERT_DATE, INSERT_USER, BOREHOLE_ID, TUBING_STRING_ID, WELL_COMPLETION_ID, WELL_TEST_STAGE_ID, FLUID_SAMPLE_ID, FLUID_STATE_PTY_SET_ID, OIL_VOLUME_ID, WATER_VOLUME_ID, GAS_LIFT_VOLUME_ID, GAS_VOLUME_ID, CONDENSATE_VOLUME_ID) AS SELECT
+ wt.Id                          Id,
+ bh.UBHI                        UBHI,
+ bh.Name                        Borehole_Name,
+ wc.name                        Completion_Name,
+ ts.name                        Tubing_String_Name,
+ wt.well_test_type              Well_Test_Type,
+ wt.source    
+                  Source,
+ wt.start_date                  Start_Date,
+ wt.end_date                    End_Date,
+ wt.duration /3600              Duration,
+ wts.Sand_Cut                   Sand_Cut,
+ wt_oil.volume                  Oil_Volume,
+ wt_water.volume                Water_Volume,
+ wt_gaslift.volume              Gas_Lift_Volume,
+ wt_gas.volume                  Gas_Volume,
+ wt_condensate.volume           Condensate_Volume,
+ s.name                         Test_Separator_Name,
+ s.Pressure                     Separator_Pressure,
+ s.Temperature                  Separator_Temperature,
+ wts.average_tubing_pressure    Well_Head_Pressure,
+ wts.average_tubing_temperature Well_Head_Temperature,
+ wts.average_casing_pressure    Casing_Pressure,
+ wts.tubing_choke_size          Choke_Size,
+ wts.tubing_choke_size_UOM      Choke_Size_UOM,
+ fsps.density                   Oil_Density,
+ fsps.api_oil_Gravity           Oil_API_Gravity,
+ fsps.specific_Gravity          Gas_Specific_Gravity,
+ wts.bsw      
+                  BSW,
+ wts.GOR                        GOR,
+ wts.GLR                        GLR,
+ wt.remarks                     Remarks,
+ wt.insert_date                 Insert_Date,
+ wt.insert_user                 Insert_User,
+ bh.Id                          Borehole_Id,
+ ts.Id                          Tubing_String_Id,
+ wc.Id                          Well_Completion_Id,
+ wts.Id                         Well_Test_Stage_Id,
+ fs.Id                          Fluid_Sample_Id,
+ fsps.Id                        Fluid_State_Pty_Set_Id,
+ wt_oil.Id                      Oil_Volume_Id,
+ wt_water.Id                    Water_Volume_Id,
+ wt_gaslift.Id                  Gas_Lift_Volume_Id,
+ wt_gas.Id                      Gas_Volume_Id,
+ wt_condensate.Id               Condensate_Volume_Id
+from borehole                 bh,
+     well_completion          wc,
+     well_test_stage          wts,
+     tubing_string            ts,
+     well_test                wt,
+     well_test_fluid_recovery wt_oil,
+     
+well_test_fluid_recovery wt_water,
+     well_test_fluid_recovery wt_gas,
+     well_test_fluid_recovery wt_gaslift,
+     well_test_fluid_recovery wt_condensate,
+     fluid_state_pty_set      fsps,
+     fluid_sample             fs,
+(select distinct sep.name, gafi.pressure, gafi.temperature, wts.id
+   from  well_test_stage wts, separator sep, generic_act_fac_invl gafi
+  where gafi.facility_id = sep.id
+    and gafi.facility_tbl = 'Separator'
+    and gafi.Activity_Id = wts.Id
+    and gafi.Activity_Tbl = 'Well_Test_Stage' ) s
+where wt.well_test_type = 'Production Test'
+  and wt.well_completion_id = wc.id
+  and wc.borehole_id = bh.id
+  and wc.tubing_string_id = ts.id (+)
+  and wt.id = wts.well_test_id
+  and wts.well_test_stage_type = 'Flowing'
+  and wts.stage_number = 1
+  and wts.Id = fs.Well_Test_Stage_Id (+)
+  and fs.Id = fsps.Fluid_Sample_Id (+)
+  and wt_oil.Well_Test_Stage_Id(+) = wts.Id
+  and wt_oil.Material_Type(+) = 'Oil'
+  and wt_oil.Volume_Method_Code(+) = 'Measured'
+  and 
+wt_oil.Flow_Direction_Code(+) = 'Out'
+  and wt_water.Well_Test_Stage_Id(+) = wts.Id
+  and wt_water.Material_Type(+) = 'Water'
+  and wt_water.Volume_Method_Code(+) = 'Measured'
+  and wt_water.Flow_Direction_Code(+) = 'Out'
+  and wt_gaslift.Well_Test_Stage_Id(+) = wts.Id
+  and wt_gaslift.Material_Type(+) = 'Gas Lift Gas'
+  and wt_gaslift.Volume_Method_Code(+) = 'Measured'
+  and wt_gaslift.Flow_Direction_Code(+) = 'In'
+  and wt_gas.Well_Test_Stage_Id(+) = wts.Id
+  and wt_gas.Material_Type(+) = 'Gas'
+  and wt_gas.Volume_Method_Code(+) = 'Measured'
+  and wt_gas.Flow_Direction_Code(+) = 'Out'
+  and wt_condensate.Well_Test_Stage_Id(+) = wts.Id
+  and wt_condensate.Material_Type(+) = 'Condensate'
+  and wt_condensate.Volume_Method_Code(+) = 'Measured'
+  and wt_condensate.Flow_Direction_Code(+) = 'Out'
+  and wts.id=s.id(+)
+
+   </PRE>
+   </FONT>
+   </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="185mm" xmlns="http://www.w3.org/2000/svg" height="142mm" version="1.1" viewBox="0 0 702 537" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="370,176 234,176" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="247,172 234,176 247,180" stroke="#0000ff" stroke-width="1"/>
+   <text x="354" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="283" y="159" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="283" y="169" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <polyline fill="none" points="472,172 591,172" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="578,176 591,172 578,168" stroke="#0000ff" stroke-width="1"/>
+   <text x="495" y="154" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="552" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="552" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <polyline fill="none" points="578,308 234,308" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="247,304 234,308 247,312" stroke="#0000ff" stroke-width="1"/>
+   <text x="559" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="284" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="284" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <polyline fill="none" points="573,251 234,251" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="247,247 234,251 247,255" stroke="#0000ff" stroke-width="1"/>
+   <text x="554" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="281" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="281" y="242" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Stage</text>
+   <polyline fill="none" points="138,147 138,63" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="142,76 138,63 134,76" stroke="#0000ff" stroke-width="1"/>
+   <text x="121" y="138" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="173" y="78" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="173" y="88" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Job</text>
+   <polyline fill="none" points="80,474 80,320" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="80,320 86,333 73,333" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="200,474 200,320" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="200,320 207,333 194,333" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <rect x="106" y="15" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing</text>
+   <rect x="370" y="150" fill="#ffffff" width="102" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="421" y="177" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Evaluation</text>
+   <rect x="573" y="220" fill="#ffffff" width="114" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="630" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Pipemove</text>
+   <rect x="578" y="297" fill="#ffffff" width="106" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="631" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cement_Bond_Log</text>
+   <rect x="591" y="149" fill="#ffffff" width="76" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="629" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Leak_Off_Test</text>
+   <image x="591" y="187" width="10" height="10" xlink:href="Ceme0_svg_Files/svg_bitmap1.png"/>
+   <rect x="520" y="432" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="596" y="440" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="524" y="455" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="524" y="470" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Cementing</text>
+   <text x="524" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 High Level</text>
+   <text x="524" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="668" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="524" y="515" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="520" x2="668" y1="507" y2="507" stroke="#0000ff" stroke-width="1"/>
+   <line x1="520" x2="668" y1="492" y2="492" stroke="#0000ff" stroke-width="1"/>
+   <line x1="520" x2="668" y1="477" y2="477" stroke="#0000ff" stroke-width="1"/>
+   <line x1="520" x2="668" y1="462" y2="462" stroke="#0000ff" stroke-width="1"/>
+   <line x1="520" x2="668" y1="447" y2="447" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="474" fill="#ffffff" width="107" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="68" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Plug_Cement_Stage</text>
+   <rect x="158" y="474" fill="#ffffff" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="221" y="501" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Squeeze_Cement_Stage</text>
+   <rect x="43" y="147" fill="#ffffff" width="191" height="173" stroke="#0000ff" stroke-width="1"/>
+   <text x="138" y="158" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Cementing_Stage</text>
+   <text x="230" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+</svg>

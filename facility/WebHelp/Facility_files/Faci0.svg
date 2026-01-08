@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="337mm" xmlns="http://www.w3.org/2000/svg" height="253mm" version="1.1" viewBox="0 0 1275 959" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="999,509 999,465 757,465 757,432" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="757,432 764,446 751,446" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="544,509 544,487 644,487 657,487 657,432" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="657,432 663,446 650,446" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="685,509 685,432" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="685,432 692,446 679,446" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="279,639 279,588 483,588 483,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="483,557 490,571 476,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="473,639 473,614 514,614 514,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="514,557 521,571 507,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="562,639 562,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="562,557 569,571 556,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="126,778 126,722 225,722 225,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="225,687 231,700 218,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="210,778 210,742 261,742 261,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="261,687 267,700 254,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="369,778 369,744 289,744 289,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="289,687 295,700 282,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="443,766 458,720 310,720 310,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="310,687 316,700 303,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="175,859 175,733 244,733 244,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="244,687 250,700 237,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="273,859 273,687" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="273,687 279,700 266,700" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="697,113 697,63" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="697,63 703,77 690,77" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="243,639 243,308" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="247,322 243,308 239,322" stroke="#0000ff" stroke-width="1"/>
+   <text x="226" y="628" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="275" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="275" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="584,280 279,280" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="292,276 279,280 292,284" stroke="#0000ff" stroke-width="1"/>
+   <text x="566" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="321" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="321" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Site_Borehole</text>
+   <polyline fill="none" points="692,317 692,384" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="688,371 692,384 696,371" stroke="#0000ff" stroke-width="1"/>
+   <text x="706" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="664" y="366" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="664" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <polyline fill="none" points="809,185 957,185" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="944,189 957,185 944,181" stroke="#0000ff" stroke-width="1"/>
+   <text x="822" y="176" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="922" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="922" y="212" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <polyline fill="none" points="809,120 957,120" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="944,124 957,120 944,116" stroke="#0000ff" stroke-width="1"/>
+   <text x="823" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="924" y="136" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="924" y="146" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <polyline fill="none" points="809,249 957,249" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="944,253 957,249 944,245" stroke="#0000ff" stroke-width="1"/>
+   <text x="822" y="243" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="917" y="266" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="917" y="276" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Site_Well</text>
+   <polyline fill="none" points="839,641 839,606 928,606 928,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="928,557 935,571 921,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="647,639 647,612 593,612 593,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="593,557 599,571 586,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="798,778 798,592 911,592 911,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="911,557 917,571 904,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="877,778 877,617 946,617 946,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="946,557 952,571 939,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1023,641 1023,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1023,557 1030,571 1017,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1176,778 1176,735 1075,735 1075,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1075,557 1081,571 1068,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="798,508 798,487 719,487 719,432" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="719,432 726,446 713,446" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="384,639 384,601 498,601 498,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="498,557 505,571 492,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1099,641 1099,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1099,557 1106,571 1093,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="368,510 368,463 627,463 627,432" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="627,432 633,446 620,446" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="533,698 533,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="533,557 539,571 526,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1180,583 1180,545 1113,545" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1113,545 1126,539 1126,552" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1195,523 1113,524" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1113,524 1126,517 1126,530" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="695,588 608,588 608,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="608,557 614,571 601,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="584,128 457,128" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="470,124 457,128 470,132" stroke="#0000ff" stroke-width="1"/>
+   <text x="569" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="500" y="113" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="500" y="123" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Role</text>
+   <polyline fill="none" points="584,190 458,190" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="471,186 458,190 471,194" stroke="#0000ff" stroke-width="1"/>
+   <text x="567" y="205" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="497" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="497" y="181" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility_Role</text>
+   <polyline fill="none" points="571,384 621,317" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="621,317 618,331 608,324" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="833,384 776,317" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="776,317 789,323 779,331" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="951,778 951,689" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="951,689 958,702 945,702" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1047,778 1047,735 973,735 973,689" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="973,689 980,702 966,702" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="969,641 969,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="969,557 976,571 963,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="353,826 353,892 492,892" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="478,896 492,892 478,888" stroke="#0000ff" stroke-width="1"/>
+   <text x="337" y="840" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="435" y="905" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="435" y="915" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_String_Role</text>
+   <polyline fill="none" points="721,778 721,732 779,732 779,580 893,580 893,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="893,557 899,571 886,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="624,698 624,626 578,626 578,557" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="578,557 584,571 571,571" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1092,509 1092,400 1151,400" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1138,404 1151,400 1138,396" stroke="#0000ff" stroke-width="1"/>
+   <text x="1079" y="490" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="1096" y="382" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1096" y="392" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Catalog_Currency</text>
+   <polyline fill="none" points="708,826 708,896" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="704,882 708,896 712,882" stroke="#0000ff" stroke-width="1"/>
+   <text x="689" y="838" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="764" y="879" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="764" y="889" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Process_Plant_Type</text>
+   <polyline fill="none" points="809,311 957,311" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="944,315 957,311 944,307" stroke="#0000ff" stroke-width="1"/>
+   <text x="820" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="916" y="325" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="916" y="335" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Site_Field</text>
+   <polyline fill="none" points="430,814 430,837 547,837" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="534,841 547,837 534,833" stroke="#0000ff" stroke-width="1"/>
+   <text x="443" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="497" y="834" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="497" y="844" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">String_Type</text>
+   <polyline fill="none" points="851,384 851,345 1083,345" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1070,349 1083,345 1070,341" stroke="#0000ff" stroke-width="1"/>
+   <text x="838" y="365" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1017" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="1017" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Vertical_Reference</text>
+   <rect x="616" y="384" fill="#ffffff" width="161" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="696" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Facility</text>
+   <text x="773" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="467" y="509" fill="#ffffff" width="154" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="544" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Assembly</text>
+   <text x="617" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="885" y="509" fill="#ffffff" width="228" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="999" y="520" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tracked_Facility</text>
+   <text x="1109" y="535" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="650" y="509" fill="#ffffff" width="85" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="692" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Facility</text>
+   <rect x="212" y="639" fill="#ffffff" width="105" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="264" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Downhole_Assembly</text>
+   <text x="313" y="665" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="191" y="778" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="223" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Work_String</text>
+   <rect x="303" y="778" fill="#ffffff" width="74" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="340" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Casing_String</text>
+   <rect x="392" y="766" fill="#ffffff" width="76" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="430" y="793" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tubing_String</text>
+   <rect x="135" y="859" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="167" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_String</text>
+   <rect x="229" y="859" fill="#ffffff" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="278" y="886" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Sucker_Rod_String</text>
+   <rect x="15" y="778" fill="#ffffff" width="148" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="89" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Downhole_Assembly</text>
+   <rect x="549" y="639" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="581" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">BHA</text>
+   <rect x="442" y="639" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="474" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellhead</text>
+   <rect x="584" y="113" fill="#ffffff" width="225" height="204" stroke="#0000ff" stroke-width="1"/>
+   <text x="696" y="218" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity_Facility_Invl</text>
+   <rect x="665" y="15" fill="#ffffff" width="64" height="48" stroke="#808080" stroke-width="1"/>
+   <text x="697" y="26" fill="#808080" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Entity</text>
+   <text x="725" y="41" fill="#808080" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <image x="665" y="53" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="957" y="95" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="989" y="106" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="1017" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <image x="957" y="133" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="215" y="260" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="247" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <image x="215" y="298" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="957" y="159" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="989" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <image x="957" y="197" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="957" y="223" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="989" y="250" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well</text>
+   <image x="957" y="261" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="Faci23.htm#1">
+      <rect x="1127" y="778" fill="#ffffff" width="98" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="1176" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Acquisition_Device</text>
+   </a>
+   <rect x="845" y="778" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="877" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Meter</text>
+   <rect x="1023" y="778" fill="#ffffff" width="79" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1062" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Pump</text>
+   <rect x="992" y="641" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1024" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Recorder</text>
+   <rect x="807" y="641" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="839" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Separator</text>
+   <rect x="756" y="778" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="788" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank</text>
+   <rect x="636" y="639" fill="#ffffff" width="70" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="671" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tank_Battery</text>
+   <rect x="747" y="508" fill="#ffffff" width="103" height="51" stroke="#0000ff" stroke-width="1"/>
+   <text x="798" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Measurement_Point</text>
+   <image x="747" y="549" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1085" y="641" fill="#ffffff" width="128" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1149" y="668" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Tracked_Facility</text>
+   <rect x="332" y="639" fill="#ffffff" width="95" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="379" y="666" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Assembly</text>
+   <rect x="323" y="510" fill="#ffffff" width="90" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="368" y="537" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Well_Completion</text>
+   <image x="323" y="548" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1074" y="853" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="1150" y="861" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="1078" y="876" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="1078" y="891" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Facility</text>
+   <text x="1078" y="906" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="1078" y="921" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1222" y="921" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="1078" y="936" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="1074" x2="1222" y1="928" y2="928" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1074" x2="1222" y1="913" y2="913" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1074" x2="1222" y1="898" y2="898" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1074" x2="1222" y1="883" y2="883" stroke="#0000ff" stroke-width="1"/>
+   <line x1="1074" x2="1222" y1="868" y2="868" stroke="#0000ff" stroke-width="1"/>
+   <rect x="498" y="698" fill="#ffffff" width="93" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="544" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Wellsite_Structure</text>
+   <image x="498" y="736" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1154" y="583" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1186" y="610" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Rig</text>
+   <image x="1154" y="621" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="1195" y="509" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1227" y="536" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">PCA</text>
+   <image x="1195" y="547" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="695" y="582" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="727" y="609" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">ESP</text>
+   <image x="695" y="620" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="375" y="166" fill="#ffff00" width="83" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="416" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Facility_Role</text>
+   <image x="375" y="204" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="374" y="103" fill="#ffff00" width="83" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="415" y="130" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Activity_Role</text>
+   <image x="374" y="141" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="503" y="384" fill="#ffffff" width="99" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="552" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Tubular_Utilization</text>
+   <image x="503" y="422" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="795" y="384" fill="#ffffff" width="112" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="851" y="411" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Act_Fac_Invl</text>
+   <rect x="934" y="778" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="966" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Compressor</text>
+   <rect x="921" y="641" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="953" y="652" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Pump</text>
+   <text x="981" y="667" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <rect x="492" y="868" fill="#ffffff" width="115" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="549" y="895" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Casing_String_Role</text>
+   <rect x="676" y="778" fill="#ffffff" width="71" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="711" y="805" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Process Plant</text>
+   <rect x="607" y="698" fill="#ffffff" width="95" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="654" y="725" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Gathering_System</text>
+   <rect x="1151" y="380" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1183" y="407" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Currency</text>
+   <image x="1151" y="418" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="665" y="896" fill="#ffff80" width="87" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="708" y="923" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Process_Plant</text>
+   <rect x="957" y="289" fill="#ffffff" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="989" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Field</text>
+   <image x="957" y="327" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+   <rect x="547" y="813" fill="#ffff80" width="79" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="586" y="840" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_String_Type</text>
+   <rect x="1083" y="318" fill="#ffffff" width="111" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="1138" y="345" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Vertical_Reference</text>
+   <image x="1083" y="356" width="10" height="10" xlink:href="Faci0_svg_Files/svg_bitmap1.png"/>
+</svg>

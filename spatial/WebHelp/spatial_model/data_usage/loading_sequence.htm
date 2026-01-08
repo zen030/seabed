@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Loading Sequence</title>
+</head>
+
+<body>
+  <h2>Loading Sequence</h2>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Check the available reference data provided in R_COORDINATE_REF_SYSTEM to be sure that the ESRI provided values cover the commonly needed coordinate systems for your needs. Remember, all projected and coordinate systems must reference an underlying BASE_GEOGRAPHIC_REF_SYS. If any extensions are needed they must be made as projected or geographic additions to R_COORDINATE_REF_SYSTEM using the ESRI projection engine utilities.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Check the available reference data provided in R_CARTO_TRANSFORM and make extensions as with R_COORDINATE_REF_SYSTEM if needed.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">3.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Check the available reference data provided in R_VERTICAL_REFERENCE.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">4.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Create instances of AZIMUTH_REFERENCE with NAME, and TYPE as needed. An initial record for AZIMUTH_REFERENCE is created during project create to load the initial values for the �primary� COORDINATE_SYSTEM which will be used as the project default coordinate system and the root "FROM_COORD_SYS_ID" for local chained coordinate systems. The pre-loaded AZIMUTH_REFERENCE has values of ID = "100000", NAME = "True North" and TYPE = "TRUE."</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">5.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Create (assemble) an instance of COORDINATE_SYSTEM as needed. During project create, initial values for the "primary" COORDINATE_SYSTEM will be loaded with ID = "100001", NAME = "GCS_WGS_1984_MSL", COORDINATE_SYSTEM_TYPE = "Geodetic," and foreign key references for AZIMUTH_REFERENCE_ID = "100000", CRS = "4326", and VERTICAL_REFERENCE = "MSL". The primary coordinate system is used as the project default coordinate system and the root "FROM_COORD_SYS_ID" for local chained coordinate systems. Coordinate systems should have logical names following some convention, usually 2D + 1D concatenated names. For example, Local coordinate systems for boreholes can be named as a concatenation of the borehole name with the vertical datum type (Permanent Working or Permanent). Coordinate systems should be of TYPE like Local, Projection, or Geodetic.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">6.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Create foreign key references for FROM_COORD_SYS_ID for chained local coordinate systems. They should reach back to the "primary" coordinate system and should loop through any intervening coordinate systems as in the series Working coordinate system from Permanent coordinate system and CSCS from "primary" CS. Create data values for rotation and offset for the displacement of the from and to local CS. For example, these values will contain the offset from kelly bushing to ground level for the Working to Permanent datum transform.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">7.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Repeat steps 4 through 8 for each project COORDINATE_SYSTEM.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-14.50pt;"><font style="font-family:'Arial'; font-size:9pt;">8.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;</span>Reference the project COORDINATE_SYSTEM created by some spatial business entity such as a POSITION, LINE, AREA, WELL, or BOREHOLE.</p>
+</body>
+</html>

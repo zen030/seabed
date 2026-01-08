@@ -1,0 +1,823 @@
+<HTML>
+<HEAD><TITLE>Entity SEISMIC_LINE in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Seismic_Line</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Seismic_Line</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A geometric representation of seismic trace data collected at shotpoints, forming a line.
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="seismic/WebHelp/index.htm">Seismic</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#NAME.html">Name</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SURVEY_2D_ID.html">Survey_2D_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SURVEY_3D_ID.html">Survey_3D_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#BOREHOLE_SEISMIC_SURVEY_ID.html">Borehole_Seismic_Survey_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SOURCE_DATASET_ID.html">Source_Dataset_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SEISMIC_LINE_STYLE.html">Seismic_Line_Style</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#EXISTENCE_KIND.html">Existence_Kind</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#VERSION.html">Version</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#SOURCE_LINE_IDENTIFIER.html">Source_Line_Identifier</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ACQUISITION_2D_ID.html">Acquisition_2D_Id</A> 
+, 
+<A HREF="Seabed_Proj_Constraints_TOC.html#ACQUISITION_3D_ID.html">Acquisition_3D_Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Acquisition_2D_Id">Acquisition_2D_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_2D.html">Acquisition_2D</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The acquisition activity associated with a seismic line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Acquisition_3D_Id">Acquisition_3D_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_3D.html">Acquisition_3D</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Seismic Lines associated with Acquisition 3D
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Borehole_Seismic_Survey_Id">Borehole_Seismic_Survey_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html">Borehole_Seismic_Survey</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The borehole seismic survey to which the 2D line belongs. The line may be the single line that is processed result of a  walkaway VSP (vertical seismic profile) or one of a collection of lines comprising the migrated cube from a 3D VSP.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="CDP_Increment">CDP_Increment</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Common Depth Point (CDP) increment associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Calculated_Line_Length">Calculated_Line_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Calculated value of the length of 2D line
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Calculated_Shot_Interval">Calculated_Shot_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The calculated distance between consecutive locations where seismic energy was released, or shotpoints.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coordinate_Sys">Coordinate_Sys</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Coordinate system
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Coordinate_Sys_Unit">Coordinate_Sys_Unit</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Coordinate system unit
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="First_CDP">First_CDP</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+First common depth point associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="First_Shotpoint">First_Shotpoint</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+First Shot point number associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Foreign_Rep_Object_Id">Foreign_Rep_Object_Id</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique number to identify the object on a foreign system( Expeditor, SeisDB, SDMS).
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Foreign_Repository_System">Foreign_Repository_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FOREIGN_REP_SYSTEM.html">R_Foreign_Rep_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the foreign repository system from which the dataset has been migrated.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Internal_Reference">Internal_Reference</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A value that is used internally within the organization to reference this seismic line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Last_CDP">Last_CDP</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Last common depth point associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Last_Shotpoint">Last_Shotpoint</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Last shot point number associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Line_Geometry_Id">Line_Geometry_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to locations represented by spatial geometry.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Line_Index_Type">Line_Index_Type</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Line type
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Line_Rank">Line_Rank</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+An integer that represents the relative position of the line in a sequentially ordered set of lines in a 2D survey.
+   </TD>
+   <TD><A NAME="0<BR>1">No<BR>1</TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Nominal_Line_Length">Nominal_Line_Length</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Nominal value representing the length of 2D line
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Nominal_Shot_Interval">Nominal_Shot_Interval</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+The nominal distance between consecutive locations where seismic energy was released, or shotpoints.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Project">Project</A></TD>
+   <TD><A Name="STRING32">STRING32</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The internal company project code  for this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(32)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Proprietary_Flag">Proprietary_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that indicates if the line is proprietary. A value of 1 means that the line is proprietary, a value of 0 means it  is not proprietary.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Purchased_Flag">Purchased_Flag</A></TD>
+   <TD><A Name="boolean">boolean</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A flag that indicates if the line was purchased. A value of 1 means the  line was purchased, a value of 0 means the line  was not purchased.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(1)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Pure_Line_Number">Pure_Line_Number</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+The numeric portion of the line name.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Seismic_Line_Style">Seismic_Line_Style</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_STYLE.html">R_Seismic_Line_Style</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+A code that represents the style of system line such as an inline or crossline from a 3D survey, a line from a 2Dsurvey  or a random line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Seismic_Line_Type">Seismic_Line_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_TYPE.html">R_Seismic_Line_Type</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to line type to indicate whether this is part of the survey or selection.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Seismic_Line_Unique_Locator">Seismic_Line_Unique_Locator</A></TD>
+   <TD><A Name="FILE_NAME_STR">FILE_NAME_STR</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Unique identifier to locate interpretation application project 2D line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(999)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shot_Bulk_Array_Id">Shot_Bulk_Array_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The bulk array containing the information indexed by CDP (Common Depth Point) when the relationship is irregular. The  information includes shotpoint labels, floating datum elevations, receiver elevations, fold and correction velocity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shot_Divisor">Shot_Divisor</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Used to define value used in licensing 2D line at Western Geco.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Shot_Increment">Shot_Increment</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Shot point increment associated with this line.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source_Dataset_Id">Source_Dataset_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html">Seismic_Dataset</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The seismic dataset from which this seismic line was created/generated. This link’s usage varies greatly depending  whether the seismic line is for a 3D or 2D survey. FOR A 3D SURVEY, it represents the seismic dataset which was used to  generate this seismic line. A single 3D dataset can be used to generate many lines. FOR A 2D SURVEY, this represents the  seismic dataset which was used to generate this VIRTUAL seismic line. The Seismic_Line link in Seismic_Dataset_2D  identifies the ACTUAL line generated using the dataset. In 2D surveys, many datasets may be used to create a single actual  line. This link identifies which dataset was used to generate this VIRTUAL seismic line segment of the actual seismic  line. The preferred way to represent the line segments which make up the line is to use the Seismic_Line_Segment entity  rather than creating VIRTUAL lines. If this is populated (for 2D surveys), then EXISTENCE_KIND should be “Virtual”  otherwise should be “Actual”
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Source_Line_Identifier">Source_Line_Identifier</A></TD>
+   <TD><A Name="STRING8">STRING8</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Source Line Identifier
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(8)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source_Point_Count">Source_Point_Count</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Number of points
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_2D_Id">Survey_2D_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html">Survey_2D</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Refers to the survey for which this line belongs to.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Survey_3D_Id">Survey_3D_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_3D.html">Survey_3D</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The 3D Survey to which the seismic line belongs. This should be used only when the 3D survey is represented as a series  of lines.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ALTERNATIVE_NAVIGATION.html">Alternative_Navigation</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ALTERNATIVE_NAVIGATION.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+Navigation information associated with a seismic line other than the original shotpoint navigation.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FAULT_POLYLINE.html">Fault_Polyline</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FAULT_POLYLINE.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+The seismic line on which the polyline was picked.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_GEOM.html">Horizon_2D_Interp_Geom</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_HORIZON_2D_INTERP_GEOM.html#_COLUMNS_">Seismic_Line_2D</A></TD>
+   <TD>
+The 2D seismic line on which the line data was interpreted.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET_2D.html">Seismic_Dataset_2D</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET_2D.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+Refers to Seismic 2D line to which the dataset belongs.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_ALIAS.html">Seismic_Line_Alias</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_ALIAS.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+The identifier of the seismic line to which the alias applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html">Seismic_Line_Correction</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_CORRECTION.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+The seismic line to which the correction applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_SEGMENT.html">Seismic_Line_Segment</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_SEGMENT.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+References the 2D line associated with the line segment.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html">Seismic_Line_Tie</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html#_COLUMNS_">Intersect_Line</A></TD>
+   <TD>
+The line which is intersected by the tie line.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html">Seismic_Line_Tie</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html#_COLUMNS_">Tie_Line</A></TD>
+   <TD>
+A line which connects other survey lines, and to which the current line is tied.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SELECTION_ITEM.html">Selection_Item</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SELECTION_ITEM.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+Refers to the seismic 2D line selected for the business associate.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D_VELOCITY.html">Survey_2D_Velocity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SURVEY_2D_VELOCITY.html#_COLUMNS_">Seismic_Line</A></TD>
+   <TD>
+The 2D seismic line from which this velocity was computed.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_TYPE.html#_COLUMNS_">Seismic_Line_Type</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_TYPE.html">R_Seismic_Line_Type</A></TD>
+   <TD> 
+Refers to line type to indicate whether this is part of the survey or selection.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html#_COLUMNS_">Shot_Bulk_Array</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BULK_ARRAY.html">Bulk_Array</A></TD>
+   <TD> 
+The bulk array containing the information indexed by CDP (Common Depth Point) when the relationship is irregular. The information includes shotpoint labels, floating datum elevations, receiver elevations, fold and correction velocity.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html#_COLUMNS_">Source_Dataset</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_DATASET.html">Seismic_Dataset</A></TD>
+   <TD> 
+The seismic dataset from which this seismic line was created/generated. This link’s usage varies greatly depending whether the seismic line is for a 3D or 2D survey. FOR A 3D SURVEY, it represents the seismic dataset which was used to generate this seismic line. A single 3D dataset can be used to generate many lines. FOR A 2D SURVEY, this represents the seismic dataset which was used to generate this VIRTUAL seismic line. The Seismic_Line link in Seismic_Dataset_2D identifies the ACTUAL line generated using the dataset. In 2D surveys, many datasets may be used to create a single actual line. This link identifies which dataset was used to generate this VIRTUAL seismic line segment of the actual seismic line. The preferred way to represent the line segments which make up the line is to use the Seismic_Line_Segment entity rather than creating VIRTUAL lines. If this is populated (for 2D surveys), then EXISTENCE_KIND should be “Virtual” otherwise should be “Actual”
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html#_COLUMNS_">Survey_2D</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_2D.html">Survey_2D</A></TD>
+   <TD> 
+Refers to the survey for which this line belongs to.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_3D.html#_COLUMNS_">Survey_3D</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_3D.html">Survey_3D</A></TD>
+   <TD> 
+The 3D Survey to which the seismic line belongs. This should be used only when the 3D survey is represented as a series of lines.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_STYLE.html#_COLUMNS_">Seismic_Line_Style</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_SEISMIC_LINE_STYLE.html">R_Seismic_Line_Style</A></TD>
+   <TD> 
+A code that represents the style of system line such as an inline or crossline from a 3D survey, a line from a 2Dsurvey or a random line.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_3D.html#_COLUMNS_">Acquisition_3D</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_3D.html">Acquisition_3D</A></TD>
+   <TD> 
+Seismic Lines associated with Acquisition 3D
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html#_COLUMNS_">Borehole_Seismic_Survey</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SEISMIC_SURVEY.html">Borehole_Seismic_Survey</A></TD>
+   <TD> 
+The borehole seismic survey to which the 2D line belongs. The line may be the single line that is processed result of a walkaway VSP (vertical seismic profile) or one of a collection of lines comprising the migrated cube from a 3D VSP.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_R_FOREIGN_REP_SYSTEM.html#_COLUMNS_">Foreign_Repository_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_R_FOREIGN_REP_SYSTEM.html">R_Foreign_Rep_System</A></TD>
+   <TD> 
+Refers to the foreign repository system from which the dataset has been migrated.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html#_COLUMNS_">Line_Geometry</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_LINE.html">Line</A></TD>
+   <TD> 
+Refers to locations represented by spatial geometry.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_2D.html#_COLUMNS_">Acquisition_2D</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_ACQUISITION_2D.html">Acquisition_2D</A></TD>
+   <TD> 
+The acquisition activity associated with a seismic line.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

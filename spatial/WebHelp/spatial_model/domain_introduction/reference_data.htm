@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Reference Data</title><!--
+ );
+ //-->
+</head>
+
+<body>
+  <h2>Reference Data</h2>
+
+  <p>Reference data is delivered with Seabed and many software components rely on a specific set of standard data values. This reference data is reviewed by authoritative sources and stakeholders.</p>
+
+  <p>The current reference for the spatial model data can be retrieved via the reference data links below.</p>
+
+  <h2>Table Spatial Reference data</h2>
+
+  <table width="607" cellspacing="0" cellpadding="1" style="margin-left:12.60pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">R_Carto_Transform</font></p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Valid cartographic transforms from one projected system to another, via an EPSG-defined transform.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p class="Tip-Note-Heading" style="margin-top:4.00pt;">r_coordinate_ref_system</p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The set of coordinate reference systems used in the Seabed instance. This is used as a lookup for the list of valid CRSes. Further information about them must be found in either the ESRI software or the two EPSG entities - EPSG_CRS and EPSG_Datum_Transform.</p>
+
+        <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">r_crs_register_geogcs (geographic)</font></p>
+
+        <p><font style="font-weight:bold;">r_crs_register_projcs</font> <font style="font-weight:bold;">(map projections</font>)</p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Valid coordinate reference systems from various sources including EPSG and ESRI. All entries must conform to naming and extensibility guidelines from EPSG. Coordinate reference system data is provided in two files, geographic and map projections.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">R_CSMAP</font></p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Mappings between CS-MAP and ESRI CRS.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">R_Timezone</font></p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>The Universal Coordinated Time (UTC) Code. It was formerly known as Greenwich Mean Time (GMT).</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p class="Tip-Note-Heading" style="margin-top:4.00pt;">r_transformation_register</p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>Valid datum transformations from various sources including EPSG and ESRI. All entries must conform to naming and extensibility guidelines from EPSG.</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="34.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">R_Vertical_Reference</font></p>
+      </td>
+
+      <td width="65.93%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>A vertical reference is used as the 0-point for depth or elevation measurements, or of time. This reference table holds the list of valid Vertical_Reference values.</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

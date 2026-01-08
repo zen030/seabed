@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="221mm" xmlns="http://www.w3.org/2000/svg" height="164mm" version="1.1" viewBox="0 0 839 622" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <path d="M475,260 L518,260 A8,8 0 0,0 526,252 L526,212 A8,8 0 0,0 518,204 L470,204 A8,8 0 0,0 462,212 L462,238" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="458,225 462,238 466,225" stroke="#0000ff" stroke-width="1"/>
+   <text x="502" y="257" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="478" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="478" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Fishing_Job</text>
+   <polyline fill="none" points="475,301 600,301" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="586,305 600,301 586,297" stroke="#0000ff" stroke-width="1"/>
+   <text x="502" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="562" y="316" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="562" y="326" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Fish_Type</text>
+   <polyline fill="none" points="347,288 137,288" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="150,284 137,288 150,292" stroke="#0000ff" stroke-width="1"/>
+   <text x="318" y="297" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="197" y="268" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="197" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Downhole_String</text>
+   <polyline fill="none" points="404,238 404,110" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="404,110 410,124 397,124" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="359,74 160,74" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="174,70 160,74 174,78" stroke="#0000ff" stroke-width="1"/>
+   <text x="330" y="83" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="198" y="51" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="198" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="95,244 95,129" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="99,142 95,129 91,142" stroke="#0000ff" stroke-width="1"/>
+   <text x="83" y="224" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="121" y="143" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="121" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <rect x="675" y="517" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="751" y="525" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="679" y="540" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Model: Seabed</text>
+   <text x="679" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Package: WS_Activity</text>
+   <text x="679" y="570" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Diagram: 13 Fishing Job</text>
+   <text x="679" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Author: SLB</text>
+   <text x="823" y="585" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="679" y="600" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Version: 2018.1</text>
+   <line x1="675" x2="823" y1="592" y2="592" stroke="#0000ff" stroke-width="1"/>
+   <line x1="675" x2="823" y1="577" y2="577" stroke="#0000ff" stroke-width="1"/>
+   <line x1="675" x2="823" y1="562" y2="562" stroke="#0000ff" stroke-width="1"/>
+   <line x1="675" x2="823" y1="547" y2="547" stroke="#0000ff" stroke-width="1"/>
+   <line x1="675" x2="823" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <rect x="347" y="238" fill="#ffffff" width="128" height="125" stroke="#0080ff" stroke-width="1"/>
+   <text x="411" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Fishing_Job</text>
+   <line x1="347" x2="475" y1="255" y2="255" stroke="#0080ff" stroke-width="1"/>
+   <text x="351" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="351" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="365" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status</text>
+   <text x="365" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Length</text>
+   <text x="365" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Location_Description</text>
+   <text x="365" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Lost_Date</text>
+   <text x="365" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Lost_MD</text>
+   <text x="365" y="330" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Recovered_Date</text>
+   <text x="365" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Recovery_Description</text>
+   <text x="365" y="356" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Remaining_Fish_Desc</text>
+   <rect x="600" y="276" fill="#ffff80" width="64" height="48" stroke="#0000ff" stroke-width="1"/>
+   <text x="632" y="287" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Fish</text>
+   <line x1="600" x2="664" y1="293" y2="293" stroke="#0000ff" stroke-width="1"/>
+   <rect x="30" y="244" fill="#ffffff" width="107" height="83" stroke="#0080ff" stroke-width="1"/>
+   <text x="83" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Downhole_Assembly</text>
+   <text x="133" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+   <line x1="30" x2="137" y1="276" y2="276" stroke="#0080ff" stroke-width="1"/>
+   <text x="34" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="48" y="286" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Base_MD</text>
+   <text x="48" y="299" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Top_MD</text>
+   <text x="48" y="312" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Size_Description</text>
+   <image x="30" y="317" width="10" height="10" xlink:href="WS_A12_svg_Files/svg_bitmap1.png"/>
+   <a target="_parent" xlink:href="WS_A16.htm#1">
+      <rect x="359" y="35" fill="#ffffff" width="98" height="75" stroke="#0080ff" stroke-width="1"/>
+      <text x="408" y="46" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole_Activity</text>
+      <text x="453" y="61" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="end">{abstract}</text>
+      <line x1="359" x2="457" y1="67" y2="67" stroke="#0080ff" stroke-width="1"/>
+      <text x="363" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+      <text x="363" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+      <text x="363" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+      <text x="377" y="77" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">End_MD</text>
+      <text x="377" y="90" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Start_MD</text>
+      <text x="377" y="103" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Successful_Flag</text>
+   </a>
+   <rect x="15" y="16" fill="#ffffff" width="145" height="113" stroke="#0080ff" stroke-width="1"/>
+   <text x="87" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">Borehole</text>
+   <line x1="15" x2="160" y1="33" y2="33" stroke="#0080ff" stroke-width="1"/>
+   <text x="20" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="20" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">+</text>
+   <text x="34" y="43" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Number</text>
+   <text x="34" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">UBHI</text>
+   <text x="34" y="69" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Actual_Hole_Cost</text>
+   <text x="34" y="82" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Borehole_Reason</text>
+   <text x="34" y="95" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Current_Status_Date</text>
+   <text x="34" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_PBTD</text>
+   <text x="34" y="121" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_TD_MD</text>
+   <text x="34" y="134" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'">Driller_TD_TVD</text>
+   <image x="15" y="119" width="10" height="10" xlink:href="WS_A12_svg_Files/svg_bitmap1.png"/>
+</svg>

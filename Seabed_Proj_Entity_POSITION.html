@@ -1,0 +1,696 @@
+<HTML>
+<HEAD><TITLE>Entity POSITION in Schema Seabed</TITLE>
+<link rel="stylesheet" href="AStyleForTheDataModel.css" type="text/css">
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+<H1><CENTER><A NAME="_TOP_">Position</A></CENTER></H1><P>
+<HR><P>
+<P><CENTER>[<A HREF="#_COLUMNS_">Columns</A>]
+[<A HREF="#_COMP_">Composed Of</A>]
+[<A HREF="#_REFBY_"><FONT COLOR="#FF0000">Referenced By</FONT></A>]
+[<A HREF="#_REFTO_"><FONT COLOR="#FF0000">Refers To</FONT></A>]
+<!------------------General Information------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_GENERAL_">General Information</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Next</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR ALIGN="left">
+<TH>Name</TH>
+<TD>Position</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Type</TH>
+<TD>Table</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Description</TH>
+<TD>A type of vertex that is located in, on, or above the Earth but is always locatable using a geo-referenced coordinate  system. 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Submodel</TH>
+<TD><A HREF="spatial/WebHelp/index.htm">Spatial</A></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Entity Scope</TH>
+<TD>Project
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Primary Key</TH>
+<TD><A HREF="Seabed_Proj_Constraints_TOC.html#ID">Id</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Natural Key</TH>
+<TD><none></TD>
+</TR>
+<TR ALIGN="left">
+<TH>Generalizations</TH>
+<TD><A HREF="Seabed_Proj_Entity_ENTITY.html">Entity</A> 
+, 
+<A HREF="Seabed_Proj_Entity_IT_OBJECT.html">IT_Object</A> 
+, 
+<A HREF="Seabed_Proj_Entity_TRACKED_OBJECT.html">Tracked_Object</A> 
+</TD>
+</TR>
+<TR ALIGN="left">
+<TH>Specializations</TH>
+<TD><none></TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Column------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COLUMNS_">Columns</A> </span> 
+</p>
+[<A HREF="#_GENERAL_">Previous</A>]
+[<A HREF="#_COMP_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Name</TH><TH>Value Domain</TH><TH>Property /<BR>Storage Unit</TH><TH>Description</TH><TH>Required /<BR>Default</TH><TH>Type</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Coordinate_System_Id">Coordinate_System_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The coordinate system appropriate to the Position, including normalized cartographic, elevation and azimuth references.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Elevation">Elevation</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Elevation of the Position relative to the Coordinate System elevation reference. Elevations are positive going away from  the center of the earth and negative going into the earth. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Existence_Kind">Existence_Kind</A></TD>
+   <TD><A Name="REF_EXISTENCE_KIND">REF_EXISTENCE_KIND</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+A reference value that describes the state of existence in the lifecycle of the entity, for example, Planned, Predicted,  Required, Simulated, and Actual.
+   </TD>
+   <TD><A NAME="1<BR>Actual"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>Actual</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="GUID">GUID</A></TD>
+   <TD><A Name="STRING128">STRING128</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Globally Unique IDentifier for an instance of a class. USAGE NOTES: There are two cases: 1) GUID is not populated or  used; and 2) it is populated with a value that is globally unique. If the GUID is populated there are two means of doing  so for a given project: 2a) Seabed automatically generates and populates the GUID when an instance is created (valid only  on Oracle based systems); and 2b) the GUID is generated and populated by an application (other than Seabed) on instance  creation. Whether Seabed automatically generates GUIDs for a project is determined by the Auto_GUID flag in SDS_Account.  Note that techniques 2a and 2b can coexist in the same project. When GUIDs are automatically generated an application can  override the automatically generated GUID with its own GUID by simply supplying the GUID value. Applications that generate  their own GUIDs and populate the GUID column will function correctly on projects which have automatic GUID generation  turned on.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(128)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Id">Id</A></TD>
+   <TD><A Name="ID">ID</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Unique identifier for this entity.
+   </TD>
+   <TD><A NAME="1<BR>"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Insert_Date">Insert_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date the entity was created in the repository
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Insert_User">Insert_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the creation of this entity in the repository.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Name">Name</A></TD>
+   <TD><A Name="ENTITY_NAME">ENTITY_NAME</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name given to any object or data item, e.g. name of Well, name of Field, etc.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Normal_Latitude">Normal_Latitude</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Latitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Normal_Longitude">Normal_Longitude</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Longitude of the point as stored in the internal binary spatial representation.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Coord_System_Id">Original_Coord_System_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+Coordinate system of the incoming Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_Elevation">Original_Elevation</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>Length<BR>m</TD>
+   <TD>
+Elevation of the Position relative to the Coordinate System elevation reference for the input dataset. Position .  Elevations are positive going away from the center of the earth and negative going into the earth.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Source">Original_Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the person, Organization or project source that originally provided this entity, e.g. "IHS-EnergyData" or  "FinderUpper Stratton Deeper Pool 15"
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Original_X_Longitude">Original_X_Longitude</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+X coordinate, or longitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Original_Y_Latitude">Original_Y_Latitude</A></TD>
+   <TD><A Name="double">double</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Y coordinate, or latitude, of the point in the cartographic system of the input dataset.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Produced_By">Produced_By</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of application role that created the entity, for data created programmatically. 
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Remarks">Remarks</A></TD>
+   <TD><A Name="STRING2000">STRING2000</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Any type of remarks added to an entity instance.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(2000)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="SDAT_Label">SDAT_Label</A></TD>
+   <TD><A Name="int">int</A></TD>
+   <TD>No_Unit<BR></TD>
+   <TD>
+Label used by the security system for entitlements. SDAT is Secure Data Access Technology.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(10)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Shape">Shape</A></TD>
+   <TD><A Name="GEOMETRY">GEOMETRY</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Binary spatial representation of the position.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>ST_GEOMETRY</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Source">Source</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Name of the person or organization responsible for this entitys E and P content and quality. Not the data technologist  or IT expert creating the entity, for which see IT_Object.Insert_User and Update_User.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Survey_Equipment_Id">Survey_Equipment_Id</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GPS_UNIT.html">GPS_Unit</A></TD>
+   <TD>
+<BR></TD>
+   <TD>
+The survey equipment used to determine this position
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>NUMBER(38)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Update_Date">Update_Date</A></TD>
+   <TD><A Name="DATE">DATE</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+Date of the most-recent modification to the entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>DATE</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A NAME="Update_User">Update_User</A></TD>
+   <TD><A Name="STRING64">STRING64</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The name of the user responsible for the last modification to this entity.
+   </TD>
+   <TD><A NAME="0<BR>">No<BR></TD>
+   <TD><FONT SIZE=-1>VARCHAR2(64)</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A NAME="Version">Version</A></TD>
+   <TD><A Name="STRING255">STRING255</A></TD>
+   <TD>NA<BR></TD>
+   <TD>
+The form or variant of the entity.
+   </TD>
+   <TD><A NAME="1<BR>1"><FONT COLOR="#FF0000"><B>Yes</B></FONT><BR>1</TD>
+   <TD><FONT SIZE=-1>VARCHAR2(255)</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Composed Of------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_COMP_">Composed Of</A></span> 
+</p>
+[<A HREF="#_COLUMNS_">Previous</A>]
+[<A HREF="#_REFBY_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Cardinality</TH><TH>Entity</TH>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_GEOPOLITICAL_POSITION.html">Geopolitical_Position</A> </TD>
+</TR>
+<TR class="highlight_on">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_OFFSHORE_POSITION.html">Offshore_Position</A> </TD>
+</TR>
+<TR class="highlight_off">
+   <TD>One
+</TD>
+   <TD><A HREF="Seabed_Proj_Entity_SURVEY_POSITION.html">Survey_Position</A> </TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Referenced By------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFBY_">Referenced By </A></span> 
+</p>
+[<A HREF="#_COMP_">Previous</A>]
+[<A HREF="#_REFTO_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>From Entity</TH><TH>Link</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH></TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html">Activity_Facility_Invl</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ACTIVITY_FACILITY_INVL.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The position at which the facility is located. This should be normally used for facilities installed on the surface (though it can be used for tracking the position of a downhole facility in case of a deviated well). The position of a facility can change over time
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_ALTERNATE_POSITION.html">Alternate_Position</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_ALTERNATE_POSITION.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The identifier of the original position, for which this is an alternate position.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_AREA_VERTEX.html">Area_Vertex</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_AREA_VERTEX.html#_COLUMNS_">Position</A></TD>
+   <TD>
+A type of vertex that is located in, on, or above the Earth but is always locatable using a geo-referenced coordinate system.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BASIN.html">Basin</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BASIN.html#_COLUMNS_">Nominal_Position</A></TD>
+   <TD>
+The nominal position of the item. Considering the item has a spatial extent - meaning it is not a single point and could span more than one county or section or whatever - the Position created as the target of this link is just a representative location. If a more complete answer is needed a GIS query can intersect the polygon marking the outer boundary of this item with the desired item. For example, the Viking Graben (a basin) is mostly in Norway but extends over the border into the UK. Its Nominal_Position could be said to be Norway. If someone wondered exactly which countries it touched they would use GIS functionality to intersect the basin outline with a map layer containing the international boundaries to see which countries actually contain some portion of the basin
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html">Borehole</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE.html#_COLUMNS_">Bottom_Location</A></TD>
+   <TD>
+The identifier of the position that marks the bottom location of this Borehole.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html">Borehole_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_POINT.html#_COLUMNS_">Marker_XYZ_Position</A></TD>
+   <TD>
+Indicates the XYZ location of the point relative to a position. The Z value  denotes the true vertical depth of the point.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html">Borehole_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_SUMMARY_DOV.html#_COLUMNS_">Position</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Position.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_BOREHOLE_TARGET.html">Borehole_Target</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_BOREHOLE_TARGET.html#_COLUMNS_">Target_Intercept_Point</A></TD>
+   <TD>
+The identifier of the position which is the intercept point for the borehole target.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_CONTROL_POINT.html">Control_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_CONTROL_POINT.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The known position of the control point.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html">Deviation_Survey_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DEVIATION_SURVEY_POINT.html#_COLUMNS_">Deviation_Survey_Position</A></TD>
+   <TD>
+The position of a Deviation Survey point expressed in Latitude and Longitude
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_DRILL_TARGET.html">Drill_Target</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_DRILL_TARGET.html#_COLUMNS_">Target_Reference_Point</A></TD>
+   <TD>
+The identifier of the position which is the target reference point for the drill target.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_FIELD.html">Field</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FIELD.html#_COLUMNS_">Location</A></TD>
+   <TD>
+The identifier of the location that represents the field.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_FIELD_SUMMARY_DOV.html">Field_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_FIELD_SUMMARY_DOV.html#_COLUMNS_">Location</A></TD>
+   <TD>
+READ ONLY: The identifier of the location that represents the field.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_GENERIC_VELOCITY.html">Generic_Velocity</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GENERIC_VELOCITY.html#_COLUMNS_">Position_At_Datum</A></TD>
+   <TD>
+The position of the velocity function relative with elevation relative to the vertical reference of the velocity set.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html">Geologic_Layer</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_GEOLOGIC_LAYER.html#_COLUMNS_">Type_Locality</A></TD>
+   <TD>
+A type locality is the place where the geologic layer is best known or most clearly defined.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html">Land_Description</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LAND_DESCRIPTION.html#_COLUMNS_">Nominal_Position</A></TD>
+   <TD>
+The nominal position of the item. Considering the item has a spatial extent - meaning it is not a single point and could span more than one county or section or whatever - the Position created as the target of this link is just a representative location. If a more complete answer is needed a GIS query can intersect the polygon marking the outer boundary of this item with the desired item. For example, the Viking Graben (a basin) is mostly in Norway but extends over the border into the UK. Its Nominal_Position could be said to be Norway. If someone wondered exactly which countries it touched they would use GIS functionality to intersect the basin outline with a map layer containing the international boundaries to see which countries actually contain some portion of the basin.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LATTICE.html">Lattice</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LATTICE.html#_COLUMNS_">Point_0_0_Position</A></TD>
+   <TD>
+The position at the first corner used to define the lattice. I and J are both 0 at this point.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LATTICE.html">Lattice</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LATTICE.html#_COLUMNS_">Point_0_J_Position</A></TD>
+   <TD>
+The position of the second corner point used to define. This is the point corresponding to the last value of J and an I value of 0. 
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_LATTICE.html">Lattice</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LATTICE.html#_COLUMNS_">Point_I_0_Position</A></TD>
+   <TD>
+The position of the third corner point used to define the lattice. It is the point corresponding to the last value of J and an I value of 0. 
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_LINE_VERTEX.html">Line_Vertex</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_LINE_VERTEX.html#_COLUMNS_">Position</A></TD>
+   <TD>
+A type of vertex that is located in, on, or above the Earth but is always locatable using a geo-referenced coordinate system.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MS_EVENT_DETAIL.html">MS_Event_Detail</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MS_EVENT_DETAIL.html#_COLUMNS_">QC_Location</A></TD>
+   <TD>
+The identifier of the position that marks the MicroSeismic QC location of this Borehole.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MS_EVENT_DETAIL.html">MS_Event_Detail</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MS_EVENT_DETAIL.html#_COLUMNS_">MS_Location</A></TD>
+   <TD>
+The identifier of the position that marks the MicroSeismic location of this Borehole.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html">Marker_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MARKER_DOV.html#_COLUMNS_">Position</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the Position.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_POINT.html">Measurement_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_MEASUREMENT_POINT.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The identifier of the position of a sample point.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_OUTCROP_SAMPLE.html">Outcrop_Sample</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_OUTCROP_SAMPLE.html#_COLUMNS_">Surface_Location</A></TD>
+   <TD>
+The identifier of the surface location of an outcrop sample
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_POSITION_XREF.html">Position_Xref</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_POSITION_XREF.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The identifier of the position to which the cross reference applies.
+   </TD>
+   <TD><FONT COLOR="#FF0000"><B>Cascade</B></FONT></TD>
+   <TD><A NAME="1"><FONT COLOR="#FF0000"><B>Yes</B></FONT></TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_ENERGY_SOURCE.html">Seismic_Energy_Source</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_ENERGY_SOURCE.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The position of the source used to acquire the checkshot. Either position or the combination of azimuth, elevation, and offset should be used.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html">Seismic_Line_Tie</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_LINE_TIE.html#_COLUMNS_">Tie_Position</A></TD>
+   <TD>
+The position at which the tie line and the intersecting line cross.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_SOURCE_POINT.html">Seismic_Source_Point</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_SOURCE_POINT.html#_COLUMNS_">Position</A></TD>
+   <TD>
+The spatial position of the seismic energy source used to acquire the borehole seismic survey.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY.html">Seismic_Survey</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_SEISMIC_SURVEY.html#_COLUMNS_">Geopolitical_Position</A></TD>
+   <TD>
+The geopolitical  location in which the survey is located. this is a representative point in the survey used solely for the purpose of describing the city, county, state, province, or offshore block is commonly associated with the survey.  It is not necessarily the center or any specific point within the survey.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_VERTICAL_SECTION.html">Vertical_Section</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_VERTICAL_SECTION.html#_COLUMNS_">Section_Position</A></TD>
+   <TD>
+Position of the vertical section
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_WELL.html">Well</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL.html#_COLUMNS_">Surface_Location</A></TD>
+   <TD>
+The identifier of the position that marks the surface location of a Well.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html">Well_Summary_DOV</A></TD>
+<TD><A HREF="Seabed_Proj_Entity_WELL_SUMMARY_DOV.html#_COLUMNS_">Position</A></TD>
+   <TD>
+READ ONLY: Unique identifier for the position.
+   </TD>
+   <TD>Control</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Refers To------------------>
+<p align=center>
+<span class="tableHead"><A NAME="_REFTO_">Refers To</A></span> 
+</p>
+[<A HREF="#_REFBY_">Previous</A>]
+[<A HREF="#_CCONS_">Next</A>]
+[<A HREF="#_TOP_">Top</A>]
+<TABLE BORDER=0 CELLPADDING=3 CELLSPACING=1>
+<TR>
+   <TH>Link</TH><TH>To Entity</TH><TH>Description</TH><TH>Implementation Technique</TH><TH>Required</TH>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Coordinate_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+The coordinate system appropriate to the Position, including normalized cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_on">
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html#_COLUMNS_">Original_Coord_System</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_COORDINATE_SYSTEM.html">Coordinate_System</A></TD>
+   <TD> 
+Coordinate system of the incoming Position data, including cartographic, elevation and azimuth references.
+   </TD>
+   <TD>Restrict</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+<TR class="highlight_off">
+   <TD><A HREF="Seabed_Proj_Entity_GPS_UNIT.html#_COLUMNS_">Survey_Equipment</A></TD>
+   <TD><A HREF="Seabed_Proj_Entity_GPS_UNIT.html">GPS_Unit</A></TD>
+   <TD> 
+The survey equipment used to determine this position
+   </TD>
+   <TD>Nullify</TD>
+   <TD><A NAME="0">No</TD>
+</TR>
+</TABLE><P><BR>
+<!------------------Public Privileges------------------>
+<P><CENTER>[<A HREF="index.html">Seabed Objects</A>]  [<A HREF="Seabed_Proj_Entities_TOC.html">Entities in Schema Seabed</A>] [<A HREF="Seabed_Proj_Entities_A_Index.html">Index</A>]</CENTER>
+<P><CENTER><H5>Copyright &#169 2018 Schlumberger. All rights reserved.</H5></CENTER>
+</BODY>
+</HTML>

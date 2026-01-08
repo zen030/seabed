@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="251mm" xmlns="http://www.w3.org/2000/svg" height="188mm" version="1.1" viewBox="0 0 951 712" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="379,219 305,219 305,135" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="309,149 305,135 301,149" stroke="#0000ff" stroke-width="1"/>
+   <text x="362" y="232" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="367" y="153" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="367" y="163" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Reference_Point</text>
+   <polyline fill="none" points="617,66 362,66" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="375,62 362,66 375,70" stroke="#0000ff" stroke-width="1"/>
+   <text x="601" y="80" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="424" y="47" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="424" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Intercept_Point</text>
+   <polyline fill="none" points="379,282 152,282" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="165,278 152,282 165,286" stroke="#0000ff" stroke-width="1"/>
+   <text x="363" y="294" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="206" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="206" y="270" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <path d="M584,219 L622,219 A8,8 0 0,0 630,211 L630,149 A8,8 0 0,0 622,141 L571,141 A8,8 0 0,0 563,149 L563,195" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="559,181 563,195 567,181" stroke="#0000ff" stroke-width="1"/>
+   <text x="609" y="204" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="526" y="170" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="526" y="180" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Parent_Target</text>
+   <polyline fill="none" points="663,89 663,302 584,302" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="598,298 584,302 598,306" stroke="#0000ff" stroke-width="1"/>
+   <text x="681" y="105" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="605" y="283" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="605" y="293" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target</text>
+   <polyline fill="none" points="744,65 818,65 818,220" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="814,206 818,220 822,206" stroke="#0000ff" stroke-width="1"/>
+   <text x="763" y="57" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="782" y="196" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="782" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <polyline fill="none" points="154,622 491,622" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="478,626 491,622 478,618" stroke="#0000ff" stroke-width="1"/>
+   <text x="170" y="616" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="446" y="642" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="446" y="652" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Shape</text>
+   <polyline fill="none" points="538,512 538,421" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="542,434 538,421 534,434" stroke="#0000ff" stroke-width="1"/>
+   <text x="522" y="505" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="557" y="437" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">1..1</text>
+   <text x="557" y="447" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target</text>
+   <polyline fill="none" points="379,365 151,365" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="164,361 151,365 164,369" stroke="#0000ff" stroke-width="1"/>
+   <text x="362" y="380" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="200" y="343" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="200" y="353" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <polyline fill="none" points="154,532 234,532" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="221,536 234,532 221,528" stroke="#0000ff" stroke-width="1"/>
+   <text x="183" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="191" y="544" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="191" y="554" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Location</text>
+   <polyline fill="none" points="491,522 411,522" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="424,518 411,522 424,526" stroke="#0000ff" stroke-width="1"/>
+   <text x="462" y="531" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="458" y="498" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="458" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Location</text>
+   <rect x="379" y="195" fill="#ffffff" width="205" height="226" stroke="#0000ff" stroke-width="1"/>
+   <text x="481" y="206" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Drill_Target</text>
+   <line x1="379" x2="584" y1="212" y2="212" stroke="#0000ff" stroke-width="1"/>
+   <text x="384" y="222" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">OffsetX</text>
+   <text x="384" y="235" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">OffsetY</text>
+   <text x="384" y="248" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">OffsetZ</text>
+   <text x="384" y="261" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Ref_Point_TVD</text>
+   <text x="384" y="274" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Category</text>
+   <rect x="248" y="15" fill="#ffffff" width="114" height="120" stroke="#0000ff" stroke-width="1"/>
+   <text x="305" y="26" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Position</text>
+   <line x1="248" x2="362" y1="32" y2="32" stroke="#0000ff" stroke-width="1"/>
+   <text x="253" y="42" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Elevation</text>
+   <text x="253" y="55" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Latitude</text>
+   <text x="253" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Normal_Longitude</text>
+   <text x="253" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Elevation</text>
+   <text x="253" y="94" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_X_Longitude</text>
+   <text x="253" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Original_Y_Latitude</text>
+   <text x="253" y="120" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <image x="248" y="125" width="10" height="10" xlink:href="Dril0_svg_Files/svg_bitmap1.png"/>
+   <rect x="491" y="512" fill="#ffffff" width="107" height="124" stroke="#0000ff" stroke-width="1"/>
+   <text x="544" y="523" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Shape</text>
+   <line x1="491" x2="598" y1="529" y2="529" stroke="#0000ff" stroke-width="1"/>
+   <text x="496" y="539" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape_Type</text>
+   <text x="496" y="552" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip</text>
+   <text x="496" y="565" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Dip_Azimuth</text>
+   <text x="496" y="578" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="496" y="591" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Target_Ref_Azimuth</text>
+   <text x="496" y="604" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness_Above</text>
+   <text x="496" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness_Below</text>
+   <text x="496" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Width</text>
+   <a target="_parent" xlink:href="Dril5.htm#1">
+      <rect x="617" y="41" fill="#ffffff" width="127" height="48" stroke="#0000ff" stroke-width="1"/>
+      <text x="680" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Target</text>
+      <line x1="617" x2="744" y1="58" y2="58" stroke="#0000ff" stroke-width="1"/>
+      <text x="622" y="68" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rel_EW_Intercept_Offset</text>
+      <text x="622" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rel_NS_Intercept_Offset</text>
+   </a>
+   <rect x="15" y="481" fill="#ffffff" width="139" height="176" stroke="#0000ff" stroke-width="1"/>
+   <text x="84" y="492" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Target_Boundary_Segment</text>
+   <line x1="15" x2="154" y1="498" y2="498" stroke="#0000ff" stroke-width="1"/>
+   <text x="20" y="508" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Segment_Number</text>
+   <text x="20" y="521" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Type</text>
+   <text x="20" y="534" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Arc</text>
+   <text x="20" y="547" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Azimuth</text>
+   <text x="20" y="560" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Length</text>
+   <text x="20" y="573" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Radius</text>
+   <text x="20" y="586" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Easting</text>
+   <text x="20" y="598" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Relative_Northing</text>
+   <text x="20" y="611" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">TVT_Above</text>
+   <text x="20" y="624" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">TVT_Below</text>
+   <text x="20" y="637" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness_Above</text>
+   <text x="20" y="650" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Thickness_Below</text>
+   <rect x="746" y="220" fill="#ffffff" width="125" height="314" stroke="#0000ff" stroke-width="1"/>
+   <text x="808" y="231" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole</text>
+   <line x1="746" x2="871" y1="237" y2="237" stroke="#0000ff" stroke-width="1"/>
+   <text x="750" y="247" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Number</text>
+   <text x="750" y="260" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">UBHI</text>
+   <text x="750" y="272" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Actual_Hole_Cost</text>
+   <text x="750" y="285" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Borehole_Reason</text>
+   <text x="750" y="298" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Current_Status_Date</text>
+   <text x="750" y="311" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_PBTD</text>
+   <text x="750" y="324" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_MD</text>
+   <text x="750" y="337" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Driller_TD_TVD</text>
+   <text x="750" y="350" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Final_Drill_Date</text>
+   <text x="750" y="363" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Formation_At_TD</text>
+   <text x="750" y="376" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Hole_Condition</text>
+   <text x="750" y="389" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Initial_Completion_Date</text>
+   <text x="750" y="402" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Injection_Date</text>
+   <text x="750" y="415" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Kickoff_Method</text>
+   <text x="750" y="428" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_PBTD</text>
+   <text x="750" y="441" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_MD</text>
+   <text x="750" y="454" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logger_TD_TVD</text>
+   <text x="750" y="467" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Plan_Hole_Cost</text>
+   <text x="750" y="480" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Production_Date</text>
+   <text x="750" y="493" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spud_Date</text>
+   <text x="750" y="506" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Depth_Date</text>
+   <text x="750" y="519" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Whipstock_Depth</text>
+   <image x="746" y="524" width="10" height="10" xlink:href="Dril0_svg_Files/svg_bitmap1.png"/>
+   <rect x="787" y="607" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="863" y="615" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="791" y="630" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="791" y="645" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Drill_Target</text>
+   <text x="791" y="660" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Main</text>
+   <text x="791" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="935" y="675" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="791" y="690" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="787" x2="935" y1="682" y2="682" stroke="#0000ff" stroke-width="1"/>
+   <line x1="787" x2="935" y1="667" y2="667" stroke="#0000ff" stroke-width="1"/>
+   <line x1="787" x2="935" y1="652" y2="652" stroke="#0000ff" stroke-width="1"/>
+   <line x1="787" x2="935" y1="637" y2="637" stroke="#0000ff" stroke-width="1"/>
+   <line x1="787" x2="935" y1="622" y2="622" stroke="#0000ff" stroke-width="1"/>
+   <rect x="20" y="186" fill="#ffffff" width="132" height="133" stroke="#0000ff" stroke-width="1"/>
+   <text x="86" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Coordinate_System</text>
+   <line x1="20" x2="152" y1="203" y2="203" stroke="#0000ff" stroke-width="1"/>
+   <text x="25" y="213" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">CRS_Unique_Locator</text>
+   <text x="25" y="226" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Coordinate_System_Type</text>
+   <text x="25" y="239" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_X</text>
+   <text x="25" y="252" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Y</text>
+   <text x="25" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rotation_Z</text>
+   <text x="25" y="278" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">X_Offset</text>
+   <text x="25" y="291" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Y_Offset</text>
+   <text x="25" y="304" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Z_Offset</text>
+   <image x="20" y="309" width="10" height="10" xlink:href="Dril0_svg_Files/svg_bitmap1.png"/>
+   <rect x="28" y="333" fill="#ffffff" width="123" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="89" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Geologic_Feature</text>
+   <text x="147" y="359" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="28" x2="151" y1="365" y2="365" stroke="#0000ff" stroke-width="1"/>
+   <text x="33" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Default_Color</text>
+   <text x="33" y="388" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age</text>
+   <text x="33" y="401" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Geologic_Age_Duration</text>
+   <image x="28" y="406" width="10" height="10" xlink:href="Dril0_svg_Files/svg_bitmap1.png"/>
+   <rect x="234" y="489" fill="#ffffff" width="177" height="68" stroke="#0000ff" stroke-width="1"/>
+   <text x="322" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Multipoint</text>
+   <line x1="234" x2="411" y1="506" y2="506" stroke="#0000ff" stroke-width="1"/>
+   <text x="239" y="516" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_COORDINATE_SYSTEM_Id</text>
+   <text x="239" y="529" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">BULK_DATA_Id</text>
+   <text x="239" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Shape</text>
+   <image x="234" y="547" width="10" height="10" xlink:href="Dril0_svg_Files/svg_bitmap1.png"/>
+</svg>

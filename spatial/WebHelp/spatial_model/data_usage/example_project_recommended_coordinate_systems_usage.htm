@@ -1,0 +1,121 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Example Project Recommended Coordinate Systems Usage</title>
+</head>
+
+<body>
+  <h2>Example Project Recommended Coordinate Systems Usage</h2>
+
+  <p>This example shows how an expert user can guide the typical user by designating a list of available choices for coordinate system use within the project.</p>
+
+  <p>The portion of the database used to load this example is shown in Figure 3 below.</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Figure</font> <font style="font-weight:bold;">8</font> <font style="font-weight:bold;">Project Recommended Coordinate Systems Usage</font></p>
+
+  <h2><img src="../../images/ebx_-514644359.gif" border="0" height="488" width="527" alt="images\ebx_-514644359.gif"></h2>
+
+  <h2>Reference Scope Data, - R_COORDINATE_REF_SYSTEM, R_CARTO_TRANSFORM</h2>
+
+  <p>Creation of coordinate system reference data follows the pattern described above in the section EXAMPLE COORDINATE SYSTEM USAGE.</p>
+
+  <h2>Project Scope Data � PROJECT_RECOMMENDED_CRS</h2>
+
+  <p>A geodetic expert can create a list, valid for the scope of a project, that contains the set of likely standard 2D coordinate systems that should be used in the scope of a project. This should include all likely original coordinate systems that will be encountered and transformed to the storage coordinate system. The purpose of this list is to limit the complexity of possible coordinate system choices the typical user must confront and it is not used to limit the available choice of coordinate systems that are used to tag business data with valid coordinate systems.</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">7</font> <font style="font-weight:bold;">PROJECT_RECOMMENDED_CRS</font></p>
+
+  <table width="242" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="24.70%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">ID<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="75.30%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p><font style="font-weight:bold;">CRS</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="24.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100010</p>
+      </td>
+
+      <td width="75.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>4326</p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="24.70%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100011</p>
+      </td>
+
+      <td width="75.30%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>4350</p>
+      </td>
+    </tr>
+  </table>
+
+  <h2>Project Scope Data � PROJECT_RECOMMENDED_XFORM</h2>
+
+  <p>A geodetic expert can create a list, valid for the scope of a project, that contains the set of likely standard geodetic datum transformations for coordinate systems pairs. This should include all likely transformations and the conditions for their use. The purpose of this list is to limit the complexity of possible coordinate system transformation choices the typical user must confront and is sometimes referred to as a "conflagration policy."</p>
+
+  <p style="margin-top:0;margin-bottom:0">&nbsp;</p>
+
+  <p style="margin-top:0.00pt;"><font style="font-weight:bold;">Table</font> <font style="font-weight:bold;">8</font> <font style="font-weight:bold;">PROJECT_RECOMMENDED_XFORM</font></p>
+
+  <table width="366" cellspacing="0" cellpadding="1" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;" border="1">
+    <tr valign="top">
+      <td width="23.75%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">ID<br>
+        (PK)</font></p>
+      </td>
+
+      <td width="27.07%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">FROM_CRS_ID</font></p>
+      </td>
+
+      <td width="22.95%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">TO_CRS_ID</font></p>
+      </td>
+
+      <td width="26.23%" height="19" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p style="margin-left:5.65pt;margin-right:5.65pt;"><font style="font-weight:bold;">TRANSFORMATION_METHOD</font></p>
+      </td>
+    </tr>
+
+    <tr valign="top">
+      <td width="23.75%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100012</p>
+      </td>
+
+      <td width="27.07%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100010</p>
+      </td>
+
+      <td width="22.95%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>100011</p>
+      </td>
+
+      <td width="26.23%" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black;">
+        <p>8036</p>
+      </td>
+    </tr>
+  </table>
+
+  <h2>Loading Sequence</h2>
+
+  <p style="margin-left:41.50pt;text-indent:-30.00pt;"><font style="font-family:'Arial'; font-size:9pt;">1.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>The PROJECT_RECOMMENDED_CRS instance is loaded by foreign key reference to a valid R_COORDINATE_REF_SYSTEM. If extensions are needed in R_COORDINATE_REF_SYSTEM, they must conform to the ESRI ArcSDE rules to be viable with the spatial utilities. Here the purpose of an instance may be for documentation of integration with other spatial utilities, such as Mentor or Blue Marble; they can be added with the understanding that they cannot be used for persistent storage of actual business data. The responsibility for creating this list is with an expert user or the company Geodesist.</p>
+
+  <p style="margin-left:41.50pt;text-indent:-30.00pt;"><font style="font-family:'Arial'; font-size:9pt;">2.</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Create an instance of PROJECT_RECOMMENDED_XFORM with foreign key references to PROJECT_RECOMMENDED_CRS for the From and the To coordinate system and to R_CARTO_TRANSFORM for the Transformation method.</p>
+</body>
+</html>

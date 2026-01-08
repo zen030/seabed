@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="stylesheet" href="../../../../DomainIntroductionStyle.css" type="text/css">
+
+  <title>Using the Spatial Data Model</title>
+</head>
+
+<body>
+  <h2>Using the Spatial Data Model</h2>
+
+  <p>The spatial sub-model is one of the key parts of the data model and can be used for archival and retrieval of spatial objects in geo-referenced applications. Services allow utilities to query/convert spatial data for a user without the need or intention of persisting any data. The data model integration with ESRI tools is a basic feature and this imposes certain necessary workflows for the storage of spatial data. Spatial data must be understood by ESRI utilities to be used and therefore any need for user defined coordinate systems must conform to the extensibility rules of the ESRI projection engine. A side effect of this policy is that storage of common primitive spatial elements, including axes, ellipsoids, prime meridians, spatial parameters etc., are not provided for. These basic elements form the building blocks for geodetic or projected coordinate systems. They are included as embedded attributes within the ESRI coordinate system definitions.</p>
+
+  <p>The spatial sub-model provides for various spatial objects within the structure of a spatial strategy. Key elements of this strategy include:</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>fully defined reference data for well known coordinate systems</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>support for 2D and 3D spatial objects</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>support for local coordinate systems which include vertical reference datums and/or azimuth references</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>use of chained local coordinate systems which are derived from other coordinate systems</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>integration with the ESRI projection engine including ArcSDE storage and access</p>
+
+  <p style="margin-left:36.00pt;text-indent:-18.00pt;"><font style="font-family:'Symbol'; font-size:9pt;">�</font><span style="font-size:8pt; font-family='Times New Roman'; letter-spacing=0pt; font-weight=normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>support for locations measured along a linear reference such as a borehole pathway</p>
+</body>
+</html>

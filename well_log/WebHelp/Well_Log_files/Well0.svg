@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="290mm" xmlns="http://www.w3.org/2000/svg" height="231mm" version="1.1" viewBox="0 0 1096 876" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <polyline fill="none" points="556,762 556,666" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="560,680 556,666 552,680" stroke="#0000ff" stroke-width="1"/>
+   <text x="534" y="751" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="574" y="695" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="574" y="705" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Run</text>
+   <polyline fill="none" points="683,225 433,225" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="447,221 433,225 447,229" stroke="#0000ff" stroke-width="1"/>
+   <text x="655" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="498" y="200" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="498" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Acq_Activity</text>
+   <polyline fill="none" points="556,515 556,436" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="560,450 556,436 552,450" stroke="#0000ff" stroke-width="1"/>
+   <text x="544" y="496" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="591" y="450" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="591" y="460" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Job</text>
+   <polyline fill="none" points="499,325 433,260" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="433,260 447,264 438,274" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="509,762 384,261" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="384,261 394,272 381,276" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="511,515 405,261" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="405,261 417,271 404,276" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="199,361 337,250" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="337,250 331,264 323,253" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="315,586 487,586" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="473,590 487,586 473,582" stroke="#0000ff" stroke-width="1"/>
+   <text x="343" y="582" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="435" y="604" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="435" y="614" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Run</text>
+   <polyline fill="none" points="245,569 362,261" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="362,261 364,276 351,271" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="1007,384 1007,264" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="1007,264 1014,277 1001,277" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="385,188 385,113" stroke="#c0c0c0" stroke-width="1"/>
+   <polygon fill="#ffffff" points="385,113 392,127 379,127" stroke="#c0c0c0" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="337,225 159,225" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="172,221 159,225 172,229" stroke="#0000ff" stroke-width="1"/>
+   <text x="309" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="230" y="201" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="230" y="211" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Activity_Type</text>
+   <path d="M809,193 L837,193 A8,8 0 0,0 845,185 L845,142 A8,8 0 0,0 837,134 L792,134 A8,8 0 0,0 784,142 L784,162" fill="none" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="780,149 784,162 788,149" stroke="#0000ff" stroke-width="1"/>
+   <text x="821" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">0..*</text>
+   <text x="773" y="109" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="773" y="119" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Compound_Channel_Set</text>
+   <polyline fill="none" points="1007,418 1007,517" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="1003,504 1007,517 1011,504" stroke="#0000ff" stroke-width="1"/>
+   <text x="1019" y="443" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="965" y="485" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="965" y="495" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Processing</text>
+   <polyline fill="none" points="337,204 101,59" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="114,63 101,59 110,69" stroke="#0000ff" stroke-width="1"/>
+   <text x="311" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="114" y="65" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="114" y="75" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Mode</text>
+   <polyline fill="none" points="433,200 668,65" stroke="#0000ff" stroke-width="1"/>
+   <polyline fill="none" points="658,75 668,65 654,68" stroke="#0000ff" stroke-width="1"/>
+   <text x="455" y="188" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..*</text>
+   <text x="654" y="71" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">0..1</text>
+   <text x="654" y="81" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Category</text>
+   <rect x="488" y="325" fill="#ffffff" width="137" height="111" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="336" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Job</text>
+   <line x1="488" x2="625" y1="341" y2="341" stroke="#0000ff" stroke-width="1"/>
+   <text x="492" y="351" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Electronic_Lost_Time_Amt</text>
+   <text x="492" y="364" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Job_Invoice_Num</text>
+   <text x="492" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Late_Arr_Lost_Time_Amt</text>
+   <text x="492" y="390" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logging_Job_Reason</text>
+   <text x="492" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logging_Job_Type</text>
+   <text x="492" y="416" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">WOT_Lost_Time_Amt</text>
+   <text x="492" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Wiper_Run_Count</text>
+   <rect x="496" y="762" fill="#ffffff" width="121" height="86" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="773" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Pass</text>
+   <line x1="496" x2="617" y1="779" y2="779" stroke="#0000ff" stroke-width="1"/>
+   <text x="501" y="789" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">File_Number</text>
+   <text x="501" y="802" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Pass</text>
+   <text x="501" y="815" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Pass_Type</text>
+   <text x="501" y="828" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logging_Direction</text>
+   <text x="501" y="841" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Tool_Sticking_Message</text>
+   <rect x="487" y="515" fill="#ffffff" width="139" height="151" stroke="#0000ff" stroke-width="1"/>
+   <text x="556" y="526" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Run</text>
+   <line x1="487" x2="626" y1="532" y2="532" stroke="#0000ff" stroke-width="1"/>
+   <text x="491" y="542" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Run</text>
+   <text x="491" y="555" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Bit_Out_Date</text>
+   <text x="491" y="568" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conveyance_Method</text>
+   <text x="491" y="581" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Run_Lost_Time_Amt</text>
+   <text x="491" y="594" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Run_Total_Length</text>
+   <text x="491" y="607" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rig_Down_Time_Amt</text>
+   <text x="491" y="620" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Rig_Up_Time_Amt</text>
+   <text x="491" y="633" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Run_In_Time_Amt</text>
+   <text x="491" y="646" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sonde_Up_Date</text>
+   <text x="491" y="659" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Total_Log_Run_Time_Amt</text>
+   <rect x="683" y="162" fill="#ffffff" width="126" height="125" stroke="#0000ff" stroke-width="1"/>
+   <text x="746" y="173" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Channel_Set</text>
+   <line x1="683" x2="809" y1="179" y2="179" stroke="#0000ff" stroke-width="1"/>
+   <text x="688" y="189" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Compound_Index_Offset</text>
+   <text x="688" y="202" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Direction</text>
+   <text x="688" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Encrypted_Flag</text>
+   <text x="688" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Index_Max</text>
+   <text x="688" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Index_Min</text>
+   <text x="688" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Index_Type</text>
+   <text x="688" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sample_Count</text>
+   <text x="688" y="280" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Spacing</text>
+   <rect x="883" y="771" rx="11" ry="11" fill="#ffffff" width="148" height="90" stroke="#0000ff" stroke-width="1"/>
+   <text x="959" y="779" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Object-Oriented Model</text>
+   <text x="887" y="794" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Model: Seabed</text>
+   <text x="887" y="809" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Package: Well_Log</text>
+   <text x="887" y="824" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Diagram: 01 Log Activities</text>
+   <text x="887" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Author: SLB</text>
+   <text x="1031" y="839" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">Date: 9/12/2017 </text>
+   <text x="887" y="854" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Version: 2018.1</text>
+   <line x1="883" x2="1031" y1="846" y2="846" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1031" y1="831" y2="831" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1031" y1="816" y2="816" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1031" y1="801" y2="801" stroke="#0000ff" stroke-width="1"/>
+   <line x1="883" x2="1031" y1="786" y2="786" stroke="#0000ff" stroke-width="1"/>
+   <rect x="337" y="188" fill="#ffffff" width="96" height="73" stroke="#0000ff" stroke-width="1"/>
+   <text x="385" y="199" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Logging_Activity</text>
+   <line x1="337" x2="433" y1="205" y2="205" stroke="#0000ff" stroke-width="1"/>
+   <text x="342" y="215" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Conveyance_Type</text>
+   <text x="342" y="228" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Log_Total_Depth</text>
+   <text x="342" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Program_Version</text>
+   <text x="342" y="254" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Quality_Desc</text>
+   <rect x="106" y="361" fill="#ffffff" width="130" height="46" stroke="#0000ff" stroke-width="1"/>
+   <text x="171" y="372" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Generic_Logging_Activity</text>
+   <line x1="106" x2="236" y1="378" y2="378" stroke="#0000ff" stroke-width="1"/>
+   <text x="111" y="388" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Category</text>
+   <text x="111" y="400" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Sub_Category</text>
+   <rect x="197" y="569" fill="#ffffff" width="118" height="34" stroke="#0000ff" stroke-width="1"/>
+   <text x="256" y="580" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Station_Pass</text>
+   <line x1="197" x2="315" y1="586" y2="586" stroke="#0000ff" stroke-width="1"/>
+   <text x="202" y="596" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Logging_Station_Type</text>
+   <rect x="943" y="384" fill="#ffffff" width="128" height="34" stroke="#0000ff" stroke-width="1"/>
+   <text x="1007" y="395" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Log_Channel_Processing</text>
+   <line x1="943" x2="1071" y1="401" y2="401" stroke="#0000ff" stroke-width="1"/>
+   <rect x="957" y="129" fill="#ffffff" width="101" height="135" stroke="#0000ff" stroke-width="1"/>
+   <text x="1007" y="140" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Activity</text>
+   <text x="1054" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="957" x2="1058" y1="161" y2="161" stroke="#0000ff" stroke-width="1"/>
+   <text x="961" y="171" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Activity_State</text>
+   <text x="961" y="184" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Duration</text>
+   <text x="961" y="197" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_Date</text>
+   <text x="961" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">External_Reference</text>
+   <text x="961" y="223" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Internal_Reference</text>
+   <text x="961" y="236" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Purpose</text>
+   <text x="961" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_Date</text>
+   <image x="957" y="254" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="340" y="30" fill="#ffffff" width="91" height="83" stroke="#0000ff" stroke-width="1"/>
+   <text x="385" y="41" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">Borehole_Activity</text>
+   <text x="427" y="56" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="end">{abstract}</text>
+   <line x1="340" x2="431" y1="62" y2="62" stroke="#0000ff" stroke-width="1"/>
+   <text x="344" y="72" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">End_MD</text>
+   <text x="344" y="85" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Start_MD</text>
+   <text x="344" y="98" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'">Successful_Flag</text>
+   <image x="340" y="103" width="10" height="10" xlink:href="Well0_svg_Files/svg_bitmap1.png"/>
+   <rect x="30" y="203" fill="#ffff80" width="129" height="43" stroke="#0000ff" stroke-width="1"/>
+   <text x="94" y="214" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Logging_Activity</text>
+   <line x1="30" x2="159" y1="220" y2="220" stroke="#0000ff" stroke-width="1"/>
+   <rect x="933" y="517" fill="#ffff80" width="148" height="44" stroke="#0000ff" stroke-width="1"/>
+   <text x="1007" y="528" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Log_Channel_Processing</text>
+   <line x1="933" x2="1081" y1="534" y2="534" stroke="#0000ff" stroke-width="1"/>
+   <rect x="15" y="16" fill="#ffff80" width="129" height="43" stroke="#0000ff" stroke-width="1"/>
+   <text x="79" y="27" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Logging_Mode</text>
+   <line x1="15" x2="144" y1="33" y2="33" stroke="#0000ff" stroke-width="1"/>
+   <rect x="645" y="22" fill="#ffff80" width="129" height="43" stroke="#0000ff" stroke-width="1"/>
+   <text x="709" y="33" fill="#000000" font-size="10" font-family="'Arial Unicode MS','arial'" text-anchor="middle">R_Logging_Category</text>
+   <line x1="645" x2="774" y1="39" y2="39" stroke="#0000ff" stroke-width="1"/>
+</svg>
